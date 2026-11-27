@@ -644,7 +644,7 @@ export default function Navbar() {
                             Documentation
                           </div>
                           <div className="flex flex-col gap-2">
-                            <Link prefetch={false} href="/admin-documentation" className="flex gap-3 items-start p-2.5 rounded-2xl hover:bg-slate-50 transition-colors group/item">
+                            <Link prefetch={false} href="https://docs.buyience.com/admin-documentation" className="flex gap-3 items-start p-2.5 rounded-2xl hover:bg-slate-50 transition-colors group/item">
                               <span className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 bg-violet-50 text-violet-600 group-hover/item:bg-violet-100 transition-colors">
                                 {icons.doc}
                               </span>
@@ -653,7 +653,7 @@ export default function Navbar() {
                                 <span className="block text-[12px] text-slate-600 font-semibold mt-0.5 leading-relaxed">How-to manuals for admins &amp; sellers</span>
                               </div>
                             </Link>
-                            <Link prefetch={false} href="/storefront-user-guide" className="flex gap-3 items-start p-2.5 rounded-2xl hover:bg-slate-50 transition-colors group/item">
+                            <Link prefetch={false} href="https://docs.buyience.com/storefront-user-guide" className="flex gap-3 items-start p-2.5 rounded-2xl hover:bg-slate-50 transition-colors group/item">
                               <span className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 bg-emerald-50 text-emerald-600 group-hover/item:bg-emerald-100 transition-colors">
                                 {icons.layout}
                               </span>
@@ -881,8 +881,8 @@ export default function Navbar() {
                         <Link prefetch={false} href="/become-a-technology-partner" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Technology Partners</Link>
                         <Link prefetch={false} href="/blog" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Blog</Link>
                         <p className="text-[10px] font-bold tracking-widest text-slate-400 uppercase font-mono pt-2">Documentation</p>
-                        <Link prefetch={false} href="/admin-documentation" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Seller Dashboard Guidelines</Link>
-                        <Link prefetch={false} href="/storefront-user-guide" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Storefront User Guide</Link>
+                        <Link prefetch={false} href="https://docs.buyience.com/admin-documentation" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Seller Dashboard Guidelines</Link>
+                        <Link prefetch={false} href="https://docs.buyience.com/storefront-user-guide" className="text-sm font-semibold text-slate-700 hover:text-violet-600 block py-1" onClick={() => setIsDrawerOpen(false)}>Storefront User Guide</Link>
                       </motion.div>
                     )}
                   </AnimatePresence>

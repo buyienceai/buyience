@@ -30,6 +30,11 @@ const nextConfig: NextConfig = {
       { source: "/pricing/inr", destination: "/pricing?currency=inr", permanent: true },
       { source: "/all-blogs", destination: "/blog", permanent: true },
       { source: "/categories/:slug", destination: "/blog", permanent: true },
+      // Docs moved to docs.buyience.com (repo: buyienceai/docs.buyience)
+      { source: "/admin-documentation", destination: "https://docs.buyience.com/admin-documentation", permanent: true },
+      { source: "/admin-documentation/:path*", destination: "https://docs.buyience.com/admin-documentation/:path*", permanent: true },
+      { source: "/storefront-user-guide", destination: "https://docs.buyience.com/storefront-user-guide", permanent: true },
+      { source: "/storefront-user-guide/:path*", destination: "https://docs.buyience.com/storefront-user-guide/:path*", permanent: true },
     ];
   },
 };
