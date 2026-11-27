@@ -28,6 +28,10 @@ Strip away the presentation and most B2B win-probability scores are reading a ha
 
 None of that is exotic. The signals are mostly retrieval and comparison against history — which is worth saying plainly, because the gap between "we compare this quote against your past deals" and "our AI predicts your win rate" is mostly a gap in description, not in mechanism.
 
+<figure className="blog-inline-figure">
+  <img src="/blog/covers/win-probability-scoring-in-b2b-quoting-herosection.png" alt="What actually drives a win-probability score: discount depth, margin floor position, order size, relationship history, quote revisions, and buyer response time" />
+</figure>
+
 ## Why a single percentage is the wrong output
 
 The problem with 73% isn't that it's wrong. It's that it's unfalsifiable in practice and it invites the wrong behaviour.
@@ -49,6 +53,10 @@ What a scoring system can support depends on how much history it has for the sit
 **Thin history — some signal, not enough for a number.** Direction and comparison still work: this discount is deeper than this customer usually needs; similar quotes at this depth have gone both ways. Useful, and not pretending.
 
 **Cold start — new customer, new category, no comparable history.** The right output is the inputs themselves, with no score: first quote for this account; discount is 9% against a 22% floor. Showing nothing is better than showing a number the system can't stand behind.
+
+<figure className="blog-inline-figure">
+  <img src="/blog/covers/win-probability-scoring-in-b2b-quoting-win-Probability-scoring.png" alt="Three levels of win-probability scoring: rich history shows a range, thin history shows direction, cold start shows inputs with no score" />
+</figure>
 
 Running alongside all three: the reasoning has to be visible. A score a rep can interrogate gets used well. A score they can't gets either ignored or over-trusted, and both are worse than no score.
 

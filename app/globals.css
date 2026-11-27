@@ -6072,6 +6072,11 @@ a.nav-btn-outline-block {
   transform: scale(1.03);
 }
 
+/* Contain covers must stay unscaled — scale + overflow:hidden clips the full banner. */
+.blog-page .blog-card:hover .blog-card-media--contain .blog-card-img {
+  transform: none;
+}
+
 .blog-page .blog-card-open {
   position: absolute;
   top: 14px;
@@ -6367,8 +6372,12 @@ a.nav-btn-outline-block {
 }
 
 .blog-page .blog-article-cover--contain .blog-article-cover-img {
+  width: 100%;
   height: auto;
+  max-width: 100%;
+  display: block;
   object-fit: contain;
+  object-position: center center;
 }
 
 /* Prose — full layout column (same width as cover / site chrome) */

@@ -39,9 +39,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-16",
     readingTime: "11 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/what-b2b-buyers-actually-need-from-a-storefront-hero.png",
     coverImageAlt:
-      "B2B buyer portal showing account-specific price, live stock, payment terms, and reorder from order history",
+      "What B2B buyers need from a storefront: account pricing, terms, real-time stock, quick reorder, and expert support",
   },
   {
     slug: "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting",
@@ -58,9 +58,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-12",
     readingTime: "10 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting-heroimage.png",
     coverImageAlt:
-      "WooCommerce storefront connected to automated B2B quoting instead of a manual request-a-quote inbox",
+      "WooCommerce request-a-quote plugin versus real B2B quoting with customer pricing, margin control, and send quote",
   },
   {
     slug: "how-to-run-a-b2b-price-negotiation",
@@ -77,9 +77,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-09",
     readingTime: "10 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/how-to-run-a-b2b-price-negotiation-hero1.png",
     coverImageAlt:
-      "B2B price negotiation between a distributor rep and a procurement buyer",
+      "How to run a B2B price negotiation: a distributor's playbook for protecting margins and building buyer relationships",
   },
   {
     slug: "win-probability-scoring-in-b2b-quoting",
@@ -96,9 +96,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-05",
     readingTime: "10 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/win-probability-scoring-in-b2b-quoting-win-probability-actually-mean.png",
     coverImageAlt:
-      "Win-probability score shown alongside suggested price and resulting margin on a B2B quote",
+      "What a quote's win probability means: score shown with suggested price and resulting margin from price, buyer history, and similar deals",
   },
   {
     slug: "supplier-management-for-distributors-what-to-automate-first",
@@ -115,9 +115,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-02",
     readingTime: "12 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/supplier-management-for-distributors-what-to-automate-first.hero.jpg",
     coverImageAlt:
-      "Supplier records, purchase orders, and receiving flowing into pricing for distributors",
+      "Supplier management for distributors: automate supplier records, purchase orders, receiving, and cost into pricing first",
   },
   {
     slug: "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting",
@@ -134,9 +134,9 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-10-29",
     readingTime: "11 min read",
     coverImage:
-      "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+      "/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-heroimage.png",
     coverImageAlt:
-      "Margin floor enforced at quote time with cost basis, line-level checks, and approval routing",
+      "Protect margin before the quote is sent with real-time margin guardrails checking line prices against the floor",
   },
   {
     slug: "cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon",

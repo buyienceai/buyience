@@ -96,6 +96,16 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
     height: 941,
     contain: true,
   },
+  "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting": {
+    width: 1672,
+    height: 941,
+    contain: true,
+  },
+  "what-b2b-buyers-actually-need-from-a-storefront": {
+    width: 1672,
+    height: 941,
+    contain: true,
+  },
   "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting": {
     width: 1672,
     height: 941,
@@ -240,6 +250,11 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
   "ai-quote-engine-for-b2b-commerce": {
     width: 1672,
     height: 941,
+    contain: true,
+  },
+  "supplier-management-for-distributors-what-to-automate-first": {
+    width: 1280,
+    height: 720,
     contain: true,
   },
   "b2b-commerce-and-headless-architecture": {
