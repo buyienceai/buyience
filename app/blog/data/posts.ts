@@ -24,101 +24,101 @@ export type BlogPost = {
  * Slugs match existing SEO routes in /blog/[slug].
  */
 export const blogPosts: BlogPost[] = [
-  // {
-  //   slug: "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution",
-  //   title: "The Hidden Cost of Manual Order Entry in Wholesale Distribution",
-  //   description:
-  //     "Typing is only one step. Work out what manual order entry really costs your wholesale business — six cost buckets, a one-week tracking model, and what to automate first.",
-  //   excerpt:
-  //     "Most distributors only count the minutes spent typing. The real cost is reading, matching, pricing, rework, delay, and the selling time that disappears into all of it.",
-  //   category: "b2b",
-  //   categoryLabel: "B2B",
-  //   authorName: "Girish.K",
-  //   authorInitials: "GK",
-  //   authorImage: "/blog/authors/girish1.png",
-  //   publishedAt: "2026-12-03",
-  //   readingTime: "10 min read",
-  //   coverImage:
-  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
-  //   coverImageAlt:
-  //     "The hidden cost of manual order entry in wholesale distribution: PDF purchase orders, rework, and self-service reordering",
-  // },
-  // {
-  //   slug: "inventory-visibility-problems-that-kill-b2b-sales",
-  //   title: "Inventory Visibility Problems That Kill B2B Sales",
-  //   description:
-  //     "Poor stock visibility slows quotes, breaks promises and pushes buyers to phone — or to another supplier. Six sales-side inventory problems, and why live reserved stock is the fix.",
-  //   excerpt:
-  //     "When reps cannot see what is genuinely available, quotes slow down, promises get broken, and buyers learn to phone, or to buy elsewhere. Most of that cost never shows up in a lost-sales report.",
-  //   category: "b2b",
-  //   categoryLabel: "B2B",
-  //   authorName: "Jordian F.",
-  //   authorInitials: "JF",
-  //   authorImage: "/blog/authors/jordian.jpg",
-  //   publishedAt: "2026-11-30",
-  //   readingTime: "11 min read",
-  //   coverImage:
-  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
-  //   coverImageAlt:
-  //     "Inventory visibility problems that kill B2B sales: live stock on quotes so promises match what can ship",
-  // },
-  // {
-  //   slug: "buyience-vs-storehippo-for-b2b-distributors",
-  //   title: "Buyience vs StoreHippo for B2B Distributors",
-  //   description:
-  //     "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience focuses on quoting and negotiation for distributors, with discount approvals and a margin floor — usually at a lower published price.",
-  //   excerpt:
-  //     "If you need a marketplace, several storefronts or branded mobile apps, StoreHippo covers ground we don't. If your problem is quoting, negotiating and protecting margin on each deal, Buyience is the closer fit.",
-  //   category: "b2b",
-  //   categoryLabel: "B2B",
-  //   authorName: "Girish.K",
-  //   authorInitials: "GK",
-  //   authorImage: "/blog/authors/girish1.png",
-  //   publishedAt: "2026-11-26",
-  //   readingTime: "12 min read",
-  //   coverImage:
-  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
-  //   coverImageAlt:
-  //     "Buyience versus StoreHippo for B2B distributors: marketplace breadth versus quoting and margin protection",
-  // },
-  // {
-  //   slug: "buyience-vs-zoho-commerce-for-b2b-distributors",
-  //   title: "Buyience vs Zoho Commerce for B2B Distributors",
-  //   description:
-  //     "Zoho Commerce suits catalogue B2B orders with Zoho Books. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and margin floors.",
-  //   excerpt:
-  //     "If most of your B2B sales are buyers ordering from a catalogue at their agreed price, Zoho is likely enough. If most of them start as a quote, the difference is what happens between the first price and the agreed price.",
-  //   category: "b2b",
-  //   categoryLabel: "B2B",
-  //   authorName: "Jordian F.",
-  //   authorInitials: "JF",
-  //   authorImage: "/blog/authors/jordian.jpg",
-  //   publishedAt: "2026-11-23",
-  //   readingTime: "12 min read",
-  //   coverImage:
-  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
-  //   coverImageAlt:
-  //     "Buyience versus Zoho Commerce for B2B distributors: catalogue store with Zoho Books versus quoting and negotiation",
-  // },
-  // {
-  //   slug: "where-accounting-software-ends-and-sales-software-begins",
-  //   title: "Where Accounting Software Ends and Sales Software Begins",
-  //   description:
-  //     "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering happen before the invoice — and that work belongs in sales software in front of your books.",
-  //   excerpt:
-  //     "If you are looking for a Tally alternative for sales, you probably do not need to replace Tally. You need sales software in front of it, with a clean handoff so the invoice still lands in your books.",
-  //   category: "b2b",
-  //   categoryLabel: "B2B",
-  //   authorName: "Girish.K",
-  //   authorInitials: "GK",
-  //   authorImage: "/blog/authors/girish1.png",
-  //   publishedAt: "2026-11-19",
-  //   readingTime: "11 min read",
-  //   coverImage:
-  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
-  //   coverImageAlt:
-  //     "Sales software handing a confirmed order to accounting software for the invoice, GST and ledger",
-  // },
+  {
+    slug: "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution",
+    title: "The Hidden Cost of Manual Order Entry in Wholesale Distribution",
+    description:
+      "Typing is only one step. Work out what manual order entry really costs your wholesale business — six cost buckets, a one-week tracking model, and what to automate first.",
+    excerpt:
+      "Most distributors only count the minutes spent typing. The real cost is reading, matching, pricing, rework, delay, and the selling time that disappears into all of it.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-12-03",
+    readingTime: "10 min read",
+    coverImage:
+      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+    coverImageAlt:
+      "The hidden cost of manual order entry in wholesale distribution: PDF purchase orders, rework, and self-service reordering",
+  },
+  {
+    slug: "inventory-visibility-problems-that-kill-b2b-sales",
+    title: "Inventory Visibility Problems That Kill B2B Sales",
+    description:
+      "Poor stock visibility slows quotes, breaks promises and pushes buyers to phone — or to another supplier. Six sales-side inventory problems, and why live reserved stock is the fix.",
+    excerpt:
+      "When reps cannot see what is genuinely available, quotes slow down, promises get broken, and buyers learn to phone, or to buy elsewhere. Most of that cost never shows up in a lost-sales report.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Jordian F.",
+    authorInitials: "JF",
+    authorImage: "/blog/authors/jordian.jpg",
+    publishedAt: "2026-11-30",
+    readingTime: "11 min read",
+    coverImage:
+      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+    coverImageAlt:
+      "Inventory visibility problems that kill B2B sales: live stock on quotes so promises match what can ship",
+  },
+  {
+    slug: "buyience-vs-storehippo-for-b2b-distributors",
+    title: "Buyience vs StoreHippo for B2B Distributors",
+    description:
+      "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience focuses on quoting and negotiation for distributors, with discount approvals and a margin floor — usually at a lower published price.",
+    excerpt:
+      "If you need a marketplace, several storefronts or branded mobile apps, StoreHippo covers ground we don't. If your problem is quoting, negotiating and protecting margin on each deal, Buyience is the closer fit.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-11-26",
+    readingTime: "12 min read",
+    coverImage:
+      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+    coverImageAlt:
+      "Buyience versus StoreHippo for B2B distributors: marketplace breadth versus quoting and margin protection",
+  },
+  {
+    slug: "buyience-vs-zoho-commerce-for-b2b-distributors",
+    title: "Buyience vs Zoho Commerce for B2B Distributors",
+    description:
+      "Zoho Commerce suits catalogue B2B orders with Zoho Books. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and margin floors.",
+    excerpt:
+      "If most of your B2B sales are buyers ordering from a catalogue at their agreed price, Zoho is likely enough. If most of them start as a quote, the difference is what happens between the first price and the agreed price.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Jordian F.",
+    authorInitials: "JF",
+    authorImage: "/blog/authors/jordian.jpg",
+    publishedAt: "2026-11-23",
+    readingTime: "12 min read",
+    coverImage:
+      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+    coverImageAlt:
+      "Buyience versus Zoho Commerce for B2B distributors: catalogue store with Zoho Books versus quoting and negotiation",
+  },
+  {
+    slug: "where-accounting-software-ends-and-sales-software-begins",
+    title: "Where Accounting Software Ends and Sales Software Begins",
+    description:
+      "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering happen before the invoice — and that work belongs in sales software in front of your books.",
+    excerpt:
+      "If you are looking for a Tally alternative for sales, you probably do not need to replace Tally. You need sales software in front of it, with a clean handoff so the invoice still lands in your books.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-11-19",
+    readingTime: "11 min read",
+    coverImage:
+      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+    coverImageAlt:
+      "Sales software handing a confirmed order to accounting software for the invoice, GST and ledger",
+  },
   {
     slug: "what-b2b-buyers-actually-need-from-a-storefront",
     title: "What B2B Buyers Actually Need From a Storefront",
