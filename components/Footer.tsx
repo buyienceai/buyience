@@ -43,8 +43,8 @@ export default function Footer() {
       title: "Resources",
       links: [
         { label: "Blog", href: "/blog" },
-        { label: "Seller Dashboard Guidelines", href: "/admin-documentation" },
-        { label: "Storefront User Guide", href: "/storefront-user-guide" },
+        { label: "Seller Dashboard Guidelines", href: "https://docs.buyience.com/admin-documentation" },
+        { label: "Storefront User Guide", href: "https://docs.buyience.com/storefront-user-guide" },
         { label: "Solution Partners", href: "/become-a-solution-partner" },
         { label: "Technology Partners", href: "/become-a-technology-partner" },
         { label: "Integrations", href: "/integrations" },
