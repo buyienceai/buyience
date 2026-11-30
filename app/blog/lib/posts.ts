@@ -86,9 +86,49 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
     height: 941,
     contain: true,
   },
-  "ai-quote-engine-explained-how-win-probability-scoring-actually-works": {
+  "win-probability-scoring-in-b2b-quoting": {
     width: 1672,
     height: 941,
+    contain: true,
+  },
+  "how-to-run-a-b2b-price-negotiation": {
+    width: 1672,
+    height: 941,
+    contain: true,
+  },
+  "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting": {
+    width: 1672,
+    height: 941,
+    contain: true,
+  },
+  "what-b2b-buyers-actually-need-from-a-storefront": {
+    width: 1672,
+    height: 941,
+    contain: true,
+  },
+  "where-accounting-software-ends-and-sales-software-begins": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "buyience-vs-zoho-commerce-for-b2b-distributors": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "buyience-vs-storehippo-for-b2b-distributors": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "inventory-visibility-problems-that-kill-b2b-sales": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution": {
+    width: 1280,
+    height: 720,
     contain: true,
   },
   "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting": {
@@ -235,6 +275,11 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
   "ai-quote-engine-for-b2b-commerce": {
     width: 1672,
     height: 941,
+    contain: true,
+  },
+  "supplier-management-for-distributors-what-to-automate-first": {
+    width: 1280,
+    height: 720,
     contain: true,
   },
   "b2b-commerce-and-headless-architecture": {

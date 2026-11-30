@@ -25,43 +25,214 @@ export type BlogPost = {
  */
 export const blogPosts: BlogPost[] = [
   // {
-  //   slug: "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting",
-  //   title: "Margin Guardrails: How Real-Time Margin Protection Works in B2B Quoting",
+  //   slug: "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution",
+  //   title: "The Hidden Cost of Manual Order Entry in Wholesale Distribution",
   //   description:
-  //     "A margin floor is a computed threshold enforced when a price is set — not a policy to remember later. Cost basis, line-level enforcement, and routed approval decide whether it actually protects margin.",
+  //     "Typing is only one step. Work out what manual order entry really costs your wholesale business — six cost buckets, a one-week tracking model, and what to automate first.",
   //   excerpt:
-  //     "Most distributors have a margin policy. Far fewer have a margin floor. Whether the floor protects anything comes down to three decisions: cost basis, line-level vs blended enforcement, and soft warning vs routed approval.",
+  //     "Most distributors only count the minutes spent typing. The real cost is reading, matching, pricing, rework, delay, and the selling time that disappears into all of it.",
   //   category: "b2b",
   //   categoryLabel: "B2B",
   //   authorName: "Girish.K",
   //   authorInitials: "GK",
   //   authorImage: "/blog/authors/girish1.png",
-  //   publishedAt: "2026-10-29",
-  //   readingTime: "11 min read",
+  //   publishedAt: "2026-12-03",
+  //   readingTime: "10 min read",
   //   coverImage:
-  //     "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
   //   coverImageAlt:
-  //     "Margin floor enforced at quote time with cost basis, line-level checks, and approval routing",
+  //     "The hidden cost of manual order entry in wholesale distribution: PDF purchase orders, rework, and self-service reordering",
   // },
   // {
-  //   slug: "ai-quote-engine-explained-how-win-probability-scoring-actually-works",
-  //   title: "AI Quote Engine Explained: How Win-Probability Scoring Actually Works",
+  //   slug: "inventory-visibility-problems-that-kill-b2b-sales",
+  //   title: "Inventory Visibility Problems That Kill B2B Sales",
   //   description:
-  //     "A win-probability score estimates how likely a quote is to convert. The useful version shows direction and why; the misleading version is a confident percentage from too little history. Here's what the number is actually entitled to claim.",
+  //     "Poor stock visibility slows quotes, breaks promises and pushes buyers to phone — or to another supplier. Six sales-side inventory problems, and why live reserved stock is the fix.",
   //   excerpt:
-  //     "A quoting system that shows 73% next to a quote is making a strong claim. Most B2B businesses don't have enough comparable deals to support a two-digit percentage — which is an argument for clearer scoring, not against scoring at all.",
+  //     "When reps cannot see what is genuinely available, quotes slow down, promises get broken, and buyers learn to phone, or to buy elsewhere. Most of that cost never shows up in a lost-sales report.",
   //   category: "b2b",
   //   categoryLabel: "B2B",
   //   authorName: "Jordian F.",
   //   authorInitials: "JF",
   //   authorImage: "/blog/authors/jordian.jpg",
-  //   publishedAt: "2026-10-26",
-  //   readingTime: "10 min read",
+  //   publishedAt: "2026-11-30",
+  //   readingTime: "11 min read",
   //   coverImage:
-  //     "/blog/covers/ai-quote-engine-for-b2b-commerce.png",
+  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
   //   coverImageAlt:
-  //     "AI quote engine showing win-probability scoring with suggested price and margin on a B2B quote",
+  //     "Inventory visibility problems that kill B2B sales: live stock on quotes so promises match what can ship",
   // },
+  // {
+  //   slug: "buyience-vs-storehippo-for-b2b-distributors",
+  //   title: "Buyience vs StoreHippo for B2B Distributors",
+  //   description:
+  //     "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience focuses on quoting and negotiation for distributors, with discount approvals and a margin floor — usually at a lower published price.",
+  //   excerpt:
+  //     "If you need a marketplace, several storefronts or branded mobile apps, StoreHippo covers ground we don't. If your problem is quoting, negotiating and protecting margin on each deal, Buyience is the closer fit.",
+  //   category: "b2b",
+  //   categoryLabel: "B2B",
+  //   authorName: "Girish.K",
+  //   authorInitials: "GK",
+  //   authorImage: "/blog/authors/girish1.png",
+  //   publishedAt: "2026-11-26",
+  //   readingTime: "12 min read",
+  //   coverImage:
+  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+  //   coverImageAlt:
+  //     "Buyience versus StoreHippo for B2B distributors: marketplace breadth versus quoting and margin protection",
+  // },
+  // {
+  //   slug: "buyience-vs-zoho-commerce-for-b2b-distributors",
+  //   title: "Buyience vs Zoho Commerce for B2B Distributors",
+  //   description:
+  //     "Zoho Commerce suits catalogue B2B orders with Zoho Books. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and margin floors.",
+  //   excerpt:
+  //     "If most of your B2B sales are buyers ordering from a catalogue at their agreed price, Zoho is likely enough. If most of them start as a quote, the difference is what happens between the first price and the agreed price.",
+  //   category: "b2b",
+  //   categoryLabel: "B2B",
+  //   authorName: "Jordian F.",
+  //   authorInitials: "JF",
+  //   authorImage: "/blog/authors/jordian.jpg",
+  //   publishedAt: "2026-11-23",
+  //   readingTime: "12 min read",
+  //   coverImage:
+  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+  //   coverImageAlt:
+  //     "Buyience versus Zoho Commerce for B2B distributors: catalogue store with Zoho Books versus quoting and negotiation",
+  // },
+  // {
+  //   slug: "where-accounting-software-ends-and-sales-software-begins",
+  //   title: "Where Accounting Software Ends and Sales Software Begins",
+  //   description:
+  //     "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering happen before the invoice — and that work belongs in sales software in front of your books.",
+  //   excerpt:
+  //     "If you are looking for a Tally alternative for sales, you probably do not need to replace Tally. You need sales software in front of it, with a clean handoff so the invoice still lands in your books.",
+  //   category: "b2b",
+  //   categoryLabel: "B2B",
+  //   authorName: "Girish.K",
+  //   authorInitials: "GK",
+  //   authorImage: "/blog/authors/girish1.png",
+  //   publishedAt: "2026-11-19",
+  //   readingTime: "11 min read",
+  //   coverImage:
+  //     "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+  //   coverImageAlt:
+  //     "Sales software handing a confirmed order to accounting software for the invoice, GST and ledger",
+  // },
+  {
+    slug: "what-b2b-buyers-actually-need-from-a-storefront",
+    title: "What B2B Buyers Actually Need From a Storefront",
+    description:
+      "A B2B storefront wins on accuracy, not polish: account price, reliable stock, payment terms, fast reorder, and a clean handoff when judgment is needed.",
+    excerpt:
+      "Buyers judge a storefront on whether they can trust it enough to act without calling you — their price, real stock, their terms, reorder speed, and a path to a person when the order needs judgment.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Jordian F.",
+    authorInitials: "JF",
+    authorImage: "/blog/authors/jordian.jpg",
+    publishedAt: "2026-11-16",
+    readingTime: "11 min read",
+    coverImage:
+      "/blog/covers/what-b2b-buyers-actually-need-from-a-storefront-hero.png",
+    coverImageAlt:
+      "What B2B buyers need from a storefront: account pricing, terms, real-time stock, quick reorder, and expert support",
+  },
+  {
+    slug: "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting",
+    title: "WooCommerce B2B Quoting: Why Request-a-Quote Plugins Aren't Quoting",
+    description:
+      "WooCommerce quote plugins capture requests well — then leave pricing to a person. Why that gap gets more expensive as B2B volume grows, and when the plugin stack is still the right answer.",
+    excerpt:
+      "Request-a-quote plugins solve capture, not pricing. The merchant still sets each price by hand — manual quoting with a tidier inbox, and it gets more expensive as B2B volume grows, not less.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-11-12",
+    readingTime: "10 min read",
+    coverImage:
+      "/blog/covers/woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting-heroimage.png",
+    coverImageAlt:
+      "WooCommerce request-a-quote plugin versus real B2B quoting with customer pricing, margin control, and send quote",
+  },
+  {
+    slug: "how-to-run-a-b2b-price-negotiation",
+    title: "How to Run a B2B Price Negotiation: A Distributor's Playbook",
+    description:
+      "Your buyer negotiates for a living; your rep negotiates occasionally. A practical playbook — preparation, what to trade instead of price, concession discipline.",
+    excerpt:
+      "A procurement manager negotiates for a living; your rep negotiates between other duties. That asymmetry is where most distribution margin goes — and preparation, trading non-price variables and concession discipline are the counters.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Jordian F.",
+    authorInitials: "JF",
+    authorImage: "/blog/authors/jordian.jpg",
+    publishedAt: "2026-11-09",
+    readingTime: "10 min read",
+    coverImage:
+      "/blog/covers/how-to-run-a-b2b-price-negotiation-hero1.png",
+    coverImageAlt:
+      "How to run a B2B price negotiation: a distributor's playbook for protecting margins and building buyer relationships",
+  },
+  {
+    slug: "win-probability-scoring-in-b2b-quoting",
+    title: "Win-Probability Scoring in B2B Quoting: What the Number Actually Means",
+    description:
+      "Win-probability scores look precise and often aren't. What drives the number, why point estimates mislead on thin data, and how a rep should use one.",
+    excerpt:
+      "A quoting system that shows 73% next to a quote is making a strong claim. Most B2B businesses don't have enough comparable deals to support a two-digit percentage — which is an argument for clearer scoring, not against scoring at all.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-11-05",
+    readingTime: "10 min read",
+    coverImage:
+      "/blog/covers/win-probability-scoring-in-b2b-quoting-win-probability-actually-mean.png",
+    coverImageAlt:
+      "What a quote's win probability means: score shown with suggested price and resulting margin from price, buyer history, and similar deals",
+  },
+  {
+    slug: "supplier-management-for-distributors-what-to-automate-first",
+    title: "Supplier Management for Distributors: What to Automate First",
+    description:
+      "Supplier management produces the cost data every pricing decision depends on. Automate supplier records, POs, receiving, cost-to-pricing, lead times, then reorder points — in that order.",
+    excerpt:
+      "Supplier management is usually automated last because no customer sees it. That's backwards: it produces the cost data every margin floor depends on. The sequence that works is supplier records → POs → receiving → cost into pricing → measured lead times → reorder points.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Jordian F.",
+    authorInitials: "JF",
+    authorImage: "/blog/authors/jordian.jpg",
+    publishedAt: "2026-11-02",
+    readingTime: "12 min read",
+    coverImage:
+      "/blog/covers/supplier-management-for-distributors-what-to-automate-first.hero.jpg",
+    coverImageAlt:
+      "Supplier management for distributors: automate supplier records, purchase orders, receiving, and cost into pricing first",
+  },
+  {
+    slug: "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting",
+    title: "Margin Guardrails: How Real-Time Margin Protection Works in B2B Quoting",
+    description:
+      "A margin floor is a computed threshold enforced when a price is set — not a policy to remember later. Cost basis, line-level enforcement, and routed approval decide whether it actually protects margin.",
+    excerpt:
+      "Most distributors have a margin policy. Far fewer have a margin floor. Whether the floor protects anything comes down to three decisions: cost basis, line-level vs blended enforcement, and soft warning vs routed approval.",
+    category: "b2b",
+    categoryLabel: "B2B",
+    authorName: "Girish.K",
+    authorInitials: "GK",
+    authorImage: "/blog/authors/girish1.png",
+    publishedAt: "2026-10-29",
+    readingTime: "11 min read",
+    coverImage:
+      "/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-heroimage.png",
+    coverImageAlt:
+      "Protect margin before the quote is sent with real-time margin guardrails checking line prices against the floor",
+  },
   {
     slug: "cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon",
     title: "CPQ for Manufacturers: Ending the SKU Explosion Spreadsheet Marathon",

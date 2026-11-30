@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
 import { fileURLToPath } from "url";
+import { withConsentManifest } from "c15t/next/build";
 
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
 
@@ -29,8 +30,17 @@ const nextConfig: NextConfig = {
       { source: "/pricing/inr", destination: "/pricing?currency=inr", permanent: true },
       { source: "/all-blogs", destination: "/blog", permanent: true },
       { source: "/categories/:slug", destination: "/blog", permanent: true },
+      // Docs moved to docs.buyience.com (repo: buyienceai/docs.buyience)
+      { source: "/admin-documentation", destination: "https://docs.buyience.com/admin-documentation", permanent: true },
+      { source: "/admin-documentation/:path*", destination: "https://docs.buyience.com/admin-documentation/:path*", permanent: true },
+      { source: "/storefront-user-guide", destination: "https://docs.buyience.com/storefront-user-guide", permanent: true },
+      { source: "/storefront-user-guide/:path*", destination: "https://docs.buyience.com/storefront-user-guide/:path*", permanent: true },
     ];
   },
 };
 
-export default nextConfig;
+// Bundles Inth policy at build when NEXT_PUBLIC_C15T_BACKEND_URL is set.
+// With local() (no backend URL), the fetch is skipped and the app still builds.
+export default withConsentManifest(nextConfig, {
+  onBuildError: "runtime",
+});
