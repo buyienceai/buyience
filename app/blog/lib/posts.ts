@@ -106,6 +106,26 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
     height: 941,
     contain: true,
   },
+  "where-accounting-software-ends-and-sales-software-begins": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "buyience-vs-zoho-commerce-for-b2b-distributors": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "buyience-vs-storehippo-for-b2b-distributors": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
+  "inventory-visibility-problems-that-kill-b2b-sales": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
   "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting": {
     width: 1672,
     height: 941,
