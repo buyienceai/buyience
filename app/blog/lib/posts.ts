@@ -126,6 +126,11 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
     height: 720,
     contain: true,
   },
+  "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution": {
+    width: 1280,
+    height: 720,
+    contain: true,
+  },
   "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting": {
     width: 1672,
     height: 941,
