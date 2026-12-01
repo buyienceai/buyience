@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-12-03",
     readingTime: "10 min read",
     coverImage:
-      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+      "/blog/covers/the-hidden-cost-of-manual-order-entry-in-wholesale-distribution-hero-v2.jpg",
     coverImageAlt:
       "The hidden cost of manual order entry in wholesale distribution: PDF purchase orders, rework, and self-service reordering",
   },
@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-30",
     readingTime: "11 min read",
     coverImage:
-      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+      "/blog/covers/inventory-visibility-problems-that-kill-b2b-sales-hero-v2.jpg",
     coverImageAlt:
       "Inventory visibility problems that kill B2B sales: live stock on quotes so promises match what can ship",
   },
@@ -77,7 +77,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-26",
     readingTime: "12 min read",
     coverImage:
-      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+      "/blog/covers/buyience-vs-storehippo-for-b2b-distributors-hero-v2.jpg",
     coverImageAlt:
       "Buyience versus StoreHippo for B2B distributors: marketplace breadth versus quoting and margin protection",
   },
@@ -96,7 +96,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-23",
     readingTime: "12 min read",
     coverImage:
-      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+      "/blog/covers/buyience-vs-zoho-commerce-for-b2b-distributors-hero-v2.jpg",
     coverImageAlt:
       "Buyience versus Zoho Commerce for B2B distributors: catalogue store with Zoho Books versus quoting and negotiation",
   },
@@ -115,7 +115,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-19",
     readingTime: "11 min read",
     coverImage:
-      "/blog/covers/where-accounting-software-ends-and-sales-software-begins-hero.jpg",
+      "/blog/covers/where-accounting-software-ends-and-sales-software-begins-hero-v4.jpg",
     coverImageAlt:
       "Sales software handing a confirmed order to accounting software for the invoice, GST and ledger",
   },
