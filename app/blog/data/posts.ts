@@ -115,7 +115,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-11-19",
     readingTime: "11 min read",
     coverImage:
-      "/blog/covers/b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management.png",
+      "/blog/covers/where-accounting-software-ends-and-sales-software-begins-hero.jpg",
     coverImageAlt:
       "Sales software handing a confirmed order to accounting software for the invoice, GST and ledger",
   },
