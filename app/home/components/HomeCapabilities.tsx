@@ -80,6 +80,7 @@ export default function HomeCapabilities({ purple = false }: { purple?: boolean 
       lede="The AI-powered B2B commerce platform built for how businesses actually buy — quote engine, unified catalog, multi-warehouse inventory, customer-specific pricing, and a live negotiation room, all from one dashboard. Set up in minutes. Launch in days."
       items={CAPABILITIES}
       purple={purple}
+      video={{ youtubeId: "PDQAKw6A8To", title: "Meet Nova Core — Buyience B2B commerce platform" }}
     />
   );
 }
