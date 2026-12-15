@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#f0eef8;color:var(--mute)}.ic.s{background:var(--p700);color:#fff}
+.hatch{background:repeating-linear-gradient(135deg,#ebe7fd 0 10px,#fff 10px 20px);border:2px dashed var(--p300)}
+
+.ui{position:absolute;left:0;top:0;bottom:0;width:860px;padding:26px 30px}
+.top{display:flex;gap:16px;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}.nm{flex:1}.nm .h{font-size:22px}.nm .m{font-size:14px;margin-top:2px}
+.qty{text-align:right}.qty .m{font-size:13px;display:block}.qty b{font-size:28px;color:var(--ink)}
+.av{position:relative;margin-top:30px}
+.bar{display:flex;height:70px;border-radius:12px;overflow:hidden}
+.now{flex:12;background:linear-gradient(90deg,#8b5cf6,#6d5df6);color:#fff;display:flex;align-items:center;gap:8px;padding:0 20px;font-size:17px}.now b{font-size:22px}
+.due{flex:8;border-radius:0 12px 12px 0;color:var(--p700);display:flex;align-items:center;gap:8px;padding:0 18px;font-size:17px;font-weight:600}.due b{font-size:22px}
+.pin{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#c847e9;color:#fff;font-size:14px;font-weight:800;flex:none;box-shadow:0 0 0 4px #fff}
+.av .pin{position:absolute;top:-13px}.p1{left:40px}.p3{left:calc(60% + 30px)}
+.meta{display:flex;gap:14px;margin-top:28px}
+.mi{position:relative;display:flex;gap:10px;align-items:center;background:var(--p50);border-radius:12px;padding:12px 16px;font-size:16px;font-weight:600;color:var(--body)}.mi svg{color:var(--p700)}
+.mi .pin{position:absolute;top:-12px;right:-10px}
+.ops{position:relative;margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.ol{font-size:14px;font-weight:700;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}.ops .pin{position:absolute;top:-13px;right:-12px}
+.ops label{display:flex;gap:12px;align-items:center;font-size:17px;color:var(--body)}
+.ops label i{width:20px;height:20px;border-radius:50%;border:2px solid var(--p300);flex:none}.ops label.on i{border:6px solid var(--p700)}.ops label.on{color:var(--ink);font-weight:600}
+.notes{position:absolute;left:900px;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:space-between}
+.nt{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.nt .pin{box-shadow:none}.nt .h{font-size:18px}.nt .m{font-size:14px;margin-top:2px}
+</style></head>
+<body class="slide"><div class="eyebrow">How to state availability</div><div class="title">Give a quantity, not a yes</div><div class="sub">Five habits that make an availability figure on a quote something a buyer can plan around.</div>
+<div class="stage">
+<div class="card ui">
+  <div class="top"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><div class="nm"><div class="h">Hex bolt M10 · zinc</div><div class="m mono">HB-M10-Z · quote line 1</div></div><div class="qty"><span class="m">Qty</span><b class="mono">2,000</b></div></div>
+  <div class="av">
+    <div class="bar"><div class="now"><b class="mono">1,200</b> available now</div><div class="due hatch"><b class="mono">800</b> due in on the 14th</div></div>
+    <span class="pin p1">1</span><span class="pin p3">3</span>
+  </div>
+  <div class="meta">
+    <div class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> Ships from the North warehouse<span class="pin p2">2</span></div>
+    <div class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> Figure held for 7 days<span class="pin p4">4</span></div>
+  </div>
+  <div class="ops"><div class="ol">If you need it sooner<span class="pin p5">5</span></div>
+    <label class="on"><i></i>Ship 1,200 now, 800 on the 14th</label>
+    <label><i></i>Wait and ship all 2,000</label>
+    <label><i></i>Substitute a stocked equivalent</label>
+  </div>
+</div>
+<div class="notes">
+  <div class="nt"><span class="pin">1</span><div><div class="h">A quantity, not “in stock”</div><div class="m">Say exactly how many</div></div></div>
+  <div class="nt"><span class="pin">2</span><div><div class="h">Where it ships from</div><div class="m">If location changes delivery</div></div></div>
+  <div class="nt"><span class="pin">3</span><div><div class="h">Now, apart from expected</div><div class="m">Incoming stock is a forecast</div></div></div>
+  <div class="nt"><span class="pin">4</span><div><div class="h">A shelf life</div><div class="m">How long the figure holds</div></div></div>
+  <div class="nt"><span class="pin">5</span><div><div class="h">Options when short</div><div class="m">Let the buyer choose</div></div></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

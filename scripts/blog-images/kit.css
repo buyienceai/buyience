@@ -1,0 +1,69 @@
+/* Buyience blog infographic kit: 1600×900 slides, light lavender, Inter.
+   Matches the tiered-pricing set. Each slide: <body class="slide"> … */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #1b1340;
+  --body: #3e3a63;
+  --mute: #6b6890;
+  --faint: #9a97b5;
+  --line: #e8e5f6;
+  --bg: #f9f8fe;
+  --card: #ffffff;
+  --p50: #f3f1fd;
+  --p100: #ebe7fd;
+  --p200: #ddd5fc;
+  --p300: #c9b8fa;
+  --p400: #b39bf7;
+  --p500: #a07cf5;
+  --p600: #8662f2;
+  --p700: #6d5df6;
+  --acc: #7c5cf0;
+  --grad: linear-gradient(90deg, #c847e9, #8b5cf6 55%, #6d5df6);
+  --green: #12a27e;
+  --green-bg: #effaf6;
+  --green-line: #c6ecdf;
+  --red: #e5484d;
+  --red-bg: #fff4f4;
+  --red-line: #f8d3d4;
+  --amber: #c27803;
+  --amber-bg: #fff8eb;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1600px; height: 900px; }
+body.slide {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--body);
+  font: 400 20px/1.45 Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding: 72px 88px 0;
+}
+
+.eyebrow { font-size: 20px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc); }
+.title { margin-top: 14px; font-size: 54px; line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; color: var(--ink); }
+.sub { margin-top: 16px; font-size: 24px; color: var(--mute); }
+
+.foot { position: absolute; left: 88px; right: 88px; bottom: 38px; display: flex; justify-content: space-between; font-size: 18px; }
+.foot .l { color: var(--faint); }
+.foot .r { font-weight: 700; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+.stage { position: absolute; left: 88px; right: 88px; top: 270px; bottom: 110px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 1px 2px rgba(27, 19, 64, 0.04), 0 8px 24px rgba(27, 19, 64, 0.04); }
+.chip { width: fit-content; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 6px 14px; font-size: 16px; font-weight: 600; }
+.chip.p { background: var(--p100); color: var(--p700); }
+.chip.g { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-line); }
+.chip.r { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-line); }
+.chip.n { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.num { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: var(--p100); color: var(--p700); font-weight: 700; font-size: 20px; flex: none; }
+.mono { font-family: var(--mono); }
+.h { color: var(--ink); font-weight: 700; }
+.m { color: var(--mute); }
+.row { display: flex; }
+.col { display: flex; flex-direction: column; }
+.grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+svg { display: block; }

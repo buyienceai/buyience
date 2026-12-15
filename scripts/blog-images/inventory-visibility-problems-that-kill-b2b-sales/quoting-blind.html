@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#f0eef8;color:var(--mute)}.ic.s{background:var(--p700);color:#fff}
+.hatch{background:repeating-linear-gradient(135deg,#ebe7fd 0 10px,#fff 10px 20px);border:2px dashed var(--p300)}
+
+.q{position:absolute;left:0;top:70px;width:330px;padding:26px 26px 30px;transform:rotate(-2deg)}
+.qh{display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line)}.qh b{color:var(--ink);font-size:16px;letter-spacing:0}
+.ql{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--body)}.ql b{color:var(--ink)}.ql.dim span,.ql.dim b{color:var(--faint)}
+.stamp{margin-top:26px;display:inline-flex;gap:10px;align-items:center;color:var(--green);border:3px solid var(--green);border-radius:12px;padding:8px 16px;font-weight:800;font-size:22px;letter-spacing:.1em;transform:rotate(-6deg)}
+.arrow{position:absolute;left:350px;top:230px}
+.right{position:absolute;left:424px;right:0;top:10px}
+.wb{padding:28px 30px 24px}.wt{display:flex;gap:12px;align-items:center;margin-bottom:18px}.wt .h{font-size:21px}
+.bar{display:flex;height:88px;border-radius:14px;overflow:hidden}
+.have{flex:12;background:linear-gradient(90deg,#8b5cf6,#6d5df6);color:#fff;display:flex;align-items:center;gap:8px;padding:0 22px;font-size:18px}.have b{font-size:26px}
+.miss{flex:8;border-radius:0 14px 14px 0;color:var(--p700);display:flex;align-items:center;gap:8px;padding:0 20px;font-size:18px;font-weight:600}.miss b{font-size:26px}
+.ax{display:flex;justify-content:space-between;margin-top:10px;font-size:14px;color:var(--faint)}
+.fork{display:block;margin:0 auto}
+.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.op{position:relative;background:#fff;border:1px solid var(--red-line);border-radius:18px;padding:26px 22px;display:flex;gap:14px;align-items:center}
+.op .h{font-size:19px;line-height:1.25;padding-right:20px}.op .x{position:absolute;top:-11px;right:-11px;background:#fff;border-radius:50%}
+</style></head>
+<body class="slide"><div class="eyebrow">Problem 1 · Quoting blind</div><div class="title">The quote was won. The stock wasn’t there.</div><div class="sub">A quote built from a price list, not from live stock, is a promise made without checking.</div>
+<div class="stage">
+<div class="card q">
+  <div class="qh"><span>QUOTE</span><b class="mono">Q-1042</b></div>
+  <div class="ql"><span>Hex bolt M10 · zinc</span><b class="mono">2,000</b></div>
+  <div class="ql"><span>Unit price</span><b class="mono">agreed</b></div>
+  <div class="ql dim"><span>Stock checked?</span><b>—</b></div>
+  <div class="stamp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> ACCEPTED</div>
+</div>
+<svg class="arrow" width="90" height="40" viewBox="0 0 90 40"><path d="M4 20 H74" stroke="#c9b8fa" stroke-width="4" stroke-dasharray="8 7"/><path d="M68 9 L84 20 L68 31" stroke="#8662f2" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="right">
+  <div class="card wb">
+    <div class="wt"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg></div><div class="h">Then the warehouse checks</div></div>
+    <div class="bar"><div class="have"><b class="mono">1,200</b> available now</div><div class="miss hatch"><b class="mono">800</b> three weeks out</div></div>
+    <div class="ax mono"><span>0</span><span>2,000 promised</span></div>
+  </div>
+  <svg class="fork" width="1000" height="90" viewBox="0 0 1000 90"><path d="M500 0 V34 M500 34 H170 V90 M500 34 V90 M500 34 H830 V90" stroke="#f2b8ba" stroke-width="3" fill="none"/></svg>
+  <div class="ops"><div class="op"><div class="ic r"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><div class="h">Ship short and explain</div><div class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5484d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div></div><div class="op"><div class="ic r"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="h">Delay the whole order</div><div class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5484d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div></div><div class="op"><div class="ic r"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4a1 1 0 0 1 1-1"/><path d="M15 10a1 1 0 0 1-1-1"/><path d="M21 4a1 1 0 0 0-1-1"/><path d="M21 9a1 1 0 0 1-1 1"/><path d="m3 7 3 3 3-3"/><path d="M6 10V5a2 2 0 0 1 2-2h2"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div><div class="h">Go back and re‑quote</div><div class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5484d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div></div></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

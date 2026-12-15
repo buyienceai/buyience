@@ -1,0 +1,745 @@
+/**
+ * Posts that use the long-form "guide" article layout (sticky table of
+ * contents, key takeaways, captioned infographics, inline CTAs, FAQ and full
+ * JSON-LD). A post opts in by having an entry here; every other post keeps the
+ * standard article layout. Body copy stays in content/blog/<slug>.mdx.
+ */
+
+export type GuideImage = {
+  /** Served path, e.g. /blog/<slug>/two-layers.webp */
+  src: string;
+  /** Short name used in ImageObject.name */
+  name: string;
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+};
+
+export type GuideTocItem = {
+  /** Matches the `id` on the heading in the MDX body. */
+  id: string;
+  label: string;
+};
+
+export type GuideHowToStep = {
+  /** Section id in the MDX body (step-1 …). */
+  id: string;
+  name: string;
+  text: string;
+  /** Index into `images` for the step's figure. */
+  image?: number;
+};
+
+export type GuideTerm = {
+  id: string;
+  name: string;
+  description: string;
+};
+
+export type BlogGuide = {
+  /** <title> and og:title; the H1 stays the post title. */
+  seoTitle: string;
+  metaDescription: string;
+  /** Hero subtitle (replaces the excerpt on the article page). */
+  dek: string;
+  updatedAt: string;
+  articleSection: string;
+  tags: string[];
+  keywords: string[];
+  audience: string;
+  wordCount: number;
+  /** ISO 8601 duration, e.g. PT9M */
+  timeRequired: string;
+  /** images[0] is the hero image and og:image. */
+  images: GuideImage[];
+  toc: GuideTocItem[];
+  sideCta: { title: string; text: string; label: string; href: string };
+  cta: {
+    title: string;
+    text: string;
+    primary: { label: string; href: string };
+    secondary?: { label: string; href: string };
+  };
+  howTo?: {
+    name: string;
+    description: string;
+    totalTime?: string;
+    supply?: string[];
+    tool?: string[];
+    steps: GuideHowToStep[];
+  };
+  glossary?: { name: string; terms: GuideTerm[]; about?: string[]; mentions?: string[] };
+  /** Mentioned product for JSON-LD. */
+  product?: { name: string; url: string; description: string };
+};
+
+const TIERED = "tiered-pricing-for-fastener-and-mro-distributors-a-practical-setup-guide";
+const TIERED_IMG = `/blog/${TIERED}`;
+
+
+const ORDER_ENTRY = "the-hidden-cost-of-manual-order-entry-in-wholesale-distribution";
+const ORDER_ENTRY_IMG = `/blog/${ORDER_ENTRY}`;
+
+const orderEntryGuide: BlogGuide = {
+  seoTitle: "The Hidden Cost of Manual Order Entry for Distributors | Buyience",
+  metaDescription:
+    "Typing is one step of eight. Work out what manual order entry really costs: six cost buckets, a one-week tracking model, and what to automate first.",
+  dek: "Typing is only one of eight steps. Here is where the rest of the time goes, the six places the cost lands, and a one-week model to work out your own number.",
+  updatedAt: "2026-12-15",
+  articleSection: "Order Management",
+  tags: ["Order entry", "Wholesale distribution", "Order automation"],
+  keywords: [
+    "manual order entry",
+    "cost of manual order entry",
+    "order entry automation",
+    "wholesale order management",
+    "B2B order entry",
+    "purchase order processing",
+    "order errors",
+    "buyer portal",
+    "quote to order",
+    "distributor operations",
+  ],
+  audience: "Wholesale and industrial distributors, operations managers, inside sales leaders",
+  wordCount: 2050,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${ORDER_ENTRY_IMG}/eight-steps.webp`,
+      name: "Typing is one step out of eight",
+      alt: "Eight steps to process one emailed purchase order, from reading and interpreting it to fixing what went wrong, with keying the order as only step six",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/why-it-stays-hidden.webp`,
+      name: "Why the cost of manual order entry stays hidden",
+      alt: "Three reasons the cost stays hidden: it is spread across people, it looks like normal work, and the worst costs are indirect",
+      caption: "The cost is spread across people and coded as something else, so it rarely appears as order entry.",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/six-cost-buckets.webp`,
+      name: "Six cost buckets of manual order entry",
+      alt: "Six cost buckets: entry labour and errors are easy to see; delay, capacity ceiling, key-person risk and lost selling time are hidden",
+      caption: "Entry labour and errors are easy to see. Delay, the capacity ceiling, key-person risk and lost selling time hold most of the cost.",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/signs-cost-is-too-high.webp`,
+      name: "Signs the cost of manual order entry is too high",
+      alt: "Six warning signs that manual order entry costs too much; three or more means it is worth running the one-week tracking",
+      caption: "If three or more of these are true, run the one-week tracking this month.",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/one-week-model.webp`,
+      name: "One-week model for the cost of manual order entry",
+      alt: "Illustration: 150 manual orders at 12 minutes plus 8 corrections at 45 minutes is 36 hours a week, close to one full-time person",
+      caption: "An illustration, not a benchmark: 36 hours a week before freight, credit notes or lost selling time.",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/what-to-automate-first.webp`,
+      name: "What to automate first",
+      alt: "Order sources from easiest to hardest to automate: repeat orders, orders from quotes, complex orders, then emailed and PDF purchase orders",
+      caption: "Start with repeat orders and leave emailed PDF purchase orders until last.",
+    },
+    {
+      src: `${ORDER_ENTRY_IMG}/where-buyience-fits.webp`,
+      name: "Where Buyience removes re-keying",
+      alt: "Buyience removes re-keying for buyer portal orders and accepted quotes; emailed or PDF purchase orders are still entered by hand",
+      caption: "Orders that start in Buyience are never re-keyed. Emailed and PDF purchase orders still are.",
+    },
+  ],
+  toc: [
+    { id: "why-hidden", label: "Why the cost stays hidden" },
+    { id: "where-time-goes", label: "Where the time goes" },
+    { id: "six-buckets", label: "The six cost buckets" },
+    { id: "signs", label: "Signs it's too high" },
+    { id: "your-number", label: "Work out your number" },
+    { id: "automate-first", label: "What to automate first" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop re-keying repeat orders",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Start with your own numbers",
+    text: "Run the one-week tracking, then move one repeat account onto the buyer portal. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to work out the cost of manual order entry",
+    description: "A one-week tracking model to put a number on manual order entry in a wholesale business.",
+    totalTime: "P7D",
+    supply: ["One week of incoming orders", "Loaded hourly cost of the people entering orders"],
+    steps: [
+      {
+        id: "your-number",
+        name: "Count orders by source",
+        text: "For one week, record how each order arrived: email or PDF, phone, WhatsApp, portal, EDI, or a converted quote.",
+      },
+      {
+        id: "your-number",
+        name: "Time a sample",
+        text: "For about 20 manually entered orders, note the time from opening the order to sending the confirmation, and the number of lines.",
+      },
+      {
+        id: "your-number",
+        name: "Track corrections",
+        text: "Count orders that needed a correction after confirmation and roughly how long each correction took across everyone involved.",
+      },
+      {
+        id: "your-number",
+        name: "Put it together",
+        text: "Add entry hours and rework hours, multiply by the loaded hourly cost, and add direct error costs such as return freight and credit notes.",
+        image: 4,
+      },
+      {
+        id: "your-number",
+        name: "Add the buckets you cannot time",
+        text: "Write down what happened in the week because of delay, key-person dependency and lost selling time.",
+      },
+    ],
+  },
+  glossary: {
+    name: "Order entry terms for distributors",
+    about: ["manual-order-entry"],
+    mentions: ["loaded-hourly-cost", "buyer-portal", "quote-to-order"],
+    terms: [
+      {
+        id: "manual-order-entry",
+        name: "Manual order entry",
+        description:
+          "Reading, interpreting, pricing, checking and keying a customer order by hand into the system that holds orders.",
+      },
+      {
+        id: "loaded-hourly-cost",
+        name: "Loaded hourly cost",
+        description: "An employee's hourly pay plus employment costs such as taxes, benefits and overheads.",
+      },
+      {
+        id: "buyer-portal",
+        name: "Buyer portal",
+        description: "A self-service site where B2B customers place orders themselves at their agreed prices.",
+      },
+      {
+        id: "quote-to-order",
+        name: "Quote-to-order conversion",
+        description: "Turning an accepted quote into an order without entering it again.",
+      },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/order-management",
+    description:
+      "B2B commerce platform with a buyer portal, quote-to-order conversion, multi-warehouse stock reservation and account payment terms.",
+  },
+};
+
+const INVENTORY = "inventory-visibility-problems-that-kill-b2b-sales";
+const INVENTORY_IMG = `/blog/${INVENTORY}`;
+
+const inventoryGuide: BlogGuide = {
+  seoTitle: "Inventory Visibility Problems That Kill B2B Sales | Buyience",
+  metaDescription:
+    "Poor stock visibility slows quotes, breaks promises and sends buyers elsewhere. Six sales-side inventory problems, four measures and the fix.",
+  dek: "When reps can't see what is genuinely available, quotes slow down, promises break and buyers quietly order elsewhere. Six problems, four ways to measure them, and the fix.",
+  updatedAt: "2026-12-15",
+  articleSection: "Inventory",
+  tags: ["Inventory visibility", "B2B sales", "Stock reservation"],
+  keywords: [
+    "inventory visibility",
+    "stock visibility B2B",
+    "inventory visibility problems",
+    "stock reservation",
+    "available to promise",
+    "B2B quoting stock",
+    "backorders",
+    "short shipments",
+    "multi-warehouse inventory",
+    "buyer portal stock levels",
+  ],
+  audience: "B2B distributors, sales leaders, inside sales and operations managers",
+  wordCount: 2150,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${INVENTORY_IMG}/six-problems.webp`,
+      name: "Six ways poor stock visibility costs sales",
+      alt: "Six inventory visibility problems: quoting blind, slow stock checks, buyers who can't see stock, stock promised twice, stock you can't sell and silent backorders",
+    },
+    {
+      src: `${INVENTORY_IMG}/warehouse-vs-sales.webp`,
+      name: "Why stock visibility is a sales problem",
+      alt: "The warehouse asks whether the system matches the shelf; sales asks whether you can supply it and when. 28% of surveyed buyers said inaccurate stock put them off ordering",
+      caption:
+        "The warehouse measures accuracy; sales needs an answer while the buyer decides. The 28% figure is from a vendor survey (Sana Commerce 2025 B2B Buyer Report).",
+    },
+    {
+      src: `${INVENTORY_IMG}/quoting-blind.webp`,
+      name: "Quoting blind",
+      alt: "A quote for 2,000 units is accepted, then only 1,200 are available, leaving three bad options: ship short, delay or re-quote",
+      caption: "A quote built from a price list is a promise made without checking. The figures are illustrative.",
+    },
+    {
+      src: `${INVENTORY_IMG}/double-promise.webp`,
+      name: "The same stock promised twice",
+      alt: "Without reservation two reps both confirm the same 300 units; with reservation at confirmation the second rep sees zero and offers a date",
+      caption: "Reserving stock when the order is confirmed stops two reps selling the same units.",
+    },
+    {
+      src: `${INVENTORY_IMG}/state-availability.webp`,
+      name: "How to state availability in a quote",
+      alt: "A quote line showing 1,200 available now from Warehouse B, 800 expected on the 14th, a 7-day hold, and the buyer's options to ship partial, wait or substitute",
+      caption: "Give a quantity, a location, what is expected, and how long the figure holds. The example is illustrative.",
+    },
+    {
+      src: `${INVENTORY_IMG}/four-measures.webp`,
+      name: "Four measures of inventory visibility cost",
+      alt: "Four measures: short-ship rate, quote retractions, time to confirm availability and portal-to-phone ratio, with what each reveals",
+      caption: "Track these four for a month to see which problem costs you most.",
+    },
+    {
+      src: `${INVENTORY_IMG}/where-buyience-fits.webp`,
+      name: "Where Buyience fits",
+      alt: "Quotes, the buyer portal, orders and purchase orders all working from one live stock figure across warehouses, reserved at order",
+      caption: "In Buyience, quotes, the buyer portal and orders read the same stock, reserved when an order is placed.",
+    },
+  ],
+  toc: [
+    { id: "sales-problem", label: "Why it's a sales problem" },
+    { id: "problem-1", label: "1 · Quoting blind" },
+    { id: "problem-2", label: "2 · “Let me check”" },
+    { id: "problem-3", label: "3 · Buyers can't see stock" },
+    { id: "problem-4", label: "4 · Promised twice" },
+    { id: "problem-5", label: "5 · Stock you can't sell" },
+    { id: "problem-6", label: "6 · Silent backorders" },
+    { id: "state-availability", label: "Stating availability" },
+    { id: "measuring", label: "Measuring the cost" },
+    { id: "diagnostic", label: "Quick diagnostic" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "See stock next to price",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "See stock and price in one place",
+    text: "Set up a second warehouse and watch stock reserved the moment an order is placed. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to state stock availability in a B2B quote",
+    description: "Five habits that make availability on a quote something a buyer can plan around.",
+    steps: [
+      {
+        id: "state-availability",
+        name: "Give a quantity, not a yes",
+        text: "State the quantity available now and the quantity due in, with the date.",
+        image: 4,
+      },
+      {
+        id: "state-availability",
+        name: "Say where it ships from",
+        text: "Name the warehouse when location affects delivery time.",
+      },
+      {
+        id: "state-availability",
+        name: "Separate now from expected",
+        text: "Show incoming stock as a forecast, apart from what is on hand.",
+      },
+      {
+        id: "state-availability",
+        name: "Give the figure a shelf life",
+        text: "Say how long the availability holds, or hold the stock for the quote's validity.",
+      },
+      {
+        id: "state-availability",
+        name: "Offer options when stock is short",
+        text: "Let the buyer choose to ship what is available, wait for the full quantity, or substitute.",
+      },
+    ],
+  },
+  glossary: {
+    name: "Inventory visibility terms",
+    about: ["inventory-visibility"],
+    mentions: ["stock-reservation", "short-ship-rate", "backorder"],
+    terms: [
+      {
+        id: "inventory-visibility",
+        name: "Inventory visibility",
+        description:
+          "The people quoting and the buyers ordering can see accurate, current availability, including stock already promised and stock expected in.",
+      },
+      {
+        id: "stock-reservation",
+        name: "Stock reservation",
+        description:
+          "Holding the quantity an order needs when it is confirmed, so it stops showing as available to others.",
+      },
+      {
+        id: "short-ship-rate",
+        name: "Short-ship rate",
+        description: "The share of confirmed orders shipped with less than the agreed quantity.",
+      },
+      {
+        id: "backorder",
+        name: "Backorder",
+        description: "The part of an order that cannot be filled from current stock and ships later.",
+      },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/inventory-management",
+    description:
+      "B2B commerce platform with multi-warehouse inventory, stock reserved at order, purchase orders linked to incoming stock, quoting and a buyer portal.",
+  },
+};
+
+const STOREHIPPO = "buyience-vs-storehippo-for-b2b-distributors";
+const STOREHIPPO_IMG = `/blog/${STOREHIPPO}`;
+
+const storehippoGuide: BlogGuide = {
+  seoTitle: "Buyience vs StoreHippo for B2B Distributors (2026) | Buyience",
+  metaDescription:
+    "Buyience vs StoreHippo: marketplace and app breadth versus quoting, negotiation and margin floors. Features, published pricing and when each fits.",
+  dek: "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience goes deep on the quote: drafting, negotiation, discount approvals and a margin floor. Here is how they compare, and when each is the better choice.",
+  updatedAt: "2026-12-15",
+  articleSection: "Comparisons",
+  tags: ["Comparison", "StoreHippo", "B2B quoting"],
+  keywords: [
+    "Buyience vs StoreHippo",
+    "StoreHippo alternative",
+    "StoreHippo B2B",
+    "StoreHippo pricing",
+    "B2B ecommerce platform India",
+    "B2B quoting software",
+    "discount approval",
+    "margin floor",
+    "digital sales room",
+    "Tally integration",
+  ],
+  audience: "B2B distributors and wholesalers in India comparing ecommerce and quoting platforms",
+  wordCount: 2020,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${STOREHIPPO_IMG}/breadth-vs-depth.webp`,
+      name: "Buyience vs StoreHippo: breadth versus depth",
+      alt: "StoreHippo's one dashboard spanning a B2B store, marketplace, sub-stores, mobile apps, B2C and GST, beside Buyience's path from price request to approved quote and reserved order",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/quote-flow.webp`,
+      name: "Quote flow: routed request versus negotiation",
+      alt: "StoreHippo routes a buyer's quote request to a seller who responds; Buyience drafts from the customer's tier, takes counter-offers in a deal room, gets manager approval and enforces a margin floor",
+      caption: "StoreHippo's pages describe routing a request to a seller; later rounds aren't described. Buyience keeps every round on the quote.",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/worked-example.webp`,
+      name: "Worked example: 8% off a 2,000-unit quote",
+      alt: "A deal room where a buyer asks for 8% off, the system flags it below the margin floor, and the owner approves 5% instead",
+      caption: "The counter, the approval and the margin check happen on the same quote. The figures are illustrative.",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/pricing.webp`,
+      name: "Monthly cost by order value",
+      alt: "Line chart of monthly cost: StoreHippo Enterprise rises from ₹30,000 with a 0.5% per-order fee, Buyience stays flat at ₹14,999 standard or ₹5,999 founder price",
+      caption: "Published prices, excluding taxes, with StoreHippo's fee applied to order value. StoreHippo's price also covers features Buyience doesn't offer.",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/accounting-handoff.webp`,
+      name: "How confirmed orders reach Tally or Busy",
+      alt: "StoreHippo connects ERP and CRM systems but doesn't name Tally on the pages checked; Buyience passes confirmed orders on, with a direct Tally sync in development",
+      caption: "Ask each vendor to show a confirmed order reaching your books, and on which plan.",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/when-to-choose.webp`,
+      name: "When to choose StoreHippo or Buyience",
+      alt: "Decision tree: revenue across many stores, sellers or apps points to StoreHippo; revenue that starts in a negotiated quote points to Buyience",
+      caption: "Start with where your revenue begins, now and in two years.",
+    },
+    {
+      src: `${STOREHIPPO_IMG}/demo-scorecard.webp`,
+      name: "Demo scorecard",
+      alt: "A demo scorecard with six questions to run against a real quote, with a column to tick for each vendor",
+      caption: "Tick only what you saw working in the demo.",
+    },
+  ],
+  toc: [
+    { id: "short-version", label: "The short version" },
+    { id: "storehippo-strengths", label: "What StoreHippo does well" },
+    { id: "quoting", label: "Quoting and negotiation" },
+    { id: "pricing", label: "Pricing" },
+    { id: "accounting", label: "Accounting and GST" },
+    { id: "when-storehippo", label: "When StoreHippo fits" },
+    { id: "when-buyience", label: "When Buyience fits" },
+    { id: "demo-questions", label: "Demo questions" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Run a real quote through it",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run your hardest quote through Buyience",
+    text: "Put last month's toughest quote through drafting, negotiation and approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to compare B2B platforms in a demo",
+    description: "Run one real quote from last month through each vendor's demo and check six things.",
+    steps: [
+      { id: "demo-questions", name: "Show the customer's price", text: "Ask for this customer's price for this quantity, from their agreement.", image: 6 },
+      { id: "demo-questions", name: "Test a discount request", text: "Ask who approves 8% off and what stops the price going below cost." },
+      { id: "demo-questions", name: "Show the offer history", text: "Ask to see every offer made on the quote." },
+      { id: "demo-questions", name: "Show stock held for the order", text: "Ask to see the stock reserved for the order across your locations." },
+      { id: "demo-questions", name: "Show the accounting handoff", text: "Ask what reaches your accounting software and what happens if it fails." },
+      { id: "demo-questions", name: "Get the full cost", text: "Ask what you will pay per month and per order at your current volume." },
+    ],
+  },
+  glossary: {
+    name: "B2B platform comparison terms",
+    about: ["digital-sales-room", "margin-floor"],
+    mentions: ["rfq", "sub-store"],
+    terms: [
+      {
+        id: "digital-sales-room",
+        name: "Digital Sales Room",
+        description: "A shared space where buyer and seller see the same quote, its revisions and its approvals.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+      {
+        id: "rfq",
+        name: "Request for quote (RFQ)",
+        description: "A buyer's request for a price on a product or quantity, answered by the seller.",
+      },
+      {
+        id: "sub-store",
+        name: "Sub-store",
+        description: "A separate storefront, for example by region or category, with its own products and payment options.",
+      },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
+export const blogGuides: Record<string, BlogGuide> = {
+  [STOREHIPPO]: storehippoGuide,
+  [INVENTORY]: inventoryGuide,
+  [ORDER_ENTRY]: orderEntryGuide,
+  [TIERED]: {
+    seoTitle: "Tiered Pricing for Distributors: Fastener & MRO Setup Guide | Buyience",
+    metaDescription:
+      "Set up tiered pricing for fastener and MRO distribution: customer tiers, volume breaks, contract prices and margin floors, in five practical steps.",
+    dek: "A five-step guide to tiered pricing for fastener and MRO distributors: customer tiers, volume breaks, contract pricing, exception approvals and a rollout that keeps active accounts on side.",
+    updatedAt: "2026-12-15",
+    articleSection: "Pricing & Margin",
+    tags: ["Tiered pricing", "Fastener distribution", "MRO pricing"],
+    keywords: [
+      "tiered pricing",
+      "tiered pricing for distributors",
+      "B2B tiered pricing",
+      "customer pricing tiers",
+      "volume breaks",
+      "quantity breaks",
+      "volume discounts wholesale",
+      "customer-specific pricing",
+      "contract pricing",
+      "margin floor",
+      "fastener pricing",
+      "MRO pricing",
+    ],
+    audience: "Fastener and MRO distributors, pricing managers, sales leaders",
+    wordCount: 2122,
+    timeRequired: "PT9M",
+    images: [
+      {
+        src: `${TIERED_IMG}/tiered-pricing-two-layers.webp`,
+        name: "Tiered pricing works in two layers",
+        alt: "Customer tier and volume break combining into one line-item price for fastener and MRO distributors",
+      },
+      {
+        src: `${TIERED_IMG}/customer-tier-signals.webp`,
+        name: "Assign customer pricing tiers from measurable signals",
+        alt: "Four measurable signals mapped to four customer pricing tiers, each with a discount range off list price",
+        caption: "Tiers come from signals you can measure and defend. The discount ranges shown are illustrative.",
+      },
+      {
+        src: `${TIERED_IMG}/volume-breaks-margin-floor.webp`,
+        name: "Volume breaks tested against the margin floor",
+        alt: "Volume breaks for commodity fasteners and specialty MRO items, each staying above its own margin floor",
+        caption:
+          "Each product category gets its own volume breaks and its own margin floor. The margins shown are illustrative.",
+      },
+      {
+        src: `${TIERED_IMG}/pricing-precedence-stack.webp`,
+        name: "Contract pricing sits on top of tier and volume logic",
+        alt: "Pricing precedence: contract price over customer tier plus volume break, over list price, with the margin floor beneath",
+        caption:
+          "Contract prices override only where they're defined. Everything else falls through to tier and volume logic.",
+      },
+      {
+        src: `${TIERED_IMG}/exception-approval-flow.webp`,
+        name: "Only below-floor prices need approval",
+        alt: "Approval flow: quote lines above the margin floor are priced automatically; below-floor lines are routed for approval and logged",
+        caption: "Only below-floor prices need sign-off. Every pricing exception is logged.",
+      },
+      {
+        src: `${TIERED_IMG}/tiered-pricing-rollout-plan.webp`,
+        name: "Rolling out a new tiered pricing structure",
+        alt: "Five-step tiered pricing rollout: map existing customers, review outliers, notify accounts, go live, monitor exceptions",
+        caption: "Map first, review the outliers, and communicate before anything changes.",
+      },
+      {
+        src: `${TIERED_IMG}/why-spreadsheets-break.webp`,
+        name: "Why tiered pricing outgrows spreadsheets",
+        alt: "4 customer tiers times 4 volume breaks times 10,000 SKUs equals 160,000 price points",
+        caption: "An example catalog: 160,000 price points before a single contract or exception is added.",
+      },
+    ],
+    toc: [
+      { id: "two-layers", label: "The two layers" },
+      { id: "step-1", label: "Step 1 · Customer tiers" },
+      { id: "step-2", label: "Step 2 · Volume breaks" },
+      { id: "step-3", label: "Step 3 · Contract pricing" },
+      { id: "step-4", label: "Step 4 · Exceptions" },
+      { id: "step-5", label: "Step 5 · Rollout" },
+      { id: "spreadsheets", label: "Where spreadsheets fail" },
+      { id: "nova-core", label: "How Nova Core handles this" },
+      { id: "faq", label: "FAQ" },
+    ],
+    sideCta: {
+      title: "See it on your catalog",
+      text: "14-day free trial. No credit card required.",
+      label: "Start free trial",
+      href: "https://app.buyience.com/register",
+    },
+    cta: {
+      title: "Map your tiers and breaks against your real catalog",
+      text: "Buyience offers a 14-day free trial with full access to every feature — no credit card required to start.",
+      primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+      secondary: { label: "Request a demo", href: "/request-a-demo" },
+    },
+    howTo: {
+      name: "How to set up tiered pricing for fastener and MRO distribution",
+      description:
+        "Five steps to build customer tiers and volume breaks that combine at the line-item level and protect margin.",
+      totalTime: "P30D",
+      supply: [
+        "Trailing 12-month order history by customer",
+        "SKU cost and margin data by category",
+        "Current effective pricing per account",
+      ],
+      tool: ["Pricing engine or CPQ that applies rules at line-item level"],
+      steps: [
+        {
+          id: "step-1",
+          name: "Define customer tiers",
+          text: "Base 3–5 customer pricing tiers on measurable signals: trailing 12-month volume, relationship length, payment reliability and contractual commitment. Give each tier a discount range off list price.",
+          image: 1,
+        },
+        {
+          id: "step-2",
+          name: "Build volume breaks per category",
+          text: "Group SKUs by category and margin profile, set 3–4 quantity breaks per group, test each break against the margin floor, and check breaks against real order sizes.",
+          image: 2,
+        },
+        {
+          id: "step-3",
+          name: "Layer contract pricing on top",
+          text: "Let negotiated rates override tier and volume logic only where explicitly defined, scoped to named SKUs or categories with an end date.",
+          image: 3,
+        },
+        {
+          id: "step-4",
+          name: "Set up exception approvals",
+          text: "Allow pricing inside the structure without approval, route anything below the margin floor for sign-off, and log every exception.",
+          image: 4,
+        },
+        {
+          id: "step-5",
+          name: "Roll out to existing customers",
+          text: "Map existing accounts into the new tiers based on current effective pricing, review outliers individually, and notify accounts before prices change.",
+          image: 5,
+        },
+      ],
+    },
+    glossary: {
+      name: "Tiered pricing terms for distributors",
+      about: ["tiered-pricing", "volume-break"],
+      mentions: ["customer-tier", "contract-pricing", "margin-floor"],
+      terms: [
+        {
+          id: "tiered-pricing",
+          name: "Tiered pricing",
+          description:
+            "A pricing structure where the unit price depends on the customer's tier and the quantity ordered on the line.",
+        },
+        {
+          id: "customer-tier",
+          name: "Customer tier",
+          description:
+            "A customer segment, such as Standard, Preferred or Strategic, assigned from measurable signals and given a discount range off list price.",
+        },
+        {
+          id: "volume-break",
+          name: "Volume break",
+          description:
+            "A quantity threshold on a single order line at which the unit price drops; also called a quantity break.",
+        },
+        {
+          id: "contract-pricing",
+          name: "Contract pricing",
+          description:
+            "A negotiated price that overrides tier and volume logic only for the SKUs or categories, and the period, it explicitly covers.",
+        },
+        {
+          id: "margin-floor",
+          name: "Margin floor",
+          description: "The lowest margin a line can be sold at without approval.",
+        },
+        {
+          id: "all-units-pricing",
+          name: "All-units pricing",
+          description:
+            "A volume break model in which every unit on the line is repriced once the threshold is reached.",
+        },
+        {
+          id: "graduated-pricing",
+          name: "Graduated pricing",
+          description: "A volume break model in which only the units above each threshold get the lower price.",
+        },
+      ],
+    },
+    product: {
+      name: "Nova Core",
+      url: "/ai-quote-engine",
+      description:
+        "B2B commerce and AI quoting platform that applies customer-specific pricing, volume breaks and contract pricing at the line-item level and enforces margin floors.",
+    },
+  },
+};
+
+export function getBlogGuide(slug: string): BlogGuide | undefined {
+  return blogGuides[slug];
+}

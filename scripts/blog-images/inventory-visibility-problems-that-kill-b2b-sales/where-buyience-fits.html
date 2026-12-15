@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#f0eef8;color:var(--mute)}.ic.s{background:var(--p700);color:#fff}
+.hatch{background:repeating-linear-gradient(135deg,#ebe7fd 0 10px,#fff 10px 20px);border:2px dashed var(--p300)}
+
+.wires{position:absolute;inset:0}
+.in,.out{position:absolute;display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:0 8px 22px rgba(27,19,64,.06)}
+.in{left:0;width:370px}.in .h,.out .h{font-size:21px}.in .m,.out .m{font-size:15px}.i1{top:76px}.i2{top:356px}
+.out{left:1054px;right:0;padding:16px 20px}.o1{top:38px}.o2{top:218px}.o3{top:398px}
+.hub{position:absolute;left:552px;top:120px;width:320px;height:280px;border-radius:28px;background:linear-gradient(140deg,#8b5cf6,#6d5df6);box-shadow:0 22px 50px rgba(109,93,246,.36);color:#fff;padding:28px 26px;display:flex;flex-direction:column;gap:18px}
+.hub .lab{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#ddd5fc}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.row3 div{background:rgba(255,255,255,.13);border-radius:14px;padding:12px 10px;display:flex;flex-direction:column;gap:2px}
+.row3 b{font-size:26px}.row3 span{font-size:13px;color:#ddd5fc}
+.chip.w{background:rgba(255,255,255,.2);color:#fff;margin-top:auto;white-space:nowrap;font-size:15px}
+</style></head>
+<body class="slide"><div class="eyebrow">Where Buyience fits</div><div class="title">One stock picture for quoting and ordering</div><div class="sub">Quotes, customer prices, orders and stock in one platform, with stock held the moment an order is placed.</div>
+<div class="stage">
+<svg class="wires" width="1424" height="520" viewBox="0 0 1424 520">
+  <path d="M370 120 C 470 120, 470 230, 552 245" stroke="#c9b8fa" stroke-width="4" fill="none"/>
+  <path d="M370 400 C 470 400, 470 290, 552 275" stroke="#c9b8fa" stroke-width="4" fill="none"/>
+  <path d="M872 260 C 960 260, 960 80, 1054 80" stroke="#8b5cf6" stroke-width="4" fill="none"/>
+  <path d="M872 260 L 1054 260" stroke="#8b5cf6" stroke-width="4" fill="none"/>
+  <path d="M872 260 C 960 260, 960 440, 1054 440" stroke="#12a27e" stroke-width="4" fill="none"/>
+</svg>
+<div class="in i1"><div class="ic p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg></div><div><div class="h">Every warehouse</div><div class="m">Multi-warehouse stock</div></div></div>
+<div class="in i2"><div class="ic p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div><div><div class="h">Purchase orders</div><div class="m">Linked to incoming stock</div></div></div>
+<div class="hub">
+  <div class="lab">One live figure</div>
+  <div class="row3"><div><b class="mono">1,200</b><span>available</span></div><div><b class="mono">300</b><span>reserved</span></div><div><b class="mono">800</b><span>incoming</span></div></div>
+  <div class="chip w"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Held when an order is placed</div>
+</div>
+<div class="out o1"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg></div><div><div class="h">Reps quoting</div><div class="m">Stock next to the price</div></div></div>
+<div class="out o2"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></div><div><div class="h">Buyer portal</div><div class="m">The same figure buyers trust</div></div></div>
+<div class="out o3"><div class="ic g"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="m16 17 2 2 4-4"/><path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753"/><path d="M3.29 7 12 12l8.71-5"/><path d="m7.5 4.27 8.997 5.148"/></svg></div><div><div class="h">Confirmed orders</div><div class="m">Stop showing as free</div></div></div>
+</div><div class="foot"><span class="l">How Buyience handles stock</span><span class="r">buyience.com</span></div></body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.po{position:absolute;left:0;top:90px;width:250px;height:330px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;transform:rotate(-4deg);box-shadow:0 18px 40px rgba(27,19,64,.10)}
+.po-h{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--mute)}.po-h b{color:var(--ink);letter-spacing:0;font-size:14px}
+.po-l{margin:16px 0 18px;display:flex;flex-direction:column;gap:7px}.po-l i,.po-r i{display:block;height:8px;border-radius:4px;background:#ece9f8}
+.po-t{display:flex;justify-content:space-between;font-size:12px;color:var(--faint);font-weight:600;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}
+.po-r{display:flex;justify-content:space-between;margin-bottom:12px}
+.po-note{margin-top:18px;font:italic 600 17px/1.2 Inter;color:#c27803;transform:rotate(-3deg);background:#fff4d6;display:inline-block;padding:4px 8px;border-radius:6px}
+.po-pdf{position:absolute;right:-14px;bottom:24px;background:#e5484d;color:#fff;font-weight:800;font-size:14px;padding:5px 10px;border-radius:8px;transform:rotate(4deg)}
+.track{position:absolute;left:310px;right:0;top:80px;bottom:0}
+.br{position:absolute;top:24px;height:46px;border:2px solid var(--p300);border-bottom:0;border-radius:12px 12px 0 0;display:flex;justify-content:center}
+.br span{position:relative;top:-14px;background:var(--bg);padding:0 10px;font-size:16px;font-weight:700;color:var(--p600);height:24px}
+.br1{left:0;width:calc(62.5% - 10px)}.br2{left:62.5%;width:12.5%;border-color:var(--p700)}.br2 span{color:var(--p700)}.br3{left:calc(75% + 10px);width:calc(25% - 10px)}
+.line{position:absolute;left:4%;right:4%;top:134px;height:4px;border-radius:2px;background:linear-gradient(90deg,#ddd5fc,#8b5cf6 70%,#ddd5fc)}
+.nodes{position:absolute;left:0;right:0;top:96px;display:grid;grid-template-columns:repeat(8,1fr)}
+.nd{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 4px}
+.ci{width:80px;height:80px;border-radius:50%;background:#fff;border:3px solid var(--p300);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(109,93,246,.12)}
+.nd.on .ci{width:96px;height:96px;margin:-8px 0 -8px;background:linear-gradient(135deg,#a07cf5,#6d5df6);border-color:#6d5df6;box-shadow:0 12px 30px rgba(109,93,246,.35)}
+.n{margin-top:16px;font-size:14px;font-weight:700;color:var(--p600);letter-spacing:.08em}
+.nd .h{margin-top:4px;font-size:19px;line-height:1.2}.nd .m{margin-top:6px;font-size:15px;line-height:1.3}
+.nd.on .h{color:var(--p700)}
+</style></head>
+<body class="slide"><div class="eyebrow">Manual order entry</div><div class="title">Typing is one step out of eight</div><div class="sub">Follow one emailed purchase order. Most of the time goes before and after the keyboard.</div>
+<div class="stage">
+<div class="po">
+  <div class="po-h"><span>PURCHASE ORDER</span><b class="mono">PO-4471</b></div>
+  <div class="po-l"><i style="width:70%"></i><i style="width:45%"></i></div>
+  <div class="po-t"><span>Cust. part no.</span><span>Qty</span></div>
+  <div class="po-r"><i style="width:60%"></i><i style="width:20%"></i></div>
+  <div class="po-r"><i style="width:52%"></i><i style="width:16%"></i></div>
+  <div class="po-r"><i style="width:66%"></i><i style="width:22%"></i></div>
+  <div class="po-note">deliver to plant 2!</div>
+  <div class="po-pdf">PDF</div>
+</div>
+<div class="track">
+  <div class="br br1"><span>Before anyone types · 5 steps</span></div>
+  <div class="br br2"><span>Counted</span></div>
+  <div class="br br3"><span>After · 2 steps</span></div>
+  <div class="line"></div>
+  <div class="nodes"><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8h8"/><path d="M7 12h10"/><path d="M7 16h6"/></svg></div><div class="n">1</div><div class="h">Read and interpret</div><div class="m">Part numbers, units</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div><div class="n">2</div><div class="h">Match customer</div><div class="m">Which site is plant 2?</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></div><div class="n">3</div><div class="h">Look up price</div><div class="m">Contract, tier, quote</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg></div><div class="n">4</div><div class="h">Check stock</div><div class="m">Every warehouse</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg></div><div class="n">5</div><div class="h">Check credit</div><div class="m">Limit and terms</div></div><div class="nd on"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg></div><div class="n">6</div><div class="h">Key the order</div><div class="m">Line by line</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><path d="m16 19 2 2 4-4"/></svg></div><div class="n">7</div><div class="h">Confirm back</div><div class="m">Often with fixes</div></div><div class="nd"><div class="ci"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg></div><div class="n">8</div><div class="h">Fix what went wrong</div><div class="m">Picks, returns</div></div></div>
+</div></div><div class="foot"><span class="l">One emailed PDF purchase order, start to finish</span><span class="r">buyience.com</span></div></body></html>

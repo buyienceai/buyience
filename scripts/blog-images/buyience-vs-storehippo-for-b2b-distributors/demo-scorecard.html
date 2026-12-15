@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.a{background:#fff4d6;color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+
+.ticket{position:absolute;left:0;top:0;bottom:0;width:340px;border-radius:22px;background:linear-gradient(160deg,#8b5cf6,#6d5df6);color:#fff;padding:28px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 44px rgba(109,93,246,.3)}
+.tk{background:rgba(255,255,255,.2);width:58px;height:58px}.tl{margin-top:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ddd5fc}
+.ticket .h{color:#fff;font-size:25px;line-height:1.2}.ticket .m{color:#ddd5fc;font-size:16px;line-height:1.35}
+.perf{margin:8px -28px;border-top:3px dashed rgba(255,255,255,.35)}
+.bc{margin-top:auto;height:54px;border-radius:6px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.85) 0 3px,transparent 3px 7px,rgba(255,255,255,.85) 7px 8px,transparent 8px 12px,rgba(255,255,255,.85) 12px 17px,transparent 17px 20px)}
+.mini{display:flex;justify-content:space-between;font-size:16px;color:#ddd5fc}.mini b{color:#fff;font-size:20px}
+.sheet{position:absolute;left:370px;right:0;top:0;bottom:0;padding:10px 26px 16px}
+.qh,.qr{display:grid;grid-template-columns:44px 1fr 130px 130px;align-items:center;gap:10px}
+.qh{padding:14px 0;border-bottom:2px solid var(--line);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.qh .qt{grid-column:1/3;display:flex;gap:8px;align-items:center;color:var(--ink)}.qh .qt svg{color:var(--p700)}
+.col{text-align:center}.qh .col:last-child{color:var(--p700)}
+.qr{padding:20px 0;border-bottom:1px solid var(--line)}.qr:last-child{border-bottom:0}
+.qn{width:32px;height:32px;border-radius:50%;background:var(--p100);color:var(--p700);font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.qr .qt{font-size:18px;color:var(--ink);font-weight:500}
+.bx{justify-self:center;width:28px;height:28px;border-radius:8px;border:2px solid #cfd4e2;background:#fff}
+.qr .bx:last-child{border-color:var(--p300)}
+</style></head>
+<body class="slide"><div class="eyebrow">Questions to ask in a demo</div><div class="title">Bring last month’s real quote. Make both run it live.</div><div class="sub">Six questions, one scorecard. Tick only what you saw working, not what you were told.</div>
+<div class="stage">
+<div class="ticket">
+  <div class="ic s tk"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+  <div class="tl">Bring this</div>
+  <div class="h">One real quote from last month</div>
+  <div class="m">The hardest one: big quantity, several SKUs, a discount request</div>
+  <div class="perf"></div>
+  <div class="mini mono"><span>Qty</span><b>2,000</b></div>
+  <div class="mini mono"><span>SKUs</span><b>6</b></div>
+  <div class="mini mono"><span>Asked</span><b>−8%</b></div>
+  <div class="bc"></div>
+</div>
+<div class="card sheet">
+  <div class="qh"><span class="qt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg> Demo scorecard</span><span class="col">StoreHippo</span><span class="col">Buyience</span></div>
+  <div class="qr"><span class="qn">1</span><span class="qt">Show this customer’s price for this quantity</span><i class="bx"></i><i class="bx"></i></div><div class="qr"><span class="qn">2</span><span class="qt">8% off: who approves, and what stops it below cost?</span><i class="bx"></i><i class="bx"></i></div><div class="qr"><span class="qn">3</span><span class="qt">Show the history of offers on this quote</span><i class="bx"></i><i class="bx"></i></div><div class="qr"><span class="qn">4</span><span class="qt">Show the stock held for this order, by location</span><i class="bx"></i><i class="bx"></i></div><div class="qr"><span class="qn">5</span><span class="qt">Show what reaches our accounting, and failures</span><i class="bx"></i><i class="bx"></i></div><div class="qr"><span class="qn">6</span><span class="qt">What do we pay per month and per order?</span><i class="bx"></i><i class="bx"></i></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.a{background:#fff4d6;color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+
+.chart{position:absolute;left:0;top:0;bottom:0;width:1000px;padding:20px}
+.pl text{font:500 15px Inter;fill:#9a97b5}.pl text.ax{font-size:15px;font-weight:600;fill:#6b6890}
+.pin{position:absolute;display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:12px;padding:10px 14px;font-size:15px}.pin b{font-size:13px;color:#ddd5fc;letter-spacing:.04em}.pin span{font-size:19px;font-weight:700}
+.legend{position:absolute;left:1030px;right:0;top:0;bottom:0;display:flex;flex-direction:column;gap:14px}
+.lg{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.lg i{width:28px;height:6px;border-radius:3px;flex:none}.lg i.dash{background:repeating-linear-gradient(90deg,#c847e9 0 8px,transparent 8px 13px)}
+.lg.big{background:var(--p50);border-color:var(--p200)}.lg .h{font-size:18px}.lg .m{font-size:14px;margin-top:2px}
+.cav{margin-top:auto;display:flex;gap:10px;align-items:flex-start;background:var(--p50);border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.4;color:var(--body)}.cav svg{color:var(--p700);flex:none;margin-top:2px}
+</style></head>
+<body class="slide"><div class="eyebrow">Pricing</div><div class="title">A per-order fee makes the gap grow with your volume</div><div class="sub">Monthly cost on published prices, by the value of orders you put through each month.</div>
+<div class="stage">
+<div class="card chart">
+  <svg width="960" height="440" viewBox="0 0 960 440" class="pl">
+    <defs><linearGradient id="gap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ebe7fd" stop-opacity=".5"/><stop offset="1" stop-color="#ddd5fc"/></linearGradient></defs>
+    <line x1="70" y1="400.0" x2="930" y2="400.0" stroke="#ece9f8" stroke-width="2"/><text x="56" y="405.0" text-anchor="end">0</text><line x1="70" y1="273.33333333333337" x2="930" y2="273.33333333333337" stroke="#ece9f8" stroke-width="2"/><text x="56" y="278.33333333333337" text-anchor="end">₹20k</text><line x1="70" y1="146.66666666666669" x2="930" y2="146.66666666666669" stroke="#ece9f8" stroke-width="2"/><text x="56" y="151.66666666666669" text-anchor="end">₹40k</text><line x1="70" y1="20.0" x2="930" y2="20.0" stroke="#ece9f8" stroke-width="2"/><text x="56" y="25.0" text-anchor="end">₹60k</text><text x="70.0" y="430" text-anchor="middle">₹0L</text><text x="242.0" y="430" text-anchor="middle">₹10L</text><text x="414.0" y="430" text-anchor="middle">₹20L</text><text x="586.0" y="430" text-anchor="middle">₹30L</text><text x="758.0" y="430" text-anchor="middle">₹40L</text><text x="930.0" y="430" text-anchor="middle">₹50L</text>
+    <path d="M70.0 210.0 L930.0 51.666666666666686 L930.0 305.0063333333333 L70.0 305.0063333333333Z" fill="url(#gap)"/>
+    <path d="M70.0 210.0 L930.0 51.666666666666686" stroke="#4b5470" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <line x1="70.0" y1="305.0063333333333" x2="930.0" y2="305.0063333333333" stroke="#6d5df6" stroke-width="5" stroke-linecap="round"/>
+    <line x1="70.0" y1="362.0063333333333" x2="930.0" y2="362.0063333333333" stroke="#c847e9" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round"/>
+    <circle cx="414.0" cy="146.66666666666669" r="8" fill="#4b5470" stroke="#fff" stroke-width="3"/>
+    <circle cx="414.0" cy="305.0063333333333" r="8" fill="#6d5df6" stroke="#fff" stroke-width="3"/>
+    <line x1="414.0" y1="158.66666666666669" x2="414.0" y2="293.0063333333333" stroke="#8662f2" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="500.0" y="462" text-anchor="middle" class="ax">Order value per month (₹ lakh)</text>
+  </svg>
+  <div class="pin" style="left:454.0px;top:204.0px"><b>At ₹20 lakh a month</b><span>₹40,000 vs ₹14,999</span></div>
+</div>
+<div class="legend">
+  <div class="lg"><i style="background:#4b5470"></i><div><div class="h">StoreHippo Enterprise</div><div class="m">₹30,000/month + 0.5% per order</div></div></div>
+  <div class="lg"><i style="background:#6d5df6"></i><div><div class="h">Buyience standard</div><div class="m">₹14,999/month, no per-order fee</div></div></div>
+  <div class="lg"><i class="dash"></i><div><div class="h">Buyience founder price</div><div class="m">₹5,999/month, first 50 customers</div></div></div>
+  <div class="lg big"><div class="ic s"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></div><div><div class="h">At ₹50 lakh a month</div><div class="m">₹55,000 vs ₹14,999</div></div></div>
+  <div class="cav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Not like-for-like: StoreHippo’s price also covers a marketplace, sub-stores and apps.</span></div>
+</div>
+</div><div class="foot"><span class="l">Published prices excl. taxes, StoreHippo checked 2 Nov 2026. Fee applied to order value.</span><span class="r">buyience.com</span></div></body></html>
