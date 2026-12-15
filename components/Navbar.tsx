@@ -410,30 +410,48 @@ function MegaPanel({
   return (
     <div className="nav-mega grid grid-cols-[220px_minmax(0,1fr)_minmax(300px,380px)] xl:grid-cols-[260px_minmax(0,1fr)_minmax(340px,420px)]">
       {/* Left rail */}
-      <div className="nav-rail" role="tablist" aria-label={`${menu.label} categories`} aria-orientation="vertical">
+      <nav className="nav-rail" aria-label={`${menu.label} categories`}>
         {menu.groups.map((g, i) => {
           const selected = i === activeGroup;
-          return (
+          const common = {
+            className: `nav-rail-item ${selected ? "is-active" : ""}`,
+            onMouseEnter: () => onGroupChange(i),
+            onFocus: () => onGroupChange(i),
+          };
+          const content = (
+            <>
+              {g.heading}
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+            </>
+          );
+          // Like vanta.com: hover switches the list, click opens the category's page.
+          return g.href ? (
+            <Link
+              key={g.heading}
+              prefetch={false}
+              href={g.href}
+              aria-current={selected ? "true" : undefined}
+              onClick={onNavigate}
+              {...common}
+            >
+              {content}
+            </Link>
+          ) : (
             <button
               key={g.heading}
               type="button"
-              role="tab"
-              aria-selected={selected}
-              aria-controls={`nav-group-${menu.id}`}
-              className={`nav-rail-item ${selected ? "is-active" : ""}`}
-              onMouseEnter={() => onGroupChange(i)}
-              onFocus={() => onGroupChange(i)}
+              aria-pressed={selected}
               onClick={() => onGroupChange(i)}
+              {...common}
             >
-              {g.heading}
-              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              {content}
             </button>
           );
         })}
-      </div>
+      </nav>
 
       {/* Selected category's links */}
-      <div id={`nav-group-${menu.id}`} role="tabpanel" className="min-w-0 px-8 py-7 xl:px-10">
+      <div id={`nav-group-${menu.id}`} aria-live="polite" className="min-w-0 px-8 py-7 xl:px-10">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={`${menu.id}-${activeGroup}`}

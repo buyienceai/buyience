@@ -13,6 +13,8 @@ export type NavLink = {
 /** One category in a panel's left rail; its links show on the right. */
 export type NavGroup = {
   heading: string;
+  /** Page the left-rail button opens when clicked (hover still just switches the list). */
+  href?: string;
   links: NavLink[];
   /** Optional "see all" link shown under the links. */
   more?: { label: string; href: string };
@@ -60,6 +62,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
       groups: [
         {
           heading: "Core platform",
+          href: "/platform-overview",
           links: [
             {
               title: "Platform overview",
@@ -90,6 +93,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Operations",
+          href: "/order-management",
           links: [
             {
               title: "Order Management",
@@ -115,6 +119,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Architecture",
+          href: "/nova-core",
           links: [
             {
               title: "Nova Core",
@@ -137,6 +142,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
       groups: [
         {
           heading: "By capability",
+          href: "/solutions",
           links: [
             {
               title: "Unified B2B Commerce",
@@ -152,6 +158,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "By industry",
+          href: "/solutions#industries",
           links: [
             {
               title: "Automotive",
@@ -178,6 +185,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Architecture",
+          href: "/mach-architecture",
           links: [
             {
               title: "MACH Architecture",
@@ -200,6 +208,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
       groups: [
         {
           heading: "Plugins",
+          href: "/integrations",
           links: [
             {
               title: "WordPress / WooCommerce",
@@ -211,6 +220,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Build with Buyience",
+          href: "/nova-core",
           links: [
             {
               title: "Nova Core",
@@ -238,6 +248,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
       groups: [
         {
           heading: "Learn",
+          href: "/blog",
           links: [
             {
               title: "Blog",
@@ -260,6 +271,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Company",
+          href: "/about",
           links: [
             {
               title: "About",
@@ -275,6 +287,7 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         },
         {
           heading: "Partners",
+          href: "/become-a-solution-partner",
           links: [
             {
               title: "Solution Partners",

@@ -1,7 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "../data/posts";
-import { formatPublishedDate } from "../lib/posts";
+
+/** Short card date ("Sep 4, 2026") so the category label and date fit on one line. */
+function formatCardDate(iso: string): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+  const date = match
+    ? new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])))
+    : new Date(iso);
+  return date.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
 
 type Props = {
   post: BlogPost;
@@ -32,7 +45,7 @@ export default function BlogCard({ post, priority = false }: Props) {
           <div className="blog-card-top">
             <span className="blog-card-cat">{post.categoryLabel}</span>
             <time className="blog-card-date" dateTime={post.publishedAt}>
-              {formatPublishedDate(post.publishedAt)}
+              {formatCardDate(post.publishedAt)}
             </time>
           </div>
           <h2 className="blog-card-title">{post.title}</h2>

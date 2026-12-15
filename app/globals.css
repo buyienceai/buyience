@@ -1209,7 +1209,8 @@ a.nav-btn-outline-block {
   background: #f1eef8;
 }
 
-.nav-rail-item {
+.nav-rail-item,
+a.nav-rail-item {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1224,7 +1225,12 @@ a.nav-btn-outline-block {
   border: 0;
   border-radius: 999px;
   cursor: pointer;
+  text-decoration: none;
   transition: background 0.18s ease, color 0.18s ease;
+}
+
+a.nav-rail-item:hover {
+  text-decoration: none;
 }
 
 .nav-rail-item svg {
@@ -1237,7 +1243,8 @@ a.nav-btn-outline-block {
   color: #1b1033;
 }
 
-.nav-rail-item.is-active {
+.nav-rail-item.is-active,
+a.nav-rail-item.is-active {
   background: #1b1033;
   color: #fff;
 }
@@ -6443,7 +6450,7 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   gap: 40px 24px;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .blog-page .blog-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -6568,8 +6575,10 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 
 .blog-page .blog-card-top {
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 10px;
+  min-width: 0;
   margin-bottom: 10px;
   font-size: 12.5px;
 }
@@ -6583,6 +6592,10 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   color: var(--violet-deep);
   background: var(--surface);
   border-radius: 4px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .blog-page .blog-card[data-cat="technology"] .blog-card-cat {
@@ -6598,7 +6611,9 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 }
 
 .blog-page .blog-card-date {
+  flex-shrink: 0;
   color: var(--muted);
+  white-space: nowrap;
 }
 
 .blog-page .blog-card-title {
