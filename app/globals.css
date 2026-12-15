@@ -1204,8 +1204,8 @@ a.nav-btn-outline-block {
 .nav-rail {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 28px 20px;
+  gap: 10px;
+  padding: 32px 20px;
   background: #f1eef8;
 }
 
@@ -1219,6 +1219,7 @@ a.nav-rail-item {
   padding: 12px 18px;
   font-size: 16px;
   font-weight: 600;
+  white-space: nowrap;
   text-align: left;
   color: #3b2d5c;
   background: transparent;
@@ -1259,6 +1260,17 @@ a.nav-rail-item.is-active {
   outline-offset: 2px;
 }
 
+@media (min-width: 80rem) {
+  .nav-rail {
+    padding: 44px 36px;
+  }
+
+  .nav-rail-item {
+    font-size: 19px;
+    padding: 14px 24px;
+  }
+}
+
 .nav-group-heading {
   font-size: 11px;
   font-weight: 700;
@@ -1269,15 +1281,15 @@ a.nav-rail-item.is-active {
 
 a.nav-mega-link {
   display: block;
-  padding: 10px 12px;
-  border-radius: 12px;
+  padding: 16px 18px;
+  border-radius: 14px;
   text-decoration: none;
   transition: background 0.15s ease;
 }
 
 a.nav-mega-link:hover,
 a.nav-mega-link:focus-visible {
-  background: #f7f4ff;
+  background: #f3f1f8;
   text-decoration: none;
 }
 

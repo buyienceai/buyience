@@ -408,7 +408,7 @@ function MegaPanel({
 }) {
   const group = menu.groups[activeGroup];
   return (
-    <div className="nav-mega grid grid-cols-[220px_minmax(0,1fr)_minmax(300px,380px)] xl:grid-cols-[260px_minmax(0,1fr)_minmax(340px,420px)]">
+    <div className="nav-mega grid grid-cols-[232px_minmax(0,1fr)_38%] xl:grid-cols-[22%_minmax(0,1fr)_43%]">
       {/* Left rail */}
       <nav className="nav-rail" aria-label={`${menu.label} categories`}>
         {menu.groups.map((g, i) => {
@@ -431,7 +431,7 @@ function MegaPanel({
       </nav>
 
       {/* Selected category's links */}
-      <div id={`nav-group-${menu.id}`} aria-live="polite" className="min-w-0 px-8 py-7 xl:px-10">
+      <div id={`nav-group-${menu.id}`} aria-live="polite" className="min-w-0 px-6 py-8 xl:px-9 xl:py-10">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={`${menu.id}-${activeGroup}`}
@@ -446,7 +446,7 @@ function MegaPanel({
       </div>
 
       {/* Promo card */}
-      <div className="py-7 pr-7">{menu.feature && <FeatureCard feature={menu.feature} onNavigate={onNavigate} />}</div>
+      <div className="flex py-8 pr-8 xl:py-10 xl:pr-10">{menu.feature && <FeatureCard feature={menu.feature} onNavigate={onNavigate} />}</div>
     </div>
   );
 }
@@ -454,11 +454,11 @@ function MegaPanel({
 function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => void }) {
   return (
     <>
-      <ul className="flex flex-col">
+      <ul className="flex flex-col gap-2 xl:gap-3">
         {group.links.map((link) => (
           <li key={link.href + link.title}>
             <NavAnchor link={link} onNavigate={onNavigate} className="nav-mega-link group">
-              <span className="flex items-center gap-1.5 text-[16px] font-bold tracking-[-0.01em] text-[#1B1033] transition-colors group-hover:text-[#6E2CF4]">
+              <span className="flex items-center gap-1.5 text-[18px] font-bold tracking-[-0.015em] text-[#1B1033] xl:text-[20px]">
                 {link.title}
                 {link.external ? (
                   <ArrowUpRight className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />
@@ -470,7 +470,7 @@ function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => 
                 )}
               </span>
               {link.description && (
-                <span className="mt-1 block text-[13.5px] leading-snug text-[#5A4B7C]">{link.description}</span>
+                <span className="mt-1.5 block text-[14px] leading-snug text-[#5A4B7C]">{link.description}</span>
               )}
             </NavAnchor>
           </li>
@@ -481,7 +481,7 @@ function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => 
           prefetch={false}
           href={group.more.href}
           onClick={onNavigate}
-          className="mt-3 inline-flex items-center gap-1 px-3 text-[14px] font-bold text-[#6E2CF4] hover:text-[#5B21D8]"
+          className="mt-3 inline-flex items-center gap-1 px-[18px] text-[14px] font-bold text-[#6E2CF4] hover:text-[#5B21D8]"
         >
           {group.more.label}
           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -493,19 +493,19 @@ function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => 
 
 function FeatureCard({ feature, onNavigate }: { feature: NavFeature; onNavigate: () => void }) {
   return (
-    <Link prefetch={false} href={feature.href} onClick={onNavigate} className="group flex h-full flex-col">
+    <Link prefetch={false} href={feature.href} onClick={onNavigate} className="group flex w-full flex-col">
       {feature.image ? (
-        <div className="relative aspect-video overflow-hidden rounded-xl border border-[#E8E4F4] bg-[#F4EFFF]">
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-[#E8E4F4] bg-[#F4EFFF]">
           <Image
             src={feature.image}
             alt={feature.imageAlt ?? ""}
             fill
-            sizes="420px"
+            sizes="(min-width: 1280px) 560px, 420px"
             className="object-contain transition-transform duration-500 group-hover:scale-[1.03]"
           />
         </div>
       ) : (
-        <div className="nav-promo relative flex aspect-[16/10] flex-col items-center justify-center overflow-hidden rounded-xl px-6 text-center">
+        <div className="nav-promo relative flex min-h-[260px] flex-1 flex-col items-center justify-center overflow-hidden rounded-2xl px-8 text-center xl:min-h-[300px]">
           <svg
             className="pointer-events-none absolute inset-0 h-full w-full"
             viewBox="0 0 400 250"
@@ -518,7 +518,7 @@ function FeatureCard({ feature, onNavigate }: { feature: NavFeature; onNavigate:
           <span className="relative text-[11px] font-bold uppercase tracking-[0.14em] text-white/85">
             {feature.eyebrow}
           </span>
-          <span className="relative mt-2.5 text-[22px] font-extrabold leading-[1.2] tracking-[-0.02em] text-white xl:text-[24px]">
+          <span className="relative mt-3 max-w-[18ch] text-[24px] font-extrabold leading-[1.2] tracking-[-0.02em] text-white xl:text-[30px]">
             {feature.title}
           </span>
         </div>
@@ -526,10 +526,10 @@ function FeatureCard({ feature, onNavigate }: { feature: NavFeature; onNavigate:
       {feature.image && (
         <>
           <span className="mt-3 text-[11px] font-bold uppercase tracking-[0.1em] text-[#6E2CF4]">{feature.eyebrow}</span>
-          <span className="mt-1 line-clamp-2 text-[15px] font-bold leading-snug text-[#1B1033]">{feature.title}</span>
+          <span className="mt-1 line-clamp-2 text-[17px] font-bold leading-snug text-[#1B1033]">{feature.title}</span>
         </>
       )}
-      <span className="mt-3 inline-flex items-center gap-1.5 text-[15px] font-bold text-[#6E2CF4]">
+      <span className="mt-4 inline-flex items-center gap-1.5 text-[16px] font-bold text-[#6E2CF4]">
         {feature.cta}
         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
       </span>
