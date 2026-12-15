@@ -392,7 +392,7 @@ function NavAnchor({
 }
 
 /**
- * Panel = left rail of categories (hover or click to switch), the selected
+ * Panel = left rail of categories (click to switch), the selected
  * category's links in the middle, and a promo card on the right.
  */
 function MegaPanel({
@@ -413,38 +413,18 @@ function MegaPanel({
       <nav className="nav-rail" aria-label={`${menu.label} categories`}>
         {menu.groups.map((g, i) => {
           const selected = i === activeGroup;
-          const common = {
-            className: `nav-rail-item ${selected ? "is-active" : ""}`,
-            onMouseEnter: () => onGroupChange(i),
-            onFocus: () => onGroupChange(i),
-          };
-          const content = (
-            <>
-              {g.heading}
-              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </>
-          );
-          // Like vanta.com: hover switches the list, click opens the category's page.
-          return g.href ? (
-            <Link
-              key={g.heading}
-              prefetch={false}
-              href={g.href}
-              aria-current={selected ? "true" : undefined}
-              onClick={onNavigate}
-              {...common}
-            >
-              {content}
-            </Link>
-          ) : (
+          // Like vanta.com: clicking a category swaps the list on the right (hover does nothing).
+          return (
             <button
               key={g.heading}
               type="button"
               aria-pressed={selected}
+              aria-controls={`nav-group-${menu.id}`}
+              className={`nav-rail-item ${selected ? "is-active" : ""}`}
               onClick={() => onGroupChange(i)}
-              {...common}
             >
-              {content}
+              {g.heading}
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </button>
           );
         })}
