@@ -76,6 +76,11 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
               description: "Real-time negotiation and deal rooms",
               href: "/digital-sales-room",
             },
+          ],
+        },
+        {
+          heading: "Pricing & CPQ",
+          links: [
             {
               title: "Pricing & Margin Control",
               description: "Floors, customer rates, volume tiers",
