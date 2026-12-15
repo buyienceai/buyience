@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.sn{background:#4b5470;color:#fff}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.pin{width:32px;height:32px;border-radius:50%;background:#c847e9;color:#fff;font-weight:800;font-size:15px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+
+.fork{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center}
+.start{display:flex;gap:10px;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:12px 22px;font-size:18px;font-weight:700;position:relative;z-index:2}
+.fw{position:absolute;left:0;top:0}
+.opt{position:absolute;top:120px;bottom:0;width:660px;padding:20px 24px}
+.oa{left:30px;border:2px dashed var(--red-line);background:linear-gradient(180deg,#fff,#fff8f8)}
+.ob{right:30px;border:2px solid var(--p300);background:linear-gradient(180deg,#fff,#f6f3ff)}
+.move{margin-top:12px;display:flex;gap:16px;align-items:center}
+.truck{width:74px;height:74px;border-radius:18px;background:#eef0f5;color:#4b5470;display:flex;align-items:center;justify-content:center;flex:none}
+.crates{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1}
+.crates span{display:flex;gap:7px;align-items:center;background:#fff;border:1px solid #dde1ea;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}
+.crates svg{color:#4b5470}
+.res{position:absolute;left:24px;right:24px;bottom:20px;border-radius:14px;padding:12px 14px}
+.res.bad{background:var(--red-bg);border:1px solid var(--red-line)}.res.good{background:var(--green-bg);border:1px solid var(--green-line)}
+.rh{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.bad .rh{color:var(--red)}.good .rh{color:var(--green)}
+.rl{margin-top:8px;display:flex;gap:16px;font-size:16px;font-weight:700;color:var(--ink)}
+.rl span{display:flex;gap:5px;align-items:center}.bad .rl svg{color:var(--red)}.good .rl svg{color:var(--green)}
+.why{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.wy{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:600;color:var(--ink)}.wy .pin{width:26px;height:26px;font-size:13px;background:var(--red)}
+.speed{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.sp{display:flex;gap:12px;align-items:center}.sp .chip{font-size:14px;padding:5px 11px;min-width:200px}.sp small{font-size:15px;color:var(--mute)}
+.stack{margin-top:14px;display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.ly{display:flex;gap:10px;align-items:center;border-radius:12px;padding:12px 14px;font-size:17px}
+.ly span{margin-left:auto;font-size:14px}
+.ls{background:var(--p700);color:#fff}.ls span{color:#e6defd}
+.la{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}.la b{color:var(--ink)}
+.hand{align-self:center;display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600;color:var(--mute)}
+</style></head>
+<body class="slide"><div class="eyebrow">Why “replace Tally” is the wrong question</div><div class="title">Fix the sale in front of your books, not inside them</div><div class="sub">Slow quotes and margin leakage happen before the invoice. Replacing the books doesn’t reach them.</div>
+<div class="stage">
+<div class="fork">
+  <div class="start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> “Tally alternative for sales”</div>
+</div>
+<svg class="fw" width="1424" height="520" viewBox="0 0 1424 520">
+  <path d="M712 52 C 712 90, 360 70, 360 120" stroke="#e5484d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <path d="M712 52 C 712 90, 1064 70, 1064 120" stroke="#6d5df6" stroke-width="4" fill="none"/>
+</svg>
+<div class="card opt oa">
+  <div class="tag r"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Replace Tally</div>
+  <div class="move">
+    <div class="truck"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div>
+    <div class="crates">
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M16 12h2"/><path d="M16 8h2"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/><path d="M6 12h2"/><path d="M6 8h2"/></svg> Years of ledgers</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg> GST filings</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg> Audit trail</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg> Your CA’s workflow</span>
+    </div>
+  </div>
+  <div class="why">
+    <div class="wy"><span class="pin">1</span>Your accounts team and CA already work there</div>
+    <div class="wy"><span class="pin">2</span>Books must stay stable; sales keeps changing</div>
+    <div class="wy"><span class="pin">3</span>The slow quotes aren’t in the books</div>
+  </div>
+  <div class="res bad">
+    <div class="rh">Still broken after the move</div>
+    <div class="rl"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Slow quotes</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Inconsistent prices</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Margin leakage</span></div>
+  </div>
+</div>
+<div class="card opt ob">
+  <div class="tag p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Keep Tally, add sales software in front</div>
+  <div class="stack">
+    <div class="ly ls"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg><b>Sales software</b><span>prices · quotes · approvals · stock · portal</span></div>
+    <div class="hand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg> confirmed order, once</div>
+    <div class="ly la"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><b>Tally or Busy</b><span>unchanged</span></div>
+  </div>
+  <div class="speed">
+    <div class="sp"><span class="chip p"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg> Sales changes often</span><small>new tiers, new quote steps, new buyers</small></div>
+    <div class="sp"><span class="chip s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Books stay stable</span><small>GST, audit trail, ledgers untouched</small></div>
+  </div>
+  <div class="res good">
+    <div class="rh">Fixed where the problem starts</div>
+    <div class="rl"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Faster quotes</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> One price per customer</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Margin floor</span></div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">From the reasoning in this guide</span><span class="r">buyience.com</span></div></body></html>

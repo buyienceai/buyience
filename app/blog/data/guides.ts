@@ -682,7 +682,144 @@ const zohoGuide: BlogGuide = {
   },
 };
 
+const ACCOUNTING = "where-accounting-software-ends-and-sales-software-begins";
+const ACCOUNTING_IMG = `/blog/${ACCOUNTING}`;
+
+const accountingGuide: BlogGuide = {
+  seoTitle: "Tally Alternative for Sales? Where Accounting Ends and Sales Begins | Buyience",
+  metaDescription:
+    "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering come first. Who owns what, and how the handoff should work.",
+  dek: "Tally and Busy record a sale correctly once it has happened. Pricing, quoting, negotiation and buyer ordering happen before the invoice. Here is who should own what, and how to hand the order over cleanly.",
+  updatedAt: "2026-12-15",
+  articleSection: "Sales Operations",
+  tags: ["Tally", "Accounting software", "B2B sales software"],
+  keywords: [
+    "Tally alternative for sales",
+    "Busy accounting software",
+    "TallyPrime quotation",
+    "accounting software vs sales software",
+    "sales software for distributors",
+    "B2B quoting software",
+    "Tally integration",
+    "customer-specific pricing",
+    "margin floor",
+    "order to invoice handoff",
+  ],
+  audience: "Indian B2B distributors and wholesalers running their books in Tally or Busy",
+  wordCount: 2150,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${ACCOUNTING_IMG}/before-and-after-the-invoice.webp`,
+      name: "Before and after the invoice",
+      alt: "Sales software covers price, quote, negotiation, approval, held stock and buyer orders up to the confirmed order; Tally or Busy then records the invoice, GST, ledger, stock and receivable",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/price-decided-elsewhere.webp`,
+      name: "The price is decided somewhere else, then typed in",
+      alt: "A WhatsApp thread, a rep's Excel sheet and a rep's memory each feed a price that is typed again into the accounting software's sales order, with no agreement check or discount approval",
+      caption: "“We quote in Tally” usually means the price was decided elsewhere and retyped.",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/built-around-the-voucher.webp`,
+      name: "Built around the voucher",
+      alt: "Quotations, sales orders and delivery notes have no effect on accounts or stock until a sales voucher posts the ledger, GST, stock movement and receivable",
+      caption: "Both products can hold a quote or an order. What they are built around is the voucher.",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/sales-work-before-the-invoice.webp`,
+      name: "Six jobs before the invoice",
+      alt: "Six sales jobs before an invoice: deciding the price, getting the quote out, protecting margin, committing stock, letting buyers order and following up",
+      caption: "Every one of these happens before an invoice exists.",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/who-owns-what.webp`,
+      name: "Which system owns what",
+      alt: "Sales software owns price agreements, quotes, discount approvals, promised stock and buyer ordering; accounting owns invoices, GST, ledgers and collections; payment terms are agreed in sales and tracked in accounting",
+      caption: "When the same data has two owners, such as a price in Tally and in a rep's sheet, errors follow.",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/keep-your-books-fix-the-sale.webp`,
+      name: "Replace Tally, or put sales software in front of it",
+      alt: "Replacing Tally moves ledgers, GST filings and the audit trail but leaves slow quotes and margin leakage; keeping Tally with sales software in front fixes them where they start",
+      caption: "The problems you want to fix happen before the invoice.",
+    },
+    {
+      src: `${ACCOUNTING_IMG}/clean-handoff.webp`,
+      name: "A clean handoff",
+      alt: "A confirmed order flows one way from sales software to an invoice in accounting with matching customer and item codes, raised once, and a sync failure flagged the same day",
+      caption: "One direction, one invoice, matching codes and visible failures.",
+    },
+  ],
+  toc: [
+    { id: "tally-for-quotes", label: "“We quote in Tally”" },
+    { id: "built-for", label: "What Tally and Busy do" },
+    { id: "sales-work", label: "Where sales work happens" },
+    { id: "ownership", label: "Who owns what" },
+    { id: "replace-tally", label: "Replace Tally?" },
+    { id: "handoff", label: "The handoff" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Keep your books. Fix the sale.",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Keep your books. Fix the sale.",
+    text: "Set up your price tiers and a test quote, or book a demo and we will walk through how Buyience works alongside your accounting software. 14 days, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to hand confirmed orders from sales software to accounting",
+    description: "Four rules for a clean handoff between sales software and Tally or Busy.",
+    steps: [
+      { id: "handoff", name: "Send data one way", text: "Confirmed sales flow from sales software to accounting; financial records never overwrite sales data.", image: 6 },
+      { id: "handoff", name: "Raise each invoice in one place", text: "Decide whether the invoice is raised in the sales system or in accounting, and never in both." },
+      { id: "handoff", name: "Match customer and item codes", text: "Use the same customer names and item codes in both systems so syncing needs no manual matching." },
+      { id: "handoff", name: "Make failures visible", text: "Make sure someone knows the same day when a record does not sync, not at month-end." },
+    ],
+  },
+  glossary: {
+    name: "Accounting and sales software terms",
+    about: ["sales-voucher", "margin-floor"],
+    mentions: ["proforma-invoice", "customer-specific-pricing"],
+    terms: [
+      {
+        id: "sales-voucher",
+        name: "Sales voucher",
+        description: "The accounting entry that records a completed sale and posts it to the ledger, GST and stock.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+      {
+        id: "proforma-invoice",
+        name: "Proforma invoice",
+        description: "A preliminary invoice sent before a sale is final, often used as a quote.",
+      },
+      {
+        id: "customer-specific-pricing",
+        name: "Customer-specific pricing",
+        description: "Prices set per customer or customer group through tiers, contract prices and volume breaks.",
+      },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B sales software for distributors with customer price tiers, AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [ACCOUNTING]: accountingGuide,
   [ZOHO]: zohoGuide,
   [STOREHIPPO]: storehippoGuide,
   [INVENTORY]: inventoryGuide,
