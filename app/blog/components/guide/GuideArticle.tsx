@@ -9,6 +9,7 @@ import { formatPublishedDate } from "../../lib/posts";
 import { renderFaqAnswer } from "../../lib/renderFaqAnswer";
 import { guideMdxComponents } from "./guideMdxComponents";
 import { GuideMobileToc, GuideProgress, GuideToc } from "./GuideToc";
+import { GuideZoom } from "./GuideZoom";
 import "./guide.css";
 
 type Props = {
@@ -104,13 +105,16 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
           <div className="bg-meta">
             <Avatar post={post} size={36} />
             <b>{post.authorName}</b>
-            <time dateTime={post.publishedAt}>{formatPublishedDate(post.publishedAt)}</time>
-            <span aria-hidden="true">·</span>
-            <span>{post.readingTime}</span>
+            <span className="bg-meta-d">
+              <time dateTime={post.publishedAt}>{formatPublishedDate(post.publishedAt)}</time>
+              <span aria-hidden="true">·</span>
+              <span>{post.readingTime}</span>
+            </span>
           </div>
         </div>
         {hero ? (
           <figure className="bg-herofig">
+            <GuideZoom src={hero.src} alt={hero.alt}>
             <Image
               src={hero.src}
               alt={hero.alt}
@@ -119,6 +123,7 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
               sizes="(max-width: 1128px) 100vw, 1080px"
               priority
             />
+            </GuideZoom>
           </figure>
         ) : null}
       </section>

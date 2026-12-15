@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { BlogGuide } from "../../data/guides";
+import { GuideZoom } from "./GuideZoom";
 
 function SmartLink({
   href = "",
@@ -60,15 +61,17 @@ export function guideMdxComponents(guide: BlogGuide) {
       if (!img) return null;
       return (
         <figure className="bg-fig">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={img.src}
-            alt={img.alt}
-            width={img.width ?? 1600}
-            height={img.height ?? 900}
-            loading="lazy"
-            decoding="async"
-          />
+          <GuideZoom src={img.src} alt={img.alt}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={img.src}
+              alt={img.alt}
+              width={img.width ?? 1600}
+              height={img.height ?? 900}
+              loading="lazy"
+              decoding="async"
+            />
+          </GuideZoom>
           {img.caption ? <figcaption>{img.caption}</figcaption> : null}
         </figure>
       );
@@ -76,7 +79,12 @@ export function guideMdxComponents(guide: BlogGuide) {
 
     /** Horizontally scrollable table wrapper. */
     TableWrap({ children }: { children: ReactNode }) {
-      return <div className="bg-tw">{children}</div>;
+      return (
+        <div className="bg-twx">
+          <p className="bg-swipe" aria-hidden="true">Swipe sideways to see the whole table →</p>
+          <div className="bg-tw">{children}</div>
+        </div>
+      );
     },
 
     Note({ children }: { children: ReactNode }) {
