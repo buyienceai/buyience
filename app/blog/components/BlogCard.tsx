@@ -1,59 +1,55 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "../data/posts";
-import { formatPublishedDate, getBlogCoverDisplay } from "../lib/posts";
-import BlogMeta from "./BlogMeta";
+import { formatPublishedDate } from "../lib/posts";
 
 type Props = {
   post: BlogPost;
-  variant?: "default" | "featured";
+  /** Load the cover eagerly (first row of the listing). */
+  priority?: boolean;
 };
 
-export default function BlogCard({ post, variant = "default" }: Props) {
-  const isFeatured = variant === "featured";
-  const { width: coverWidth, height: coverHeight, contain: coverContain } = getBlogCoverDisplay(post.slug);
-
+/**
+ * Borderless resource card: 16:9 cover, category + date, title, short excerpt,
+ * author and read time. Covers carry their own headline text, so they are
+ * always shown whole (contain), never cropped.
+ */
+export default function BlogCard({ post, priority = false }: Props) {
   return (
-    <article
-      className={`blog-card ${isFeatured ? "blog-card--featured" : ""}`.trim()}
-      data-cat={post.category}
-    >
+    <article className="blog-card" data-cat={post.category}>
       <Link href={`/blog/${post.slug}`} className="blog-card-link">
-        <div className={`blog-card-media${coverContain ? " blog-card-media--contain" : ""}`}>
+        <div className="blog-card-media">
           <Image
             src={post.coverImage}
             alt={post.coverImageAlt}
-            width={coverWidth}
-            height={coverHeight}
+            fill
             className="blog-card-img"
-            sizes={
-              isFeatured
-                ? "(max-width: 768px) 100vw, min(100vw, 1320px)"
-                : "(max-width: 768px) 100vw, 560px"
-            }
-            priority={isFeatured}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+            priority={priority}
           />
-          <span className="blog-card-open" aria-hidden="true">
-            Open Blog
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
-              <path d="M7 17L17 7M17 7H9M17 7v8" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </span>
         </div>
         <div className="blog-card-body">
-          <span className="blog-card-cat">{post.categoryLabel}</span>
-          <h2 className={isFeatured ? "blog-card-title blog-card-title--lg" : "blog-card-title"}>
-            {post.title}
-          </h2>
+          <div className="blog-card-top">
+            <span className="blog-card-cat">{post.categoryLabel}</span>
+            <time className="blog-card-date" dateTime={post.publishedAt}>
+              {formatPublishedDate(post.publishedAt)}
+            </time>
+          </div>
+          <h2 className="blog-card-title">{post.title}</h2>
           <p className="blog-card-excerpt">{post.excerpt}</p>
-          <BlogMeta
-            authorName={post.authorName}
-            authorInitials={post.authorInitials}
-            authorImage={post.authorImage}
-            dateLabel={formatPublishedDate(post.publishedAt)}
-            dateIso={post.publishedAt}
-            readingTime={post.readingTime}
-          />
+          <div className="blog-card-foot">
+            <span className="blog-card-author">
+              <span className="blog-card-av" aria-hidden="true">
+                {post.authorImage ? (
+                  <Image src={post.authorImage} alt="" width={40} height={40} className="blog-card-av-img" />
+                ) : (
+                  post.authorInitials
+                )}
+              </span>
+              {post.authorName}
+            </span>
+            <span className="blog-card-read">{post.readingTime}</span>
+          </div>
         </div>
       </Link>
     </article>

@@ -9,26 +9,32 @@ type Props = {
   onChange: (id: BlogCategoryId) => void;
 };
 
+/**
+ * Category list. A vertical sidebar on desktop; a sideways-scrolling row of
+ * chips on small screens.
+ */
 export default function BlogCategories({ categories, counts, active, onChange }: Props) {
   return (
-    <div className="blog-cats" role="group" aria-label="Filter by category">
-      {categories.map((cat) => {
-        const count = counts[cat.id] ?? 0;
-        const pressed = active === cat.id;
-        return (
-          <button
-            key={cat.id}
-            type="button"
-            className="blog-cat-chip"
-            data-cat={cat.id}
-            aria-pressed={pressed}
-            onClick={() => onChange(cat.id)}
-          >
-            {cat.label}
-            <span className="blog-cat-n">{count}</span>
-          </button>
-        );
-      })}
-    </div>
+    <nav className="blog-cats" aria-label="Blog categories">
+      <p className="blog-cats-title">Categories</p>
+      <ul>
+        {categories.map((cat) => {
+          const pressed = active === cat.id;
+          return (
+            <li key={cat.id}>
+              <button
+                type="button"
+                className="blog-cat-item"
+                aria-pressed={pressed}
+                onClick={() => onChange(cat.id)}
+              >
+                <span>{cat.label}</span>
+                <span className="blog-cat-n">{counts[cat.id] ?? 0}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
   );
 }
