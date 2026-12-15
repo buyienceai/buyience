@@ -23,7 +23,7 @@ export type NavFeature = {
   title: string;
   cta: string;
   href: string;
-  /** Blog cover shown in place of the dark promo art. */
+  /** Art shown in place of the dark promo card (a blog cover, or /nav/*.webp). */
   image?: string;
   imageAlt?: string;
 };
@@ -134,6 +134,8 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         title: "Get a 30-minute walkthrough of Buyience",
         cta: "Request a demo",
         href: "/request-a-demo",
+        image: "/nav/platform-demo.webp",
+        imageAlt: "A live demo call walking through a Buyience quote that stays above its margin floor",
       },
     },
     {
@@ -197,6 +199,8 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         title: "Built for distributors, wholesalers and manufacturers",
         cta: "Explore solutions",
         href: "/solutions",
+        image: "/nav/solutions-who.webp",
+        imageAlt: "Distributors, wholesalers and manufacturers connected to one Buyience platform",
       },
     },
     {
@@ -235,6 +239,8 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         title: "Payments, shipping, marketing and SEO in one place",
         cta: "View all integrations",
         href: "/integrations",
+        image: "/nav/integrations-hub.webp",
+        imageAlt: "Payments, shipping, marketing and SEO plugged into one hub",
       },
     },
     {

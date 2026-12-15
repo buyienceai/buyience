@@ -15,7 +15,8 @@ const { chromium } = require("playwright");
   if (!slug) throw new Error("usage: render.cjs <slug> [name…]");
   const root = path.resolve(__dirname, "../..");
   const srcDir = path.join(__dirname, slug);
-  const outDir = path.join(root, "public/blog", slug);
+  // RENDER_OUT (relative to the repo root) overrides the default public/blog/<slug>.
+  const outDir = path.join(root, process.env.RENDER_OUT || path.join("public/blog", slug));
   fs.mkdirSync(outDir, { recursive: true });
   const files = fs
     .readdirSync(srcDir)
