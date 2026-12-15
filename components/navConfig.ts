@@ -135,7 +135,8 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         cta: "Request a demo",
         href: "/request-a-demo",
         image: "/nav/platform-demo.webp",
-        imageAlt: "A live demo call walking through a Buyience quote that stays above its margin floor",
+        imageAlt:
+          "A live demo call walking through a Buyience quote that stays above its margin floor",
       },
     },
     {
@@ -200,7 +201,8 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         cta: "Explore solutions",
         href: "/solutions",
         image: "/nav/solutions-who.webp",
-        imageAlt: "Distributors, wholesalers and manufacturers connected to one Buyience platform",
+        imageAlt:
+          "Distributors, wholesalers and manufacturers connected to one Buyience platform",
       },
     },
     {
