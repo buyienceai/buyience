@@ -818,7 +818,146 @@ const accountingGuide: BlogGuide = {
   },
 };
 
+const STOREFRONT = "what-b2b-buyers-actually-need-from-a-storefront";
+const STOREFRONT_IMG = `/blog/${STOREFRONT}`;
+
+const storefrontGuide: BlogGuide = {
+  seoTitle: "What B2B Buyers Need From a Storefront: 5 Questions | Buyience",
+  metaDescription:
+    "A B2B storefront wins on accuracy: the buyer's own price, real stock, their payment terms, fast reordering and a route to a person. Plus a five-row audit.",
+  dek: "B2B buyers judge a storefront on whether they can trust it enough to order without calling you. Here are the five questions it has to answer, and how to audit yours in an afternoon.",
+  updatedAt: "2026-12-15",
+  articleSection: "B2B Storefront",
+  tags: ["B2B storefront", "Self-service ordering", "Buyer portal"],
+  keywords: [
+    "B2B storefront",
+    "what B2B buyers want",
+    "B2B buyer portal",
+    "B2B self-service ordering",
+    "B2B ecommerce features",
+    "customer-specific pricing",
+    "B2B reorder",
+    "net 30 terms checkout",
+    "request a quote",
+    "digital sales room",
+  ],
+  audience: "B2B distributors and wholesalers planning or improving a buyer storefront",
+  wordCount: 2150,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${STOREFRONT_IMG}/five-buyer-questions.webp`,
+      name: "Five questions every B2B buyer asks",
+      alt: "A signed-in product page showing the buyer's own price, available stock, Net 30 terms, a reorder button and an ask-for-a-quote button, pinned to five buyer questions",
+    },
+    {
+      src: `${STOREFRONT_IMG}/buyers-want-it-to-agree.webp`,
+      name: "What B2B buyer surveys found",
+      alt: "Gartner findings: 61% of B2B buyers preferred a rep-free experience in June 2025 and 67% in March 2026; 69% saw a website disagree with sellers; rep-free buyers had 23% higher purchase regret",
+      caption: "Gartner surveys of B2B buyers across industries, not distributors specifically.",
+    },
+    {
+      src: `${STOREFRONT_IMG}/same-product-three-prices.webp`,
+      name: "Same product, three accounts, three prices",
+      alt: "Three signed-in buyers see the same bolt at ₹40, ₹38 and ₹36 from their own agreements, each with a 500+ volume break, all from one set of price rules",
+      caption: "Log in as three accounts and check each price against what a rep would quote today.",
+    },
+    {
+      src: `${STOREFRONT_IMG}/stock-you-can-rely-on.webp`,
+      name: "Stock the buyer can actually have",
+      alt: "900 on hand with 300 promised leaves 600 available; a cart for 1,000 warns that only 600 are available and offers partial shipment, backorder or a conversation",
+      caption: "Stock already promised to another order is not available stock.",
+    },
+    {
+      src: `${STOREFRONT_IMG}/checkout-on-their-terms.webp`,
+      name: "Checkout on the buyer's terms",
+      alt: "A checkout with On account · Net 30 selected, INR currency, a PO reference and a credit limit meter, beside the PO, approval chain and spend limits larger accounts may need",
+      caption: "Ask your largest accounts what their purchasing team requires before assuming a simple checkout will do.",
+    },
+    {
+      src: `${STOREFRONT_IMG}/reorder-shortest-path.webp`,
+      name: "Reordering as the shortest path",
+      alt: "Rebuilding a 12-line order through the catalogue takes 24 or more clicks; reordering it from order history takes three, at today's account prices",
+      caption: "Reordering should be the shortest path on the site, not buried under the catalogue.",
+    },
+    {
+      src: `${STOREFRONT_IMG}/handoff-to-a-person.webp`,
+      name: "Self-service, with a handoff to a person",
+      alt: "Routine orders check out alone; orders that need judgment become a quote request with items attached, which a rep picks up with context and agrees in a Digital Sales Room",
+      caption: "Self-service for routine orders, an easy handoff to a person for everything else.",
+    },
+  ],
+  toc: [
+    { id: "not-b2c", label: "Not a smaller B2C shop" },
+    { id: "my-price", label: "“Is this my price?”" },
+    { id: "availability", label: "“Can I get it?”" },
+    { id: "terms", label: "“On our terms?”" },
+    { id: "reorder", label: "“Ordered this before”" },
+    { id: "talk", label: "“Talk to someone”" },
+    { id: "audit", label: "Audit your storefront" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "See what your buyers would see",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "See what your buyers would see",
+    text: "Start a 14-day free trial and set up a test account with your own price tiers, or book a demo and we will walk through the storefront with your catalogue.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to audit a B2B storefront",
+    description: "Five checks, one per buyer question, that you can run in an afternoon.",
+    steps: [
+      { id: "audit", name: "Check account prices", text: "Log in as three accounts with different agreements and confirm prices match what a rep would quote today.", image: 2 },
+      { id: "audit", name: "Check stock", text: "Compare storefront stock to the warehouse for five SKUs; stock already promised should not show as available.", image: 3 },
+      { id: "audit", name: "Check terms at checkout", text: "Place a test order as an on-account customer and confirm it completes on their terms and in their currency.", image: 4 },
+      { id: "audit", name: "Check reordering", text: "Repeat a past order with ten or more lines and confirm it takes a few clicks at current account prices.", image: 5 },
+      { id: "audit", name: "Check the handoff", text: "Request a quote from a product page and confirm it reaches a person with the items and account attached.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "B2B storefront terms",
+    about: ["b2b-storefront", "volume-break"],
+    mentions: ["digital-sales-room", "payment-terms"],
+    terms: [
+      {
+        id: "b2b-storefront",
+        name: "B2B storefront",
+        description: "An online ordering site for business customers that shows each signed-in buyer their own prices, stock and terms.",
+      },
+      {
+        id: "volume-break",
+        name: "Volume break",
+        description: "A quantity at which the unit price drops, such as a lower price at 500 units or more.",
+      },
+      {
+        id: "digital-sales-room",
+        name: "Digital Sales Room",
+        description: "A shared space where buyer and seller see the same quote, its revisions and its approvals.",
+      },
+      {
+        id: "payment-terms",
+        name: "Payment terms",
+        description: "The credit agreed with a customer, such as Net 30, letting them order on account and pay later.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience B2B Storefront",
+    url: "/b2b-storefront",
+    description:
+      "Buyer portal with account-specific prices from customer groups and tiers, order history, multi-warehouse stock reserved at order, Net 30/60/90 terms and multi-currency.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [STOREFRONT]: storefrontGuide,
   [ACCOUNTING]: accountingGuide,
   [ZOHO]: zohoGuide,
   [STOREHIPPO]: storehippoGuide,
