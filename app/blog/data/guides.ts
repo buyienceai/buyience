@@ -543,7 +543,147 @@ const storehippoGuide: BlogGuide = {
   },
 };
 
+const ZOHO = "buyience-vs-zoho-commerce-for-b2b-distributors";
+const ZOHO_IMG = `/blog/${ZOHO}`;
+
+const zohoGuide: BlogGuide = {
+  seoTitle: "Buyience vs Zoho Commerce for B2B Distributors (2026) | Buyience",
+  metaDescription:
+    "Buyience vs Zoho Commerce: catalogue B2B with Zoho Books versus quote-led selling with negotiation, discount approvals and margin floors. Pricing and fit.",
+  dek: "Zoho Commerce suits catalogue B2B orders with your books in Zoho. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and a margin floor. Here is how they compare.",
+  updatedAt: "2026-12-15",
+  articleSection: "Comparisons",
+  tags: ["Comparison", "Zoho Commerce", "B2B quoting"],
+  keywords: [
+    "Buyience vs Zoho Commerce",
+    "Zoho Commerce alternative",
+    "Zoho Commerce B2B",
+    "Zoho Commerce pricing",
+    "Zoho Commerce quote request",
+    "B2B quoting software",
+    "discount approval",
+    "margin floor",
+    "digital sales room",
+    "Zoho Books integration",
+    "Tally integration",
+  ],
+  audience: "B2B distributors and wholesalers in India comparing ecommerce and quoting platforms",
+  wordCount: 2100,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${ZOHO_IMG}/ecosystem-vs-negotiation.webp`,
+      name: "Buyience vs Zoho Commerce: ecosystem versus negotiation",
+      alt: "Zoho Commerce, Zoho Inventory and Zoho Books overlapping with two-way sync, beside a Buyience negotiation going from tier price to an approved discount above the margin floor",
+    },
+    {
+      src: `${ZOHO_IMG}/quote-flow.webp`,
+      name: "Quote flow: request and respond versus rounds on one quote",
+      alt: "Zoho's documented quote flow of request, rate, then accept or decline, beside Buyience's loop of drafting, buyer counters, manager approval and floor check until agreed",
+      caption: "Zoho's quote documentation covers request, price, accept or decline. In Buyience every round stays on the quote.",
+    },
+    {
+      src: `${ZOHO_IMG}/worked-example.webp`,
+      name: "Worked example: a 2,000-unit quote across six SKUs",
+      alt: "Price over negotiation rounds: the buyer asks 8% off below the margin floor, the owner approves 5% above it, and the order reserves stock in the second warehouse",
+      caption: "In Zoho, as documented, the next round happens by email or phone. The figures are illustrative.",
+    },
+    {
+      src: `${ZOHO_IMG}/pricing.webp`,
+      name: "Monthly price comparison",
+      alt: "Bar chart: Zoho Commerce Premium at ₹3,499 a month billed annually plus Zoho Books priced separately, Buyience founder price ₹5,999 and standard price ₹14,999",
+      caption: "Zoho's Premium price is from an Indian pricing guide dated July 2026. Check Zoho's current figure before you compare.",
+    },
+    {
+      src: `${ZOHO_IMG}/accounting-connections.webp`,
+      name: "Accounting connections",
+      alt: "Zoho Commerce syncs two ways with Zoho Books; Buyience has no Zoho Books integration and its Tally sync is in development",
+      caption: "If your books are in Zoho Books, Zoho's native sync is a real advantage.",
+    },
+    {
+      src: `${ZOHO_IMG}/when-to-choose.webp`,
+      name: "When to choose Zoho Commerce or Buyience",
+      alt: "A balance scale weighing five reasons to choose Zoho Commerce against five reasons to choose Buyience",
+      caption: "Weigh it against how you actually sell today.",
+    },
+    {
+      src: `${ZOHO_IMG}/demo-questions.webp`,
+      name: "Five demo questions pinned to one quote",
+      alt: "A six-line quote with five numbered pins for price, discount approval, offer history, held stock and the accounting handoff",
+      caption: "Ask the vendor to run each part of a real quote live.",
+    },
+  ],
+  toc: [
+    { id: "short-version", label: "The short version" },
+    { id: "zoho-strengths", label: "What Zoho does well" },
+    { id: "quoting", label: "Quoting and negotiation" },
+    { id: "pricing", label: "Pricing" },
+    { id: "accounting", label: "Accounting and GST" },
+    { id: "when-zoho", label: "When Zoho fits" },
+    { id: "when-buyience", label: "When Buyience fits" },
+    { id: "demo-questions", label: "Demo questions" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Run a real quote through it",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run your hardest quote through Buyience",
+    text: "Put last month's toughest quote through drafting, negotiation and approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to compare B2B platforms in a demo",
+    description: "Run one real quote from last month through each vendor's demo and check five things.",
+    steps: [
+      { id: "demo-questions", name: "Show the customer's price", text: "Ask for this customer's price for this quantity, from their agreement.", image: 6 },
+      { id: "demo-questions", name: "Test a discount request", text: "Ask who approves 8% off and what stops the price going below cost." },
+      { id: "demo-questions", name: "Show the offer history", text: "Ask to see every offer made on the quote." },
+      { id: "demo-questions", name: "Show stock held for the order", text: "Ask to see the stock reserved for the order across your locations." },
+      { id: "demo-questions", name: "Show the accounting handoff", text: "Ask what reaches your accounting software and what happens if it fails." },
+    ],
+  },
+  glossary: {
+    name: "B2B platform comparison terms",
+    about: ["digital-sales-room", "margin-floor"],
+    mentions: ["price-list", "credit-limit"],
+    terms: [
+      {
+        id: "digital-sales-room",
+        name: "Digital Sales Room",
+        description: "A shared space where buyer and seller see the same quote, its revisions and its approvals.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+      {
+        id: "price-list",
+        name: "Price list",
+        description: "A set of customer-specific prices, as a percentage discount or volume tiers, shown when that customer logs in.",
+      },
+      {
+        id: "credit-limit",
+        name: "Credit limit",
+        description: "The most a B2B customer can owe on account before new orders are held.",
+      },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [ZOHO]: zohoGuide,
   [STOREHIPPO]: storehippoGuide,
   [INVENTORY]: inventoryGuide,
   [ORDER_ENTRY]: orderEntryGuide,
