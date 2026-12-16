@@ -97,6 +97,21 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
+            <a
+              href="https://www.producthunt.com/products/buyience-nova-core?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-buyience"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-block"
+            >
+              {/* Product Hunt live SVG widget — native img keeps the dynamic score badge working */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                alt="Buyience - B2B Commerce Platform with AI Quoting | Product Hunt"
+                width={250}
+                height={54}
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1360699&theme=light&t=1797410769217"
+              />
+            </a>
           </div>
 
           {columns.map((column) => (
