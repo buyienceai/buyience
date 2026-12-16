@@ -1,4 +1,17 @@
- Supplier management is usually automated last because no customer ever sees it. That's backwards — it produces the cost data every pricing decision depends on, so a margin floor built on costs captured by hand is only as good as the typing. The sequence that works runs supplier records → PO creation → receiving reconciliation → cost flowing to pricing → measured lead times → reorder points. Each step depends on the one before it, which is why order matters more than which tool you buy.
+<KeyTakeaways>
+
+- Supplier management produces the cost data every margin floor depends on. A wrong cost doesn't fail loudly; it comes out as a confident-looking margin.
+- Automate in dependency order: supplier records, purchase orders, receiving, cost into pricing, measured lead times, reorder points, then supplier performance.
+- Reorder points automated on quoted lead times give confident buy signals that are systematically early or late.
+- If you only do two things, consolidate supplier records and reconcile receiving against the PO and the invoice.
+
+</KeyTakeaways>
+
+<Answer question="What should a distributor automate first in supplier management?">
+
+Start with one consolidated record per supplier and product: price, minimum order quantity, quoted lead time, terms and an owner. Then generate purchase orders from it, reconcile receiving against the PO and invoice, and feed received cost into your margin floors. Measure real lead times before you automate reorder points.
+
+</Answer>
 
 Ask a distributor what they'd automate next and supplier management rarely comes up. Quoting is customer-facing and the pain is loud. Inventory affects what you can sell. Supplier management is back-office — the work happens whether or not anyone notices, and no buyer has ever complained about how a purchase order was raised.
 
@@ -8,7 +21,7 @@ Here's the part that reframes it: your supplier process is where your cost data 
 
 Supplier management isn't back-office. It's upstream of every pricing decision you make.
 
-## Why the sequence matters more than the software
+<h2 id="sequence">Why the sequence matters more than the software</h2>
 
 The common mistake isn't choosing the wrong tool. It's automating in the order of visible pain rather than dependency.
 
@@ -16,11 +29,9 @@ Reorder point automation is the clearest example. It's the most attractive thing
 
 Each step below produces the data the next one needs. Done in order, each is straightforward. Done out of order, you get automation that's precise and wrong.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/supplier-management-for-distributors-what-to-automate-first-supplier-automation.png" alt="The right order of supplier automation: supplier records, purchase orders, receiving, cost into pricing, measured lead times, then reorder points" />
-</figure>
+<Figure n="1" />
 
-## 1. Supplier records and terms
+<h2 id="step-1">1. Supplier records and terms</h2>
 
 The unglamorous foundation. For every supplier: what they supply, at what price, with what minimum order quantity, what lead time they quote, what payment terms you have, and who the contact is.
 
@@ -30,7 +41,9 @@ It isn't optional, because every subsequent step reads from it. A PO can't be ge
 
 **Done when:** one record per supplier, per product, with price, MOQ, lead time and terms, and a known owner for keeping it current.
 
-## 2. Purchase order creation
+<Figure n="2" />
+
+<h2 id="step-2">2. Purchase order creation</h2>
 
 Raising a PO by retyping details from a stock report or a sales order is both slow and a transcription risk — wrong quantity, wrong unit, wrong supplier code.
 
@@ -40,7 +53,7 @@ Two things worth building in from the start: an approval threshold, so POs above
 
 **Done when:** POs generate from existing data with no retyping, and every PO has a traceable origin and approver.
 
-## 3. Receiving reconciliation
+<h2 id="step-3">3. Receiving reconciliation</h2>
 
 The step that catches errors before they become cost problems: what was ordered, what actually arrived, and what the supplier invoiced. The three-way match.
 
@@ -48,13 +61,11 @@ Discrepancies here are common and routinely absorbed — a short delivery that n
 
 Linking POs to goods received, and receipts to stock levels, means a short delivery updates your available stock rather than leaving a phantom quantity in the system that someone later promises to a customer.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/supplier-management-for-distributors-what-to-automate-first-three-way-matching.png" alt="Three-way matching comparing purchase order, goods received, and supplier invoice for quantity and price" />
-</figure>
+<Figure n="3" />
 
 **Done when:** receiving against a PO updates stock automatically, and price or quantity discrepancies are flagged rather than absorbed.
 
-## 4. Cost flowing through to pricing
+<h2 id="step-4">4. Cost flowing through to pricing</h2>
 
 This is the step most distributors never connect, and it's where the compounding value is.
 
@@ -64,7 +75,11 @@ Connecting receiving to cost, and cost to the margin floor, closes the loop betw
 
 **Done when:** a received PO updates landed cost, and that cost feeds the floor that governs quoting.
 
-## 5. Lead times measured, not quoted
+<Figure n="4" />
+
+<InlineCta title="Close the loop from receiving to the floor" text="See a received PO update stock and landed cost, and the margin floor that governs every quote." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="step-5">5. Lead times measured, not quoted</h2>
 
 Suppliers quote lead times. Those quotes are a starting position, and the real figure is whatever has actually happened over your last several orders.
 
@@ -74,7 +89,7 @@ That distribution is more useful than an average, because the thing that causes 
 
 **Done when:** you can see actual versus promised lead time per supplier, with the spread, not just the mean.
 
-## 6. Reorder points
+<h2 id="step-6">6. Reorder points</h2>
 
 Now this works, because the inputs are real.
 
@@ -84,7 +99,9 @@ Set these [per location](/blog/multi-warehouse-inventory-for-industrial-supplier
 
 **Done when:** reorder points are calculated from measured usage and measured lead time, reviewed on a schedule as both shift.
 
-## 7. Supplier performance
+<Figure n="5" />
+
+<h2 id="step-7">7. Supplier performance</h2>
 
 With the previous steps in place, this is mostly reporting on data you now have: on-time delivery rate, fill rate against ordered quantity, price stability over time, and discrepancy frequency.
 
@@ -92,7 +109,9 @@ The value isn't a scorecard for its own sake. It's that supplier negotiations ch
 
 **Done when:** you can rank suppliers on reliability using your own records, and take that into a renewal conversation.
 
-## What not to automate early
+<Figure n="6" />
+
+<h2 id="not-yet">What not to automate early</h2>
 
 **Supplier discovery and sourcing.** Choosing who to buy from is judgement-heavy and relationship-dependent. Software helps you evaluate, not decide.
 
@@ -100,19 +119,17 @@ The value isn't a scorecard for its own sake. It's that supplier negotiations ch
 
 **Exceptional purchases.** One-off or unusual buys often need a human precisely because they don't fit the pattern. Forcing them through an automated flow designed for routine replenishment creates workarounds.
 
-## The honest sequencing test
+<h2 id="test">The honest sequencing test</h2>
 
 Before automating any step, ask whether the data it depends on is reliable yet. Automating a calculation over unreliable inputs doesn't just fail — it fails confidently and at volume, with fewer people checking than before.
 
 If you only do two things from this list, do steps 1 and 3: consolidated supplier records, and receiving reconciliation that updates stock and flags discrepancies. Those two produce most of the data the rest depends on, and both pay back immediately without needing anything else in place first.
 
-## How Nova Core handles this
+<h2 id="buyience">How Nova Core handles this</h2>
 
 [Supplier management](/supplier-management), purchase order creation and the PO-to-stock link are live in [Nova Core](/nova-core), alongside [multi-warehouse](/inventory-management) sync — so a received PO updates stock in the location it arrived at, and that stock is visible to quoting rather than sitting in a separate system.
 
 Because [pricing](/pricing-and-margin-control), margin floors and quoting run on the same platform, the loop in step 4 closes without an integration project: cost captured at receiving is the cost the floor is computed against.
-
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
 
 ## FAQ: Supplier Management Automation
 
@@ -139,5 +156,3 @@ Your own records. A quoted lead time is a starting position; the useful figure i
 ### What shouldn't be automated in supplier management?
 
 Supplier discovery and sourcing, negotiation, and one-off or unusual purchases. These are judgement-heavy and relationship-dependent, and forcing them through a flow designed for routine replenishment creates workarounds.
-
-Want to see how a received PO flows through to stock and cost? [Request a demo](/request-a-demo).

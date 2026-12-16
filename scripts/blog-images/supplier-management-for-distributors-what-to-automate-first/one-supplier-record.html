@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.wires{position:absolute;inset:0}
+.srcs{position:absolute;left:0;top:0;bottom:0;width:340px;display:flex;flex-direction:column;gap:14px}
+.sc{flex:1;display:flex;gap:14px;align-items:center;padding:0 18px;border-style:dashed;border-color:#cfd4e2}
+.sc b{display:block;font-size:18px;color:var(--ink)}.sc small{font-size:15px;color:var(--mute)}
+.rec{position:absolute;left:580px;right:0;top:0;bottom:0;border:2px solid var(--p300);display:flex;flex-direction:column}
+.fr{flex:1;display:grid;grid-template-columns:220px 1fr auto;align-items:center;gap:14px;padding:0 24px;border-bottom:1px solid var(--line)}
+.fr:last-child{border-bottom:0}
+.fr span{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.fr b{font-size:20px;color:var(--ink)}
+.fr em{font-style:normal;display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600;color:var(--p700);background:var(--p50);border:1px solid var(--p200);border-radius:999px;padding:4px 12px}
+</style></head>
+<body class="slide"><div class="eyebrow">Step 1 · Supplier records and terms</div><div class="title">One record per supplier, per product</div><div class="sub">The unglamorous foundation. Every later step reads from it.</div>
+<div class="stage">
+<svg class="wires" width="1424" height="520" viewBox="0 0 1424 520"><path d="M340 55 C440 55 440 260 540 260" stroke="#cfd4e2" stroke-width="3" fill="none"/><path d="M340 192 C440 192 440 260 540 260" stroke="#cfd4e2" stroke-width="3" fill="none"/><path d="M340 329 C440 329 440 260 540 260" stroke="#cfd4e2" stroke-width="3" fill="none"/><path d="M340 466 C440 466 440 260 540 260" stroke="#cfd4e2" stroke-width="3" fill="none"/><path d="M540 260 H580" stroke="#b39bf7" stroke-width="4"/></svg>
+<div class="srcs"><div class="card sc"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></div><div><b>Accounting system</b><small>prices, payment terms</small></div></div><div class="card sc"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div><div><b>Inbox</b><small>quoted lead times</small></div></div><div class="card sc"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="3" x2="21" y1="15" y2="15"/><line x1="9" x2="9" y1="9" y2="21"/><line x1="15" x2="15" y1="9" y2="21"/></svg></div><div><b>Spreadsheet</b><small>MOQs, contacts</small></div></div><div class="card sc"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg></div><div><b>One person’s memory</b><small>who to call, what slips</small></div></div></div>
+<div class="win rec">
+  <div class="wb"><i></i><i></i><i></i><span>Supplier A · fasteners</span></div>
+  <div class="fr"><span>Product</span><b>M10 hex bolt, zinc</b></div><div class="fr"><span>Price</span><b>₹36.90 / unit</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> read by the 3-way match</em></div><div class="fr"><span>Minimum order</span><b>5,000 units</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> read by PO creation</em></div><div class="fr"><span>Lead time (quoted)</span><b>10 days</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> read by reorder points</em></div><div class="fr"><span>Payment terms</span><b>Net 45</b></div><div class="fr"><span>Owner</span><b>Purchasing lead</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> keeps it current</em></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

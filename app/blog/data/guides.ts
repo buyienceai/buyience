@@ -956,6 +956,153 @@ const storefrontGuide: BlogGuide = {
   },
 };
 
+const SUPPLIER = "supplier-management-for-distributors-what-to-automate-first";
+const SUPPLIER_IMG = `/blog/${SUPPLIER}`;
+
+const supplierGuide: BlogGuide = {
+  seoTitle: "Supplier Management for Distributors: What to Automate First | Buyience",
+  metaDescription:
+    "Supplier management produces the cost data every price depends on. Automate supplier records, POs, receiving and cost-to-pricing before lead times and reorder points.",
+  dek: "Supplier management is usually automated last because no customer sees it. It is upstream of every price you set. Here is the order that works, what each step needs, and what to leave manual.",
+  updatedAt: "2026-12-16",
+  articleSection: "Operations",
+  tags: ["Supplier management", "Purchasing", "Inventory"],
+  keywords: [
+    "supplier management for distributors",
+    "supplier management automation",
+    "purchase order automation",
+    "three-way matching",
+    "receiving reconciliation",
+    "landed cost",
+    "lead time variability",
+    "reorder point",
+    "supplier performance",
+    "margin floor",
+  ],
+  audience: "Distributor owners, purchasing and operations managers",
+  wordCount: 1900,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${SUPPLIER_IMG}/upstream-of-every-price.webp`,
+      name: "Upstream of every price",
+      alt: "A supplier invoice at ₹38.20 is typed into the cost field as ₹36.20, the margin floor is computed on it, and a quote shows a healthy 18.5% margin while the real margin is 14.0%",
+    },
+    {
+      src: `${SUPPLIER_IMG}/dependency-order.webp`,
+      name: "Automate in dependency order",
+      alt: "A staircase of seven steps, from supplier records to supplier performance, each producing the data the next needs, with a crossed-out shortcut that starts with reorder points",
+      caption: "Each step produces the data the next one needs.",
+    },
+    {
+      src: `${SUPPLIER_IMG}/one-supplier-record.webp`,
+      name: "One supplier record",
+      alt: "Supplier data scattered across an accounting system, an inbox, a spreadsheet and one person's memory merges into a single record with price, minimum order, quoted lead time, terms and an owner",
+      caption: "Every later step reads from this record. Illustrative example.",
+    },
+    {
+      src: `${SUPPLIER_IMG}/three-way-match.webp`,
+      name: "Three-way match",
+      alt: "A purchase order for 5,000 at ₹36.90, goods received of 4,800 and an invoice for 5,000 at ₹38.20; the short delivery and price change are flagged, stock updates to 4,800 and the invoice is held",
+      caption: "Discrepancies get flagged instead of absorbed. Illustrative example.",
+    },
+    {
+      src: `${SUPPLIER_IMG}/cost-into-the-floor.webp`,
+      name: "Cost into the margin floor",
+      alt: "Connected: a PO received at ₹38.20 updates landed cost and a ₹43.90 floor that blocks a ₹43.00 quote. Stale: a 74-day-old ₹36.90 cost gives a ₹42.40 floor that approves it at an 11.2% real margin",
+      caption: "Connect receiving to cost, and cost to the floor. Illustrative example.",
+    },
+    {
+      src: `${SUPPLIER_IMG}/plan-around-the-spread.webp`,
+      name: "Plan around the spread",
+      alt: "Delivery times for two suppliers against a 10-day quoted lead time: Supplier A averages 14 days with a 12 to 16 range, Supplier B 12 days with a 7 to 25 range, and Supplier B needs far more safety stock",
+      caption: "Variability, not a long average, sets the safety stock. Illustrative example.",
+    },
+    {
+      src: `${SUPPLIER_IMG}/supplier-scorecard.webp`,
+      name: "Supplier scorecard",
+      alt: "Four suppliers ranked by on-time rate, fill rate, price trend and discrepancies, with the last eleven deliveries from one supplier averaging nine days late and a single-source warning",
+      caption: "Renewals change when you can quote your own records. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "sequence", label: "Why sequence matters" },
+    { id: "step-1", label: "1. Supplier records" },
+    { id: "step-2", label: "2. Purchase orders" },
+    { id: "step-3", label: "3. Receiving" },
+    { id: "step-4", label: "4. Cost into pricing" },
+    { id: "step-5", label: "5. Measured lead times" },
+    { id: "step-6", label: "6. Reorder points" },
+    { id: "step-7", label: "7. Supplier performance" },
+    { id: "not-yet", label: "What not to automate" },
+    { id: "buyience", label: "How Nova Core handles it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Price on the cost you actually pay",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Close the loop from purchase to price",
+    text: "Supplier records, purchase orders and receiving on the same platform as your margin floors. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to automate supplier management in the right order",
+    description: "Seven steps for distributors, each producing the data the next one needs.",
+    steps: [
+      { id: "step-1", name: "Consolidate supplier records", text: "Keep one record per supplier and product with price, minimum order quantity, quoted lead time, terms and an owner.", image: 2 },
+      { id: "step-2", name: "Generate purchase orders", text: "Create POs from the data that triggered them, with an approval threshold and a record of who raised and approved each one." },
+      { id: "step-3", name: "Reconcile receiving", text: "Match the PO, goods received and the supplier invoice, update stock on receipt and flag price or quantity differences.", image: 3 },
+      { id: "step-4", name: "Feed cost into pricing", text: "Let a received PO update landed cost, and let that cost recalculate the margin floor used in quoting.", image: 4 },
+      { id: "step-5", name: "Measure lead times", text: "Record promised against actual delivery dates per supplier and product, and look at the spread, not just the average." },
+      { id: "step-6", name: "Set reorder points", text: "Calculate reorder points per location from measured usage and measured lead-time variability.", image: 5 },
+      { id: "step-7", name: "Track supplier performance", text: "Rank suppliers on on-time delivery, fill rate, price stability and discrepancies from your own records.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Supplier management terms",
+    about: ["three-way-match", "landed-cost"],
+    mentions: ["reorder-point", "safety-stock", "margin-floor"],
+    terms: [
+      {
+        id: "three-way-match",
+        name: "Three-way match",
+        description: "Comparing the purchase order, the goods received and the supplier invoice for quantity and price.",
+      },
+      {
+        id: "landed-cost",
+        name: "Landed cost",
+        description: "The full cost of a product delivered to your warehouse, including purchase price, freight and duties.",
+      },
+      {
+        id: "reorder-point",
+        name: "Reorder point",
+        description: "The stock level that triggers a new order: usage over the lead time plus safety stock.",
+      },
+      {
+        id: "safety-stock",
+        name: "Safety stock",
+        description: "Extra stock held to cover variability in demand and supplier lead time.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "Supplier management, purchase orders and the PO-to-stock link on the same platform as pricing, margin floors and quoting, so cost captured at receiving is the cost the floor is computed against.",
+  },
+};
+
 const WINPROB = "win-probability-scoring-in-b2b-quoting";
 const WINPROB_IMG = `/blog/${WINPROB}`;
 
@@ -1375,6 +1522,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [SUPPLIER]: supplierGuide,
   [WINPROB]: winProbabilityGuide,
   [NEGOTIATION]: negotiationGuide,
   [WOO]: wooGuide,
