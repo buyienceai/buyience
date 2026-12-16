@@ -956,6 +956,136 @@ const storefrontGuide: BlogGuide = {
   },
 };
 
+const WINPROB = "win-probability-scoring-in-b2b-quoting";
+const WINPROB_IMG = `/blog/${WINPROB}`;
+
+const winProbabilityGuide: BlogGuide = {
+  seoTitle: "Win-Probability Scoring in B2B Quoting: What 73% Means | Buyience",
+  metaDescription:
+    "Win-probability scores look precise and often aren't. What drives the number, why a single percentage misleads on thin data, and how reps should use it.",
+  dek: "A quoting system that shows 73% is making a strong claim. Here is what drives the number, why a single percentage misleads when history is thin, what to show instead, and what to ask a vendor.",
+  updatedAt: "2026-12-16",
+  articleSection: "AI Quoting",
+  tags: ["Win probability", "AI quoting", "Sales forecasting"],
+  keywords: [
+    "win probability scoring",
+    "B2B win probability",
+    "quote win rate",
+    "AI quote scoring",
+    "deal scoring",
+    "calibration",
+    "false precision",
+    "cold start",
+    "margin floor",
+    "AI quote engine",
+  ],
+  audience: "B2B sales leaders, reps and buyers evaluating AI quoting software",
+  wordCount: 1850,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${WINPROB_IMG}/a-number-in-a-lab-coat.webp`,
+      name: "73% is a strong claim",
+      alt: "A quote showing an AI-predicted 73% win probability, with a magnifier revealing it rests on only 18 comparable past deals, 11 won and 7 lost",
+    },
+    {
+      src: `${WINPROB_IMG}/what-drives-the-score.webp`,
+      name: "What drives a win-probability score",
+      alt: "A quote compared with past quotes through seven signals: discount against the customer's norm, position against the floor, order size, recency, revision count, response latency and category pattern",
+      caption: "Most of it is retrieval and comparison with your own history.",
+    },
+    {
+      src: `${WINPROB_IMG}/71-vs-76-is-noise.webp`,
+      name: "71% and 76% at twenty deals",
+      alt: "Interval bars: at 20 comparable deals the ranges around 71% and 76% overlap almost entirely; at 2,000 deals they separate; plus four problems with a single percentage",
+      caption: "Illustrative 95% intervals. With thin history, the difference between two scores is noise.",
+    },
+    {
+      src: `${WINPROB_IMG}/three-honest-outputs.webp`,
+      name: "Three honest outputs",
+      alt: "Rich history shows a range and likely to close; thin history shows direction and similar quotes that went both ways; a cold start shows the inputs with no score",
+      caption: "A range, a direction or the inputs, depending on how much comparable history exists.",
+    },
+    {
+      src: `${WINPROB_IMG}/compare-two-versions.webp`,
+      name: "Compare two versions of the quote",
+      alt: "Version A at 6% discount and 24% margin versus Version B at 9% discount, slightly higher odds and 21% margin below the 22% floor, with a seesaw between odds and margin and a rep override reason captured",
+      caption: "Relative movement between two versions is more trustworthy than either number alone.",
+    },
+    {
+      src: `${WINPROB_IMG}/questions-for-the-vendor.webp`,
+      name: "Questions for a vendor",
+      alt: "An evaluation clipboard of five questions about a win-probability feature, with substantive answers beside confident ones, and calibration marked as the one to press on",
+      caption: "A precise accuracy figure with no sample, segment or timeframe is marketing.",
+    },
+    {
+      src: `${WINPROB_IMG}/odds-and-margin-together.webp`,
+      name: "Odds and margin on a counter-offer",
+      alt: "A Buyience counter-offer screen with the buyer's counter, a suggested price and the margin floor, three options with win probability and margin, one blocked below the floor, and the reasoning behind the score",
+      caption: "The score never overrides the floor, and the reasoning is visible.",
+    },
+  ],
+  toc: [
+    { id: "drivers", label: "What drives the score" },
+    { id: "single-number", label: "Why one percentage misleads" },
+    { id: "tiers", label: "Tiers, direction and reasoning" },
+    { id: "use", label: "How a rep should use it" },
+    { id: "vendor", label: "What to ask a vendor" },
+    { id: "buyience", label: "How Buyience approaches it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "See odds and margin together",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Win probability you can question",
+    text: "See the score, the suggested price and the resulting margin side by side, with the floor always enforced. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Win-probability scoring terms",
+    about: ["win-probability", "calibration"],
+    mentions: ["false-precision", "cold-start", "margin-floor"],
+    terms: [
+      {
+        id: "win-probability",
+        name: "Win probability",
+        description: "An estimate of how likely a quote is to convert, based on how it compares with past quotes.",
+      },
+      {
+        id: "calibration",
+        name: "Calibration",
+        description: "A model is calibrated if, across all quotes it scored at 70%, roughly 70% actually closed.",
+      },
+      {
+        id: "false-precision",
+        name: "False precision",
+        description: "Showing a number with more exactness than the data behind it supports, such as 73% from twenty deals.",
+      },
+      {
+        id: "cold-start",
+        name: "Cold start",
+        description: "A new customer or category with no comparable history, where a score cannot be supported.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "Shows win probability beside a suggested price, negotiation options and the resulting margin on a counter-offer, built on your own quote history with visible reasoning and an enforced margin floor.",
+  },
+};
+
 const NEGOTIATION = "how-to-run-a-b2b-price-negotiation";
 const NEGOTIATION_IMG = `/blog/${NEGOTIATION}`;
 
@@ -1245,6 +1375,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [WINPROB]: winProbabilityGuide,
   [NEGOTIATION]: negotiationGuide,
   [WOO]: wooGuide,
   [STOREFRONT]: storefrontGuide,

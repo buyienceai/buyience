@@ -1,4 +1,17 @@
-A win-probability score estimates how likely a quote is to convert. The useful version tells a rep which way a decision moves the odds and why. The misleading version is a confident two-digit percentage produced from too little history to support it. The distinction matters because a number carries authority a hunch doesn't, and an uncalibrated number carries exactly the same authority as a calibrated one.
+<KeyTakeaways>
+
+- A win probability is a claim about frequency. Most B2B segments have too few comparable deals to support a two-digit percentage.
+- The score mostly reads a handful of signals: discount against the customer's norm, room above the floor, order size, recency, revisions, response time and category.
+- Show what the history supports: a range when it is rich, direction when it is thin, and only the inputs on a cold start, with the reasoning visible.
+- Use it as a prompt, compare two versions of a quote, and keep the margin floor as a hard constraint the score never overrides.
+
+</KeyTakeaways>
+
+<Answer question="What does a win-probability score in B2B quoting actually mean?">
+
+It estimates how likely a quote is to convert by comparing it with past quotes. A figure like 73% claims that about 73 of 100 similar deals close, which needs a lot of comparable history. Most B2B segments don't have it, so a range, a direction or the raw inputs are often more honest than a single percentage.
+
+</Answer>
 
 Your quoting system shows 73% next to a quote.
 
@@ -8,7 +21,7 @@ Most B2B quoting systems haven't — not because [automating quote-to-order](/bl
 
 That's not an argument against scoring. It's an argument for being clear about what the score is doing.
 
-## What actually drives a win-probability score
+<h2 id="drivers">What actually drives a win-probability score</h2>
 
 Strip away the presentation and most B2B win-probability scores are reading a handful of signals that a quoting system genuinely has access to:
 
@@ -28,11 +41,9 @@ Strip away the presentation and most B2B win-probability scores are reading a ha
 
 None of that is exotic. The signals are mostly retrieval and comparison against history — which is worth saying plainly, because the gap between "we compare this quote against your past deals" and "our AI predicts your win rate" is mostly a gap in description, not in mechanism.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/win-probability-scoring-in-b2b-quoting-herosection.png" alt="What actually drives a win-probability score: discount depth, margin floor position, order size, relationship history, quote revisions, and buyer response time" />
-</figure>
+<Figure n="1" />
 
-## Why a single percentage is the wrong output
+<h2 id="single-number">Why a single percentage is the wrong output</h2>
 
 The problem with 73% isn't that it's wrong. It's that it's unfalsifiable in practice and it invites the wrong behaviour.
 
@@ -44,7 +55,9 @@ The problem with 73% isn't that it's wrong. It's that it's unfalsifiable in prac
 
 **It discourages the useful question.** "73%" is an answer. "Why?" is the useful question, and a bare score doesn't prompt it.
 
-## A more honest output: tiers, direction and reasoning
+<Figure n="2" />
+
+<h2 id="tiers">A more honest output: tiers, direction and reasoning</h2>
 
 What a scoring system can support depends on how much history it has for the situation in front of it. Three cases, which deserve three different presentations:
 
@@ -54,13 +67,13 @@ What a scoring system can support depends on how much history it has for the sit
 
 **Cold start — new customer, new category, no comparable history.** The right output is the inputs themselves, with no score: first quote for this account; discount is 9% against a 22% floor. Showing nothing is better than showing a number the system can't stand behind.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/win-probability-scoring-in-b2b-quoting-win-Probability-scoring.png" alt="Three levels of win-probability scoring: rich history shows a range, thin history shows direction, cold start shows inputs with no score" />
-</figure>
+<Figure n="3" />
 
 Running alongside all three: the reasoning has to be visible. A score a rep can interrogate gets used well. A score they can't gets either ignored or over-trusted, and both are worse than no score.
 
-## How a rep should actually use it
+<InlineCta title="See the reasoning behind every score" text="We'll show you win probability, the suggested price and the resulting margin side by side on a real counter-offer." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="use">How a rep should actually use it</h2>
 
 **As a prompt, not an instruction.** The score's job is to make a rep pause on a quote they'd otherwise send without thinking, and to flag when a concession isn't buying what they assume.
 
@@ -70,7 +83,9 @@ Running alongside all three: the reasoning has to be visible. A score a rep can 
 
 **With the rep's own judgement on top.** A rep often knows things the system doesn't: the buyer mentioned a budget cycle, a competitor just had a supply problem, the procurement contact is new. When a rep overrides the score, the reason is worth capturing — not to second-guess them, but because those reasons are the raw material for ever making the scoring better.
 
-## What to ask a vendor about their win-probability feature
+<Figure n="4" />
+
+<h2 id="vendor">What to ask a vendor about their win-probability feature</h2>
 
 If you're evaluating quoting software, still sorting out [what AI quoting claims are real](/blog/ai-quote-generation-in-b2b-what-is-real-vs-marketing), and a win-probability score is part of the pitch, these questions separate the substantive answers from the confident ones:
 
@@ -82,13 +97,15 @@ If you're evaluating quoting software, still sorting out [what AI quoting claims
 
 That fourth question is the one to press. Any vendor quoting a precise accuracy figure should be able to say over what sample, which segments and what timeframe. If those don't come easily, the figure is marketing.
 
-## How Buyience approaches it
+<Figure n="5" />
+
+<h2 id="buyience">How Buyience approaches it</h2>
 
 Nova Core shows win probability alongside a suggested price, negotiation options and the resulting margin when a buyer counter-offer arrives — so while [negotiating a counter-offer](/blog/digital-sales-room-dsr), the trade between odds and margin is visible in one place rather than inferred. The score is one piece of [how the AI Quote Engine works](/blog/ai-quote-engine-for-b2b-commerce) overall.
 
 The design position behind it is the one argued above: the score is built on retrieval and rules over your own quote history, the reasoning is inspectable rather than opaque, and the margin floor remains a hard constraint that the score never overrides. Where history is thin, the honest output is direction and comparison rather than a confident percentage. See it in context in the [AI Quote Engine](/ai-quote-engine).
 
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
+<Figure n="6" />
 
 ## FAQ: Win-Probability Scoring
 
@@ -115,5 +132,3 @@ As a prompt rather than an instruction, comparatively rather than absolutely, an
 ### What should I ask a vendor about their win-probability feature?
 
 What inputs drive it, what happens with a new customer, whether a rep can see the reasoning, how it's calibrated and against what sample, and the minimum history before a score appears at all. A precise accuracy claim with no stated sample, segment or timeframe is marketing.
-
-Want to see how the score, the suggested price and the resulting margin sit together on a live counter-offer? [Request a demo](/request-a-demo).
