@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+
+.desk{position:absolute;inset:0;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 34px rgba(27,19,64,.06);display:grid;grid-template-columns:repeat(8,1fr);padding:22px 14px}
+.ch{display:flex;flex-direction:column;align-items:center;gap:10px;border-right:1px dashed var(--line);padding:0 8px;text-align:center}
+.ch:last-child{border-right:0}
+.ci{width:44px;height:44px;border-radius:12px;background:var(--p100);color:var(--p700);display:flex;align-items:center;justify-content:center}
+.trk{position:relative;flex:1;width:60px}
+.slot{position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;border-radius:6px;background:linear-gradient(180deg,#ebe7fd,#ddd5fc)}
+.knob{position:absolute;left:4px;width:52px;height:30px;margin-bottom:-15px;border-radius:8px;background:var(--p700);box-shadow:0 4px 10px rgba(109,93,246,.35);display:flex;align-items:center;justify-content:center;color:#fff}
+.knob:after{content:"";position:absolute;left:10px;right:10px;top:14px;height:2px;background:rgba(255,255,255,.6)}
+.val{font-size:15px;font-weight:600;color:var(--p700);background:var(--p50);border-radius:8px;padding:3px 8px;white-space:nowrap}
+.ch b{font-size:16px;line-height:1.2;color:var(--ink);height:40px;display:flex;align-items:center}
+.cost{font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px}
+.cost.g{background:var(--green-bg);color:var(--green)}.cost.r{background:var(--red-bg);color:var(--red)}
+.lk{background:repeating-linear-gradient(135deg,#fff 0 10px,#fff7f7 10px 20px);border-radius:16px;border-right:0;margin-right:10px;outline:2px solid var(--red-line)}
+.lk .ci{background:var(--red-bg);color:var(--red)}.lk .slot{background:#f8d3d4}.lk .knob{background:var(--red);box-shadow:0 4px 10px rgba(229,72,77,.35)}
+.lk .knob:after{display:none}.lk .val{color:var(--red);background:var(--red-bg)}
+</style></head>
+<body class="slide"><div class="eyebrow">What to trade</div><div class="title">Price is one lever. There are seven more.</div><div class="sub">Most cost you less than margin does, and every concession should buy something back.</div>
+<div class="stage">
+<div class="desk">
+  <div class="ch lk">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:70%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div></div>
+    <div class="val mono">−4%</div>
+    <b>Price</b>
+    <span class="cost r">costs margin</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:30%"></div></div>
+    <div class="val mono">Net 60 → 30</div>
+    <b>Payment terms</b>
+    <span class="cost g">low cost</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:40%"></div></div>
+    <div class="val mono">12k / year</div>
+    <b>Volume commitment</b>
+    <span class="cost g">low cost</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:55%"></div></div>
+    <div class="val mono">monthly</div>
+    <b>Order consolidation</b>
+    <span class="cost g">low cost</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:35%"></div></div>
+    <div class="val mono">+5 days</div>
+    <b>Lead time</b>
+    <span class="cost g">low cost</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:60%"></div></div>
+    <div class="val mono">staged</div>
+    <b>Delivery schedule</b>
+    <span class="cost g">often neutral</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:45%"></div></div>
+    <div class="val mono">hold add-ons</div>
+    <b>Product mix</b>
+    <span class="cost g">low cost</span>
+  </div><div class="ch ">
+    <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div>
+    <div class="trk"><div class="slot"></div><div class="knob" style="bottom:25%"></div></div>
+    <div class="val mono">bulk packed</div>
+    <b>Packaging</b>
+    <span class="cost g">low cost</span>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

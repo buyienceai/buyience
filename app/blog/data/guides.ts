@@ -956,6 +956,168 @@ const storefrontGuide: BlogGuide = {
   },
 };
 
+const NEGOTIATION = "how-to-run-a-b2b-price-negotiation";
+const NEGOTIATION_IMG = `/blog/${NEGOTIATION}`;
+
+const negotiationGuide: BlogGuide = {
+  seoTitle: "How to Run a B2B Price Negotiation: A Distributor's Playbook | Buyience",
+  metaDescription:
+    "A distributor's playbook for B2B price negotiation: prepare your floor, opening and walk-away, trade non-price terms, concede with discipline and record the outcome.",
+  dek: "Your buyer negotiates for a living and your rep fits it in between orders. Here is how to close that gap: three numbers before the call, what to trade instead of price, how to concede, and what to record afterwards.",
+  updatedAt: "2026-12-16",
+  articleSection: "Pricing & Margin",
+  tags: ["Price negotiation", "B2B sales", "Margin protection"],
+  keywords: [
+    "B2B price negotiation",
+    "price negotiation for distributors",
+    "how to negotiate price B2B",
+    "concession strategy",
+    "margin floor",
+    "walk-away price",
+    "procurement negotiation",
+    "competitor is cheaper",
+    "payment terms negotiation",
+    "volume commitment",
+  ],
+  audience: "Distributor sales reps, sales managers and owners who negotiate price with procurement teams",
+  wordCount: 1750,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${NEGOTIATION_IMG}/two-sides-of-the-table.webp`,
+      name: "A trained buyer across from a part-time negotiator",
+      alt: "A prepared procurement manager with a playbook, savings scorecard and notes of past prices faces a rep fitting a price call between other tasks, knowing only the list price, not the floor or history",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/three-numbers.webp`,
+      name: "Three numbers before the conversation",
+      alt: "A price ruler with an opening of ₹48.00, room to concede, a floor of ₹42.40 from landed cost and a walk-away of ₹41.20, beside the account's 12-month price history",
+      caption: "Know the floor before the call, not after. Illustrative numbers.",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/trade-something-other-than-price.webp`,
+      name: "Price is one lever of eight",
+      alt: "A mixing desk with the price fader locked and seven other levers: payment terms, volume commitment, order consolidation, lead time, delivery schedule, product mix and packaging",
+      caption: "Most of these cost you less than margin does. Every concession should buy something back.",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/concession-discipline.webp`,
+      name: "Concessions that shrink read as a limit",
+      alt: "Concessions of 4%, 3%, 3% and 2.5% read as an endless ladder; 4%, 1.5% and 0.5% read as approaching the floor; a conditional reply keeps the trade visible",
+      caption: "Decreasing increments, never two in a row, and a condition on every move.",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/competitor-is-cheaper.webp`,
+      name: "Handling “your competitor is cheaper”",
+      alt: "A decision flow: check the rival quote for the same specification, quantity, lead time, terms and freight; if not comparable it resolves without a price move; if comparable, match conditionally above the floor or let it go below it",
+      caption: "Comparability first, then the floor. Prefer a conditional match to an outright one.",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/rounds-three-and-four.webp`,
+      name: "Rounds three and four",
+      alt: "Price falls from ₹48.00 to ₹42.40 over four rounds as pressure on the rep rises; in round four the buyer asks ₹41.50 and the floor holds",
+      caption: "The floor exists for the moment judgement is least reliable. Illustrative numbers.",
+    },
+    {
+      src: `${NEGOTIATION_IMG}/record-what-happened.webp`,
+      name: "Record what happened",
+      alt: "A negotiation record with the agreed price, what it was traded for, who approved the exception and why, and its three uses: next quarter's question, a ratchet check and a clean handover",
+      caption: "Buyers keep records. Sellers who don't negotiate at a permanent disadvantage.",
+    },
+  ],
+  toc: [
+    { id: "prepare", label: "Prepare three numbers" },
+    { id: "trade", label: "Trade something other than price" },
+    { id: "concessions", label: "Concession discipline" },
+    { id: "competitor", label: "“Your competitor is cheaper”" },
+    { id: "rounds", label: "What the rounds tell you" },
+    { id: "record", label: "Capture what happened" },
+    { id: "tooling", label: "Where tooling helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Negotiate with the floor in view",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "See margin and approvals in a live negotiation",
+    text: "Live margin, the account's price history and in-room discount approval in the Digital Sales Room. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to run a B2B price negotiation",
+    description: "A distributor's playbook for protecting margin when a procurement buyer pushes on price.",
+    steps: [
+      {
+        id: "prepare",
+        name: "Prepare three numbers",
+        text: "Before the call, set the floor from landed cost, an opening with room above it and a walk-away for the relationship, and check the account's pricing history.",
+        image: 1,
+      },
+      {
+        id: "trade",
+        name: "Trade something other than price",
+        text: "Offer payment terms, volume commitments, consolidation, lead time, delivery scheduling, product mix or packaging so every concession buys something.",
+        image: 2,
+      },
+      {
+        id: "concessions",
+        name: "Concede with discipline",
+        text: "Concede in decreasing steps, never twice without the buyer moving, and always attach a condition.",
+        image: 3,
+      },
+      {
+        id: "competitor",
+        name: "Check a cheaper competitor quote",
+        text: "Confirm specification, quantity, lead time, terms and freight match, then decide against your floor and prefer a conditional match.",
+        image: 4,
+      },
+      {
+        id: "record",
+        name: "Record the outcome",
+        text: "Save the agreed price, what was traded for it, who approved any exception and why.",
+        image: 6,
+      },
+    ],
+  },
+  glossary: {
+    name: "B2B price negotiation terms",
+    about: ["price-floor", "walk-away-point"],
+    mentions: ["concession", "landed-cost"],
+    terms: [
+      {
+        id: "price-floor",
+        name: "Price floor",
+        description: "The price below which a deal stops being worth doing, calculated from landed cost and a minimum margin.",
+      },
+      {
+        id: "walk-away-point",
+        name: "Walk-away point",
+        description: "The point at which you would rather lose the account than continue; it is about the relationship, not one transaction.",
+      },
+      {
+        id: "concession",
+        name: "Concession",
+        description: "A move toward the buyer's position, such as a lower price or better terms, ideally given in exchange for something.",
+      },
+      {
+        id: "landed-cost",
+        name: "Landed cost",
+        description: "The full cost of a product delivered to your warehouse, including purchase price, freight and duties.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Digital Sales Room",
+    url: "/digital-sales-room",
+    description:
+      "A shared quote space where reps negotiate with live margin visibility, bring in a manager to approve a discount without leaving the room, and keep the price-change history automatically.",
+  },
+};
+
 const WOO = "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting";
 const WOO_IMG = `/blog/${WOO}`;
 
@@ -1083,6 +1245,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [NEGOTIATION]: negotiationGuide,
   [WOO]: wooGuide,
   [STOREFRONT]: storefrontGuide,
   [ACCOUNTING]: accountingGuide,
