@@ -956,7 +956,134 @@ const storefrontGuide: BlogGuide = {
   },
 };
 
+const WOO = "woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting";
+const WOO_IMG = `/blog/${WOO}`;
+
+const wooGuide: BlogGuide = {
+  seoTitle: "WooCommerce B2B Quoting: Why Quote Plugins Aren't Quoting | Buyience",
+  metaDescription:
+    "WooCommerce request-a-quote plugins capture requests but leave pricing manual. Why that gets worse as B2B grows, when plugins are enough, and what to change.",
+  dek: "Request-a-quote plugins give WooCommerce stores a tidier inbox, but someone still prices every quote by hand. Here is why that gets worse as B2B grows, when plugins are enough, and how to fix it without replatforming.",
+  updatedAt: "2026-12-15",
+  articleSection: "WooCommerce",
+  tags: ["WooCommerce", "B2B quoting", "Request a quote"],
+  keywords: [
+    "WooCommerce B2B quoting",
+    "WooCommerce request a quote plugin",
+    "WooCommerce B2B",
+    "WooCommerce wholesale pricing",
+    "WooCommerce customer-specific pricing",
+    "B2B quote automation",
+    "manual quoting",
+    "margin floor",
+    "WordPress B2B plugin",
+    "quote to order",
+  ],
+  audience: "WooCommerce merchants selling to business buyers who price quotes by hand",
+  wordCount: 1650,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${WOO_IMG}/tidier-inbox.webp`,
+      name: "A tidier inbox, not a price",
+      alt: "An email inbox of quote requests beside a quote-plugin dashboard of requests marked needs price; in both, the price field is still typed by hand",
+    },
+    {
+      src: `${WOO_IMG}/plugin-stack.webp`,
+      name: "The WooCommerce B2B plugin stack",
+      alt: "A wobbly tower of six plugins from five vendors (wholesale pricing, request a quote, registration approval, minimum order quantity, payment terms, order form) on a WooCommerce store",
+      caption: "Each plugin works. None of them knows what the others decided about the customer.",
+    },
+    {
+      src: `${WOO_IMG}/capture-is-not-quoting.webp`,
+      name: "Capture is automated, pricing is not",
+      alt: "A quote plugin automates buyer submission, admin intake, emailing and order conversion, but the rep sets the price by hand after five manual checks drawn from different places",
+      caption: "The plugin replaces an inbox with a dashboard. The pricing step is still a person.",
+    },
+    {
+      src: `${WOO_IMG}/worse-as-b2b-grows.webp`,
+      name: "Three things break as quote volume grows",
+      alt: "Pricing hours rise in line with quote volume, two reps quote the same customer ₹42 and ₹38, and a below-cost quote goes out looking as confident as a correct one",
+      caption: "Manual pricing scales with staff time, drifts between people and hides margin.",
+    },
+    {
+      src: `${WOO_IMG}/lookup-or-calculation.webp`,
+      name: "Lookup or calculation",
+      alt: "A dial from lookup to calculation: plugins are fine for one trade price, occasional quotes and small catalogues; tier times quantity times contract times promotion belongs in a system",
+      caption: "The stack stops being adequate when pricing stops being a lookup and becomes a calculation.",
+    },
+    {
+      src: `${WOO_IMG}/keep-the-storefront.webp`,
+      name: "Keep the storefront, replace the layer underneath",
+      alt: "The WooCommerce storefront's theme, content, SEO and checkout stay unchanged while pricing moves from five plugins with five customer records to one quoting layer",
+      caption: "A smaller project than replatforming, and it leaves your theme, content and SEO alone.",
+    },
+    {
+      src: `${WOO_IMG}/price-resolved-before-send.webp`,
+      name: "The price resolved before the quote is sent",
+      alt: "A WooCommerce quote request passes through the WordPress plugin to Nova Core, which resolves tier, volume break and contract rate above the margin floor, then becomes an order without retyping",
+      caption: "Customer tier, volume breaks and contract rates resolve automatically, and the floor is checked before sending.",
+    },
+  ],
+  toc: [
+    { id: "gaps", label: "What WooCommerce leaves out" },
+    { id: "stack", label: "The plugin stack" },
+    { id: "capture", label: "Capture is not quoting" },
+    { id: "worse", label: "Why it gets worse" },
+    { id: "when-fine", label: "When plugins are fine" },
+    { id: "calculation", label: "What changes it" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop pricing quotes by hand",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Running B2B on WooCommerce?",
+    text: "Keep your storefront and let tiers, volume breaks and margin floors price each quote. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "WooCommerce B2B quoting terms",
+    about: ["request-a-quote", "margin-floor"],
+    mentions: ["volume-break", "minimum-order-quantity"],
+    terms: [
+      {
+        id: "request-a-quote",
+        name: "Request a quote",
+        description: "A flow where a buyer asks for a price instead of checking out; in WooCommerce it comes from a plugin.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote may go to; prices below it are blocked or need approval.",
+      },
+      {
+        id: "volume-break",
+        name: "Volume break",
+        description: "A quantity at which the unit price drops, such as a lower price at 2,000 units or more.",
+      },
+      {
+        id: "minimum-order-quantity",
+        name: "Minimum order quantity",
+        description: "The smallest quantity a buyer may order of an item.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience WordPress plugin",
+    url: "/wordpress-plugin-buyience-novacore-b2b-quote-engine",
+    description:
+      "Connects a WooCommerce storefront to Nova Core so customer tiers, volume breaks and contract rates resolve automatically, margin floors are enforced before sending, and accepted quotes become orders.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [WOO]: wooGuide,
   [STOREFRONT]: storefrontGuide,
   [ACCOUNTING]: accountingGuide,
   [ZOHO]: zohoGuide,
