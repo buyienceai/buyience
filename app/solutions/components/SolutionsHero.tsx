@@ -6,41 +6,27 @@ import { ArrowRight } from "lucide-react";
 import Button from "@/components/Button";
 import SectionCapsule from "@/components/SectionCapsule";
 
-const CAPABILITY_JUMPS = [
+const INDUSTRY_JUMPS = [
   {
     n: "01",
-    label: "Unified commerce",
-    href: "#capabilities",
+    label: "Fasteners & MRO",
+    href: "/solutions/fasteners-and-mro",
     color: "#5B6F00",
     dot: "#D6FB4F",
   },
   {
     n: "02",
-    label: "AI Quote Engine",
-    href: "#capabilities",
+    label: "Corporate gifting",
+    href: "/solutions/corporate-gifting",
     color: "#6E2CF4",
     dot: "#9B5DE5",
   },
   {
     n: "03",
-    label: "Digital Sales Room",
-    href: "#capabilities",
+    label: "Manufacturers",
+    href: "/solutions/manufacturers",
     color: "#0284C7",
     dot: "#0EA5E9",
-  },
-  {
-    n: "04",
-    label: "Pricing & margin",
-    href: "#capabilities",
-    color: "#15803D",
-    dot: "#16A34A",
-  },
-  {
-    n: "05",
-    label: "By industry",
-    href: "#industries",
-    color: "#DB2777",
-    dot: "#EC4899",
   },
 ];
 
@@ -81,19 +67,20 @@ export default function SolutionsHero() {
             </motion.div>
             <motion.h1
               variants={itemVariants}
-              className="mt-4 mb-5 max-w-[16ch] text-(--ink) sm:mt-5 sm:mb-6"
+              className="mt-4 mb-5 max-w-[18ch] text-(--ink) sm:mt-5 sm:mb-6"
             >
               B2B commerce and quoting software{" "}
-              <span className="grad-text">for distributors.</span>
+              <span className="grad-text">for distributors</span>
             </motion.h1>
             <motion.p
               variants={itemVariants}
               className="lede m-0 max-w-[34rem] text-(--muted) sm:text-[18.5px] sm:leading-[1.7]"
             >
-              Buyience handles the work that happens before an invoice: building quotes, holding a
-              margin floor while discounting, negotiating with a buyer, tracking stock across
-              warehouses, and letting repeat buyers reorder themselves. Your accounting software
-              keeps the financials.
+              Buyience is a B2B commerce and quoting platform for small and mid-sized distributors.
+              It handles the work that happens before an invoice: building quotes, holding a margin
+              floor while discounting, negotiating with a buyer, tracking stock across warehouses,
+              and letting repeat buyers reorder themselves. Your accounting software keeps the
+              financials.
             </motion.p>
           </div>
 
@@ -103,7 +90,7 @@ export default function SolutionsHero() {
                 Start free trial
               </Button>
               <Button variant="ghost" size="lg" href="#industries">
-                Find your industry ↓
+                Choose your industry ↓
               </Button>
             </div>
             <p className="m-0 text-[13px] font-medium text-(--muted)">
@@ -119,11 +106,11 @@ export default function SolutionsHero() {
         <motion.aside
           variants={itemVariants}
           className="flex min-h-0 flex-col justify-center"
-          aria-label="Jump to a section"
+          aria-label="Jump to an industry"
         >
           <div className="sol-jump relative w-full pt-[18px] pr-3.5">
             <p className="sol-jump-float absolute top-0 right-0 z-1 m-0 rounded-[11px] bg-[#D6FB4F] px-[13px] py-2 text-[12px] font-extrabold text-[#1B1033] shadow-[0_8px_20px_rgba(0,0,0,0.12)]">
-              Capability → industry, in one map
+              Hub → industry pages
             </p>
 
             <div
@@ -143,16 +130,16 @@ export default function SolutionsHero() {
                   b
                 </span>
                 <span className="font-heading text-[15px] font-extrabold tracking-[-0.01em] text-[#1B1033]">
-                  Jump in
+                  Choose industry
                 </span>
                 <span className="ml-auto text-[10px] font-extrabold tracking-[0.08em] text-[#6A5A8C] uppercase">
-                  One map · every path
+                  3 live pages
                 </span>
               </div>
 
               <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
-                {CAPABILITY_JUMPS.map((item) => (
-                  <li key={item.n + item.label}>
+                {INDUSTRY_JUMPS.map((item) => (
+                  <li key={item.href}>
                     <a
                       href={item.href}
                       className="sol-jump-link group flex items-center gap-3 rounded-[13px] border border-(--border) bg-white px-3.5 py-3 text-(--ink) no-underline transition-[border-color,box-shadow,background-color] duration-150 hover:border-[#D9CEF5] hover:bg-[#FBF9FF] hover:shadow-[0_6px_16px_rgba(23,18,65,0.06)] hover:no-underline"
@@ -190,10 +177,7 @@ export default function SolutionsHero() {
                   ✦
                 </span>
                 <span className="font-heading text-[12px] font-extrabold tracking-[0.06em] text-white uppercase">
-                  Full platform
-                </span>
-                <span className="ml-auto text-[11px] font-semibold text-[#EDE4FF]">
-                  Quote · configure · close
+                  Quote · negotiate · reorder
                 </span>
               </div>
             </div>

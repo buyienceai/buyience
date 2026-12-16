@@ -167,6 +167,34 @@ export const contentPages: ContentPage[] = [
   // ── /solutions children ───────────────────────────────────────────
   {
     section: "solutions",
+    slug: "fasteners-and-mro",
+    metaTitle: "B2B Quoting Software for Fastener and MRO Distributors | Buyience",
+    description:
+      "Buyience handles quoting, tiered pricing, margin floors and multi-warehouse stock for fastener and MRO distributors selling large catalogues on thin per-line margins.",
+    h1: "B2B quoting and commerce software for fastener and MRO distributors",
+    dek: "Fastener and MRO distribution has a particular shape: tens of thousands of near-identical parts, orders with fifty low-value lines, and per-line margins thin enough that a two percent discount matters. Buyience handles the quoting, pricing and stock side of that — holding your margin floor while a rep discounts, and letting repeat buyers reorder without a phone call.",
+    shortName: "Fasteners & MRO",
+    label: "Solutions",
+    authorName: TEAM,
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+  },
+  {
+    section: "solutions",
+    slug: "corporate-gifting",
+    metaTitle: "Quoting Software for Corporate Gifting Companies | Buyience",
+    description:
+      "Buyience handles bespoke quoting, quantity price breaks, margin control and seasonal stock for corporate gifting companies selling branded gifts to business clients.",
+    h1: "Quoting and order software for corporate gifting companies",
+    dek: "Corporate gifting runs on custom quotes. Every enquiry is a different combination of product, branding, quantity and deadline, and most of the year’s revenue arrives in a few weeks. Buyience handles the quoting and order side: building a priced quote quickly, holding margin while the client negotiates, and keeping stock honest through the peak.",
+    shortName: "Corporate gifting",
+    label: "Solutions",
+    authorName: TEAM,
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+  },
+  {
+    section: "solutions",
     slug: "manufacturers",
     metaTitle: "B2B Ecommerce and Quoting Software for Manufacturers | Buyience",
     description:

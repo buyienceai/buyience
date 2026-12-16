@@ -162,28 +162,18 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
           heading: "By industry",
           links: [
             {
-              title: "Automotive",
-              description: "Parts catalogs and dealer pricing",
-              href: "/automotive-solutions",
-            },
-            {
-              title: "MRO / Industrial",
-              description: "Contract pricing and replenishment",
-              href: "/mro-solutions",
+              title: "Fasteners & MRO",
+              description: "High-SKU catalogs and thin-margin quoting",
+              href: "/solutions/fasteners-and-mro",
             },
             {
               title: "Corporate Gifting",
-              description: "Kitted quotes and seasonal margin protection",
-              href: "/corporate-gifting",
-            },
-            {
-              title: "Industrial Packaging",
-              description: "Spec-driven, tiered quoting",
-              href: "/industrial-packaging",
+              description: "Custom quotes, quantity breaks, seasonal peaks",
+              href: "/solutions/corporate-gifting",
             },
             {
               title: "Manufacturers",
-              description: "Dealer pricing and quotes for make-to-order",
+              description: "Configurable products and distributor pricing",
               href: "/solutions/manufacturers",
             },
           ],
