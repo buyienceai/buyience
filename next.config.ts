@@ -30,6 +30,10 @@ const nextConfig: NextConfig = {
       { source: "/pricing/inr", destination: "/pricing?currency=inr", permanent: true },
       { source: "/all-blogs", destination: "/blog", permanent: true },
       { source: "/categories/:slug", destination: "/blog", permanent: true },
+      // Comparisons moved out of /blog into the /compare section (one URL per page, 301 not canonical)
+      { source: "/blog/best-b2b-commerce-platforms-for-smb-distributors", destination: "/compare", permanent: true },
+      { source: "/blog/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", destination: "/compare/buyience-vs-shopify-plus", permanent: true },
+      { source: "/blog/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", destination: "/compare/buyience-vs-bigcommerce", permanent: true },
       // Docs moved to docs.buyience.com (repo: buyienceai/docs.buyience)
       { source: "/admin-documentation", destination: "https://docs.buyience.com/admin-documentation", permanent: true },
       { source: "/admin-documentation/:path*", destination: "https://docs.buyience.com/admin-documentation/:path*", permanent: true },

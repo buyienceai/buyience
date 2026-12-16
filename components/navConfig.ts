@@ -181,6 +181,11 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
               description: "Spec-driven, tiered quoting",
               href: "/industrial-packaging",
             },
+            {
+              title: "Manufacturers",
+              description: "Dealer pricing and quotes for make-to-order",
+              href: "/solutions/manufacturers",
+            },
           ],
           more: { label: "All industries", href: "/solutions#industries" },
         },
@@ -256,6 +261,11 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
               title: "Blog",
               description: "Guides on B2B commerce",
               href: "/blog",
+            },
+            {
+              title: "Compare platforms",
+              description: "Buyience vs Shopify Plus, BigCommerce and more",
+              href: "/compare",
             },
             {
               title: "Seller Dashboard Guidelines",

@@ -6,11 +6,12 @@ import SolutionsHero from "./components/SolutionsHero";
 import CapabilitiesSuite from "./components/CapabilitiesSuite";
 import IndustriesSection from "./components/IndustriesSection";
 import IntegrationsSection from "./components/IntegrationsSection";
+import SolutionsFAQ from "./components/SolutionsFAQ";
 
 export const metadata: Metadata = pageMetadata({
-  title: "B2B Commerce Solutions | Wholesale & Distribution | Buyience",
+  title: "B2B Ecommerce and Quoting Software for Distributors | Buyience",
   description:
-    "Complete B2B commerce suite—AI Quote Engine, inventory management, customer portals, and order management. Built for wholesalers, distributors & manufacturers.",
+    "B2B commerce and quoting software for small and mid-sized distributors: quotes, margin floors, negotiation, multi-warehouse stock and buyer self-service. By industry: MRO, gifting, packaging, manufacturers.",
   path: "/solutions",
 });
 
@@ -37,13 +38,13 @@ export default function SolutionsPage() {
           href: "/request-a-demo",
           variant: "ghost",
         },
-        purple: true,
       }}
     >
       <SolutionsHero />
       <CapabilitiesSuite />
       <IndustriesSection purple />
       <IntegrationsSection />
+      <SolutionsFAQ purple />
     </MarketingLayout>
   );
 }

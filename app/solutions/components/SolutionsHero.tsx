@@ -83,16 +83,17 @@ export default function SolutionsHero() {
               variants={itemVariants}
               className="mt-4 mb-5 max-w-[16ch] text-(--ink) sm:mt-5 sm:mb-6"
             >
-              One platform.{" "}
-              <span className="grad-text">Every step of the B2B sale.</span>
+              B2B commerce and quoting software{" "}
+              <span className="grad-text">for distributors.</span>
             </motion.h1>
             <motion.p
               variants={itemVariants}
               className="lede m-0 max-w-[34rem] text-(--muted) sm:text-[18.5px] sm:leading-[1.7]"
             >
-              From the first RFQ to the fulfilled order — quoting, configuration, negotiation, and
-              margin control in one system. Explore it by capability, or jump straight to your
-              industry.
+              Buyience handles the work that happens before an invoice: building quotes, holding a
+              margin floor while discounting, negotiating with a buyer, tracking stock across
+              warehouses, and letting repeat buyers reorder themselves. Your accounting software
+              keeps the financials.
             </motion.p>
           </div>
 

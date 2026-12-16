@@ -75,21 +75,6 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
     height: 941,
     contain: true,
   },
-  "buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison": {
-    width: 1672,
-    height: 941,
-    contain: true,
-  },
-  "best-b2b-commerce-platforms-for-smb-distributors": {
-    width: 1672,
-    height: 941,
-    contain: true,
-  },
-  "buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors": {
-    width: 1672,
-    height: 941,
-    contain: true,
-  },
   "when-to-replace-your-legacy-b2b-ecommerce-platform": {
     width: 1672,
     height: 941,

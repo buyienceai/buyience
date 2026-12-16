@@ -311,43 +311,6 @@ export const blogPosts: BlogPost[] = [
       "Traditional all-in-one commerce versus headless commerce with a separate frontend and API backend",
   },
   {
-    slug: "buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison",
-    title: "Buyience vs BigCommerce B2B Edition: A Side-by-Side Comparison",
-    description:
-      "An honest side-by-side of BigCommerce B2B Edition and Buyience — native quoting, published cost tiers, negotiation vs structured quotes, and which fit SMB distributors.",
-    excerpt:
-      "BigCommerce B2B Edition is a genuinely capable B2B platform with native quoting, company accounts, price lists and purchase order workflows — it is not a consumer cart with wholesale bolted on. The honest comparison with Buyience comes down to two things: cost tier, since B2B Edition is Enterprise-only with custom pricing, and what happens during negotiation rather than during quoting. If you have the budget and your quoting is structured rather than negotiated, B2B Edition is a strong choice.",
-    category: "b2b",
-    categoryLabel: "B2B",
-    authorName: "Girish.K",
-    authorInitials: "GK",
-    authorImage: "/blog/authors/girish1.png",
-    publishedAt: "2026-10-08",
-    readingTime: "10 min read",
-    coverImage:
-      "/blog/covers/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison-different-strengths.png",
-    coverImageAlt:
-      "BigCommerce B2B Edition catalogue flow versus Buyience quotation, negotiation, and margin control",
-  },
-  {
-    slug: "best-b2b-commerce-platforms-for-smb-distributors",
-    title: "The Best B2B Commerce Platforms for SMB Distributors in 2026",
-    description:
-      "An honest comparison of B2B commerce platforms for small and mid-sized distributors — real published pricing, where each genuinely fits, and which ones to rule out fast.",
-    excerpt:
-      "Most \"best B2B platform\" lists are published by vendors who rank themselves first. This one is too — we build Buyience — so the useful thing we can offer is published pricing where it exists, honest placement of where each platform actually fits, and a clear statement of which distributors should rule us out. For SMB distributors the real shortlist is short: BigCommerce B2B or Shopify for catalogue-led wholesale, Sana or an ERP-led option if your ERP governs pricing, OroCommerce if you have genuine enterprise complexity and the budget, and quoting-led platforms including ours if your revenue arrives through negotiated quotes.",
-    category: "b2b",
-    categoryLabel: "B2B",
-    authorName: "Jordian F.",
-    authorInitials: "JF",
-    authorImage: "/blog/authors/jordian.jpg",
-    publishedAt: "2026-10-05",
-    readingTime: "11 min read",
-    coverImage: "/blog/covers/best-b2b-commerce-platforms-for-smb-distributors-hero.png",
-    coverImageAlt:
-      "Find a B2B commerce platform that fits catalogue, quoting, and ERP operations",
-  },
-  {
     slug: "digital-sales-room-dsr",
     title: "Digital Sales Room (DSR)",
     description:
@@ -366,25 +329,6 @@ export const blogPosts: BlogPost[] = [
       "Shared digital sales room where B2B buyers and sellers negotiate quotes online",
   },
  
-  {
-    slug: "buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors",
-    title: "Buyience vs Shopify Plus for B2B: Which Fits Wholesale Distributors",
-    description:
-      "An honest comparison of Shopify Plus and Buyience for wholesale distributors in 2026 — where each genuinely fits, what Shopify's native B2B now covers, and where quoting-led selling needs something else.",
-    excerpt:
-      "Shopify Plus and Buyience solve different problems. Shopify is catalogue-and-checkout commerce with a strong B2B layer added — excellent if your wholesale motion is buyers logging in and ordering from a catalogue at their agreed prices. Buyience is quoting-and-negotiation commerce — built for distributors whose deals are won or lost on how fast and how accurately they can quote, revise, and negotiate. If most of your revenue arrives through self-service reordering, Shopify is likely the better fit. If most of it arrives through quotes, it probably isn't.",
-    category: "b2b",
-    categoryLabel: "B2B",
-    authorName: "Girish.K",
-    authorInitials: "GK",
-    authorImage: "/blog/authors/girish1.png",
-    publishedAt: "2026-10-01",
-    readingTime: "9 min read",
-    coverImage:
-      "/blog/covers/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors-hero.png",
-    coverImageAlt:
-      "Catalogue-led Shopify Plus ordering versus quote-led Buyience commerce",
-  },
   {
     slug: "corporate-gifting-rfps-streamlining-the-quote-to-order-process",
     title: "Corporate Gifting RFPs: Streamlining the Quote-to-Order Process",
