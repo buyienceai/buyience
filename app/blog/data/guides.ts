@@ -1103,6 +1103,155 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const MARGIN = "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting";
+const MARGIN_IMG = `/blog/${MARGIN}`;
+
+const marginGuide: BlogGuide = {
+  seoTitle: "Margin Guardrails: How Real-Time Margin Protection Works in B2B Quoting | Buyience",
+  metaDescription:
+    "A margin floor only protects you if the cost basis is right, it checks every line and a breach routes for approval. How real-time margin protection works in B2B quoting.",
+  dek: "A margin policy tells you what you lost a month later. A margin floor stops it while the price can still change. Here is what makes a floor protect anything: the cost basis, line-level checks, approval routing and the audit trail.",
+  updatedAt: "2026-12-16",
+  articleSection: "Pricing & Margin",
+  tags: ["Margin floor", "B2B quoting", "Pricing"],
+  keywords: [
+    "margin guardrails",
+    "margin floor",
+    "real-time margin protection",
+    "B2B quoting",
+    "minimum margin",
+    "cost basis",
+    "landed cost",
+    "replacement cost",
+    "line-level margin",
+    "discount approval",
+    "price audit trail",
+  ],
+  audience: "Distributor owners, pricing managers and sales leaders",
+  wordCount: 2000,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${MARGIN_IMG}/before-the-quote-is-sent.webp`,
+      name: "A policy tells you what you lost. A floor stops it.",
+      alt: "Two timelines: under a margin policy a ₹45.50 price is sent, won and invoiced before a month-end review finds a 12.1% margin against a 15% policy; under a margin floor the same price is stopped at the price step and routed for approval",
+    },
+    {
+      src: `${MARGIN_IMG}/three-parts-of-a-floor.webp`,
+      name: "Three decisions inside one floor",
+      alt: "A price ruler with a ₹40.00 cost basis, a ₹47.06 floor price at a 15% minimum margin and a rep's ₹45.50 proposal below it, over three cards: cost basis, threshold and behaviour at breach",
+      caption: "Cost basis, threshold and what happens at breach. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/four-costs-four-floors.webp`,
+      name: "Same item, four costs, four floors",
+      alt: "A year of rising cost for one item: replacement cost climbs to ₹44.00, weighted average lags at ₹41.20, last purchase dips to ₹38.50 on one cheap lot and standard cost stays at ₹36.00; a ₹48.00 quote passes a 15% floor on two of them and fails on the other two",
+      caption: "In a rising-cost category, the wrong cost basis approves losing quotes. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/landed-and-current.webp`,
+      name: "Landed and current cost",
+      alt: "A ₹44.00 unit cost gives a ₹51.76 floor, while the ₹51.00 landed cost with freight, duty and handling gives ₹60.00, ₹8.24 higher; beside it a quote shows above floor on a cost last updated 157 days ago, but 3.8% margin on today's landed cost",
+      caption: "Leave out freight or let the cost go stale and the floor is too low. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/check-every-line.webp`,
+      name: "Check every line",
+      alt: "A four-line quote with a 15.2% blended margin that clears a 15% floor, while the stainless anchor line sells at −6.3%, a ₹6,000 loss; a line-level check flags line 2",
+      caption: "A healthy total can hide a loss-making line. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/warn-block-or-route.webp`,
+      name: "Warn, block or route for approval",
+      alt: "Three responses to a below-floor line: a soft warning dismissed 41 times a month, a hard block that pushes the quote into email with no record, and a routed approval a sales manager approves in 4 minutes with the reason recorded",
+      caption: "Routed approval keeps the exception and the record. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/every-change-leaves-a-trail.webp`,
+      name: "Every price change leaves a trail",
+      alt: "A price-change history with time, rep, line, price, floor check and reason, beside overrides by category over 30 days where stainless anchors have 9 and every other category 2 or fewer",
+      caption: "A pattern of overrides is information about the floor. Illustrative example.",
+    },
+    {
+      src: `${MARGIN_IMG}/start-with-one-category.webp`,
+      name: "Start with one category",
+      alt: "Five steps: pick the highest-volume category, establish a ₹51.00 landed cost, set an 18% floor below most achieved margins, run observe mode as weekly would-have-breached quotes fall from 38 to 7, then turn on approvals and expand",
+      caption: "Calibrate in observe mode before anything is blocked. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is", label: "What a margin floor is" },
+    { id: "cost-basis", label: "The cost basis" },
+    { id: "line-level", label: "Line level, not quote level" },
+    { id: "breach", label: "At the moment of breach" },
+    { id: "audit", label: "The audit trail" },
+    { id: "decisions", label: "Decisions to make" },
+    { id: "first-floor", label: "Your first floor" },
+    { id: "buyience", label: "How Nova Core does it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Floors on every line, before it's sent",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Protect margin while the price can still change",
+    text: "Line-level margin floors, approval routing and a price-change history on every plan. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to set your first margin floor",
+    description: "Four steps to a calibrated floor on one category before expanding.",
+    steps: [
+      { id: "first-floor", name: "Pick your highest-volume category", text: "Start with the category where getting the floor right changes the most money, not the most complex one." },
+      { id: "cost-basis", name: "Establish true landed cost", text: "Include freight, duty and handling, decide which cost basis you use and how often it refreshes.", image: 3 },
+      { id: "first-floor", name: "Set the floor from history", text: "Base the floor on margins you have actually achieved on that category over the last year, not an aspirational target." },
+      { id: "first-floor", name: "Observe, then route approvals", text: "Log which quotes would have breached without blocking anything, then turn on approval routing and expand category by category.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Margin guardrail terms",
+    about: ["margin-floor", "line-level-enforcement"],
+    mentions: ["landed-cost", "replacement-cost", "weighted-average-cost"],
+    terms: [
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote line may go to; prices below it are blocked or need approval.",
+      },
+      {
+        id: "line-level-enforcement",
+        name: "Line-level enforcement",
+        description: "Checking the margin floor on every quote line rather than on the blended margin of the whole quote.",
+      },
+      {
+        id: "landed-cost",
+        name: "Landed cost",
+        description: "The full cost of a product delivered to your warehouse, including purchase price, freight and duties.",
+      },
+      {
+        id: "replacement-cost",
+        name: "Replacement cost",
+        description: "What it would cost to buy the item again today, from current supplier pricing.",
+      },
+      {
+        id: "weighted-average-cost",
+        name: "Weighted average cost",
+        description: "The average cost of stock on hand, blended across purchases; it lags behind rising costs.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "Line-level margin floors, below-floor approval routing and a margin-floor audit log on every plan, with approvals also available inside the Digital Sales Room.",
+  },
+};
+
 const WINPROB = "win-probability-scoring-in-b2b-quoting";
 const WINPROB_IMG = `/blog/${WINPROB}`;
 
@@ -1522,6 +1671,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [MARGIN]: marginGuide,
   [SUPPLIER]: supplierGuide,
   [WINPROB]: winProbabilityGuide,
   [NEGOTIATION]: negotiationGuide,
