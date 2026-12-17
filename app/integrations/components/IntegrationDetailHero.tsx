@@ -6,27 +6,25 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import Button from "@/components/Button";
 import SectionCapsule from "@/components/SectionCapsule";
-import { formatPublishedDate } from "@/app/blog/lib/posts";
 import type { ContentPage } from "@/lib/content-pages/registry";
 import type { Integration } from "../data/integrations";
 
 type Props = {
-  page: Pick<ContentPage, "h1" | "dek" | "label" | "shortName" | "publishedAt" | "updatedAt" | "authorName">;
+  page: Pick<ContentPage, "h1" | "dek" | "label" | "shortName">;
   item?: Integration;
 };
 
 export default function IntegrationDetailHero({ page, item }: Props) {
   const reduceMotion = useReducedMotion() === true;
-  const updatedDiffers = page.updatedAt !== page.publishedAt;
   const logo = item?.logo;
   const status = item?.status ?? "live";
 
   return (
-    <header className="integration-detail-hero relative flex flex-col overflow-visible bg-hero-grid sm:min-h-[var(--home-hero-h)] sm:justify-center">
+    <header className="integration-detail-hero relative flex flex-col overflow-hidden bg-hero-grid sm:min-h-[var(--home-hero-h)] sm:justify-center">
       <div className="pointer-events-none absolute inset-0 bg-hero-glows" aria-hidden="true" />
-      <div className="integration-detail-hero-inner relative z-10 mx-auto grid w-full max-w-[var(--w-max,1200px)] grid-cols-1 items-stretch gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8 sm:py-16">
+      <div className="integration-detail-hero-inner relative z-10 mx-auto grid w-full max-w-[var(--w-max,1200px)] grid-cols-1 items-stretch gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8">
         <div className="integrations-hero-copy flex min-h-0 flex-col text-left">
-          <div className="integrations-hero-copy-main shrink-0">
+          <div className="integrations-hero-copy-main">
             <nav aria-label="Breadcrumb" className="mb-4 text-[13px] text-(--muted)">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
                 <li>
@@ -79,38 +77,20 @@ export default function IntegrationDetailHero({ page, item }: Props) {
               })()}
             </h1>
             <p className="lede">{page.dek}</p>
-            <p className="m-0 mt-3 text-[13px] text-(--muted)">
-              By {page.authorName}
-              <span className="mx-1.5" aria-hidden="true">
-                ·
-              </span>
-              Published <time dateTime={page.publishedAt}>{formatPublishedDate(page.publishedAt)}</time>
-              {updatedDiffers ? (
-                <>
-                  <span className="mx-1.5" aria-hidden="true">
-                    ·
-                  </span>
-                  Updated <time dateTime={page.updatedAt}>{formatPublishedDate(page.updatedAt)}</time>
-                </>
-              ) : null}
-            </p>
           </div>
 
-          <div className="integrations-hero-copy-foot shrink-0">
+          <div className="integrations-hero-copy-foot">
             <div className="cta-row">
               <Button variant="primary" size="lg" href="https://app.buyience.com/register">
-                Start free trial
+                Start free trial →
               </Button>
-              <Button variant="ghost" size="lg" href="/integrations">
-                All integrations
+              <Button variant="ghost" size="lg" href="/request-a-demo">
+                Request a demo
               </Button>
             </div>
             <p className="trust-micro">
-              14-day trial
-              <span className="dot" aria-hidden="true">
-                ·
-              </span>
-              No card required
+              <span className="trust-live" aria-hidden="true" />
+              14-day trial · No card required
             </p>
           </div>
         </div>

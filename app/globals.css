@@ -5049,15 +5049,15 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 .integrations-page .integration-detail-hero .integrations-hero-copy h1,
 .integrations-page .integration-detail-hero-title {
   margin: 0 0 14px;
-  font-size: 1.5rem;
-  line-height: 1.18;
+  font-size: 1.75rem;
+  line-height: 1.12;
 }
 
 @media (min-width: 640px) {
   .integrations-page .integration-detail-hero .integrations-hero-copy h1,
   .integrations-page .integration-detail-hero-title {
-    font-size: clamp(1.7rem, 2.6vw, 2.45rem);
-    line-height: 1.14;
+    font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+    line-height: 1.08;
   }
 }
 
@@ -5067,10 +5067,28 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 }
 
 .integrations-page .integration-detail-hero .integrations-hero-copy-foot {
-  position: relative;
-  z-index: 1;
-  margin-top: clamp(28px, 4vh, 56px);
-  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: clamp(24px, 3.5vh, 40px);
+}
+
+.integrations-page .integration-detail-hero .integrations-hero-copy-foot .trust-micro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6a5a8c;
+}
+
+.integrations-page .integration-detail-hero .integrations-hero-copy-foot .trust-live {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: #16a34a;
 }
 
 @media (min-width: 640px) {
@@ -5078,18 +5096,15 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: auto !important;
-    max-height: none;
     min-height: var(--home-hero-h);
-    overflow: visible !important;
   }
 
   .integrations-page .integration-detail-hero-inner {
     flex: 0 1 auto;
     align-items: stretch;
     height: auto;
-    padding-top: clamp(28px, 4vh, 48px);
-    padding-bottom: clamp(28px, 4vh, 48px);
+    padding-top: clamp(20px, 3vh, 36px);
+    padding-bottom: clamp(20px, 3vh, 36px);
   }
 
   .integrations-page .integration-detail-hero .integrations-hero-copy {
@@ -5097,35 +5112,37 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
     flex-direction: column;
     justify-content: center;
     align-self: stretch;
-    height: auto;
+    height: 100%;
     min-height: 0;
-    gap: clamp(22px, 2.6vh, 36px);
-  }
-
-  .integrations-page .integration-detail-hero .integrations-hero-copy-main {
-    flex: 0 1 auto;
-    min-width: 0;
+    gap: clamp(22px, 2.6vh, 30px);
   }
 
   .integrations-page .integration-detail-hero .integrations-hero-copy-foot {
     margin-top: 0;
-    flex: 0 0 auto;
+    flex-shrink: 0;
   }
 }
 
-@media (min-width: 640px) and (max-height: 820px) {
-  .integrations-page .integration-detail-hero {
-    min-height: 0;
-    height: auto !important;
+@media (min-width: 640px) and (max-height: 900px) {
+  .integrations-page .integration-detail-hero .integrations-hero-copy h1,
+  .integrations-page .integration-detail-hero-title {
+    font-size: clamp(1.75rem, 3vw, 2.45rem);
   }
 
-  .integrations-page .integration-detail-hero-inner {
-    padding-top: 24px;
-    padding-bottom: 28px;
+  .integrations-page .integration-detail-hero .integrations-hero-copy .lede {
+    font-size: 16.5px;
+    line-height: 1.55;
   }
 
   .integrations-page .integration-detail-hero .integrations-hero-copy {
     gap: 20px;
+  }
+}
+
+@media (min-width: 640px) and (max-height: 560px) {
+  .integrations-page .integration-detail-hero {
+    height: auto;
+    min-height: 0;
   }
 }
 
@@ -5302,16 +5319,17 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   color: var(--ink);
 }
 
-/* Hero titles are often long (alternatives/solutions) — keep smaller than home's short H1 */
+/* Long guide H1s sit between home's short display and product-page max */
 .guide-marketing-page .guide-marketing-hero-title {
-  font-size: 1.5rem;
-  line-height: 1.18;
+  font-size: 1.75rem;
+  line-height: 1.12;
+  margin: 12px 0 16px;
 }
 
 @media (min-width: 640px) {
   .guide-marketing-page .guide-marketing-hero-title {
-    font-size: clamp(1.7rem, 2.6vw, 2.45rem);
-    line-height: 1.14;
+    font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+    line-height: 1.08;
   }
 }
 
@@ -5380,23 +5398,43 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   box-shadow: var(--shadow-1);
 }
 
-.guide-marketing-page .blog-table-wrap {
+.guide-marketing-page .blog-table-wrap,
+.guide-marketing-page .guide-prose .blog-table-wrap {
   overflow-x: auto;
   margin: 20px 0;
 }
 
-.guide-marketing-page .blog-table-wrap table {
+.guide-marketing-page .blog-table-wrap table,
+.guide-marketing-page .guide-prose table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14.5px;
 }
 
 .guide-marketing-page .blog-table-wrap th,
-.guide-marketing-page .blog-table-wrap td {
+.guide-marketing-page .blog-table-wrap td,
+.guide-marketing-page .guide-prose th,
+.guide-marketing-page .guide-prose td {
   border: 1px solid var(--border);
   padding: 10px 12px;
   text-align: left;
   vertical-align: top;
+}
+
+.guide-marketing-page .guide-prose ul,
+.guide-marketing-page .guide-prose ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.guide-marketing-page .guide-prose li {
+  margin: 0.45em 0;
+}
+
+.guide-marketing-page .guide-prose li::marker {
+  color: var(--violet);
 }
 
 .guide-marketing-page .cta-row {
@@ -5406,14 +5444,29 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   align-items: center;
 }
 
-.guide-marketing-page .trust-micro {
-  margin: 14px 0 0;
-  font-size: 13px;
-  color: var(--muted);
+.guide-marketing-page .guide-marketing-hero-copy-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: clamp(24px, 3.5vh, 40px);
 }
 
-.guide-marketing-page .trust-micro .dot {
-  margin-inline: 8px;
+.guide-marketing-page .guide-marketing-hero-copy-foot .trust-micro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6a5a8c;
+}
+
+.guide-marketing-page .guide-marketing-hero-copy-foot .trust-live {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: #16a34a;
 }
 
 .guide-marketing-page .guide-marketing-hero-inner {
@@ -5422,29 +5475,19 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   height: auto;
 }
 
-.guide-marketing-page .guide-marketing-hero-copy-foot {
-  position: relative;
-  z-index: 1;
-  margin-top: clamp(24px, 3.5vh, 40px);
-  padding-top: 4px; /* keep primary button shadow/top edge from painting under copy-main */
-}
-
-/* Long titles + dek + author: never use a fixed height (clips CTAs). min-height only. */
+/* Same viewport / equal-column rules as platform / home heroes */
 @media (min-width: 640px) {
   .guide-marketing-page .guide-marketing-hero {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: auto !important;
-    max-height: none;
     min-height: var(--home-hero-h);
-    overflow: visible !important;
   }
 
   .guide-marketing-page .guide-marketing-hero-inner {
     flex: 0 1 auto;
-    padding-top: clamp(28px, 4vh, 48px);
-    padding-bottom: clamp(28px, 4vh, 48px);
+    padding-top: clamp(20px, 3vh, 36px);
+    padding-bottom: clamp(20px, 3vh, 36px);
   }
 
   .guide-marketing-page .guide-marketing-hero-copy {
@@ -5452,36 +5495,48 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
     flex-direction: column;
     justify-content: center;
     align-self: stretch;
-    height: auto;
+    height: 100%;
     min-height: 0;
-    gap: clamp(22px, 2.6vh, 36px);
-  }
-
-  .guide-marketing-page .guide-marketing-hero-copy-main {
-    flex: 0 1 auto;
-    min-width: 0;
+    gap: clamp(22px, 2.6vh, 30px);
   }
 
   .guide-marketing-page .guide-marketing-hero-copy-foot {
     margin-top: 0;
-    flex: 0 0 auto;
+    flex-shrink: 0;
   }
 }
 
-/* Short landscape / short desktop: don't pin hero height */
-@media (min-width: 640px) and (max-height: 820px) {
-  .guide-marketing-page .guide-marketing-hero {
-    min-height: 0;
-    height: auto !important;
+@media (min-width: 640px) and (max-height: 900px) {
+  .guide-marketing-page .guide-marketing-hero-title {
+    font-size: clamp(1.75rem, 3vw, 2.45rem);
   }
 
-  .guide-marketing-page .guide-marketing-hero-inner {
-    padding-top: 24px;
-    padding-bottom: 28px;
+  .guide-marketing-page .guide-marketing-hero-copy .lede {
+    font-size: 16.5px;
+    line-height: 1.55;
   }
 
   .guide-marketing-page .guide-marketing-hero-copy {
     gap: 20px;
+  }
+}
+
+@media (min-width: 640px) and (max-height: 720px) {
+  .guide-marketing-page .guide-marketing-hero-inner {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .guide-marketing-page .guide-marketing-hero-copy {
+    gap: 16px;
+  }
+}
+
+/* Short landscape / short desktop: release pinned hero height */
+@media (min-width: 640px) and (max-height: 560px) {
+  .guide-marketing-page .guide-marketing-hero {
+    height: auto;
+    min-height: 0;
   }
 }
 

@@ -25,10 +25,17 @@ export default function GuideSections({ source }: { source: string }) {
         const heading = title ?? label;
         const eyebrow = title ? label : "Overview";
         const prose = copy.trim() ? (
-          <div className="space-y-5 [&_a]:text-(--violet-deep) [&_a]:underline">
-            <MDXRemote source={copy.trim()} components={{
-              table: props => <div className="blog-prose overflow-x-auto"><table {...props} /></div>,
-            }} />
+          <div className="guide-prose space-y-5 [&_a]:text-(--violet-deep) [&_a]:underline">
+            <MDXRemote
+              source={copy.trim()}
+              components={{
+                table: (props) => (
+                  <div className="blog-table-wrap">
+                    <table {...props} />
+                  </div>
+                ),
+              }}
+            />
           </div>
         ) : null;
 

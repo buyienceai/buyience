@@ -64,7 +64,7 @@ export default function GuideRelatedCards({
                   <span className="mt-2 flex-1 text-[14px] leading-relaxed text-(--muted)">{card.blurb}</span>
                 ) : null}
                 <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-(--violet-deep)">
-                  Read guide
+                  Explore
                   <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
                 </span>
               </Link>
