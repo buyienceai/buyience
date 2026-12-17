@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.inp{position:absolute;left:0;top:130px;width:300px;height:260px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:12px;border:2px solid var(--p300)}
+.qty{display:flex;align-items:center;gap:12px;color:var(--p600)}
+.qty s{font-size:34px;color:var(--faint)}.qty b{font-size:52px;color:var(--p700)}
+.inp small{font-size:15px;color:var(--mute)}
+.fan{position:absolute;left:300px;top:0}
+.outs{position:absolute;left:440px;width:600px;top:0;bottom:0;display:flex;flex-direction:column;gap:12px}
+.rv3{flex:1;display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;color:var(--p500)}
+.rv3 span{width:170px;font-size:17px;font-weight:600;color:var(--ink)}
+.rv3 s{width:150px;font-size:16px;color:var(--faint)}.rv3 b{font-size:18px;color:var(--ink)}
+.pu2{position:absolute;right:0;top:110px;width:330px;height:300px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px;background:var(--green-bg);border:2px solid var(--green-line)}
+.pu2 span{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
+.pu2 div{display:flex;align-items:center;gap:10px;color:var(--green)}
+.pu2 s{font-size:28px;color:var(--faint)}.pu2 b{font-size:46px;color:var(--ink)}
+.pu2 small{font-size:15px;color:var(--mute)}
+</style></head>
+<body class="slide"><div class="eyebrow">Make revisions cheap</div><div class="title">Change one input. Everything that depends on it moves.</div><div class="sub">The client asks for 600 instead of 400 on the call. The answer comes back on the same call.</div>
+<div class="stage">
+<div class="inp card">
+  <span class="tag sl"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg> The only edit</span>
+  <div class="qty"><s class="mono">400</s><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">600</b></div>
+  <small>bottles, same spec</small>
+</div>
+<svg class="fan" width="140" height="520" viewBox="0 0 140 520"><path d="M0 260 C70 260 70 52 140 52" stroke="#a07cf5" stroke-width="2.5" fill="none"/><path d="M0 260 C70 260 70 144 140 144" stroke="#a07cf5" stroke-width="2.5" fill="none"/><path d="M0 260 C70 260 70 236 140 236" stroke="#a07cf5" stroke-width="2.5" fill="none"/><path d="M0 260 C70 260 70 328 140 328" stroke="#a07cf5" stroke-width="2.5" fill="none"/><path d="M0 260 C70 260 70 420 140 420" stroke="#a07cf5" stroke-width="2.5" fill="none"/></svg>
+<div class="outs"><div class="rv3"><span>Bottle break</span><s class="mono">₹160 (250–499)</s><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹152 (500+)</b></div><div class="rv3"><span>Setup per unit</span><s class="mono">₹15</s><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹10</b></div><div class="rv3"><span>Print run</span><s class="mono">₹4,800</s><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹7,200</b></div><div class="rv3"><span>Gift boxes</span><s class="mono">₹14,000</s><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹21,000</b></div><div class="rv3"><span>Total cost</span><s class="mono">₹88,800</s><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹125,400</b></div></div>
+<div class="pu2 card"><span>Price a unit at 28% margin</span><div><s class="mono">₹308</s><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><b class="mono">₹290</b></div><small>Ready before the call ends</small></div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

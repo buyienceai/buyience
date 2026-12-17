@@ -1103,6 +1103,143 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const GIFT_QUOTE = "how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet";
+const GIFT_QUOTE_IMG = `/blog/${GIFT_QUOTE}`;
+
+const giftQuoteGuide: BlogGuide = {
+  seoTitle: "How to Quote Custom-Branded Corporate Gifts Without a Spreadsheet | Buyience",
+  metaDescription:
+    "Quote custom-branded gifts as a configuration: separate setup from per-unit costs, write decoration and variant-split rules once, quote the date, and check margin on the full cost.",
+  dek: "A custom gift quote is a configuration, not a price lookup. How to turn setup fees, decoration, variant splits, lead time and margin into rules so every quote prices itself.",
+  updatedAt: "2026-12-17",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "CPQ", "Quoting"],
+  keywords: [
+    "custom branded gifts quote",
+    "corporate gift quoting",
+    "promotional products pricing",
+    "setup fees",
+    "decoration pricing",
+    "screen print setup cost",
+    "variant split pricing",
+    "quantity breaks",
+    "CPQ for gifting",
+    "margin floor",
+  ],
+  audience: "Corporate gifting and promotional products businesses, sales reps and quoting teams",
+  wordCount: 1800,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_QUOTE_IMG}/one-sentence-eight-variables.webp`,
+      name: "One sentence, eight variables that interact",
+      alt: "Three branded bottles in blue, white and black connected to eight variables: base product, decoration method, imprint colours, locations, setup fees, variant split, packaging and turnaround, resolving a request for 400 bottles into a configured quote of ₹1,23,333 at ₹308 a unit",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/relationships-live-in-a-head.webp`,
+      name: "The numbers fit in cells. The rules don't.",
+      alt: "A bottle quote spreadsheet with rows for three bottle colours, screen print and gift box, beside the rules it can't hold: setup scales with colours times locations, per-colour cost depends on the method, breaks on total or per variant, and minimums per variant",
+      caption: "The relationships live with whoever builds the quote. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/fixed-vs-per-unit.webp`,
+      name: "Setup is paid once. Spread it, don't blend it.",
+      alt: "Per-unit cost of a bottle at 50, 100, 200, 400 and 600 units, falling from ₹267 to ₹212 as ₹3,000 of setup is spread from ₹60 to ₹5 a unit, beside a quote kept as a fixed setup component and a ₹207 per-unit component",
+      caption: "Keep fixed and per-unit costs as separate components. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/decoration-rule-set.webp`,
+      name: "Pick the options. The rules resolve the cost.",
+      alt: "A rep selects screen print, 2 colours, 1 location and three bottle colours; screen print rules fire for setup per colour per location, a repeat setup for white bottles, a run cost per colour per unit and a minimum order check, giving ₹10,800 of decoration for 400",
+      caption: "Define each decoration method once. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/variant-split-rules.webp`,
+      name: "400 bottles, three colours: which break applies?",
+      alt: "400 bottles split 150 blue, 150 white and 100 black, with three rule questions: the break on the total gives ₹160 a bottle while per variant gives ₹172 and ₹4,800 more, a 100-per-colour minimum that black just meets, and a contrast ink on white that repeats ₹3,000 of setup",
+      caption: "Answer split questions once, as rules. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/lead-time-in-the-quote.webp`,
+      name: "A date is part of the price",
+      alt: "A production timeline working back from an event in week 5: 40 black bottles inbound, proof approval, screen printing, gift boxing and delivery on day 28, beside available-to-promise stock for blue, white and black bottles and standard or rush tiers with a 15% surcharge",
+      caption: "Quote turnaround against stock you can promise. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/revisions-are-one-input.webp`,
+      name: "Change one input. Everything that depends on it moves.",
+      alt: "Changing the quantity from 400 to 600 bottles moves the bottle break from ₹160 to ₹152, setup per unit from ₹15 to ₹10, the print run, gift boxes and total cost to ₹1,25,400, and the unit price at 28% margin from ₹308 to ₹290",
+      caption: "A revision is one edit, not a rebuild. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/margin-through-configuration.webp`,
+      name: "Three small favours, one quote below the floor",
+      alt: "A margin waterfall from 28.0% quoted to 24.3% with setup absorbed, 22.2% with ₹8 off per unit and 18.7% with a free box upgrade, below a 20% floor, so the quote is routed to the sales manager for approval before it is sent",
+      caption: "Check the floor on the fully configured cost. Illustrative example.",
+    },
+    {
+      src: `${GIFT_QUOTE_IMG}/nova-core-configured-gift-quote.webp`,
+      name: "Configured once, produced as quoted",
+      alt: "A Nova Core CPQ quote for 400 bottles with bottle, print run, setup and gift box lines totalling ₹1,23,333 at 28.0% margin above a 20% floor, carried to a production order with the same 150 blue, 150 white and 100 black split, 2-colour logo, contrast ink on white and gift box",
+      caption: "How Nova Core handles custom gift quoting. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-spreadsheets", label: "Why spreadsheets struggle" },
+    { id: "fixed-vs-unit", label: "Fixed vs per-unit costs" },
+    { id: "decoration-rules", label: "Decoration as rules" },
+    { id: "variant-splits", label: "Variant splits" },
+    { id: "lead-time", label: "Lead time in the quote" },
+    { id: "revisions", label: "Cheap revisions" },
+    { id: "margin", label: "Margin visibility" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote configurations, not cells",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Let every custom quote price itself",
+    text: "Decoration, setup, variant splits, turnaround and margin floors as rules, carried from quote to order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to quote custom-branded corporate gifts without a spreadsheet",
+    description: "Separate cost types, encode decoration and split rules, quote the date, make revisions one input, and check margin on the full configuration.",
+    steps: [
+      { id: "fixed-vs-unit", name: "Separate fixed and per-unit costs", text: "Keep setup and origination apart from product, run and packaging costs so quantity changes are adjustments.", image: 2 },
+      { id: "decoration-rules", name: "Model decoration as rules", text: "For each method define setup basis, repeats, run cost, breaks, minimums and extra-cost triggers.", image: 3 },
+      { id: "variant-splits", name: "Write variant-split rules", text: "Decide whether breaks apply to the total or per variant, the minimum per variant, and when setup repeats.", image: 4 },
+      { id: "lead-time", name: "Quote lead time with the price", text: "Price turnaround tiers explicitly against available-to-promise stock.", image: 5 },
+      { id: "revisions", name: "Make revisions one input", text: "Let quantity or spec changes recalculate every dependent cost together.", image: 6 },
+      { id: "margin", name: "Check margin on the configured cost", text: "Apply the margin floor to the full configured cost and route anything below it for approval before sending.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Custom gift quoting terms",
+    about: ["cpq", "setup-fee"],
+    mentions: ["quantity-break", "variant-split", "available-to-promise", "margin-floor"],
+    terms: [
+      { id: "cpq", name: "CPQ (configure, price, quote)", description: "Software that prices a quote from configuration choices and rules instead of a manual calculation." },
+      { id: "setup-fee", name: "Setup fee", description: "A fixed cost per order, such as a screen or digitised file, usually per colour per location." },
+      { id: "quantity-break", name: "Quantity break", description: "A quantity range with its own unit price." },
+      { id: "variant-split", name: "Variant split", description: "One order divided across colours, sizes or other variants of the same product." },
+      { id: "available-to-promise", name: "Available to promise", description: "Stock that can actually be committed to a new order by a given date." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin a quote may go out at without approval." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/cpq-configurator",
+    description:
+      "CPQ that resolves decoration, setup, variant splits, packaging and turnaround from rules, keeps fixed and per-unit costs separate, checks margin floors on the configured cost, and carries the configuration to the order.",
+  },
+};
+
 const GIFT_RFP = "corporate-gifting-rfps-streamlining-the-quote-to-order-process";
 const GIFT_RFP_IMG = `/blog/${GIFT_RFP}`;
 
@@ -2569,6 +2706,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [GIFT_QUOTE]: giftQuoteGuide,
   [GIFT_RFP]: giftRfpGuide,
   [DSR]: dsrGuide,
   [HEADLESS]: headlessGuide,
