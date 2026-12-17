@@ -1281,7 +1281,7 @@ const legacyGuide: BlogGuide = {
   timeRequired: "PT11M",
   images: [
     {
-      src: `${LEGACY_IMG}/blocking-or-just-old.webp`,
+      src: `${LEGACY_IMG}/stay-or-replace-seesaw.webp`,
       name: "Not old. Is it in the way?",
       alt: "A seesaw tipped down by the yearly cost of working around a platform, stacked as lost revenue, workaround dev time, manual labour, integration upkeep and errors, against the one-off cost of replacing it: implementation, data migration and training",
     },

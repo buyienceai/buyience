@@ -44,7 +44,7 @@ def blocks(items, cx, top_y, fill, stroke, ink):
 stay_b = [("Revenue lost to gaps", 420, ""), ("Workaround dev time", 390, ""), ("Manual process labour", 360, ""), ("Integration upkeep", 330, ""), ("Errors and rework", 300, "")]
 move_b = [("Implementation", 320, ""), ("Data migration", 290, ""), ("Training and dip", 260, "")]
 P(
-    "blocking-or-just-old",
+    "stay-or-replace-seesaw",
     "When to replace a legacy B2B platform",
     "Not old. Is it in the way?",
     "Replace when the platform blocks revenue, or working around it costs more than moving.",
