@@ -1308,7 +1308,7 @@ const giftQuoteGuide: BlogGuide = {
       caption: "A revision is one edit, not a rebuild. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/margin-through-configuration.webp`,
+      src: `${GIFT_QUOTE_IMG}/margin-below-the-floor.webp`,
       name: "Three small favours, one quote below the floor",
       alt: "A margin waterfall from 28.0% quoted to 24.3% with setup absorbed, 22.2% with ₹8 off per unit and 18.7% with a free box upgrade, below a 20% floor, so the quote is routed to the sales manager for approval before it is sent",
       caption: "Check the floor on the fully configured cost. Illustrative example.",

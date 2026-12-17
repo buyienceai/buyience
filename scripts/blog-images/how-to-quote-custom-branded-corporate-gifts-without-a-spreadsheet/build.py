@@ -454,7 +454,7 @@ for k, (n, m) in enumerate(MGS):
     wf += f'<text x="{x + W / 2}" y="{BOT + 30}" text-anchor="middle" font-size="16" font-weight="600" fill="#1b1340" font-family="Inter">{n}</text>'
 wf += f'<line x1="20" x2="900" y1="{Y(20):.0f}" y2="{Y(20):.0f}" stroke="#1b1340" stroke-width="2.5" stroke-dasharray="8 6"/>'
 P(
-    "margin-through-configuration",
+    "margin-below-the-floor",
     "Keep margin visible through the configuration",
     "Three small favours, one quote below the floor",
     "Each concession looks harmless on its own. The floor is checked on the fully configured cost.",
