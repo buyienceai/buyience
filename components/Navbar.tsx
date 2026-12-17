@@ -392,7 +392,7 @@ function NavAnchor({
 }
 
 /**
- * Panel = left rail of categories (click to switch), the selected
+ * Panel = left rail of categories (hover or click to switch), the selected
  * category's links in the middle, and a promo card on the right.
  */
 function MegaPanel({
@@ -413,7 +413,6 @@ function MegaPanel({
       <nav className="nav-rail" aria-label={`${menu.label} categories`}>
         {menu.groups.map((g, i) => {
           const selected = i === activeGroup;
-          // Like vanta.com: clicking a category swaps the list on the right (hover does nothing).
           return (
             <button
               key={g.heading}
@@ -421,6 +420,7 @@ function MegaPanel({
               aria-pressed={selected}
               aria-controls={`nav-group-${menu.id}`}
               className={`nav-rail-item ${selected ? "is-active" : ""}`}
+              onMouseEnter={() => onGroupChange(i)}
               onClick={() => onGroupChange(i)}
             >
               {g.heading}
@@ -488,16 +488,24 @@ function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => 
 }
 
 function FeatureCard({ feature, onNavigate }: { feature: NavFeature; onNavigate: () => void }) {
+  const isIllustration = feature.image?.startsWith("/nav/");
   return (
-    <Link prefetch={false} href={feature.href} onClick={onNavigate} className="group flex w-full flex-col">
+    <Link
+      prefetch={false}
+      href={feature.href}
+      onClick={onNavigate}
+      className={`group flex w-full flex-col ${isIllustration ? "mx-auto max-w-[320px] xl:max-w-[373px]" : ""}`}
+    >
       {feature.image ? (
-        <div className="relative h-[180px] w-full overflow-hidden rounded-2xl border border-[#E8E4F4] bg-[#F4EFFF] xl:h-[210px]">
+        <div
+          className={`relative w-full overflow-hidden rounded-2xl border border-[#E8E4F4] bg-[#F4EFFF] ${isIllustration ? "aspect-video" : "h-[180px] xl:h-[210px]"}`}
+        >
           <Image
             src={feature.image}
             alt={feature.imageAlt ?? ""}
             fill
             sizes="(min-width: 1280px) 560px, 420px"
-            className={`${feature.image.startsWith("/nav/") ? "object-cover" : "object-contain"} transition-transform duration-500 group-hover:scale-[1.03]`}
+            className="object-contain"
           />
         </div>
       ) : (

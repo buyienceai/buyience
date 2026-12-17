@@ -203,13 +203,24 @@ html:has(.bg-guide) {
 .bg-card p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--g-mute); }
 .bg-card .bg-card-ex { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .bg-card .bg-card-m { margin-top: 14px; font-size: 13px; }
-.bg-card--r { text-align: right; }
+/* Prev/next: label is the same pill as "All blogs"; the whole card is the link */
+.bg-card--pn b { margin-top: 16px; }
+.bg-card--next { text-align: right; }
+.bg-pill {
+  display: inline-flex; align-items: center; gap: 10px; height: 36px; padding: 0 16px 0 4px;
+  border-radius: 999px; background: #f4f1fb; color: #1b1033; font-size: 14px; font-weight: 600;
+  line-height: 1; transition: background .15s ease, color .15s ease;
+}
+.bg-card--next .bg-pill { padding: 0 4px 0 16px; }
+.bg-guide .bg-card--pn:hover .bg-pill { background: #6e2cf4; color: #fff; }
+.bg-guide .bg-card--prev:hover .bg-back-arrow { transform: translateX(-2px); }
+.bg-guide .bg-card--next:hover .bg-back-arrow { transform: translateX(2px); }
 .bg-more h2 { font-size: 26px; margin: 0 0 20px; font-weight: 800; }
 .bg-rel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 @media (max-width: 860px) {
   .bg-pn,
   .bg-rel { grid-template-columns: minmax(0, 1fr); }
-  .bg-card--r { text-align: left; }
+  .bg-card--next { text-align: left; }
 }
 @media (max-width: 600px) {
   .bg-hero { padding-top: 36px; }

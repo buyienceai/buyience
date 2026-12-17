@@ -60,12 +60,29 @@ function SolidCta({ href, children }: { href: string; children: React.ReactNode 
   );
 }
 
-function PostCard({ post, label, align }: { post: BlogPost; label?: string; align?: "right" }) {
+function PostCard({ post, dir }: { post: BlogPost; dir?: "prev" | "next" }) {
+  const isNext = dir === "next";
   return (
-    <Link href={`/blog/${post.slug}`} className={`bg-card${align === "right" ? " bg-card--r" : ""}`}>
-      <small>{label ?? post.categoryLabel}</small>
+    <Link href={`/blog/${post.slug}`} className={`bg-card${dir ? ` bg-card--pn bg-card--${dir}` : ""}`}>
+      {dir ? (
+        <span className="bg-pill">
+          {!isNext ? (
+            <span className="bg-back-arrow" aria-hidden="true">
+              <ArrowLeft className="h-3.5 w-3.5" />
+            </span>
+          ) : null}
+          {isNext ? "Next article" : "Previous article"}
+          {isNext ? (
+            <span className="bg-back-arrow" aria-hidden="true">
+              <ArrowRight className="h-3.5 w-3.5" />
+            </span>
+          ) : null}
+        </span>
+      ) : (
+        <small>{post.categoryLabel}</small>
+      )}
       <b>{post.title}</b>
-      {label ? (
+      {dir ? (
         <p>
           {post.categoryLabel} · {post.readingTime}
         </p>
@@ -184,8 +201,8 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
           <div className="bg-more-in">
             {prev || next ? (
               <div className="bg-pn">
-                {prev ? <PostCard post={prev} label="← Previous article" /> : <span />}
-                {next ? <PostCard post={next} label="Next article →" align="right" /> : <span />}
+                {prev ? <PostCard post={prev} dir="prev" /> : <span />}
+                {next ? <PostCard post={next} dir="next" /> : <span />}
               </div>
             ) : null}
             {related.length ? (
