@@ -13,7 +13,6 @@ const STATIC_ROUTES = [
   "/platform-overview",
   "/nova-core",
   "/automotive-solutions",
-  "/mro-solutions",
   "/integrations",
   "/wordpress-plugin-buyience-novacore-b2b-quote-engine",
   "/cpq-configurator",
@@ -32,9 +31,9 @@ const STATIC_ROUTES = [
   "/privacy-policy",
   "/terms-and-conditions",
   "/refund-policy",
-  "/corporate-gifting",
   "/industrial-packaging",
   "/compare",
+  "/alternatives",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

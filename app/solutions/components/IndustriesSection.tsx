@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Factory, Gift, Wrench, type LucideIcon } from "lucide-react";
+import { ArrowRight, Factory, Gift, Wrench, Car, Package, Cable, FlaskConical, type LucideIcon } from "lucide-react";
 import EyebrowPill from "@/components/EyebrowPill";
 
 type Industry = {
@@ -38,6 +38,10 @@ const INDUSTRIES: Industry[] = [
     href: "/solutions/manufacturers",
     icon: Factory,
   },
+  { label: "Automotive", title: "Automotive", description: "Help parts buyers identify the right variant and reorder at dealer prices.", href: "/automotive-solutions", icon: Car },
+  { label: "Industrial packaging", title: "Industrial packaging", description: "Quote custom dimensions, materials and production quantities.", href: "/industrial-packaging", icon: Package },
+  { label: "Electrical & plumbing", title: "Electrical & plumbing", description: "Quote coils, lengths and boxes against a contractor’s materials list.", href: "/solutions/electrical-and-plumbing", icon: Cable },
+  { label: "Chemicals & lubricants", title: "Chemicals & lubricants", description: "Compare grades, pack sizes and delivered margins.", href: "/solutions/chemicals-and-lubricants", icon: FlaskConical },
 ];
 
 export default function IndustriesSection({ purple = false }: { purple?: boolean }) {
@@ -78,7 +82,7 @@ export default function IndustriesSection({ purple = false }: { purple?: boolean
             Built for how <span className="grad-text">your trade sells.</span>
           </h2>
           <p className="lede">
-            Three industries with live solution pages. Start with the one that matches how you quote
+            Start with the one that matches how you quote
             and reorder today.
           </p>
         </motion.div>

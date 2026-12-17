@@ -8,7 +8,7 @@
  * pricing or feature rows are re-checked.
  */
 
-export type ContentSection = "compare" | "alternatives" | "solutions" | "integrations";
+export type ContentSection = "compare" | "alternatives" | "solutions" | "integrations" | "guides" | "pricing";
 
 export type ContentCover = {
   src: string;
@@ -43,6 +43,133 @@ export type ContentPage = {
 const TEAM = "Buyience team";
 
 export const contentPages: ContentPage[] = [
+  {
+    section: "alternatives",
+    slug: "storehippo-alternative",
+    shortName: "StoreHippo alternative",
+    h1: "A StoreHippo alternative for wholesale distributors",
+    metaTitle: "A StoreHippo alternative for wholesale distributors | Buyience",
+    description: "Do you need several storefronts, or do your dealers just need different prices on the same products? Start there.",
+    dek: "Do you need several storefronts, or do your dealers just need different prices on the same products? Start there.",
+    cardBlurb: "Do you need several storefronts, or do your dealers just need different prices on the same products? Start there.",
+    label: "Alternatives",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "alternatives",
+    slug: "zoho-alternative",
+    shortName: "Zoho Commerce alternative",
+    h1: "A Zoho Commerce alternative for wholesale distributors",
+    metaTitle: "A Zoho Commerce alternative for wholesale distributors | Buyience",
+    description: "If your team already runs Zoho Inventory, trace one negotiated order before deciding whether to change storefronts.",
+    dek: "If your team already runs Zoho Inventory, trace one negotiated order before deciding whether to change storefronts.",
+    cardBlurb: "If your team already runs Zoho Inventory, trace one negotiated order before deciding whether to change storefronts.",
+    label: "Alternatives",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "alternatives",
+    slug: "zoey-alternative",
+    shortName: "Zoey alternative",
+    h1: "A Zoey alternative for wholesale distributors",
+    metaTitle: "A Zoey alternative for wholesale distributors | Buyience",
+    description: "A rep taking orders in a warehouse with patchy reception has different needs from a desk team revising quotes all day.",
+    dek: "A rep taking orders in a warehouse with patchy reception has different needs from a desk team revising quotes all day.",
+    cardBlurb: "A rep taking orders in a warehouse with patchy reception has different needs from a desk team revising quotes all day.",
+    label: "Alternatives",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "alternatives",
+    slug: "cloudfy-alternative",
+    shortName: "Cloudfy alternative",
+    h1: "A Cloudfy alternative for wholesale distributors",
+    metaTitle: "A Cloudfy alternative for wholesale distributors | Buyience",
+    description: "Where does the final selling price come from? The answer matters more than the number of products in your catalogue.",
+    dek: "Where does the final selling price come from? The answer matters more than the number of products in your catalogue.",
+    cardBlurb: "Where does the final selling price come from? The answer matters more than the number of products in your catalogue.",
+    label: "Alternatives",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "solutions",
+    slug: "electrical-and-plumbing",
+    shortName: "Electrical & plumbing",
+    h1: "B2B ecommerce for electrical and plumbing distributors",
+    metaTitle: "B2B ecommerce for electrical and plumbing distributors | Buyience",
+    description: "A contractor asks for cable by the metre, conduit by the length and fittings by the box. Make the selling unit clear before quoting the job.",
+    dek: "A contractor asks for cable by the metre, conduit by the length and fittings by the box. Make the selling unit clear before quoting the job.",
+    cardBlurb: "A contractor asks for cable by the metre, conduit by the length and fittings by the box. Make the selling unit clear before quoting the job.",
+    label: "Solutions",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "solutions",
+    slug: "chemicals-and-lubricants",
+    shortName: "Chemicals & lubricants",
+    h1: "B2B ecommerce for chemical and lubricant distributors",
+    metaTitle: "B2B ecommerce for chemical and lubricant distributors | Buyience",
+    description: "A 20-litre pail and a 210-litre drum can contain the same grade and still have very different delivered margins. Quote them separately.",
+    dek: "A 20-litre pail and a 210-litre drum can contain the same grade and still have very different delivered margins. Quote them separately.",
+    cardBlurb: "A 20-litre pail and a 210-litre drum can contain the same grade and still have very different delivered margins. Quote them separately.",
+    label: "Solutions",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "guides",
+    slug: "b2b-ecommerce-platform-india",
+    shortName: "Buyience in India",
+    h1: "B2B ecommerce for distributors in India",
+    metaTitle: "B2B ecommerce for distributors in India | Buyience",
+    description: "Give dealers a place to reorder at their agreed rates and keep your sales team involved when a project needs a negotiated quote.",
+    dek: "Give dealers a place to reorder at their agreed rates and keep your sales team involved when a project needs a negotiated quote.",
+    cardBlurb: "Give dealers a place to reorder at their agreed rates and keep your sales team involved when a project needs a negotiated quote.",
+    label: "India",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "pricing",
+    slug: "b2b-ecommerce-platform-cost-comparison",
+    shortName: "Platform costs",
+    h1: "How much does a B2B ecommerce platform cost?",
+    metaTitle: "How much does a B2B ecommerce platform cost? | Buyience",
+    description: "Compare the first year and the renewal year separately. A lower monthly subscription can take years to recover its setup costs.",
+    dek: "Compare the first year and the renewal year separately. A lower monthly subscription can take years to recover its setup costs.",
+    cardBlurb: "Compare the first year and the renewal year separately. A lower monthly subscription can take years to recover its setup costs.",
+    label: "Pricing",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+  {
+    section: "integrations",
+    slug: "paytm",
+    shortName: "Paytm",
+    h1: "Paytm payments for B2B orders",
+    metaTitle: "Paytm payments for B2B orders | Buyience",
+    description: "Connect your Paytm merchant account to Buyience and test a payment in staging before accepting live orders.",
+    dek: "Connect your Paytm merchant account to Buyience and test a payment in staging before accepting live orders.",
+    cardBlurb: "Connect your Paytm merchant account to Buyience and test a payment in staging before accepting live orders.",
+    label: "Integrations",
+    authorName: "Buyience team",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+  },
+
   // ── /compare children ─────────────────────────────────────────────
   {
     section: "compare",
@@ -422,8 +549,10 @@ export const contentPages: ContentPage[] = [
 ];
 
 export const SECTION_META: Record<ContentSection, { name: string; hubPath: string | null; backLabel: string }> = {
+  guides: { name: "Compare", hubPath: "/compare", backLabel: "All comparisons" },
+  pricing: { name: "Pricing", hubPath: "/pricing", backLabel: "View pricing" },
   compare: { name: "Compare", hubPath: "/compare", backLabel: "All comparisons" },
-  alternatives: { name: "Alternatives", hubPath: null, backLabel: "All comparisons" },
+  alternatives: { name: "Alternatives", hubPath: "/alternatives", backLabel: "All alternatives" },
   solutions: { name: "Solutions", hubPath: "/solutions", backLabel: "All solutions" },
   integrations: { name: "Integrations", hubPath: "/integrations", backLabel: "All integrations" },
 };
@@ -437,5 +566,6 @@ export function getContentPage(section: ContentSection, slug: string): ContentPa
 }
 
 export function contentPagePath(page: Pick<ContentPage, "section" | "slug">): string {
+  if (page.section === "guides") return `/${page.slug}`;
   return `/${page.section}/${page.slug}`;
 }

@@ -16,6 +16,14 @@ export function integrationHref(item: Pick<Integration, "id" | "status">): strin
 export const integrationsData: Integration[] = [
   // PAYMENTS
   {
+    id: "paytm",
+    name: "Paytm",
+    category: "payments",
+    tileText: "Pt",
+    description: "Connect your Paytm merchant account and test payments in staging.",
+    status: "live",
+  },
+  {
     id: "stripe",
     name: "Stripe",
     category: "payments",

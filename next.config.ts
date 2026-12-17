@@ -34,6 +34,8 @@ const nextConfig: NextConfig = {
       { source: "/blog/best-b2b-commerce-platforms-for-smb-distributors", destination: "/compare", permanent: true },
       { source: "/blog/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", destination: "/compare/buyience-vs-shopify-plus", permanent: true },
       { source: "/blog/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", destination: "/compare/buyience-vs-bigcommerce", permanent: true },
+      { source: "/mro-solutions", destination: "/solutions/fasteners-and-mro", statusCode: 301 },
+      { source: "/corporate-gifting", destination: "/solutions/corporate-gifting", statusCode: 301 },
       // Docs moved to docs.buyience.com (repo: buyienceai/docs.buyience)
       { source: "/admin-documentation", destination: "https://docs.buyience.com/admin-documentation", permanent: true },
       { source: "/admin-documentation/:path*", destination: "https://docs.buyience.com/admin-documentation/:path*", permanent: true },
