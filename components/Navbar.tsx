@@ -488,24 +488,23 @@ function GroupLinks({ group, onNavigate }: { group: NavGroup; onNavigate: () => 
 }
 
 function FeatureCard({ feature, onNavigate }: { feature: NavFeature; onNavigate: () => void }) {
-  const isIllustration = feature.image?.startsWith("/nav/");
+  // Art (blog covers, /nav/*.webp) is 16:9: show it whole in a 16:9 frame,
+  // sized so it stands as tall as the plain purple promo card.
   return (
     <Link
       prefetch={false}
       href={feature.href}
       onClick={onNavigate}
-      className={`group flex w-full flex-col ${isIllustration ? "mx-auto max-w-[320px] xl:max-w-[373px]" : ""}`}
+      className={`group flex w-full flex-col ${feature.image ? "max-w-[427px] xl:max-w-[498px]" : ""}`}
     >
       {feature.image ? (
-        <div
-          className={`relative w-full overflow-hidden rounded-2xl border border-[#E8E4F4] bg-[#F4EFFF] ${isIllustration ? "aspect-video" : "h-[180px] xl:h-[210px]"}`}
-        >
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-[#E8E4F4] bg-[#F4EFFF]">
           <Image
             src={feature.image}
             alt={feature.imageAlt ?? ""}
             fill
-            sizes="(min-width: 1280px) 560px, 420px"
-            className="object-contain"
+            sizes="(min-width: 1280px) 498px, 427px"
+            className="object-cover"
           />
         </div>
       ) : (
