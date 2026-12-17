@@ -5731,9 +5731,23 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   margin-top: 40px;
 }
 
+.integrations-page .int-related-grid--1 {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 420px;
+}
+
+.integrations-page .int-related-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 860px;
+}
+
 @media (max-width: 900px) {
   .integrations-page .int-related-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .integrations-page .int-related-grid--1 {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

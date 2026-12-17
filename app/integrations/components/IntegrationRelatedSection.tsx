@@ -18,6 +18,12 @@ export default function IntegrationRelatedSection({ pages, categoryLabel, purple
   const reduceMotion = useReducedMotion() === true;
   if (!pages.length) return null;
 
+  const allSameCategory = pages.every((p) => p.label === categoryLabel);
+  const eyebrow = allSameCategory ? categoryLabel.toUpperCase() : "INTEGRATIONS";
+  const lede = allSameCategory
+    ? "Other live connections in the same category."
+    : "Other live connections worth checking next.";
+
   return (
     <section className={purple ? "bg-(--surface)" : undefined}>
       <div className="container">
@@ -28,12 +34,12 @@ export default function IntegrationRelatedSection({ pages, categoryLabel, purple
           transition={{ duration: 0.45 }}
           className="center-head reveal in"
         >
-          <p className="eyebrow">{categoryLabel.toUpperCase()}</p>
+          <p className="eyebrow">{eyebrow}</p>
           <h2>Related integrations</h2>
-          <p className="lede">Other live connections in the same category.</p>
+          <p className="lede">{lede}</p>
         </motion.div>
 
-        <div className="int-related-grid">
+        <div className={`int-related-grid${pages.length < 3 ? ` int-related-grid--${pages.length}` : ""}`}>
           {pages.map((page, idx) => {
             const item = integrationsData.find((i) => i.id === page.slug);
             return (

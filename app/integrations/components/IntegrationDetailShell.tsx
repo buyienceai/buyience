@@ -42,9 +42,12 @@ export default function IntegrationDetailShell({ page, source }: Props) {
   // GuideSections: section i uses purple when i % 2 === 0; FAQ uses purple when sectionCount % 2 === 0.
   const faqPurple = sectionCount % 2 === 0;
   const relatedPurple = !faqPurple;
-  const related = getContentPages("integrations").filter(
-    (p) => p.label === page.label && p.slug !== page.slug,
-  );
+  // Prefer same-category peers, then pad with other live integrations so the
+  // related grid always shows up to 3 cards (commerce/shipping etc. are thin).
+  const allIntegrations = getContentPages("integrations").filter((p) => p.slug !== page.slug);
+  const sameCategory = allIntegrations.filter((p) => p.label === page.label);
+  const otherCategory = allIntegrations.filter((p) => p.label !== page.label);
+  const related = [...sameCategory, ...otherCategory].slice(0, 3);
 
   const siteUrl = getSiteUrl();
   const jsonLd = isSeoIndexingEnabled()
