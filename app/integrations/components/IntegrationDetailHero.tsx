@@ -1,13 +1,12 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
 import Button from "@/components/Button";
 import SectionCapsule from "@/components/SectionCapsule";
 import type { ContentPage } from "@/lib/content-pages/registry";
 import type { Integration } from "../data/integrations";
+import IntegrationConnectDemo from "./IntegrationConnectDemo";
 
 type Props = {
   page: Pick<ContentPage, "h1" | "dek" | "label" | "shortName">;
@@ -15,15 +14,13 @@ type Props = {
 };
 
 export default function IntegrationDetailHero({ page, item }: Props) {
-  const reduceMotion = useReducedMotion() === true;
-  const logo = item?.logo;
   const status = item?.status ?? "live";
 
   return (
     <header className="integration-detail-hero relative flex flex-col overflow-hidden bg-hero-grid sm:min-h-[var(--home-hero-h)] sm:justify-center">
       <div className="pointer-events-none absolute inset-0 bg-hero-glows" aria-hidden="true" />
       <div className="integration-detail-hero-inner relative z-10 mx-auto grid w-full max-w-[var(--w-max,1200px)] grid-cols-1 items-stretch gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8">
-        <div className="integrations-hero-copy flex min-h-0 flex-col text-left">
+        <div className="integrations-hero-copy flex min-h-0 flex-col justify-center self-stretch text-left">
           <div className="integrations-hero-copy-main">
             <nav aria-label="Breadcrumb" className="mb-4 text-[13px] text-(--muted)">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
@@ -95,33 +92,7 @@ export default function IntegrationDetailHero({ page, item }: Props) {
           </div>
         </div>
 
-        <motion.div
-          className="integration-detail-visual flex min-h-0 w-full items-center justify-center"
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          aria-hidden="true"
-        >
-          <div className="integration-connect-card">
-            <div className="integration-connect-node">
-              <span className="integration-connect-mark integration-connect-mark--nova">N</span>
-              <span className="integration-connect-name">Nova Core</span>
-            </div>
-            <div className="integration-connect-rail">
-              <span className="integration-connect-pulse" />
-            </div>
-            <div className="integration-connect-node">
-              <span className={`integration-connect-mark${logo ? " has-logo" : ""}`}>
-                {logo ? (
-                  <Image src={logo} alt="" width={36} height={36} className="integration-connect-logo" />
-                ) : (
-                  item?.tileText ?? page.shortName.slice(0, 2)
-                )}
-              </span>
-              <span className="integration-connect-name">{item?.name ?? page.shortName}</span>
-            </div>
-          </div>
-        </motion.div>
+        <IntegrationConnectDemo item={item} shortName={page.shortName} />
       </div>
     </header>
   );

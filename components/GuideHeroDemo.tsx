@@ -1,0 +1,310 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
+import { useReducedMotion } from "framer-motion";
+
+type Visual = "alternatives" | "solutions" | "india" | "pricing" | "default";
+
+type Props = {
+  visual: Visual;
+  shortName: string;
+};
+
+const ALT_STEPS = [
+  { id: "fit", label: "Check if your orders start as quotes" },
+  { id: "margin", label: "Put a floor on every discount" },
+  { id: "room", label: "Negotiate in one shared room" },
+  { id: "switch", label: "Trial three real orders end-to-end" },
+] as const;
+
+const SOLUTION_STEPS = [
+  { id: "catalog", label: "Catalogue clarity for every SKU" },
+  { id: "rates", label: "Project vs repeat account rates" },
+  { id: "revisions", label: "Revision checks before send" },
+  { id: "margin", label: "Margin visible on the line" },
+] as const;
+
+const INDIA_STEPS = [
+  { id: "inr", label: "INR pricing on every quote" },
+  { id: "dealer", label: "Dealer reorders at agreed rates" },
+  { id: "nego", label: "Negotiated quotes stay with sales" },
+  { id: "rails", label: "Local payment rails connected" },
+] as const;
+
+function competitorInitials(name: string) {
+  const parts = name.split(/\s+/).filter(Boolean);
+  if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+  return name.slice(0, 2).toUpperCase() || "SL";
+}
+
+export default function GuideHeroDemo({ visual, shortName }: Props) {
+  const reduceMotion = useReducedMotion() === true;
+  const raw = shortName.replace(/\s+alternative$/i, "").trim();
+  const isHub = !raw || /^alternatives?$/i.test(raw);
+  const competitor = isHub ? "Current stack" : raw;
+
+  if (visual === "pricing") {
+    return (
+      <div className="guide-hero-demo relative flex min-h-0 w-full flex-col items-center justify-center self-stretch">
+        <div className="aiq-console w-full" aria-label="Cost comparison demo">
+          <div className="aiq-head">
+            <span className="aiq-head-dot" aria-hidden="true" />
+            <span className="aiq-head-title">Year-1 cost split</span>
+            <span className="aiq-head-live">● Live</span>
+          </div>
+          <div className="aiq-body guide-hero-demo-body">
+            <div className="guide-hero-cost-legend" aria-hidden="true">
+              <span className="guide-hero-cost-swatch guide-hero-cost-swatch--a" />
+              Typical platform
+              <span className="guide-hero-cost-swatch guide-hero-cost-swatch--b" />
+              Buyience
+            </div>
+            <CostRow label="Setup" left="₹2.4L" right="₹40k" leftW="92%" rightW="28%" />
+            <CostRow label="Year 1 sub" left="₹9.6L" right="₹1.8L" leftW="88%" rightW="32%" />
+            <CostRow label="Renewal" left="₹7.2L" right="₹1.8L" leftW="72%" rightW="30%" />
+            <div className="guide-hero-cost-total">
+              <span className="guide-hero-cost-total-label">Year-1 all-in</span>
+              <span className="guide-hero-cost-total-pair">
+                <span>₹19.2L</span>
+                <span className="guide-hero-cost-total-vs">vs</span>
+                <span className="guide-hero-cost-total-buy">₹4.0L</span>
+              </span>
+            </div>
+            <div className="guide-hero-demo-result">
+              <span className="guide-hero-demo-result-label">Rule of thumb</span>
+              <span className="guide-hero-demo-result-value">
+                Compare setup + subscription separately — then add migration time
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const steps =
+    visual === "solutions" ? SOLUTION_STEPS : visual === "india" ? INDIA_STEPS : ALT_STEPS;
+  const title =
+    visual === "solutions"
+      ? "Industry quoting checks"
+      : visual === "india"
+        ? "India dealer workflow"
+        : isHub
+          ? "Pick a switch path"
+          : `Switch from ${competitor}`;
+
+  return (
+    <StepConsole
+      title={title}
+      steps={steps}
+      reduceMotion={reduceMotion}
+      competitor={competitor}
+      competitorMark={isHub ? "Now" : competitorInitials(competitor)}
+      showPair={visual === "alternatives" || visual === "default"}
+      showSolutionsHeader={visual === "solutions"}
+      showIndiaHeader={visual === "india"}
+      resultLabel={visual === "solutions" ? "Industry fit" : visual === "india" ? "India check" : "Switch test"}
+      resultReady={
+        visual === "solutions"
+          ? "Ready for a catalogue trial"
+          : visual === "india"
+            ? "Ready for a dealer reorder test"
+            : "Ready to trial three real orders"
+      }
+      resultPending={
+        visual === "solutions"
+          ? "Walk the checks on a real materials list"
+          : visual === "india"
+            ? "Walk INR pricing before you invite dealers"
+            : "Walk the checks before you migrate"
+      }
+    />
+  );
+}
+
+function CostRow({
+  label,
+  left,
+  right,
+  leftW,
+  rightW,
+}: {
+  label: string;
+  left: string;
+  right: string;
+  leftW: string;
+  rightW: string;
+}) {
+  return (
+    <div className="guide-hero-cost-row">
+      <span className="guide-hero-cost-label">{label}</span>
+      <div className="guide-hero-cost-bars">
+        <div className="guide-hero-cost-bar-line">
+          <span className="guide-hero-cost-bar guide-hero-cost-bar--a" style={{ width: leftW }} />
+          <span className="guide-hero-cost-amt">{left}</span>
+        </div>
+        <div className="guide-hero-cost-bar-line">
+          <span className="guide-hero-cost-bar guide-hero-cost-bar--b" style={{ width: rightW }} />
+          <span className="guide-hero-cost-amt guide-hero-cost-amt--buy">{right}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function StepConsole({
+  title,
+  steps,
+  reduceMotion,
+  competitor,
+  competitorMark,
+  showPair,
+  showSolutionsHeader,
+  showIndiaHeader,
+  resultLabel,
+  resultReady,
+  resultPending,
+}: {
+  title: string;
+  steps: readonly { id: string; label: string }[];
+  reduceMotion: boolean;
+  competitor: string;
+  competitorMark: string;
+  showPair: boolean;
+  showSolutionsHeader: boolean;
+  showIndiaHeader: boolean;
+  resultLabel: string;
+  resultReady: string;
+  resultPending: string;
+}) {
+  const [active, setActive] = useState(0);
+  const [running, setRunning] = useState(true);
+
+  useEffect(() => {
+    if (reduceMotion || !running) return;
+    const id = window.setInterval(() => {
+      setActive((prev) => (prev + 1) % steps.length);
+    }, 1800);
+    return () => window.clearInterval(id);
+  }, [reduceMotion, running, steps.length]);
+
+  const doneCount = active === steps.length - 1 ? steps.length : active;
+  const progress = Math.round((doneCount / steps.length) * 100);
+  const ready = active === steps.length - 1;
+
+  return (
+    <div className="guide-hero-demo relative flex min-h-0 w-full flex-col items-center justify-center self-stretch">
+      <div className="aiq-console w-full" aria-label={title}>
+        <div className="aiq-head">
+          <span className="aiq-head-dot" aria-hidden="true" />
+          <span className="aiq-head-title">{title}</span>
+          <span className="aiq-head-live">● Live</span>
+        </div>
+        <div className="aiq-body guide-hero-demo-body">
+          {showPair ? (
+            <div className="guide-hero-connect" aria-hidden="true">
+              <div className="guide-hero-connect-node">
+                <span className="guide-hero-connect-mark">{competitorMark}</span>
+                <span className="guide-hero-connect-name">{competitor}</span>
+              </div>
+              <div className="guide-hero-connect-rail">
+                <span className="guide-hero-connect-rail-track" />
+                <span className="guide-hero-connect-pulse" />
+              </div>
+              <div className="guide-hero-connect-node">
+                <span className="guide-hero-connect-mark guide-hero-connect-mark--nova">N</span>
+                <span className="guide-hero-connect-name">Buyience</span>
+              </div>
+            </div>
+          ) : null}
+
+          {showSolutionsHeader ? (
+            <div className="guide-hero-industry" aria-hidden="true">
+              <div className="guide-hero-industry-chip">
+                <span className="guide-hero-industry-code">SKU</span>
+                <span>Cable · metre</span>
+              </div>
+              <div className="guide-hero-industry-chip">
+                <span className="guide-hero-industry-code">PKG</span>
+                <span>Fittings · box</span>
+              </div>
+              <div className="guide-hero-industry-chip is-accent">
+                <span className="guide-hero-industry-code">₹</span>
+                <span>Line margin</span>
+              </div>
+            </div>
+          ) : null}
+
+          {showIndiaHeader ? (
+            <div className="guide-hero-connect guide-hero-connect--india" aria-hidden="true">
+              <div className="guide-hero-connect-node">
+                <span className="guide-hero-connect-mark">₹</span>
+                <span className="guide-hero-connect-name">INR rates</span>
+              </div>
+              <div className="guide-hero-connect-rail">
+                <span className="guide-hero-connect-rail-track" />
+                <span className="guide-hero-connect-pulse" />
+              </div>
+              <div className="guide-hero-connect-node">
+                <span className="guide-hero-connect-mark guide-hero-connect-mark--nova">N</span>
+                <span className="guide-hero-connect-name">Dealer portal</span>
+              </div>
+            </div>
+          ) : null}
+
+          <div className="guide-hero-demo-progress" aria-hidden="true">
+            <div className="guide-hero-demo-progress-bar" style={{ width: `${progress}%` }} />
+          </div>
+
+          <div className="guide-hero-demo-status">
+            <span className={`guide-hero-demo-pill${ready ? " is-live" : ""}`}>
+              {ready ? "Ready to trial" : "Walking the checks…"}
+              <span className="guide-hero-demo-pct">{progress}%</span>
+            </span>
+            <button
+              type="button"
+              className="guide-hero-demo-toggle"
+              onClick={() => {
+                setRunning((v) => !v);
+                if (!running) setActive(0);
+              }}
+            >
+              {running ? "Pause" : "Replay"}
+            </button>
+          </div>
+
+          <ol className="guide-hero-demo-steps">
+            {steps.map((step, i) => {
+              const done = i < active || (active === steps.length - 1 && i === active);
+              const current = i === active && active !== steps.length - 1;
+              return (
+                <li
+                  key={step.id}
+                  className={`guide-hero-demo-step${done ? " is-done" : ""}${current ? " is-current" : ""}`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setRunning(false);
+                      setActive(i);
+                    }}
+                  >
+                    <span className="guide-hero-demo-index" aria-hidden="true">
+                      {done ? "✓" : String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="guide-hero-demo-label">{step.label}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+
+          <div className="guide-hero-demo-result">
+            <span className="guide-hero-demo-result-label">{resultLabel}</span>
+            <span className="guide-hero-demo-result-value">{ready ? resultReady : resultPending}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

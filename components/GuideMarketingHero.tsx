@@ -2,9 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
 import Button from "@/components/Button";
 import SectionCapsule from "@/components/SectionCapsule";
+import GuideHeroDemo from "@/components/GuideHeroDemo";
 import { SECTION_META, contentPagePath, type ContentPage } from "@/lib/content-pages/registry";
 
 type Crumb = { name: string; path: string };
@@ -21,69 +21,6 @@ type Props = {
   /** Right-column illustration variant. */
   visual?: "alternatives" | "solutions" | "india" | "pricing" | "default";
 };
-
-function HeroVisual({ visual, shortName }: { visual: NonNullable<Props["visual"]>; shortName: string }) {
-  const competitor = shortName.replace(/\s+alternative$/i, "").trim() || "Current stack";
-
-  if (visual === "pricing") {
-    return (
-      <div className="guide-hero-visual-card" aria-hidden="true">
-        <div className="guide-hero-cost-row">
-          <span className="guide-hero-cost-label">Year 1</span>
-          <span className="guide-hero-cost-bar guide-hero-cost-bar--a" />
-        </div>
-        <div className="guide-hero-cost-row">
-          <span className="guide-hero-cost-label">Renewal</span>
-          <span className="guide-hero-cost-bar guide-hero-cost-bar--b" />
-        </div>
-        <p className="guide-hero-visual-note">Compare setup + subscription separately</p>
-      </div>
-    );
-  }
-
-  if (visual === "india") {
-    return (
-      <div className="guide-hero-visual-card guide-hero-visual-card--stack" aria-hidden="true">
-        {["INR pricing", "Dealer reorders", "Negotiated quotes", "Local payment rails"].map((label) => (
-          <div key={label} className="guide-hero-stack-item">
-            <span className="guide-hero-stack-dot" />
-            {label}
-          </div>
-        ))}
-      </div>
-    );
-  }
-
-  if (visual === "solutions") {
-    return (
-      <div className="guide-hero-visual-card guide-hero-visual-card--stack" aria-hidden="true">
-        {["Catalogue clarity", "Project vs repeat rates", "Revision checks", "Margin on the line"].map((label, i) => (
-          <div key={label} className="guide-hero-stack-item">
-            <span className="guide-hero-stack-num">{String(i + 1).padStart(2, "0")}</span>
-            {label}
-          </div>
-        ))}
-      </div>
-    );
-  }
-
-  // alternatives + default: switch framing
-  return (
-    <div className="guide-hero-visual-card guide-hero-connect" aria-hidden="true">
-      <div className="guide-hero-connect-node">
-        <span className="guide-hero-connect-mark">Now</span>
-        <span className="guide-hero-connect-name">{competitor}</span>
-      </div>
-      <div className="guide-hero-connect-rail">
-        <span className="guide-hero-connect-pulse" />
-      </div>
-      <div className="guide-hero-connect-node">
-        <span className="guide-hero-connect-mark guide-hero-connect-mark--nova">N</span>
-        <span className="guide-hero-connect-name">Buyience</span>
-      </div>
-    </div>
-  );
-}
 
 function accentH1(h1: string, shortName: string) {
   const key = shortName.replace(/\s+alternative$/i, "").trim();
@@ -115,7 +52,6 @@ export default function GuideMarketingHero({
   visual = "default",
 }: Props) {
   void _back;
-  const reduceMotion = useReducedMotion() === true;
   const meta = SECTION_META[page.section];
   const pagePath = path ?? contentPagePath(page);
   const trail: Crumb[] =
@@ -129,7 +65,7 @@ export default function GuideMarketingHero({
     <header className="guide-marketing-hero relative flex flex-col overflow-hidden bg-hero-grid sm:min-h-[var(--home-hero-h)] sm:justify-center">
       <div className="pointer-events-none absolute inset-0 bg-hero-glows" aria-hidden="true" />
       <div className="guide-marketing-hero-inner relative z-10 mx-auto grid w-full max-w-[var(--w-max,1200px)] grid-cols-1 items-stretch gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8">
-        <div className="guide-marketing-hero-copy flex min-h-0 flex-col text-left">
+        <div className="guide-marketing-hero-copy flex min-h-0 flex-col justify-center self-stretch text-left">
           <div className="guide-marketing-hero-copy-main">
             <nav aria-label="Breadcrumb" className="mb-4 text-[13px] text-(--muted)">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
@@ -156,10 +92,10 @@ export default function GuideMarketingHero({
             </nav>
 
             <SectionCapsule>{page.label}</SectionCapsule>
-            <h1 className="guide-marketing-hero-title mt-3 font-extrabold tracking-normal">
+            <h1 className="guide-marketing-hero-title mt-0 font-extrabold tracking-normal">
               {accentH1(page.h1, page.shortName)}
             </h1>
-            <p className="lede mt-3 max-w-[40ch]">{page.dek}</p>
+            <p className="lede max-w-[40ch]">{page.dek}</p>
           </div>
 
           <div className="guide-marketing-hero-copy-foot">
@@ -180,14 +116,7 @@ export default function GuideMarketingHero({
           </div>
         </div>
 
-        <motion.div
-          className="guide-marketing-hero-visual flex min-h-0 w-full items-center justify-center"
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <HeroVisual visual={visual} shortName={page.shortName} />
-        </motion.div>
+        <GuideHeroDemo visual={visual} shortName={page.shortName} />
       </div>
     </header>
   );

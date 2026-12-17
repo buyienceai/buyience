@@ -22,6 +22,7 @@ export const integrationsData: Integration[] = [
     tileText: "Pt",
     description: "Connect a Paytm merchant account and test payments in staging.",
     status: "live",
+    logo: "/images/integrations/paytm.svg",
   },
   {
     id: "stripe",
