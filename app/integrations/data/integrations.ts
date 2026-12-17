@@ -8,6 +8,11 @@ export interface Integration {
   logo?: string;
 }
 
+/** Detail page path for shipped integrations only (Basecamp: one page per live integration). */
+export function integrationHref(item: Pick<Integration, "id" | "status">): string | null {
+  return item.status === "live" ? `/integrations/${item.id}` : null;
+}
+
 export const integrationsData: Integration[] = [
   // PAYMENTS
   {

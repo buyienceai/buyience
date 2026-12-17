@@ -10,9 +10,9 @@ import IntegrationsChallenge from "./components/IntegrationsChallenge";
 import IntegrationsFAQ from "./components/IntegrationsFAQ";
 
 export const metadata: Metadata = pageMetadata({
-  title: "All-in-One B2B Integrations | Payments, Shipping, Marketing & SEO",
+  title: "B2B Ecommerce Integrations | Payments, Commerce, Shipping & More",
   description:
-    "Unify your entire business with Buyience integrations. Sync products, automate orders, track analytics & connect Multiple tools in one platform.",
+    "Connect Buyience Nova Core to the stack you already run. Browse live integrations by category — each opens to a detail page — or build your own with the API.",
   path: "/integrations",
 });
 

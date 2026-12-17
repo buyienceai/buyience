@@ -35,21 +35,32 @@ function relatedComparisons(current: ContentPage) {
     .map((p) => ({ href: contentPagePath(p), title: p.shortName, blurb: p.cardBlurb }));
 }
 
+/** Other live integration pages (same hub). */
+function relatedIntegrations(current: ContentPage) {
+  return getContentPages("integrations")
+    .filter((p) => p.slug !== current.slug)
+    .slice(0, 6)
+    .map((p) => ({ href: contentPagePath(p), title: p.shortName, blurb: p.cardBlurb }));
+}
+
 export async function renderContentPage(section: ContentSection, slug: string) {
   const page = getContentPage(section, slug);
   if (!page) notFound();
   const source = await getContentMdxSource(section, slug);
   if (!source) notFound();
 
-  return (
-    <ContentArticlePage
-      page={page}
-      source={source}
-      afterBody={
-        section === "solutions" ? null : (
+  const afterBody =
+    section === "solutions"
+      ? null
+      : section === "integrations" ? (
+          <ContentLinkCards
+            eyebrow="Integrations"
+            title="More integrations"
+            cards={relatedIntegrations(page)}
+          />
+        ) : (
           <ContentLinkCards eyebrow="Compare" title="More comparisons" cards={relatedComparisons(page)} />
-        )
-      }
-    />
-  );
+        );
+
+  return <ContentArticlePage page={page} source={source} afterBody={afterBody} />;
 }

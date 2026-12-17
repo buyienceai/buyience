@@ -24,8 +24,8 @@ export default function IntegrationsHero() {
               <span className="grad-text">the stack you already run.</span>
             </h1>
             <p className="lede">
-              Payments, commerce platforms, marketing, shipping, and analytics — connected in settings, kept in sync by
-              webhooks. And when a tool isn&apos;t here yet, the API is.
+              Payments, commerce, marketing, shipping and analytics — each live integration opens to its own page.
+              Coming-soon tools stay listed until they ship. When a tool isn&apos;t here yet, the API is.
             </p>
           </div>
           <div className="integrations-hero-copy-foot">
