@@ -134,9 +134,6 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         title: "Get a 30-minute walkthrough of Buyience",
         cta: "Request a demo",
         href: "/request-a-demo",
-        image: "/nav/platform-demo.webp",
-        imageAlt:
-          "A live demo call walking through a Buyience quote that stays above its margin floor",
       },
     },
     {
@@ -195,9 +192,6 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
         title: "Built for distributors, wholesalers and manufacturers",
         cta: "Explore solutions",
         href: "/solutions",
-        image: "/nav/solutions-who.webp",
-        imageAlt:
-          "Distributors, wholesalers and manufacturers connected to one Buyience platform",
       },
     },
     {
@@ -233,11 +227,9 @@ export function buildNavItems(latestPost?: NavLatestPost | null): NavItem[] {
       ],
       feature: {
         eyebrow: "Integrations",
-        title: "Payments, shipping, marketing and SEO in one place",
+        title: "Payments, shipping, marketing and SEO",
         cta: "View all integrations",
         href: "/integrations",
-        image: "/nav/integrations-hub.webp",
-        imageAlt: "Payments, shipping, marketing and SEO plugged into one hub",
       },
     },
     {
