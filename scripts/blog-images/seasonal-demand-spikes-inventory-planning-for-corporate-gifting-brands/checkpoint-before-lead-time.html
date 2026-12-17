@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.ckc{position:absolute;left:0;top:0;bottom:0;width:1040px;padding:16px 20px 0}
+.ckc svg{margin-top:4px}
+.lg7{display:flex;gap:22px;font-size:15px;font-weight:600;color:var(--ink)}.lg7 span{display:flex;align-items:center;gap:8px}
+.lg7 i{width:26px}.lg7 .fc{border-top:3px dashed #9a97b5}.lg7 .ac{border-top:4px solid #6d5df6}
+.ckr{position:absolute;right:0;top:0;bottom:0;width:356px;display:flex;flex-direction:column;gap:16px}
+.cko{flex:1;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.cko b{font-size:24px;line-height:1.2;color:var(--ink)}.sm7{font-size:16px;color:var(--mute);line-height:1.45}
+.cko.g{border:2px solid var(--green-line)}.cko.rd{border:2px solid var(--red-line)}
+</style></head>
+<body class="slide"><div class="eyebrow">Step 5: Build a decision point</div><div class="title">Check the forecast while a reorder can still arrive</div><div class="sub">Orders run 22% above forecast. With an 8-week supplier lead time, the week you check decides everything.</div>
+<div class="stage">
+<div class="ckc card">
+  <div class="lg7"><span><i class="fc"></i>Forecast</span><span><i class="ac"></i>Actual orders, cumulative</span></div>
+  <svg width="1000" height="456" viewBox="0 0 1000 456"><rect x="489" y="20" width="342" height="396" fill="#f3f1fd"/><text x="660" y="44" text-anchor="middle" font-size="14" font-weight="700" fill="#6d5df6" font-family="Inter">PEAK</text><line x1="40" x2="980" y1="416" y2="416" stroke="#c3c8d6"/><path d="M40.0 412.3 L82.7 408.7 L125.5 405.0 L168.2 401.4 L210.9 397.7 L253.6 394.1 L296.4 390.4 L339.1 386.8 L381.8 383.1 L424.5 379.4 L467.3 375.8 L510.0 358.7 L552.7 331.9 L595.5 294.2 L638.2 250.3 L680.9 210.1 L723.6 178.4 L766.4 154.0 L809.1 135.8 L851.8 127.2 L894.5 121.7 L937.3 117.8 L980.0 114.7" fill="none" stroke="#9a97b5" stroke-width="3" stroke-dasharray="8 6"/><path d="M40.0 412.3 L82.7 407.9 L125.5 402.6 L168.2 398.2 L210.9 393.7 L253.6 389.2 L296.4 384.8 L339.1 380.3 L381.8 375.9 L424.5 371.4 L467.3 366.9 L510.0 346.1 L552.7 313.4 L595.5 267.3" fill="none" stroke="#6d5df6" stroke-width="4"/><text x="40" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 30</text><text x="211" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 34</text><text x="382" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 38</text><text x="553" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 42</text><text x="724" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 46</text><text x="895" y="442" text-anchor="middle" font-size="13" font-weight="600" fill="#9a97b5" font-family="Inter">Wk 50</text><rect x="141" y="339" width="170" height="30" rx="15" fill="#fff" stroke="#c9b8fa"/><path d="M131 395 L155 369" stroke="#a07cf5" stroke-width="2"/><text x="226" y="359" text-anchor="middle" font-size="14" font-weight="700" fill="#6d5df6" font-family="Inter">+22% vs forecast</text><line x1="125" x2="125" y1="50" y2="416" stroke="#12a27e" stroke-width="2.5"/><circle cx="125" cy="403" r="7" fill="#12a27e"/><path d="M125 128 L461 128" stroke="#12a27e" stroke-width="2.5" stroke-dasharray="6 4"/><path d="M457 122 L467 128 L457 134 Z" fill="#12a27e"/><text x="463" y="118" text-anchor="end" font-size="14" font-weight="700" fill="#12a27e" font-family="Inter">Reorder lands wk 40</text><line x1="595" x2="595" y1="50" y2="416" stroke="#e5484d" stroke-width="2.5"/><circle cx="595" cy="267" r="7" fill="#e5484d"/><path d="M595 76 L931 76" stroke="#e5484d" stroke-width="2.5" stroke-dasharray="6 4"/><path d="M927 70 L937 76 L927 82 Z" fill="#e5484d"/><text x="933" y="66" text-anchor="end" font-size="14" font-weight="700" fill="#e5484d" font-family="Inter">Reorder lands wk 51</text></svg>
+</div>
+<div class="ckr">
+  <div class="cko card g">
+    <span class="tag g"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg> Checkpoint at week 32</span>
+    <b>Early signal, still time</b>
+    <span class="sm7">Orders already 22% over forecast. A reorder now lands in week 40, before the peak</span>
+  </div>
+  <div class="cko card rd">
+    <span class="tag rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Checkpoint at week 43</span>
+    <b>Accurate, and too late</b>
+    <span class="sm7">The shortfall is certain. A reorder lands in week 51, after the peak has passed</span>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

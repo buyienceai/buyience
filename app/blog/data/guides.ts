@@ -1103,6 +1103,142 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const SEASONAL = "seasonal-demand-spikes-inventory-planning-for-corporate-gifting-brands";
+const SEASONAL_IMG = `/blog/${SEASONAL}`;
+
+const seasonalGuide: BlogGuide = {
+  seoTitle: "Seasonal Demand Spikes: Inventory Planning for Corporate Gifting | Buyience",
+  metaDescription:
+    "Plan corporate gifting inventory for the peak, not the average: measure last peak, schedule back through supplier lead times, pre-commit blanks, plan capacity and check the forecast early.",
+  dek: "Corporate gifting volume lands in a few weeks a year, so averages mislead. How to measure your peak, commit stock before the orders exist, plan capacity and fix systems in the off-season.",
+  updatedAt: "2026-12-17",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Inventory planning", "Seasonality"],
+  keywords: [
+    "seasonal demand planning",
+    "corporate gifting inventory",
+    "peak season planning",
+    "backward scheduling",
+    "supplier lead time",
+    "pre-commit inventory",
+    "blank stock",
+    "capacity planning",
+    "forecast checkpoint",
+    "available to promise",
+  ],
+  audience: "Corporate gifting brands, operations and inventory planners",
+  wordCount: 1620,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${SEASONAL_IMG}/peak-not-average.webp`,
+      name: "Plan for the weeks that happen, not the average",
+      alt: "A gifting brand's year as 52 weekly bars: a flat quiet base, a small March bump and an eight-week October–November peak holding 58% of the year's units, with the busiest week at 3,600 units, 5.5 times the 657-unit average that only 3 weeks land near",
+    },
+    {
+      src: `${SEASONAL_IMG}/averages-mislead.webp`,
+      name: "Capacity set to the average fails twice",
+      alt: "Weekly demand against capacity fixed at the 657-unit average: grey idle capacity from January to September and 14,486 units of orders above capacity during the October–November peak",
+      caption: "Peak-week capacity is the real constraint. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/know-your-peak.webp`,
+      name: "Measure the peak from last year's data",
+      alt: "Four peak measures: 58% of annual units in the top 8 weeks, 53% of orders placed within three weeks of the arrive-by date, 38 orders worth ₹14.2 L declined, late or rushed at a loss, and 6 of 140 SKUs carrying 58% of peak units",
+      caption: "Four numbers from your own history. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/plan-backward-from-arrival.webp`,
+      name: "The stock decision comes before the orders do",
+      alt: "Counting back from an 11 December event through 3 days of transit, 18 days of production, 6 days of proofing to orders finalising on 14 November, and 8 weeks of supplier lead time to a 19 September stock commitment, when only 9% of the season's orders have been placed",
+      caption: "Schedule back through supplier lead time. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/commit-or-keep-flexible.webp`,
+      name: "Commit to blanks, not to bets",
+      alt: "Commit early for long lead times, consistent top sellers, bases shared across configurations and custom supplier runs; keep flexible for short lead times, unproven items, uncontracted single-client programmes and high obsolescence risk. A blank bottle can serve three programmes; a decorated one serves one",
+      caption: "Pre-commit base stock where it's justified. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/capacity-not-inventory.webp`,
+      name: "Stock is the widest pipe. The narrowest sets the week.",
+      alt: "A peak week of 3,600 units ordered flowing through stock on hand at 6,000 a week, quoting at 3,000, decoration at 2,400 and packing and shipping at 2,800, so only 2,400 ship and 1,200 units a week are over the decoration ceiling",
+      caption: "Plan quoting, decoration, shipping and staffing as well as stock. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/checkpoint-before-lead-time.webp`,
+      name: "Check the forecast while a reorder can still arrive",
+      alt: "Cumulative orders running 22% above forecast: a checkpoint in week 32 lets an 8-week reorder land in week 40, before the peak, while a checkpoint in week 43 confirms the shortfall with a reorder landing in week 51, after the peak",
+      caption: "Set the checkpoint by supplier lead time. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/fix-it-in-the-off-season.webp`,
+      name: "Fix it in February, not in October",
+      alt: "A gifting year as a ring: review the peak in January, change systems February to June, run them live in July and August, commit stock in September, and freeze changes through the October to December peak",
+      caption: "Change systems in the slow months. Illustrative example.",
+    },
+    {
+      src: `${SEASONAL_IMG}/nova-core-peak-planning.webp`,
+      name: "Quote at peak against stock you can actually promise",
+      alt: "Nova Core available-to-promise across Bengaluru and Delhi warehouses beside an AI Quote Engine quote for 2,400 steel bottles flagged as 340 short of the 2,060 available, with options to transfer from an inbound PO or split delivery and a 7-day hold on the available stock",
+      caption: "How Nova Core supports seasonal planning. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "averages", label: "Why averages mislead" },
+    { id: "peak", label: "1. Measure your peak" },
+    { id: "backward", label: "2. Work backward" },
+    { id: "commit", label: "3. Commit vs flexible" },
+    { id: "capacity", label: "4. Plan capacity" },
+    { id: "checkpoint", label: "5. Forecast checkpoint" },
+    { id: "off-season", label: "6. Off-season work" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote peak against real stock",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Get through peak on stock you can promise",
+    text: "Live available-to-promise across warehouses and AI-priced quotes flagged against it before they're confirmed. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to plan inventory for seasonal demand spikes in corporate gifting",
+    description: "Measure the peak, schedule backward, choose what to pre-commit, plan capacity, set a forecast checkpoint and change systems off-season.",
+    steps: [
+      { id: "peak", name: "Measure last year's peak", text: "Find the top-8-week share, order-to-deadline timing, what you turned away and which SKUs concentrate.", image: 2 },
+      { id: "backward", name: "Work backward from arrival dates", text: "Count back through transit, production, proofing, order finalisation and supplier lead time.", image: 3 },
+      { id: "commit", name: "Separate committed from flexible stock", text: "Pre-commit long-lead, proven and shared base stock as blanks; keep the rest flexible.", image: 4 },
+      { id: "capacity", name: "Plan capacity", text: "Size quoting, decoration, fulfilment and staffing for the peak week.", image: 5 },
+      { id: "checkpoint", name: "Set a forecast checkpoint", text: "Compare orders to forecast early enough that a reorder can still clear supplier lead time.", image: 6 },
+      { id: "off-season", name: "Change systems off-season", text: "Review after peak, change systems in the slow months and freeze changes before peak.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Seasonal planning terms",
+    about: ["peak-capacity", "backward-scheduling"],
+    mentions: ["supplier-lead-time", "available-to-promise", "blank-stock"],
+    terms: [
+      { id: "peak-capacity", name: "Peak-week capacity", description: "The most you can quote, produce, customise and ship in your busiest single week." },
+      { id: "backward-scheduling", name: "Backward scheduling", description: "Planning from a fixed arrival date back through each step to find the latest start dates." },
+      { id: "supplier-lead-time", name: "Supplier lead time", description: "Time from placing a supplier order to having the stock available." },
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock on hand and inbound that isn't already reserved and can be committed to a new order." },
+      { id: "blank-stock", name: "Blank stock", description: "Undecorated base products that can still be customised for any client programme." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/inventory-management",
+    description:
+      "Multi-warehouse inventory with real-time available-to-promise, large quotes flagged against stock before confirmation, and the AI Quote Engine taking manual pricing out of peak-week quoting.",
+  },
+};
+
 const GIFT_QUOTE = "how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet";
 const GIFT_QUOTE_IMG = `/blog/${GIFT_QUOTE}`;
 
@@ -2706,6 +2842,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [SEASONAL]: seasonalGuide,
   [GIFT_QUOTE]: giftQuoteGuide,
   [GIFT_RFP]: giftRfpGuide,
   [DSR]: dsrGuide,
