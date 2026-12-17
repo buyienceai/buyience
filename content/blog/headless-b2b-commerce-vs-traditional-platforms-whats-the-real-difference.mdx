@@ -1,12 +1,23 @@
+<KeyTakeaways>
+
+- Headless separates the storefront from the commerce backend and joins them with APIs. Traditional ships both as one system. Most real setups sit somewhere between.
+- Headless buys front-end freedom, multi-surface delivery and independent releases. It costs permanent front-end engineering, a longer launch and more vendors.
+- The build gets quoted; the ongoing maintenance usually doesn't. Ask who maintains the storefront in two years before anything else.
+- For most SMB distributors without front-end developers, traditional or lightly decoupled is the right answer, and pricing and quoting matter more than storefront architecture.
+
+</KeyTakeaways>
+
+<Answer question="What's the real difference between headless and traditional B2B commerce?">
+
+A traditional platform ships the storefront and the commerce backend together as one system from one vendor. A headless platform exposes catalogue, pricing, orders and inventory through APIs and leaves you to build the storefront. Neither is better in the abstract: headless buys front-end flexibility and multi-surface delivery at the cost of permanent engineering capacity; traditional buys speed and lower maintenance at the cost of theming constraints.
+
+</Answer>
+
 Architecture debates in commerce tend to be argued as though one option is modern and the other is obsolete. That framing is useful for vendors selling the newer option and not useful for anyone choosing a platform.
 
 The real difference is narrower than the discourse suggests, and the right answer depends almost entirely on one question that has nothing to do with architecture: do you have, or will you pay for, front-end engineering capacity?
 
-## The actual technical difference
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference-one-backend.png" alt="One commerce backend powering a traditional storefront or multiple headless frontends" />
-</figure>
+<h2 id="actual-difference">The actual technical difference</h2>
 
 A traditional (sometimes called monolithic) platform ships the storefront and the commerce backend as one connected system. Themes, templates, catalogue, cart, checkout and admin all come from the same vendor, designed to work together.
 
@@ -16,7 +27,9 @@ That's genuinely it. Everything else — composable architecture, [MACH](/mach-a
 
 Worth noting that this is not binary. Many traditional platforms now support a decoupled front end while keeping backend components integrated, which is where a lot of mid-market B2B actually lands. The choice is usually a position on a spectrum rather than one of two camps.
 
-## What headless genuinely gives you
+<Figure n="1" />
+
+<h2 id="what-headless-gives">What headless genuinely gives you</h2>
 
 **Front-end freedom.** You control the storefront entirely — framework, structure, interaction, performance characteristics. If your buying experience needs to work in a way the platform's theming can't express, this matters a great deal.
 
@@ -26,11 +39,9 @@ Worth noting that this is not binary. Many traditional platforms now support a d
 
 **Replaceability.** If the commerce backend needs to change later, the storefront can survive the transition. This is a real long-term hedge, though it's often cited more than it's exercised.
 
-## What it costs — and this is the part that gets understated
+<Figure n="2" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference-offers-freedom.png" alt="Headless freedom on the frontend comes with custom development, maintenance, and engineering responsibility" />
-</figure>
+<h2 id="what-it-costs">What it costs — and this is the part that gets understated</h2>
 
 **You now own the front end.** Every page, component, state and edge case. A traditional platform gives you a working storefront with category pages, search, cart, checkout and account management already built and maintained. Headless gives you APIs and the responsibility to build all of that.
 
@@ -42,11 +53,9 @@ Worth noting that this is not binary. Many traditional platforms now support a d
 
 **More moving parts.** More vendors, more contracts, more potential failure points, and a less obvious answer to "who do we call when something breaks."
 
-## Where the costs actually land
+<Figure n="3" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference-goes-beyond-launch.png" alt="Traditional commerce bundles the storefront; headless adds a custom frontend build and ongoing engineering" />
-</figure>
+<h2 id="where-costs-land">Where the costs actually land</h2>
 
 It helps to see the cost profiles side by side, because they differ in shape as well as size.
 
@@ -56,13 +65,11 @@ Headless front-loads a build and carries two ongoing costs rather than one — t
 
 A useful way to pressure-test a headless proposal: ask what happens in month 18 when a major framework version ships a breaking change and the developer who built the storefront has moved on. If the answer is "we'd find someone," cost that in. If the answer is a retained agency, that retainer is part of the platform's true cost and belongs in the comparison.
 
+<Figure n="4" />
+
 None of this makes headless wrong. It makes the comparison a different shape than "which platform costs more per month," which is how it's often presented.
 
-## Who should choose which
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference-your-real-needs.png" alt="Choose traditional, headless, or a lightly decoupled setup based on launch speed, channels, and engineering capacity" />
-</figure>
+<h2 id="who-chooses">Who should choose which</h2>
 
 **Traditional makes sense when:** you have no dedicated front-end developer, your storefront requirements are well served by configurable themes, you need to launch in weeks, your catalogue and buying flow are conventional, or you'd rather spend limited engineering time on integrations and operations than on building UI.
 
@@ -72,7 +79,9 @@ That describes most SMB distributors, which is why the honest answer for a lot o
 
 A middle path exists and is frequently the right one. Keep an integrated storefront and decouple only what needs it, or use a platform with an API-first backend that also ships a usable default storefront — so you can start fast and decouple later if requirements change. Platform sales processes rarely present this, because it's harder to sell than a clean architectural choice.
 
-## How to decide without the architecture debate
+<Figure n="5" />
+
+<h2 id="decide">How to decide without the architecture debate</h2>
 
 Four questions, none of them about architecture:
 
@@ -81,25 +90,27 @@ Four questions, none of them about architecture:
 3. **How many surfaces are you actually delivering to?** One web storefront is a weak case for headless. Web plus mobile app plus field sales tool plus partner portal is a strong one.
 4. **What's your realistic launch deadline?** If it's inside three months with a small team, that constrains the decision regardless of architectural preference.
 
-## What actually matters more for B2B distributors
+<Figure n="6" />
+
+<InlineCta title="Is architecture really your constraint?" text="See a B2B storefront and API-first backend running on real pricing and quoting before you commit to a build." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="what-matters-more">What actually matters more for B2B distributors</h2>
 
 Here's the uncomfortable part for an architecture discussion: for most distributors, the storefront architecture is not where deals are won or lost.
 
 B2B distribution revenue typically turns on pricing accuracy, quote speed, inventory visibility and negotiation — not on how the catalogue page is rendered. A beautifully engineered headless storefront sitting on top of pricing that lives in a spreadsheet solves the wrong problem expensively.
 
+<Figure n="7" />
+
 If you're choosing between architectures and your reps are still building quotes by hand, the architecture decision isn't your highest-leverage one. It's worth being honest with yourself about where the actual constraint sits before committing to an expensive project in a different layer — a theme we also cover when comparing [ERP-first vs commerce-first architecture](/blog/erp-first-vs-commerce-first-architecture-in-b2b-what-actually-works).
 
-## Where Buyience sits
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference-start-simple.png" alt="Start with a ready B2B storefront and an API-first backend, then add custom frontends when you need them" />
-</figure>
+<h2 id="buyience">Where Buyience sits</h2>
 
 [Nova Core](/nova-core) is API-first — the commerce, pricing, quoting and order logic are exposed through APIs, so you can build a custom front end against them if you have the capacity and the requirement. But it also ships a usable [B2B storefront](/b2b-storefront), so you don't have to.
 
 That's the middle position described above, and it's deliberate: it lets a distributor start without front-end engineering and decouple later if the need becomes real, rather than committing to that cost upfront on the strength of an architecture argument.
 
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
+<Figure n="8" />
 
 ## FAQ: Headless vs Traditional B2B Commerce
 
@@ -126,5 +137,3 @@ No. Many platforms now support a decoupled front end while keeping backend compo
 ### Does storefront architecture affect B2B sales outcomes much?
 
 Less than most architecture discussions imply. For distributors, pricing accuracy, quote turnaround, inventory visibility and negotiation typically drive revenue more than storefront rendering. If quoting is still manual, that's usually the higher-leverage problem.
-
-Trying to work out whether architecture is actually your constraint? [Request a demo](/request-a-demo) and we'll give you a straight read.

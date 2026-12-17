@@ -1,6 +1,21 @@
+<KeyTakeaways>
+
+- Tally and Busy are built to record a sale once it has happened: the invoice, GST, ledger, stock movement and receivable.
+- Pricing each customer, getting quotes out, negotiating without losing margin, holding stock and buyer self-ordering all happen before the invoice. That is sales work.
+- Give each piece of data one owner: sales software until the order is confirmed, accounting from the invoice onwards.
+- You rarely need to replace Tally. Put sales software in front of it, with a one-way handoff that raises each invoice once and shows failures the same day.
+
+</KeyTakeaways>
+
+<Answer question="Where does accounting software end and sales software begin?">
+
+At the confirmed order. Everything before it (customer pricing, quotes, negotiation, discount approvals, committing stock and buyer ordering) is sales work. Everything from the invoice onwards (GST, ledgers, receivables and collections) belongs in accounting software such as Tally or Busy.
+
+</Answer>
+
 Tally and Busy are built to record a sale correctly once it has happened: the invoice, the GST, the ledger, the stock movement, the receivable. They are not built to help you win the sale: pricing each customer correctly, getting a quote out fast, negotiating without giving away margin, and letting buyers order without phoning you. If you are searching for a Tally alternative for sales, you probably don't need to replace Tally. You need something in front of it, with a clean handoff so the invoice still lands in your books. For the wider picture of what a B2B commerce system covers, see our guide to [what B2B ecommerce actually involves](/blog/what-is-b2b-ecommerce-a-complete-guide).
 
-## "We already use Tally for quotes"
+<h2 id="tally-for-quotes">"We already use Tally for quotes"</h2>
 
 Ask an Indian distributor how they quote and the answer is often "in Tally" or "in Busy". That is usually true, and it usually means one of three things:
 
@@ -8,9 +23,11 @@ Ask an Indian distributor how they quote and the answer is often "in Tally" or "
 - A proforma invoice is generated from the accounting software and sent as a PDF.
 - The accounting software is the only system the business has, so everything that looks like paperwork goes into it.
 
+<Figure n="1" />
+
 None of this is wrong. It works well at a certain size. The problem appears when the number of quotes, customers and price agreements grows, and the work that happens before anything is typed into Tally becomes the bottleneck. That work is sales, and accounting software was never designed to do it.
 
-## What Tally and Busy are built to do
+<h2 id="built-for">What Tally and Busy are built to do</h2>
 
 Both products are good at what they are for, and it is worth being precise about that.
 
@@ -18,11 +35,15 @@ TallyPrime's own guide to order management describes sales orders that link to d
 
 BUSY's documentation shows sales quotations that can be converted into sales invoices, along with sales orders through its order processing option. The same FAQ notes that orders do not affect accounts or inventory until they become a sales voucher.
 
+<Figure n="2" />
+
 So both products can hold a quote or an order. What they are built around is the voucher: a correct, compliant record of a transaction. That is exactly what you want from your books. It is not the same as a system for deciding what to quote, to whom, and how fast.
 
-## Where the sales work actually happens
+<h2 id="sales-work">Where the sales work actually happens</h2>
 
 Everything below happens before an invoice exists, and none of it is what accounting software is designed for.
+
+<Figure n="3" />
 
 **Deciding the price.** A distributor might have dozens of customers on different agreements: a contractor on one tier, a reseller on another, a large account with contract prices on fifty SKUs and volume breaks on the rest. Working out the right price for this customer, on this quantity, today, is a pricing problem. It needs [customer-specific pricing](/blog/how-b2b-teams-manage-customer-specific-pricing-at-scale) rules that resolve automatically, not a rep remembering what was agreed last year.
 
@@ -36,15 +57,13 @@ Everything below happens before an invoice exists, and none of it is what accoun
 
 **Following up.** Quotes that go unanswered need chasing. Somebody needs to see which quotes are open, which are about to expire, and which customers have gone quiet. That is a pipeline, and a ledger is not a pipeline.
 
-## A simple test: which system should own this?
+<h2 id="ownership">A simple test: which system should own this?</h2>
 
 The cleanest rule we know is this: sales software owns everything until the order is confirmed; accounting software owns everything from the invoice onwards. Each piece of data should have one owner, and the other system should read it rather than keep its own copy.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/where-accounting-software-ends-and-sales-software-begins-ownership.jpg" alt="Sales software owns the deal — pricing, quoting and discount approval — while accounting owns the books after the invoice" />
-</figure>
+<Figure n="4" />
 
-<div className="blog-table-wrap">
+<TableWrap>
   <table>
     <thead>
       <tr>
@@ -96,13 +115,15 @@ The cleanest rule we know is this: sales software owns everything until the orde
       </tr>
     </tbody>
   </table>
-</div>
+</TableWrap>
 
 If your current setup has the same data owned in two places, for example customer prices kept both in Tally and in a rep's spreadsheet, that is where errors come from. [Payment terms](/blog/net-30-60-90-terms-in-industrial-distribution-what-actually-works) are a clear case: sales can offer them, but accounting is what tracks what is actually owed.
 
-## Why "replace Tally" is the wrong question
+<h2 id="replace-tally">Why "replace Tally" is the wrong question</h2>
 
 Some sales software is pitched as a Tally replacement. For most small and mid-sized Indian distributors, that is the wrong move, for three reasons.
+
+<Figure n="5" />
 
 **First, your accounts team and your CA often work in Tally or Busy already.** Your GST filings, your audit trail and years of ledgers live there. Moving them has a real cost and very little upside for sales.
 
@@ -112,13 +133,13 @@ Some sales software is pitched as a Tally replacement. For most small and mid-si
 
 So if you landed here looking for a Tally alternative for B2B sales, the honest answer is: keep Tally for accounting, and look for sales software that sits in front of it.
 
-## How the handoff should work
+<InlineCta title="Keep your books. Fix the sale." text="We'll set up your price tiers and run a test quote with you, alongside your accounting software." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="handoff">How the handoff should work</h2>
 
 The value of separating sales and accounting depends entirely on the handoff. A badly built connection between the two creates the double entry it was meant to remove. A common reason integration projects fail is unclear system responsibilities rather than bad technology.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/where-accounting-software-ends-and-sales-software-begins-handoff.jpg" alt="Confirmed order flowing one way from sales software into accounting for the invoice, GST and ledger" />
-</figure>
+<Figure n="6" />
 
 Four principles keep it clean:
 
@@ -131,17 +152,13 @@ In practice, a clean handoff looks like this. A buyer requests a price. The rep 
 
 Ask any vendor exactly what moves, in which direction, how often, and what happens when it fails. Vague answers here become your accounts team's problem later.
 
-## Where Buyience fits, and what it is not
+<h2 id="buyience">Where Buyience fits, and what it is not</h2>
 
 Buyience is sales software for distributors. It covers the work before the invoice: [customer groups and price tiers](/pricing-and-margin-control) so each buyer gets their price, [AI-assisted quote drafting](/ai-quote-engine), a [Digital Sales Room](/digital-sales-room) where a deal is negotiated and an owner or manager can be brought in to approve a discount, [margin floor](/pricing-and-margin-control) enforcement with approvals and a price-change history, [multi-warehouse inventory](/inventory-management) with stock reserved when an order is placed, Net 30/60/90 terms, and a buyer portal where customers see their own prices and order history.
 
 It is not accounting software. It does not replace Tally or Busy, and we do not recommend moving your books.
 
 The split only works if the confirmed order can reach the system that already holds your ledgers. What should move, and in which direction, is the handoff above: the agreed order goes to accounting once, matched to the customer and items you already use, and the invoice, GST and receivable stay there. Before you plan that connection for Tally or Busy, ask exactly what is live today, how often it runs, and what happens when a record fails. You can see the systems Buyience connects to on the [integrations page](/integrations).
-
-## Keep your books. Fix the sale.
-
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required. Set up your price tiers and a test quote, or [book a demo](/request-a-demo) and we will walk through how Buyience works alongside your accounting software.
 
 ## FAQ: Accounting software and sales software
 

@@ -1,0 +1,45 @@
+{/* Source: Buyience_Solutions_Industry_Pages_Draft1.docx, page 4 (8 Dec 2026).
+VERIFY: CPQ configurator scope as of the Nov 2026 release (option types, dependency rules, pricing logic, whether rules are seller-configurable). Until confirmed, this page states only that the configurator exists.
+VERIFY: Buyience figures must match the live /pricing page.
+Link-thin by design: blog posts #42, #44 and #45 should link here when they publish. */}
+
+## The configuration is the catalogue
+
+A product with four options across six attributes is thousands of orderable variants. Maintaining that as a price list is impossible, so most manufacturers maintain it as a spreadsheet and a person who understands the spreadsheet. We cover this in more depth in [CPQ for manufacturers: ending the SKU explosion spreadsheet marathon](/blog/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon).
+
+That produces two costs. Quotes wait on the one person who can price them. And the price that person produces is not reliably the price the next person would produce.
+
+## How Buyience handles it
+
+- **Configurable products in the quote** — Buyience includes a [CPQ configurator](/cpq-configurator) for option-based products, so a configured product can be quoted without a separate spreadsheet.
+- **Pricing per distributor, applied automatically** — Customer groups and price tiers hold the terms you have agreed with each distributor, so the quote reflects the agreement without a lookup.
+- **A margin floor on configured products** — Set the floor and it is enforced at the line before the quote is sent. Exceptions route for approval, and every price change is recorded, on every plan. On configured products this matters more than on a price list, because the cost basis moves with the configuration. See [pricing and margin control](/pricing-and-margin-control).
+- **Negotiation with the margin visible** — When a distributor counters, the rep sees a suggested price, the margin the counter produces and response options, and can bring a senior in to approve. See the [Digital Sales Room](/digital-sales-room).
+- **Quote through to order and stock** — Orders carry through from the quote, purchase orders link to incoming stock, and stock is reserved at order placement. See [order management](/order-management).
+- **Distributors who reorder themselves** — A portal with each distributor's own prices and order history. See the [B2B storefront](/b2b-storefront).
+
+## Where Buyience is not the answer
+
+Buyience does not run production planning, MRP or shop-floor scheduling, and it is not an ERP. If you need the quote to drive a works order, Buyience covers the quoting and order side and hands off to the system that runs production.
+
+If you sell several brands and need a storefront for each, Buyience runs one storefront per account today.
+
+## Pricing
+
+Founding pricing for the first 100 customers: Grow at ₹5,999 / $99 per month and Pro at ₹9,999 / $179 per month. Monthly, with no lock-in, no setup fee and no per-order fee.
+
+[See pricing](/pricing) or [request a demo](/request-a-demo).
+
+## FAQ
+
+### Is Buyience an ERP or MRP system?
+
+No. Buyience covers quoting, negotiation, margin control, orders and inventory on the sales side. It does not run production planning, MRP or shop-floor scheduling.
+
+### Can it price configurable products?
+
+Buyience includes a CPQ configurator for option-based products. The best way to check it against your own products is a [demo](/request-a-demo).
+
+### Can distributors see their own agreed prices?
+
+Yes. Customer groups and price tiers hold the terms agreed with each distributor, and the portal shows each one their own prices and order history.

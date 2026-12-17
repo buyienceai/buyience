@@ -1,3 +1,17 @@
+<KeyTakeaways>
+
+- A custom gift quote is a configuration: decoration method, colours, locations, setup, variant split, packaging and turnaround all interact.
+- Keep fixed costs (setup, origination) separate from per-unit costs, so a quantity change is an adjustment, not a rebuild.
+- Write decoration and variant-split rules once: setup basis, run cost, breaks, minimums and when setup repeats.
+- Quote the date with the price against stock you can promise, and check the margin floor on the fully configured cost before the quote goes out.
+
+</KeyTakeaways>
+
+<Answer question="How do you quote custom-branded corporate gifts without a spreadsheet?">
+
+Define your cost components as rules instead of rebuilding them per quote. Separate fixed setup costs from per-unit costs, model each decoration method's setup basis, run cost, breaks and minimums, and decide once whether breaks apply to the total or per variant and when setup repeats. Then a rep picks options, the price resolves, lead time and rush tiers are quoted with it, revisions change one input, and the margin floor is checked on the full configured cost before sending.
+
+</Answer>
 
 
 A client asks for 400 branded water bottles. Two colours in the logo, printed on one side, split across three bottle colours, delivered before an event in five weeks.
@@ -6,7 +20,7 @@ That's a single sentence, and pricing it correctly involves at least six indepen
 
 The problem isn't that this is hard. It's that it's hard every single time, and the logic gets rebuilt from scratch for each quote rather than existing anywhere permanent.
 
-## Why custom gift quoting resists spreadsheets specifically
+<h2 id="why-spreadsheets">Why custom gift quoting resists spreadsheets specifically</h2>
 
 Standard B2B quoting is largely a lookup: find the product, apply the customer's price, multiply by quantity. Custom-branded gifting is a configuration — the price depends on choices that interact with each other, and the number of possible combinations grows multiplicatively rather than additively.
 
@@ -23,26 +37,22 @@ Consider what actually varies in a single order:
 
 A spreadsheet can hold all of these. What it can't easily do is encode the relationships between them — that setup fees scale with colours multiplied by locations, that some decoration methods have per-colour costs and others don't, that a variant split may trigger a minimum-per-variant that changes the effective quantity break. Those relationships end up living in the head of whoever builds the quotes.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet-custom-quoting-is-a-confiquration-problem.png" alt="Custom gift quoting is a configuration problem, not a simple price lookup" />
-</figure>
+<Figure n="1" />
 
-## Separate fixed costs from per-unit costs
+<h2 id="fixed-vs-unit">Separate fixed costs from per-unit costs</h2>
 
 The single most useful structural distinction in custom gift quoting is between costs that scale with quantity and costs that don't.
 
-- **Fixed costs** — Occur once per order regardless of quantity: screen setup, digitising an embroidery file, plate origination, colour matching, sampling. These are the reason small custom orders have surprisingly high per-unit prices — a £60 setup fee across 50 units is £1.20 per unit; across 500 units it's £0.12.
+- **Fixed costs** — Occur once per order regardless of quantity: screen setup, digitising an embroidery file, plate origination, colour matching, sampling. These are the reason small custom orders have surprisingly high per-unit prices — a ₹3,000 setup fee across 50 units is ₹60 per unit; across 500 units it's ₹6.
 - **Per-unit costs** — Scale directly: the base product, the decoration run cost per piece, individual packaging, per-unit handling.
 
 Blending these into a single per-unit number — which is what most spreadsheet quotes end up producing — creates two problems. First, it makes quantity changes require a full recalculation rather than a simple adjustment, because the fixed portion doesn't scale. Second, it makes the quote hard for a client to interrogate. When a client asks "what if we did 600 instead of 400," a quote with separated components answers that instantly and shows why the per-unit price improves. A blended one requires starting over.
 
 Structure the quote so these are distinct line components even if the client ultimately sees a per-unit price. The internal separation is what makes revision fast.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet-the-true-cost-behind-a-custom-gift-quote.png" alt="The true cost behind a custom gift quote: fixed setup fees plus per-unit run costs" />
-</figure>
+<Figure n="2" />
 
-## Model decoration as a rule set, not a lookup
+<h2 id="decoration-rules">Model decoration as a rule set, not a lookup</h2>
 
 Decoration pricing is where the real complexity lives, and it's worth encoding once rather than reconstructing per quote. For each method you offer, define:
 
@@ -57,11 +67,9 @@ Once these exist as rules, a quote becomes: pick the method, specify colours and
 
 This is the core of what [CPQ (configure, price, quote)](/cpq-configurator) means in a gifting context — the "configure" step is doing real work, not just choosing a product.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet-define-the-decoration-rules-once.png" alt="Define decoration pricing rules once so every quote resolves from configuration options" />
-</figure>
+<Figure n="3" />
 
-## Handle variant splits explicitly
+<h2 id="variant-splits">Handle variant splits explicitly</h2>
 
 Splitting an order across variants — three bottle colours, four apparel sizes — is standard in gifting and a common source of quoting errors.
 
@@ -73,19 +81,19 @@ The questions that need explicit answers in your pricing rules:
 
 These rules are stable across quotes. Encoding them once means every quote applies them correctly, rather than depending on the rep remembering the exception for a particular product line.
 
-## Build lead time into the quote, not alongside it
+<Figure n="4" />
+
+<h2 id="lead-time">Build lead time into the quote, not alongside it</h2>
 
 For gifting, delivery timing is frequently a hard constraint tied to an event, and a quote that doesn't address it is incomplete. Lead time is itself a function of the configuration: decoration method affects production time, variant splits can extend it, rush production carries a surcharge, and the underlying stock may or may not be available.
 
 Treating turnaround as a quotable component — with rush tiers priced explicitly — means a client asking "can we get this two weeks earlier" gets a straight answer with a price attached, rather than a promise someone has to check on later and possibly retract.
 
-This connects to inventory: a quote should be built against available-to-promise stock, not catalogue availability. Committing to a date without confirming the base product can actually be sourced in time is where [gifting quotes](/corporate-gifting) turn into fulfilment problems, a pattern covered further in our post on [managing custom and bulk gift orders](/blog/managing-custom-and-bulk-orders-for-corporate-gift-programs).
+This connects to inventory: a quote should be built against available-to-promise stock, not catalogue availability. Committing to a date without confirming the base product can actually be sourced in time is where [gifting quotes](/solutions/corporate-gifting) turn into fulfilment problems, a pattern covered further in our post on [managing custom and bulk gift orders](/blog/managing-custom-and-bulk-orders-for-corporate-gift-programs).
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet-a-quote-is-more-than-just-a-price.png" alt="A custom gift quote is more than a price — it includes lead time, configuration, and delivery constraints" />
-</figure>
+<Figure n="5" />
 
-## Make revisions cheap
+<h2 id="revisions">Make revisions cheap</h2>
 
 Custom gift quotes get revised. The client changes quantity, drops a colour, adds a second imprint location, asks for individual gift boxing instead of bulk pack. In a spreadsheet workflow, each revision is a substantial rebuild — which means revisions are slow, which means the deal slows down, and each rebuild is a fresh opportunity for an arithmetic error.
 
@@ -93,23 +101,23 @@ When the configuration logic is encoded, a revision is a change to one input. Qu
 
 Fast, accurate revision is also a competitive advantage in its own right: the supplier who can answer three what-ifs in one call frequently wins over the one who needs to come back tomorrow with each.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/how-to-quote-custom-branded-corporate-gifts-without-a-spreadsheet-make-revision-cheap.png" alt="Encoded configuration rules make quote revisions cheap and fast" />
-</figure>
+<Figure n="6" />
 
-## Keep margin visible through the configuration
+<InlineCta title="Answer the what-if on the call" text="See a custom bottle quote reprice from 400 to 600 units in one edit, with setup, breaks and margin moving together." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="margin">Keep margin visible through the configuration</h2>
 
 Because custom gift quotes stack several cost components, margin can erode without it being obvious. A rep absorbs a setup fee to win the deal, discounts the per-unit rate slightly, and throws in upgraded packaging — each individually small, cumulatively meaningful.
 
 The protection is the same principle that applies across [B2B pricing](/pricing): a margin floor calculated on the full configured cost, visible at the moment of quoting, with anything below it routed for approval. Checking margin after the quote is sent is checking too late.
 
-## How Nova Core handles custom gift quoting
+<Figure n="7" />
+
+<h2 id="nova-core">How Nova Core handles custom gift quoting</h2>
 
 Nova Core's CPQ treats custom configuration as structured data — decoration method, colour and location counts, setup fees, variant splits, packaging, and turnaround all defined as rules that resolve automatically when a rep configures a quote. Fixed and per-unit costs stay separated internally, so a quantity change or a specification revision recalculates in seconds. Margin floors apply to the fully configured cost, and the accepted configuration carries through to the order without re-entry, so what was quoted is what gets produced.
 
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
-
-Quoting custom-branded gifts with complex decoration or variant structures? [Request a demo](/request-a-demo) and we'll map your configuration rules.
+<Figure n="8" />
 
 ## FAQ: Quoting Custom-Branded Corporate Gifts
 

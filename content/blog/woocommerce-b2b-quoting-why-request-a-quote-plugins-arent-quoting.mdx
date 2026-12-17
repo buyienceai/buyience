@@ -1,4 +1,21 @@
- WooCommerce has no native request-a-quote flow, so merchants add a plugin. Those plugins solve the capture problem well — a buyer submits a quote request, it lands in an admin dashboard. What almost none of them do is price it. The merchant still sets each price by hand. That's the manual quoting problem with a tidier inbox, and it gets more expensive as B2B volume grows, not less.
+<KeyTakeaways>
+
+- WooCommerce has no native request-a-quote flow, customer-specific pricing, trade approval, minimum order quantities or invoice terms, so B2B stores add five or six plugins.
+- Request-a-quote plugins automate capture: the request arrives structured in a dashboard. A person still works out every price by hand.
+- Manual pricing scales with staff time, drifts between people and hides margin, so it gets worse as B2B volume grows.
+- Plugins are fine while price is a lookup. Once it is a calculation, move pricing and quoting into a system and keep WooCommerce as the storefront.
+
+</KeyTakeaways>
+
+<Answer question="Do WooCommerce request-a-quote plugins automate B2B quoting?">
+
+No. They automate capture: a buyer submits a quote request and it lands in an admin dashboard. The merchant still sets each price by hand, checking the customer's tier, volume breaks, current cost and margin. That is manual quoting with a tidier inbox.
+
+</Answer>
+
+WooCommerce has no native request-a-quote flow, so merchants add a plugin. Those plugins solve the capture problem well — a buyer submits a quote request, it lands in an admin dashboard. What almost none of them do is price it. The merchant still sets each price by hand. That's the manual quoting problem with a tidier inbox, and it gets more expensive as B2B volume grows, not less.
+
+<h2 id="gaps">What WooCommerce leaves to plugins</h2>
 
 WooCommerce runs an enormous number of stores, and a growing share of them sell to businesses as well as consumers. The platform handles that about as well as you would expect from software designed for one product, one price, one buyer.
 
@@ -6,7 +23,7 @@ The gaps are well documented. WooCommerce has no built-in way to show [different
 
 None of that is a criticism. WooCommerce was built for retail, it's open, and the plugin ecosystem exists precisely so people can extend it. The question is what you end up with once you have.
 
-## The stack that results
+<h2 id="stack">The stack that results</h2>
 
 A WooCommerce store selling B2B typically accumulates something like this:
 
@@ -17,11 +34,13 @@ A WooCommerce store selling B2B typically accumulates something like this:
 - a payment-terms or invoice plugin, for Net 30
 - sometimes a wholesale order form, for fast bulk entry
 
+<Figure n="1" />
+
 Each of these works. Collectively they are five or six plugins from four or five vendors, each with its own settings screen, its own update cycle and its own idea of what a customer is.
 
 The practical consequence is that your pricing logic is now distributed across several plugins that do not know about each other. The wholesale plugin knows a customer's tier. The quote plugin does not necessarily apply it. The MOQ plugin enforces a minimum that may or may not interact correctly with a tiered price break. Nobody owns the whole picture.
 
-## The specific gap: capture is not quoting
+<h2 id="capture">The specific gap: capture is not quoting</h2>
 
 This is the part worth being precise about, because it's where the real cost sits.
 
@@ -39,15 +58,15 @@ So the plugin has replaced an inbox with a dashboard. That's a genuine improveme
 
 Every one of those steps is manual judgement over data the system already holds somewhere — just not anywhere the quote screen can reach. That's [manual quoting](/blog/spreadsheet-to-quote-why-manual-b2b-quoting-is-costing-you-deals) with a tidier inbox.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting-capture-is-not-quoting.png" alt="Capture is not quoting: buyer submits a request, it lands in admin, pricing is calculated manually, then the quote is sent" />
-</figure>
+<Figure n="2" />
 
-## Why this gets worse rather than better
+<h2 id="worse">Why this gets worse rather than better</h2>
 
 Most merchants adopt this stack when B2B is a small side of the business, and at that scale it's entirely reasonable. Ten quote requests a month is an afternoon's work.
 
 Three things change as B2B grows.
+
+<Figure n="3" />
 
 **Quote volume scales linearly with staff time.** Because pricing is manual, doubling quote requests roughly doubles the hours spent pricing them. There is no efficiency to find, because the work is the same work each time.
 
@@ -57,15 +76,19 @@ Three things change as B2B grows.
 
 That third point is the one with money attached, and it's invisible by design: a manually priced quote looks exactly as confident as a correctly priced one.
 
-## When the plugin stack is genuinely fine
+<InlineCta title="Pricing WooCommerce quotes by hand?" text="We'll show you what changes when tiers, breaks and margin floors resolve before a quote goes out." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="when-fine">When the plugin stack is genuinely fine</h2>
 
 Worth saying plainly, because the answer isn't always "buy something else."
+
+<Figure n="4" />
 
 Stay as you are if your B2B pricing is simple — one trade price per product, or a flat percentage off retail for all trade customers. If your quote requests are occasional rather than constant. If your catalogue is small enough that the person pricing quotes genuinely knows the right number without looking it up. If B2B is a small share of revenue and you'd rather spend effort elsewhere.
 
 That describes a lot of WooCommerce stores, and for them, plugins are the correct answer.
 
-## What changes the calculation
+<h2 id="calculation">What changes the calculation</h2>
 
 The stack stops being adequate at a fairly specific point: when pricing stops being a lookup and becomes a calculation.
 
@@ -73,19 +96,18 @@ If a given customer's price depends on their tier and the quantity and a contrac
 
 The alternative isn't necessarily replacing WooCommerce. For a lot of merchants the storefront is working fine; it's the pricing and quoting layer underneath that has outgrown the plugin approach. Keeping the front end and moving that logic to a system built for it is a smaller, less disruptive project than a [replatform](/blog/when-to-replace-your-legacy-b2b-ecommerce-platform), and it leaves your theme, content and SEO alone.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/woocommerce-b2b-quoting-why-request-a-quote-plugins-arent-quoting-upgrade-the-quoting-layer.png" alt="Keep WooCommerce for the storefront and upgrade quoting with Nova Core for customer-specific pricing, margin floors, and quote-to-order" />
-</figure>
+<Figure n="5" />
 
-## Where Buyience fits
+<h2 id="buyience">Where Buyience fits</h2>
 
 Buyience's [WordPress plugin](/wordpress-plugin-buyience-novacore-b2b-quote-engine) connects a WooCommerce storefront to [Nova Core](/nova-core), so the quoting and pricing logic runs in a system designed for it while WooCommerce continues to serve the storefront.
+
+<Figure n="6" />
 
 What that means in practice: customer tier, volume breaks and contract rates resolve automatically rather than being applied by hand, [margin floors](/pricing-and-margin-control) are enforced before a quote goes out rather than reviewed afterwards, and an accepted quote becomes an order without anyone retyping it.
 
 The storefront stays yours. The part that changes is what happens after someone asks for a price.
 
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
 
 ## FAQ: WooCommerce B2B Quoting
 
@@ -112,5 +134,3 @@ When pricing is a lookup rather than a calculation — one trade price per produ
 ### Do I have to leave WooCommerce to fix the quoting problem?
 
 Not necessarily. If the storefront is working, the issue is usually the pricing and quoting layer behind it. Moving that logic to a system built for it, while keeping WooCommerce as the front end, is a smaller project than replatforming and leaves your theme, content and SEO untouched.
-
-Running B2B on WooCommerce and pricing quotes by hand? [Request a demo](/request-a-demo) and we'll show you what the plugin changes.

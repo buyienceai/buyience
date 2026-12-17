@@ -14,6 +14,10 @@ import {
   getRelatedPosts,
 } from "../lib/posts";
 import { getPostMdxSource } from "../lib/mdx";
+import { getBlogGuide } from "../data/guides";
+import { parseBlogFaq } from "../lib/parseBlogFaq";
+import { buildGuideJsonLd } from "../lib/guideJsonLd";
+import GuideArticle from "../components/guide/GuideArticle";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -30,6 +34,38 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const url = `/blog/${post.slug}`;
   const indexing = isSeoIndexingEnabled();
+  const guide = getBlogGuide(post.slug);
+  if (guide) {
+    const hero = guide.images[0];
+    const ogTitle = guide.seoTitle.replace(/\s*\|\s*Buyience$/, "");
+    return {
+      title: { absolute: guide.seoTitle },
+      description: guide.metaDescription,
+      authors: [{ name: post.authorName }],
+      keywords: guide.keywords,
+      robots: seoRobots(),
+      ...(indexing ? { alternates: { canonical: url } } : {}),
+      openGraph: {
+        title: ogTitle,
+        description: guide.metaDescription,
+        siteName: "Buyience",
+        ...(indexing ? { url } : {}),
+        type: "article",
+        publishedTime: post.publishedAt,
+        modifiedTime: guide.updatedAt,
+        section: guide.articleSection,
+        tags: guide.tags,
+        authors: [post.authorName],
+        images: [{ url: hero.src, width: hero.width ?? 1600, height: hero.height ?? 900, alt: hero.alt }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: ogTitle,
+        description: guide.metaDescription,
+        images: [hero.src],
+      },
+    };
+  }
   return {
     title: { absolute: post.title },
     description: post.description,
@@ -63,6 +99,34 @@ export default async function BlogPostPage({ params }: PageProps) {
   const related = getRelatedPosts(slug, 3);
 
   const siteUrl = getSiteUrl();
+
+  const guide = getBlogGuide(slug);
+  if (guide && source) {
+    const { body, faqItems } = parseBlogFaq(source);
+    const guideJsonLd = isSeoIndexingEnabled()
+      ? buildGuideJsonLd(post, guide, faqItems, siteUrl)
+      : null;
+    return (
+      <MarketingLayout mainClassName="blog-guide-page" cta={false}>
+        {guideJsonLd ? (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd).replace(/</g, "\\u003c") }}
+          />
+        ) : null}
+        <GuideArticle
+          post={post}
+          guide={guide}
+          body={body}
+          faqItems={faqItems}
+          prev={prev}
+          next={next}
+          related={related}
+        />
+      </MarketingLayout>
+    );
+  }
+
   const jsonLd = isSeoIndexingEnabled()
     ? {
         "@context": "https://schema.org",

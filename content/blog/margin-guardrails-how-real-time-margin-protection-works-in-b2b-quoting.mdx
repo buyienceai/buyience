@@ -1,4 +1,17 @@
- A margin floor is a computed threshold enforced at the moment a price is set, not a policy anyone is asked to remember. Whether it actually protects anything comes down to three things most implementations get wrong: which cost basis it's calculated from, whether it's enforced per line or on the blended quote total, and whether breaching it is a soft warning or a routed approval. Get those wrong and you have a number that produces confidence without protection.
+<KeyTakeaways>
+
+- A margin policy is checked after the deal. A margin floor is enforced when the rep sets the price, the only point where the outcome can still change.
+- The cost basis decides whether the floor protects anything. Include freight and duty, and know how often the cost refreshes.
+- Check every line, not the blended quote total, or a profitable quote can hide a line sold below cost.
+- Route below-floor prices for fast approval. Warnings get clicked through and hard blocks get worked around.
+
+</KeyTakeaways>
+
+<Answer question="How does real-time margin protection work in B2B quoting?">
+
+A margin floor is a minimum margin computed per line from a cost basis and checked the moment a rep sets a price, before the quote is sent. Whether it protects anything depends on three choices: which cost it uses, whether it is enforced per line or on the quote total, and whether a breach is a dismissible warning or a routed approval.
+
+</Answer>
 
 Most distributors have a margin policy. Far fewer have a margin floor.
 
@@ -6,7 +19,7 @@ The difference is enforcement timing. A policy is a target people are asked to h
 
 That timing distinction is the whole thing. Margin reviewed monthly tells you what you lost. Margin enforced at quote time is the only point in the process where the outcome can still change.
 
-## What a margin floor actually is
+<h2 id="what-is">What a margin floor actually is</h2>
 
 A floor is a minimum acceptable margin, expressed per line item, computed from a cost basis and compared against the price a rep is proposing. Three components:
 
@@ -18,7 +31,9 @@ A floor is a minimum acceptable margin, expressed per line item, computed from a
 
 Each of those is a decision, and the quality of the protection depends far more on those decisions than on having the feature at all.
 
-## The cost basis question nobody asks early enough
+<Figure n="1" />
+
+<h2 id="cost-basis">The cost basis question nobody asks early enough</h2>
 
 This is where margin floors most often fail quietly, so it's worth being specific.
 
@@ -32,6 +47,8 @@ A floor computed against the wrong cost produces a number that looks like protec
 
 **Standard cost.** A set figure, periodically revised. Predictable, but only as good as the revision discipline — a standard cost set last January in a category where steel has since moved is actively misleading.
 
+<Figure n="2" />
+
 Two things sit on top of whichever you choose:
 
 **Landed versus unit cost.** If freight, duty, and handling aren't in the cost basis, your floor is too low by exactly that amount. For heavy or imported goods, that gap is not small.
@@ -40,11 +57,9 @@ Two things sit on top of whichever you choose:
 
 Decide the cost basis deliberately, write down what it is, and know how often it refreshes.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-margin-floor.png" alt="The cost basis behind every margin floor: choose a cost method, add landed-cost elements, then set the floor on true landed cost" />
-</figure>
+<Figure n="3" />
 
-## Line level, not quote level
+<h2 id="line-level">Line level, not quote level</h2>
 
 A floor applied to the blended margin of an entire quote is close to no floor at all.
 
@@ -52,11 +67,9 @@ On a multi-line quote, a healthy-margin line averages out a loss-making one. The
 
 Line-level enforcement checks every line independently. The quote total may still be reported, but the constraint binds per item — so instead of "this quote is thin," a rep sees which line is the problem and adjusts that one rather than discounting everything further to compensate.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-check-every-line.png" alt="Check every line, not just the total: quote-level blended margin can look fine while line-level enforcement flags a below-floor item" />
-</figure>
+<Figure n="4" />
 
-## What should happen at the moment of breach
+<h2 id="breach">What should happen at the moment of breach</h2>
 
 Three options, and the choice matters more than it appears.
 
@@ -68,7 +81,11 @@ Three options, and the choice matters more than it appears.
 
 Approval has to be fast, though. If sign-off takes a day, reps avoid triggering it — quoting just above the floor regardless of whether that's the right price, or taking the conversation offline. An approval path actioned in minutes rather than hours is what keeps the mechanism from being routed around.
 
-## The audit trail is half the value
+<Figure n="5" />
+
+<InlineCta title="See a below-floor line route for approval" text="Watch a line-level floor flag one line, route it to a manager and record the reason, on a live quote." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="audit">The audit trail is half the value</h2>
 
 A floor stops individual bad quotes. The record of what happened to it is what tells you whether your pricing is drifting.
 
@@ -82,11 +99,9 @@ A price-change history — every price set, by whom, against what floor, with an
 
 That last point matters, because margin tooling is easily read as surveillance. The framing that survives contact with a sales team is that the floor protects the rep too — it lets them say "I can't go below this" with institutional backing rather than personal judgement.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-leave-a-trail.png" alt="Every price change should leave a trail: audit history of pricing, margin floor checks, overrides, and approval reasons" />
-</figure>
+<Figure n="6" />
 
-## Decisions you have to make, whatever tool you use
+<h2 id="decisions">Decisions you have to make, whatever tool you use</h2>
 
 **One floor or many?** A single company-wide percentage is simple and wrong for at least one category. Floors by product category, and sometimes by customer tier, reflect reality better at the cost of more maintenance.
 
@@ -98,7 +113,7 @@ That last point matters, because margin tooling is easily read as surveillance. 
 
 **How often does it get reviewed?** Costs move. A floor set once and never revisited becomes either an obstruction or a false reassurance, and which one it becomes is just a function of which way costs went.
 
-## How to set your first floor
+<h2 id="first-floor">How to set your first floor</h2>
 
 If you're starting from no floor at all, don't model the whole catalogue.
 
@@ -107,19 +122,13 @@ If you're starting from no floor at all, don't model the whole catalogue.
 3. **Set the floor from historical outcomes, not aspiration.** Look at what margins you've actually achieved on that category over the last year. Setting a floor above what you've ever achieved guarantees an override on every quote, which trains everyone to treat the floor as noise.
 4. **Run it in observe mode first.** Log which quotes would have breached without blocking anything. A few weeks of that tells you whether the floor is calibrated before it starts creating friction. Then turn on approval routing, and expand once the first category is behaving.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting-start-small.png" alt="Start small, validate, then expand: choose a high-volume category, establish landed cost, observe breaches, enable approval routing, then expand" />
-</figure>
+<Figure n="7" />
 
-## How Nova Core implements this
+<h2 id="buyience">How Nova Core implements this</h2>
 
 [Margin floor](/pricing-and-margin-control) enforcement, approval routing and price-change history are live in [Nova Core](/nova-core). Floors are enforced at line level, a quote below floor routes for approval rather than being silently sent or hard-blocked, and the margin-floor audit log is included on every plan rather than reserved for higher tiers — the record is only useful if it's complete.
 
 For negotiated deals, a rep can bring an owner, manager or senior colleague into the [Digital Sales Room](/digital-sales-room) to approve a discount and continue the negotiation in the same place, so the approval doesn't pull the deal out of the conversation it's happening in.
-
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
-
-*Want to see how line-level floors and approval routing behave on a live quote? [Request a demo](/request-a-demo).*
 
 ## FAQ: Margin Guardrails in B2B Quoting
 

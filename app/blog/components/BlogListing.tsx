@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { Search, X } from "lucide-react";
 import type { BlogPost } from "../data/posts";
 import { blogCategories, type BlogCategoryId } from "../data/categories";
 import BlogCategories from "./BlogCategories";
@@ -10,6 +11,8 @@ type Props = {
   posts: BlogPost[];
   counts: Record<BlogCategoryId, number>;
 };
+
+const PAGE_SIZE = 9;
 
 /**
  * Parse publish dates as UTC calendar days for stable client-side ordering.
@@ -29,61 +32,129 @@ function byPublishedAtDesc(a: BlogPost, b: BlogPost): number {
 
 export default function BlogListing({ posts, counts }: Props) {
   const [active, setActive] = useState<BlogCategoryId>("all");
+  const [query, setQuery] = useState("");
+  const [visible, setVisible] = useState(PAGE_SIZE);
 
-  // Always sort by publish date DESC before filter / featured / count UI.
   const sortedPosts = useMemo(
     () => [...posts].sort(byPublishedAtDesc),
     [posts],
   );
 
   const filtered = useMemo(() => {
-    const list =
-      active === "all"
-        ? sortedPosts
-        : sortedPosts.filter((p) => p.category === active);
-    return [...list].sort(byPublishedAtDesc);
-  }, [sortedPosts, active]);
+    const q = query.trim().toLowerCase();
+    return sortedPosts.filter((p) => {
+      if (active !== "all" && p.category !== active) return false;
+      if (!q) return true;
+      return (
+        p.title.toLowerCase().includes(q) ||
+        p.excerpt.toLowerCase().includes(q) ||
+        p.categoryLabel.toLowerCase().includes(q)
+      );
+    });
+  }, [sortedPosts, active, query]);
 
-  // Featured slot = newest in the current filtered set (date is source of truth).
-  const featured = filtered[0];
-  const gridPosts = useMemo(
-    () => (featured ? filtered.filter((p) => p.slug !== featured.slug) : filtered),
-    [filtered, featured],
-  );
+  const shown = filtered.slice(0, visible);
+  const hasFilters = active !== "all" || query.trim() !== "";
+  const activeLabel =
+    active === "all"
+      ? "All posts"
+      : (blogCategories.find((c) => c.id === active)?.label ?? "Posts");
 
-  const showFeatured = Boolean(featured) && filtered.length > 0;
+  const changeCategory = (id: BlogCategoryId) => {
+    setActive(id);
+    setVisible(PAGE_SIZE);
+  };
+
+  const changeQuery = (value: string) => {
+    setQuery(value);
+    setVisible(PAGE_SIZE);
+  };
+
+  const resetFilters = () => {
+    setActive("all");
+    setQuery("");
+    setVisible(PAGE_SIZE);
+  };
 
   return (
     <section className="blog-listing" aria-label="Blog posts">
       <div className="container">
-        <BlogCategories
-          categories={blogCategories}
-          counts={counts}
-          active={active}
-          onChange={setActive}
-        />
+        <div className="blog-layout">
+          <aside className="blog-sidebar">
+            <BlogCategories
+              categories={blogCategories}
+              counts={counts}
+              active={active}
+              onChange={changeCategory}
+            />
+          </aside>
 
-        {showFeatured && featured ? (
-          <div className="blog-featured-wrap">
-            <BlogCard post={featured} variant="featured" />
+          <div className="blog-main">
+            <div className="blog-main-head">
+              <h2 className="blog-main-title">{activeLabel}</h2>
+              <label className="blog-search">
+                <Search className="blog-search-icon" aria-hidden="true" />
+                <span className="sr-only">Search posts</span>
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => changeQuery(e.target.value)}
+                  placeholder="Search posts"
+                  autoComplete="off"
+                />
+                {query && (
+                  <button
+                    type="button"
+                    className="blog-search-clear"
+                    onClick={() => changeQuery("")}
+                    aria-label="Clear search"
+                  >
+                    <X aria-hidden="true" />
+                  </button>
+                )}
+              </label>
+            </div>
+
+            {shown.length > 0 ? (
+              <>
+                <div className="blog-grid">
+                  {shown.map((post, i) => (
+                    <BlogCard key={post.slug} post={post} priority={i < 3} />
+                  ))}
+                </div>
+
+                <div className="blog-more">
+                  <p className="blog-count-line" aria-live="polite">
+                    Showing {shown.length} of {filtered.length} posts
+                  </p>
+                  {filtered.length > shown.length && (
+                    <button
+                      type="button"
+                      className="blog-more-btn"
+                      onClick={() => setVisible((v) => v + PAGE_SIZE)}
+                    >
+                      See more posts
+                    </button>
+                  )}
+                </div>
+              </>
+            ) : (
+              <div className="blog-empty" role="status">
+                <strong>No posts found</strong>
+                <span>Try another category or a different search.</span>
+                {hasFilters && (
+                  <button
+                    type="button"
+                    className="blog-reset"
+                    onClick={resetFilters}
+                  >
+                    Reset filters
+                  </button>
+                )}
+              </div>
+            )}
           </div>
-        ) : null}
-
-        {gridPosts.length > 0 ? (
-          <div className="blog-grid">
-            {gridPosts.map((post) => (
-              <BlogCard key={post.slug} post={post} />
-            ))}
-          </div>
-        ) : !showFeatured ? (
-          <p className="blog-empty">
-            <strong>Nothing in this category yet.</strong> Try another filter, or browse all posts.
-          </p>
-        ) : null}
-
-        <p className="blog-count-line">
-          Showing {filtered.length} of {sortedPosts.length} posts
-        </p>
+        </div>
       </div>
     </section>
   );

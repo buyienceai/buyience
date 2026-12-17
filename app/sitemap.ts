@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/app/blog/lib/posts";
 import { getSiteUrl, isSeoIndexingEnabled } from "@/lib/seo";
+import { contentPagePath, contentPages } from "@/lib/content-pages/registry";
 
 const STATIC_ROUTES = [
   "/",
@@ -33,6 +34,7 @@ const STATIC_ROUTES = [
   "/refund-policy",
   "/corporate-gifting",
   "/industrial-packaging",
+  "/compare",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -50,5 +52,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: post.publishedAt ? new Date(post.publishedAt) : undefined,
   }));
 
-  return [...staticEntries, ...blogEntries];
+  const contentEntries: MetadataRoute.Sitemap = contentPages.map((page) => ({
+    url: `${siteUrl}${contentPagePath(page)}`,
+    lastModified: new Date(page.updatedAt),
+  }));
+
+  return [...staticEntries, ...contentEntries, ...blogEntries];
 }

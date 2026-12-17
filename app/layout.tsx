@@ -11,7 +11,24 @@ import { CurrencyProvider } from "@/components/CurrencyProvider";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { buyienceConsentTheme } from "@/lib/c15t-theme";
 import { getSiteUrl, isSeoIndexingEnabled, seoRobots } from "@/lib/seo";
+import { NavDataProvider } from "@/components/NavDataProvider";
+import type { NavLatestPost } from "@/components/navConfig";
+import { getAllPosts } from "@/app/blog/lib/posts";
 import "./globals.css";
+
+/** Newest published post for the Resources mega-menu feature card. */
+function navLatestPost(): NavLatestPost | null {
+  const post = getAllPosts()[0];
+  if (!post) return null;
+  return {
+    slug: post.slug,
+    title: post.title,
+    coverImage: post.coverImage,
+    coverImageAlt: post.coverImageAlt,
+    readingTime: post.readingTime,
+    categoryLabel: post.categoryLabel,
+  };
+}
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -88,7 +105,9 @@ export default function RootLayout({
         <ConsentTheme theme={buyienceConsentTheme} />
         {/* Not awaited: page streams while consent resolves; optional tags stay denied until then. */}
         <ConsentRoot state={resolveConsent()}>
-          <CurrencyProvider>{children}</CurrencyProvider>
+          <NavDataProvider latestPost={navLatestPost()}>
+            <CurrencyProvider>{children}</CurrencyProvider>
+          </NavDataProvider>
           <ConsentBanner hideBranding />
           <ConsentDialog />
           {/* Vercel first-party analytics — not ad/marketing pixels; keep deferred for CWV. */}

@@ -1,5 +1,19 @@
 import { blogPosts, type BlogPost, type BlogPostCategory } from "../data/posts";
 import type { BlogCategoryId } from "../data/categories";
+import { getBlogGuide } from "../data/guides";
+
+/**
+ * Posts on the guide layout use their new hero infographic (guide images[0])
+ * as the cover everywhere: listing cards, prev/next links and the Resources
+ * menu card. Other posts keep their original cover.
+ */
+function withGuideCover(post: BlogPost): BlogPost {
+  const hero = getBlogGuide(post.slug)?.images[0];
+  if (!hero) return post;
+  return { ...post, coverImage: hero.src, coverImageAlt: hero.alt };
+}
+
+const GUIDE_COVER = { width: 1600, height: 900, contain: true } as const;
 
 /**
  * When true, scheduled (future-dated) posts are listed and routable.
@@ -39,13 +53,13 @@ function byPublishedAtDesc(a: BlogPost, b: BlogPost): number {
 }
 
 export function getAllPosts(): BlogPost[] {
-  return blogPosts.filter(isPublished).sort(byPublishedAtDesc);
+  return blogPosts.filter(isPublished).sort(byPublishedAtDesc).map(withGuideCover);
 }
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post || !isPublished(post)) return undefined;
-  return post;
+  return withGuideCover(post);
 }
 
 const DEFAULT_BLOG_COVER = { width: 1488, height: 720, contain: false } as const;
@@ -58,21 +72,6 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
   },
   "headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference": {
     width: 1670,
-    height: 941,
-    contain: true,
-  },
-  "buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison": {
-    width: 1672,
-    height: 941,
-    contain: true,
-  },
-  "best-b2b-commerce-platforms-for-smb-distributors": {
-    width: 1672,
-    height: 941,
-    contain: true,
-  },
-  "buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors": {
-    width: 1672,
     height: 941,
     contain: true,
   },
@@ -310,6 +309,7 @@ const BLOG_COVER_BY_SLUG: Record<string, { width: number; height: number; contai
 };
 
 export function getBlogCoverDisplay(slug: string) {
+  if (getBlogGuide(slug)) return GUIDE_COVER;
   return BLOG_COVER_BY_SLUG[slug] ?? DEFAULT_BLOG_COVER;
 }
 
