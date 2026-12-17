@@ -1103,6 +1103,164 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const DSR = "digital-sales-room-dsr";
+const DSR_IMG = `/blog/${DSR}`;
+
+const dsrGuide: BlogGuide = {
+  seoTitle: "Digital Sales Room (DSR): What It Is and How It Works in B2B | Buyience",
+  metaDescription:
+    "What a digital sales room is, how it works in B2B distribution, the features that matter, how it differs from a shared folder or proposal tool, and how to roll one out.",
+  dek: "A digital sales room is one shared space where seller and buyer review a quote, negotiate and agree. Here is how it works, which features matter in distribution, and how to roll one out.",
+  updatedAt: "2026-12-17",
+  articleSection: "Product information",
+  tags: ["Digital sales room", "B2B negotiation", "Quoting"],
+  keywords: [
+    "digital sales room",
+    "DSR",
+    "what is a digital sales room",
+    "digital deal room",
+    "virtual deal room",
+    "B2B quote negotiation",
+    "buyer portal",
+    "deal workspace",
+    "sales room for distributors",
+    "negotiation history",
+  ],
+  audience: "Distributor and wholesaler sales leaders, reps and owners",
+  wordCount: 2400,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${DSR_IMG}/one-room-not-an-inbox.webp`,
+      name: "The deal lives in one room, not an inbox",
+      alt: "Email threads, two PDF revisions, a phone call, a text and a spec sheet funnelling into one deal room where seller and buyer both see the current version: 600 M12 hex bolts at ₹3.90, freight absorbed and Net 45",
+    },
+    {
+      src: `${DSR_IMG}/the-scattered-deal.webp`,
+      name: "Four ways an emailed deal goes wrong",
+      alt: "An inbox thread for one quote linked to four failures: version confusion between rev 2 and rev 4, a freight concession lost on a call, a deal gone quiet for days, and a covering rep rebuilding the history from an inbox",
+      caption: "The scattered deal. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/every-revision-kept.webp`,
+      name: "Six months later, the answer still exists",
+      alt: "Four kept revisions of a bolt price: ₹4.10 at 19.5% margin, a ₹3.70 buyer counter at 10.8% below the ₹3.88 floor routed for approval, ₹3.95 with freight absorbed, and ₹3.90 at 15.4% accepted with Net 45 terms",
+      caption: "One negotiation history instead of correspondence about the deal. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/how-a-deal-room-works.webp`,
+      name: "From a link to a recorded agreement",
+      alt: "Six steps: the seller opens a room at customer pricing, the buyer opens a link with no login, both trade questions and counters, versions are kept, the seller sees engagement signals, and the agreement is recorded in the room",
+      caption: "How a digital sales room works. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/same-room-two-views.webp`,
+      name: "Same quote, two views",
+      alt: "The buyer view of a three-line quote shows price, stock by warehouse and documents; the seller view of the same quote adds margin per line against a 15% floor and how often each line was viewed",
+      caption: "Margin position stays on the seller's side. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/bring-the-buying-group-in.webp`,
+      name: "Bring the whole buying group into one room",
+      alt: "A purchasing manager, a maintenance lead and a finance contact connected to one deal room, with the spec sheet, certificate of conformance, drawing and lead time kept with the quote",
+      caption: "Multi-stakeholder access. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/deal-shapes-differ.webp`,
+      name: "A different deal shape needs different features",
+      alt: "SaaS sales shown as one large deal over three months, against B2B distribution shown as twelve small reorders in the same period, each with a small concession that leaks margin",
+      caption: "Distribution needs line-level negotiation, speed and live stock. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/what-a-dsr-is-not.webp`,
+      name: "Lookalikes that stop short of a deal room",
+      alt: "A capability grid comparing a shared folder, a proposal tool, a CRM and a digital sales room on live customer pricing, negotiation in place, versioned terms, engagement signals and both sides present; only the digital sales room has all five",
+    },
+    {
+      src: `${DSR_IMG}/reserve-the-room.webp`,
+      name: "Reserve the room for real negotiation",
+      alt: "140 incoming requests split into 118 routine reorders sent to a self-service storefront and 22 negotiated deals sent to a digital sales room, beside a pre-launch checklist: margin floor set, live pricing and stock connected, link access with no account, seller-only fields decided",
+      caption: "Implementation considerations. Illustrative example.",
+    },
+    {
+      src: `${DSR_IMG}/nova-core-deal-room.webp`,
+      name: "Negotiate per line, with the floor in view",
+      alt: "A Nova Core deal room where a ₹3.70 counter on a bolt line sits below the ₹3.88 margin floor and is routed for approval in 4 minutes, other lines show margin and warehouse stock, history shows each revision, and acceptance creates order SO-5512",
+      caption: "The digital sales room in Buyience Nova Core. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is", label: "What is a DSR?" },
+    { id: "synonyms", label: "Synonyms" },
+    { id: "problem", label: "The problem it solves" },
+    { id: "how-it-works", label: "How it works" },
+    { id: "features", label: "Key features" },
+    { id: "vs-saas", label: "Distribution vs SaaS" },
+    { id: "what-it-is-not", label: "What it is not" },
+    { id: "who-benefits", label: "Who benefits" },
+    { id: "implementation", label: "Implementation" },
+    { id: "faq", label: "FAQ" },
+    { id: "buyience", label: "DSR in Nova Core" },
+    { id: "related", label: "Related terms" },
+  ],
+  sideCta: {
+    title: "Negotiate in one room",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Move your next negotiation out of the inbox",
+    text: "Line-level negotiation with live pricing, live stock, margin floors and full history, converting straight to an order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to roll out a digital sales room",
+    description: "Prepare pricing and the margin floor, then use the room only for deals that involve real negotiation.",
+    steps: [
+      { id: "implementation", name: "Reserve the room for negotiated deals", text: "Keep routine reorders in self-service and open rooms only where back-and-forth is real.", image: 8 },
+      { id: "implementation", name: "Make access effortless for the buyer", text: "Let the buyer open a link and understand the quote without creating an account." },
+      { id: "implementation", name: "Connect real pricing and inventory", text: "Show the customer's live pricing and stock so the room is never authoritative and wrong." },
+      { id: "implementation", name: "Decide what buyers see", text: "Keep margin position and other seller-only fields out of the buyer view.", image: 4 },
+      { id: "implementation", name: "Set the margin floor before rollout", text: "Enforce a floor and route anything below it for approval from within the room.", image: 9 },
+    ],
+  },
+  glossary: {
+    name: "Digital sales room terms",
+    about: ["digital-sales-room"],
+    mentions: ["virtual-data-room", "margin-floor", "engagement-signals"],
+    terms: [
+      {
+        id: "digital-sales-room",
+        name: "Digital sales room (DSR)",
+        description: "A secure shared workspace where a seller and buyer review a quote, negotiate and reach agreement in one place, with a record of everything that happened.",
+      },
+      {
+        id: "virtual-data-room",
+        name: "Virtual data room (VDR)",
+        description: "A secure document repository used for due diligence in M&A and financing, not for active sales negotiation.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote line may go to; prices below it need approval.",
+      },
+      {
+        id: "engagement-signals",
+        name: "Engagement signals",
+        description: "What the buyer looked at in the room, for how long, and whether they returned or shared it.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core Digital Sales Room",
+    url: "/digital-sales-room",
+    description:
+      "Deal room for distribution: line-level negotiation on multi-SKU quotes, customer pricing from tier and volume rules, margin floor visibility for the seller, live inventory, per-revision history and direct conversion to an order.",
+  },
+};
+
 const HEADLESS = "headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference";
 const HEADLESS_IMG = `/blog/${HEADLESS}`;
 
@@ -2282,6 +2440,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [DSR]: dsrGuide,
   [HEADLESS]: headlessGuide,
   [S2Q]: s2qGuide,
   [LEGACY]: legacyGuide,

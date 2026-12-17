@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+.av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex:none;color:#fff}
+.av.b{background:#e0793a}.av.sv{background:var(--p700)}.av.g2{background:#3b9c86}.av.y{background:#c28a12}
+
+.src{position:absolute;left:0;top:145px;width:240px;height:230px;padding:20px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.src b{font-size:19px;color:var(--ink)}.src em{font-style:normal;font-size:34px;font-weight:700;color:var(--ink);line-height:1}.src span{font-size:15px;color:var(--mute)}
+.sp2{position:absolute;left:240px;top:0}
+.dst{position:absolute;left:620px;width:400px;height:150px;padding:0 22px;display:flex;align-items:center;gap:16px}
+.dst{top:35px}.room2{top:315px;border:2px solid var(--p300)}
+.dst b{display:block;font-size:19px;color:var(--ink)}.dst span{font-size:15px;color:var(--mute)}
+.dst em{margin-left:auto;font-style:normal;font-size:30px;font-weight:700;color:var(--ink)}
+.room2 em{color:var(--p700)}
+.pre{position:absolute;right:0;top:0;bottom:0;width:360px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.pc{flex:1;display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:0 14px;color:var(--green)}
+.pc span{font-size:16px;font-weight:600;color:var(--ink)}
+</style></head>
+<body class="slide"><div class="eyebrow">Implementation considerations</div><div class="title">Reserve the room for real negotiation</div><div class="sub">Routine reorders go to self-service. Set the margin floor before the first room opens.</div>
+<div class="stage">
+<div class="src card"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></div><b>Incoming requests</b><em class="mono">140</em><span>this week</span></div>
+<svg class="sp2" width="400" height="520" viewBox="0 0 400 520">
+  <path d="M0 260 C160 260 180 110 380 110" stroke="#c3c8d6" stroke-width="34" fill="none" opacity=".6"/>
+  <path d="M0 260 C160 260 180 390 380 390" stroke="#b39bf7" stroke-width="14" fill="none" opacity=".75"/>
+</svg>
+<div class="dst card">
+  <div class="ic sl"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div>
+  <div><b>Self-service storefront</b><span>Known SKUs, contract prices, reorder in a click</span></div>
+  <em class="mono">118</em>
+</div>
+<div class="dst card room2">
+  <div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20H2"/><path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z"/><path d="M11 4H8a2 2 0 0 0-2 2v14"/><path d="M14 12h.01"/><path d="M22 20h-3"/></svg></div>
+  <div><b>Digital sales room</b><span>Multi-line, counters, terms in play</span></div>
+  <em class="mono">22</em>
+</div>
+<div class="pre card">
+  <span class="tag a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg> Before the first room opens</span>
+  <div class="pc"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Margin floor set per category</span></div><div class="pc"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Live pricing and stock connected</span></div><div class="pc"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Buyer opens a link, no account</span></div><div class="pc"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Seller-only fields decided</span></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

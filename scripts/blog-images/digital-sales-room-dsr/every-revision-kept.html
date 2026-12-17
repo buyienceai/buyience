@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+.av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex:none;color:#fff}
+.av.b{background:#e0793a}.av.sv{background:var(--p700)}.av.g2{background:#3b9c86}.av.y{background:#c28a12}
+
+.track2{position:absolute;left:40px;right:40px;top:160px;height:4px;background:var(--p200)}
+.rv{position:relative;float:left;width:338px;height:360px;margin-right:24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 20px rgba(27,19,64,.05)}
+.rv.last{margin-right:0;border:2px solid var(--green)}
+.rh{display:flex;align-items:center;justify-content:space-between}
+.rn{font-size:16px;font-weight:700;color:var(--p700);background:var(--p100);border-radius:999px;padding:3px 12px}
+.rp{font-size:40px;font-weight:700;color:var(--ink);margin-top:6px}
+.rm{font-size:15px;font-weight:700;width:fit-content;border-radius:8px;padding:2px 8px}.rm.g{color:var(--green);background:var(--green-bg)}.rm.rd{color:var(--red);background:var(--red-bg)}
+.rv p{font-size:16px;color:var(--body);line-height:1.4}
+.mtr{position:relative;height:10px;border-radius:5px;background:var(--green-bg);margin:14px 0 26px}
+.mtr .bz{position:absolute;left:0;top:0;bottom:0;background:var(--red-bg);border-radius:5px 0 0 5px}
+.mtr .fk{position:absolute;top:-6px;width:3px;height:22px;margin-left:-1px;background:var(--ink)}
+.mtr .dt{position:absolute;top:-5px;width:20px;height:20px;margin-left:-10px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.mtr small{position:absolute;top:16px;transform:translateX(-50%);font-size:12px;color:var(--mute);white-space:nowrap}
+.rv em{margin-top:auto;font-style:normal;font-size:14px;font-weight:700;border-radius:10px;padding:8px 12px}
+.rv em.rd{color:var(--red);background:var(--red-bg);border:1px solid var(--red-line)}.rv em.g{color:var(--green);background:var(--green-bg);border:1px solid var(--green-line)}
+.later{position:absolute;left:0;right:0;bottom:0;height:120px;display:flex;align-items:center;gap:18px;padding:0 26px;color:var(--p700)}
+.later b{display:block;font-size:20px;color:var(--ink)}.later span{font-size:16px;color:var(--mute)}
+</style></head>
+<body class="slide"><div class="eyebrow">Full negotiation history</div><div class="title">Six months later, the answer still exists</div><div class="sub">600 × M12 hex bolt: every offer and counter kept with its reason.</div>
+<div class="stage">
+<div class="track2"></div>
+<div class="rv"><div class="rh"><span class="mono rn">Rev 1</span><div class="av sv">AR</div></div><div class="rp mono">₹4.10</div><div class="rm g">19.5% margin</div><p>Opening quote at tier and volume pricing</p><div class="mtr"><i class="bz" style="width:47.5%"></i><b class="fk" style="left:47.5%"></b><b class="dt" style="left:75.0%;background:var(--green)"></b><small style="left:47.5%">floor ₹3.88</small></div></div><div class="rv"><div class="rh"><span class="mono rn">Rev 2</span><div class="av b">MK</div></div><div class="rp mono">₹3.70</div><div class="rm rd">10.8% margin</div><p>Buyer counter: competitor quoted lower</p><div class="mtr"><i class="bz" style="width:47.5%"></i><b class="fk" style="left:47.5%"></b><b class="dt" style="left:25.0%;background:var(--red)"></b><small style="left:47.5%">floor ₹3.88</small></div><em class=rd>Below floor · routed for approval</em></div><div class="rv"><div class="rh"><span class="mono rn">Rev 3</span><div class="av sv">AR</div></div><div class="rp mono">₹3.95</div><div class="rm g">16.5% margin</div><p>Declined ₹3.70; offered freight instead</p><div class="mtr"><i class="bz" style="width:47.5%"></i><b class="fk" style="left:47.5%"></b><b class="dt" style="left:56.3%;background:var(--green)"></b><small style="left:47.5%">floor ₹3.88</small></div><em class=g>Freight absorbed</em></div><div class="rv last"><div class="rh"><span class="mono rn">Rev 4</span><div class="av b">MK</div></div><div class="rp mono">₹3.90</div><div class="rm g">15.4% margin</div><p>Agreed with Net 45 payment terms</p><div class="mtr"><i class="bz" style="width:47.5%"></i><b class="fk" style="left:47.5%"></b><b class="dt" style="left:50.0%;background:var(--green)"></b><small style="left:47.5%">floor ₹3.88</small></div><em class=g>Accepted</em></div>
+<div class="later card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg><div><b>"Why is our bolt price ₹3.90?"</b><span>Asked in June. Rev 3 and Rev 4 answer it: freight and Net 45 traded for price.</span></div></div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
