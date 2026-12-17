@@ -1,18 +1,36 @@
-## Collect the amount the buyer approved
+{/* guide */}
+
+## In practice | Collect the amount the buyer approved
 
 A dealer negotiates a lower price on 60 cartons. The rep revises the quote and the buyer accepts. At payment time, accounts needs the amount due on the resulting order, including the agreed freight and any applicable credit. An earlier PDF may show a different figure.
 
-## Setting up the connection
+## Setup | Trace a test charge from checkout to Stripe
 
-1. Open payment settings in Buyience and select Stripe. Start with a matching pair of test publishable and secret keys.
-2. Save the method and place a test order. Compare the amount due and charge currency on the payment screen with the order.
-3. Find the transaction in Stripe and record its reference against your test order. Repeat with an unsuccessful payment before switching to live credentials.
+### Use test keys
 
-## What to check before rolling out
+Open payment settings in Buyience and select Stripe. Start with a matching pair of test publishable and secret keys.
+
+### Check the amount due
+
+Save the method and place a test order. Compare the amount due and charge currency on the payment screen with the order.
+
+### Match the transaction
+
+Find the transaction in Stripe and record its reference against your test order. Repeat with an unsuccessful payment before switching to live credentials.
+
+## Before launch | Reconcile the order with the payout
 
 Follow one successful live payment through to payout. Compare the gross charge with the order, then account for processing fees and other payout adjustments separately. A bank deposit may cover several transactions.
 
-[Review order management](/order-management) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[Review order management](/order-management)
+
+### Order total
+
+Compare the charge with the amount due after freight and any credit.
+
+### Bank credit
+
+Use the payout breakdown to separate processing fees from the sale.
 
 ## FAQ
 

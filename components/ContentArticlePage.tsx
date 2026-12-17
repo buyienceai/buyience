@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import MarketingLayout from "@/components/MarketingLayout";
+import GuideSections from "./GuideSections";
 import BlogArticleContent from "@/app/blog/components/BlogArticleContent";
 import { parseBlogFaq } from "@/app/blog/lib/parseBlogFaq";
 import { formatPublishedDate } from "@/app/blog/lib/posts";
@@ -47,6 +48,7 @@ function plainText(markdown: string): string {
  * published / updated dates.
  */
 export default function ContentArticlePage({ page, path, crumbs, back, source, beforeBody, afterBody }: Props) {
+  const guide = source?.startsWith("{/* guide */}");
   const meta = SECTION_META[page.section];
   const pagePath = path ?? contentPagePath(page);
   const trail: Crumb[] =
@@ -189,10 +191,12 @@ export default function ContentArticlePage({ page, path, crumbs, back, source, b
             ) : null}
           </header>
           {beforeBody}
-          {source ? <BlogArticleContent source={source} /> : null}
-          {afterBody}
+          {source && !guide ? <BlogArticleContent source={source} /> : null}
+          {!guide && afterBody}
         </div>
       </article>
+      {guide && source && <GuideSections source={source} />}
+      {guide && afterBody && <div className="blog-article-inner">{afterBody}</div>}
     </MarketingLayout>
   );
 }

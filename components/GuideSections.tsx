@@ -1,0 +1,66 @@
+import { MDXRemote } from "next-mdx-remote/rsc";
+import { parseBlogFaq } from "@/app/blog/lib/parseBlogFaq";
+import { renderFaqAnswer } from "@/app/blog/lib/renderFaqAnswer";
+import CapabilitiesChipGridSection from "./CapabilitiesChipGridSection";
+import NarrowProseSection from "./NarrowProseSection";
+import FaqSection from "./FaqSection";
+import GuideChecks from "./GuideChecks";
+
+// Opt-in guide format: H2 starts a section, H3 starts a plain-text card.
+// The first line of each H2 carries the eyebrow before the vertical bar.
+export default function GuideSections({ source }: { source: string }) {
+  const { body, faqItems, faqTitle } = parseBlogFaq(source);
+  const sections = body.trim().split(/^## /m).slice(1);
+  return (
+    <>
+      {sections.map((section, index) => {
+        const [header, ...lines] = section.trim().split("\n");
+        const [label, title] = header.split(" | ");
+        const [copy, ...entries] = lines.join("\n").split(/^### /m);
+        const cards = entries.map(entry => {
+          const [title, ...text] = entry.trim().split("\n");
+          return { title, description: text.join(" ").trim() };
+        });
+        const purple = index % 2 === 0;
+        const heading = title ?? label;
+        const eyebrow = title ? label : "Overview";
+        const prose = copy.trim() ? (
+          <div className="space-y-5 [&_a]:text-(--violet-deep) [&_a]:underline">
+            <MDXRemote source={copy.trim()} components={{
+              table: props => <div className="blog-prose overflow-x-auto"><table {...props} /></div>,
+            }} />
+          </div>
+        ) : null;
+
+        if (cards.length && prose) {
+          return <GuideChecks key={header} eyebrow={eyebrow} heading={heading} body={prose} cards={cards} purple={purple} />;
+        }
+        if (cards.length) {
+          return (
+            <CapabilitiesChipGridSection
+              key={header}
+              id={`guide-${index + 1}`}
+              eyebrow={eyebrow}
+              heading={heading}
+              purple={purple}
+              items={cards.map((card, i) => ({ ...card, icon: <span>{i + 1}</span> }))}
+            />
+          );
+        }
+        return (
+          <NarrowProseSection key={header} eyebrow={eyebrow} heading={heading} purple={purple}>
+            {prose}
+          </NarrowProseSection>
+        );
+      })}
+      {faqItems.length > 0 && (
+        <FaqSection
+          eyebrow="FAQ"
+          title={faqTitle}
+          purple={sections.length % 2 === 0}
+          items={faqItems.map(({ q, a }) => ({ q, a: renderFaqAnswer(a) }))}
+        />
+      )}
+    </>
+  );
+}

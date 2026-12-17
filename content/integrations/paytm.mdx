@@ -1,18 +1,36 @@
-## A dealer calls while the payment screen is still loading
+{/* guide */}
+
+## In practice | A dealer calls while the payment screen is still loading
 
 The buyer has approved a payment on a phone, but the browser never returned to the order. Before anyone asks for another payment, the rep needs the order number, the time of the attempt and the amount due. Accounts can use those details to locate the transaction.
 
-## Setting up the connection
+## Setup | Test Paytm in staging
 
-1. Open Paytm in Buyience payment settings. Select staging and enter the Merchant ID and merchant key from your Paytm Business account.
-2. Check the Website field against the environment. Buyience suggests WEBSTAGING for staging and DEFAULT for production. Use the value assigned to your account.
-3. Save the settings. Run one completed payment and one cancelled attempt, then compare both records with the corresponding orders.
+### Choose staging
 
-## What to check before rolling out
+Open Paytm in Buyience payment settings. Select staging and enter the Merchant ID and merchant key from your Paytm Business account.
+
+### Confirm the website value
+
+Check the Website field against the environment. Buyience suggests WEBSTAGING for staging and DEFAULT for production. Use the value assigned to your account.
+
+### Test both outcomes
+
+Save the settings. Run one completed payment and one cancelled attempt, then compare both records with the corresponding orders.
+
+## Before launch | Prepare the production account
 
 Switch to production with the matching merchant credentials. For the first authorised live purchase, have accounts check the gross payment and transaction reference in Paytm. Reconcile the subsequent bank credit against settlement details, including any fees.
 
-[Compare payment options in India](/b2b-ecommerce-platform-india) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[Compare payment options in India](/b2b-ecommerce-platform-india)
+
+### Merchant details
+
+Check that the production ID, key and website value belong together.
+
+### Payment enquiry
+
+Have the order number, amount and time available when tracing an interrupted checkout.
 
 ## FAQ
 

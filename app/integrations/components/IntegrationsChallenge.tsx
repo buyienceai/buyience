@@ -6,21 +6,21 @@ import ChallengeSection from "@/components/ChallengeSection";
 const cards = [
   {
     marker: "01",
-    title: "Complex Products",
+    title: "Catalogue import",
     description:
-      "Configurable options, tiered pricing, volume discounts. Spreadsheets can't keep up.",
+      "Import Shopify products and categories. Pick two similar variants and check which SKU appears on the wholesale quote.",
   },
   {
     marker: "02",
-    title: "Disconnected Systems",
+    title: "Payment collection",
     description:
-      "Store in one tool, quotes in another, inventory in a third. Nothing talks. Everything gets retyped.",
+      "Compare the amount due with the gateway charge. Give accounts the transaction reference they need to locate the payment.",
   },
   {
     marker: "03",
-    title: "Slow Quote Cycles",
+    title: "Warehouse pickup",
     description:
-      "Days to get a quote out. Manual pricing. Margin mistakes. Customers go elsewhere.",
+      "Sync pickup locations from Shiprocket and confirm the collection address with the team packing the order.",
   },
 ];
 
@@ -28,9 +28,9 @@ const cards = [
 export default function IntegrationsChallenge({ purple = false }: { purple?: boolean }) {
   return (
     <ChallengeSection
-      eyebrow="THE CHALLENGE"
-      heading="B2B Commerce Shouldn't Be This Hard"
-      lede="You're managing spreadsheets, disconnected systems, and slow quote cycles. Your platform wasn't built for B2B."
+      eyebrow="IN PRACTICE"
+      heading="Follow one order from catalogue to collection"
+      lede="Check the details each team needs before the next person takes over."
       cards={cards}
       purple={purple}
     />

@@ -1,18 +1,36 @@
-## A product visit can end in a conversation
+{/* guide */}
+
+## In practice | A product visit can end in a conversation
 
 A maintenance buyer arrives from a search for a bearing size, checks a specification and asks a rep for a volume price. If your report only counts online purchases, the page that brought in that opportunity gets little credit.
 
-## Setting up the connection
+## Setup | Follow a product visit in GA4
 
-1. Choose the web data stream for the storefront in GA4. Copy its measurement ID beginning with G-.
-2. Open Google Analytics in Buyience and save the measurement ID. Check whether a Google Tag Manager container already sends data to that stream.
-3. Visit a distinctive product page with analytics consent enabled. Check the page path in Realtime and follow the next step a buyer would take.
+### Find the web stream
 
-## What to check before rolling out
+Choose the web data stream for the storefront in GA4. Copy its measurement ID beginning with G-.
+
+### Connect the measurement ID
+
+Open Google Analytics in Buyience and save the measurement ID. Check whether a Google Tag Manager container already sends data to that stream.
+
+### Follow a visit
+
+Visit a distinctive product page with analytics consent enabled. Check the page path in Realtime and follow the next step a buyer would take.
+
+## Before launch | Separate purchase activity from enquiries
 
 Run two journeys, one direct purchase and one enquiry. Inspect which events actually arrive before building a funnel. A click on a request button and a completed form are different actions. Use a confirmed submission to count an enquiry.
 
-[See Google Tag Manager](/integrations/gtm) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[See Google Tag Manager](/integrations/gtm)
+
+### Product visit
+
+Look for one page view on the expected product path in the correct property.
+
+### Enquiry completion
+
+Count successful submissions separately from clicks that open the form.
 
 ## FAQ
 

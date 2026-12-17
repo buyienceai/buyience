@@ -164,7 +164,7 @@ export const contentPages: ContentPage[] = [
     description: "Set up Paytm for dealer checkout and give your team a repeatable way to investigate payments when a buyer loses the connection.",
     dek: "Set up Paytm for dealer checkout and give your team a repeatable way to investigate payments when a buyer loses the connection.",
     cardBlurb: "Connect a Paytm merchant account and test payments in staging.",
-    label: "Integrations",
+    label: "Payments",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
     updatedAt: "2026-12-17",

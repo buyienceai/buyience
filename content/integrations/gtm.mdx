@@ -1,18 +1,36 @@
-## Measure the moment an enquiry succeeds
+{/* guide */}
+
+## In practice | Measure the moment an enquiry succeeds
 
 A buyer clicks Request a Quote, misses a required field and tries again. A click trigger could count two leads for one enquiry. A tag tied to a confirmed success state gives the team a more useful number.
 
-## Setting up the connection
+## Setup | Preview a storefront tag before publishing
 
-1. Choose the web container for the correct store. Copy its GTM identifier and the installation details supplied for that container.
-2. Open Google Tag Manager in Buyience. Enter the container ID and the corresponding body snippet where requested. Check for any existing installation.
-3. Use Preview to follow a test buyer from a category to a product. Inspect the events available after a successful request before choosing your trigger.
+### Select a web container
 
-## What to check before rolling out
+Choose the web container for the correct store. Copy its GTM identifier and the installation details supplied for that container.
+
+### Check the installation
+
+Open Google Tag Manager in Buyience. Enter the container ID and the corresponding body snippet where requested. Check for any existing installation.
+
+### Preview the journey
+
+Use Preview to follow a test buyer from a category to a product. Inspect the events available after a successful request before choosing your trigger.
+
+## Before launch | Test a failed submission and a successful one
 
 Submit the form with a missing field, correct it and submit again. The lead tag should fire only on success. Check that page refreshes do not create extra conversions and that the tag respects the visitor’s consent selection. Give the published version a descriptive name.
 
-[Plan Google Ads conversions](/integrations/google-ads) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[Plan Google Ads conversions](/integrations/google-ads)
+
+### Validation error
+
+A rejected submission should leave the conversion count unchanged.
+
+### Confirmed request
+
+Check for one lead event sent to the intended destination after success.
 
 ## FAQ
 

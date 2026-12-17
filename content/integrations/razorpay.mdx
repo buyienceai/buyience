@@ -1,18 +1,36 @@
-## When the person ordering is different from the person paying
+{/* guide */}
+
+## In practice | When the person ordering is different from the person paying
 
 A branch manager approves a replenishment order. Head office pays and sends a screenshot to the rep. Two branches bought the same quantity that day, so the amount alone cannot identify the right invoice. Start with the payment reference.
 
-## Setting up the connection
+## Setup | Verify a dealer payment in Razorpay
 
-1. Select Razorpay in Buyience payment settings. Enter the Key ID and Key Secret for the test environment.
-2. Place an order with a known amount due. For a store with INR as its base currency, confirm that the gateway shows the same rupee amount.
-3. Test a successful payment and an interrupted attempt. Find each attempt in Razorpay before enabling live credentials.
+### Enter test credentials
 
-## What to check before rolling out
+Select Razorpay in Buyience payment settings. Enter the Key ID and Key Secret for the test environment.
+
+### Review the currency
+
+Place an order with a known amount due. For a store with INR as its base currency, confirm that the gateway shows the same rupee amount.
+
+### Try both outcomes
+
+Test a successful payment and an interrupted attempt. Find each attempt in Razorpay before enabling live credentials.
+
+## Before launch | Trace one dealer payment
 
 Use a dealer order with a freight charge and a negotiated discount. Check the final payable total, then match the payment ID to that order. When finance reviews the settlement, separate the customer payment from fees deducted by the gateway.
 
-[Explore selling to Indian distributors](/b2b-ecommerce-platform-india) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[Explore selling to Indian distributors](/b2b-ecommerce-platform-india)
+
+### Payment ID
+
+Use the gateway reference to distinguish two orders for the same amount.
+
+### Settlement
+
+Match each payment to its settlement entry before reconciling the bank credit.
 
 ## FAQ
 

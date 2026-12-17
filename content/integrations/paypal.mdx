@@ -1,18 +1,36 @@
-## Match a wallet payment to the right account
+{/* guide */}
+
+## In practice | Match a wallet payment to the right account
 
 An importer places an order under its trading name. The person paying uses a group finance account with a different email address. A rep searching by email may miss the payment even when the amount is correct. Use the order and transaction references together.
 
-## Setting up the connection
+## Setup | Test approval and cancellation in PayPal
 
-1. Choose PayPal in Buyience payment settings. Select sandbox and enter the Client ID and secret for the same PayPal application.
-2. Use a separate test buyer to approve a purchase. Follow the return to the store and compare the payment record with the order.
-3. Repeat the journey and cancel at the approval step. Check what the buyer sees when they return and what your sales team sees on the order.
+### Connect the sandbox
 
-## What to check before rolling out
+Choose PayPal in Buyience payment settings. Select sandbox and enter the Client ID and secret for the same PayPal application.
+
+### Approve a test order
+
+Use a separate test buyer to approve a purchase. Follow the return to the store and compare the payment record with the order.
+
+### Cancel a second attempt
+
+Repeat the journey and cancel at the approval step. Check what the buyer sees when they return and what your sales team sees on the order.
+
+## Before launch | Check the order after wallet approval
 
 Try an order from a buyer browsing in another currency. Compare the amount due in the store’s base currency with the amount submitted for payment. If the buyer sees a wallet conversion, keep that separate from the amount recorded on the order.
 
-[See how orders are managed](/order-management) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
+[See how orders are managed](/order-management)
+
+### Buyer identity
+
+Match the transaction to the purchase order even when a group finance account pays.
+
+### Charge currency
+
+Check the merchant charge against the saved order currency before comparing wallet totals.
 
 ## FAQ
 

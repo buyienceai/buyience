@@ -46,7 +46,7 @@ export default function HowItConnects({ purple = false }: { purple?: boolean }) 
     <CapabilitiesChipGridSection
       id="how-it-works"
       eyebrow="HOW IT WORKS"
-      heading="Connected in settings. Kept alive by events."
+      heading="From setup to your first verified result"
       items={STEPS}
       purple={purple}
     />
