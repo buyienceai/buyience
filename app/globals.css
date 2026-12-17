@@ -4394,9 +4394,12 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   }
 
   .integrations-page .integrations-hub-core {
-    width: 72px;
-    height: 72px;
-    border-radius: 18px;
+    width: 78px;
+    height: 78px;
+  }
+
+  .integrations-page .integrations-hub-core-name {
+    font-size: 11px;
   }
 }
 
@@ -4436,18 +4439,46 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 
 .integrations-page .integrations-hub-ring {
   position: absolute;
-  inset: 18%;
+  inset: 10%;
   border-radius: 50%;
-  border: 1.5px dashed color-mix(in srgb, var(--violet) 28%, #e8e2f4);
+  border: 1.5px dashed color-mix(in srgb, var(--violet) 34%, #e8e2f4);
   pointer-events: none;
 }
 
+.integrations-page .integrations-hub-ring--mid {
+  inset: 22%;
+  border-style: dashed;
+  border-width: 1.5px;
+  border-color: color-mix(in srgb, var(--violet) 22%, #e8e2f4);
+  opacity: 0.95;
+}
+
 .integrations-page .integrations-hub-ring--inner {
-  inset: 32%;
+  inset: 34%;
   border-style: solid;
-  border-width: 1px;
-  border-color: #efe8fb;
-  opacity: 0.9;
+  border-width: 1.5px;
+  border-color: color-mix(in srgb, var(--violet) 18%, #efe8fb);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .integrations-page .integrations-hub-ring {
+    animation: integrations-hub-spin 28s linear infinite;
+  }
+
+  .integrations-page .integrations-hub-ring--mid {
+    animation: integrations-hub-spin 40s linear infinite reverse;
+  }
+
+  .integrations-page .integrations-hub-ring--inner {
+    animation: none;
+  }
+}
+
+@keyframes integrations-hub-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .integrations-page .integrations-hub-core {
@@ -4455,33 +4486,28 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   top: 50%;
   left: 50%;
   translate: -50% -50%;
-  width: 84px;
-  height: 84px;
-  border-radius: 22px;
+  width: 92px;
+  height: 92px;
+  border-radius: 999px;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
+  padding: 10px;
+  text-align: center;
   background: linear-gradient(135deg, #6e2cf4, #9b5de5);
   color: #fff;
-  box-shadow: 0 14px 34px -16px rgba(109, 44, 244, 0.55);
+  box-shadow:
+    0 0 0 6px color-mix(in srgb, var(--violet) 14%, white),
+    0 14px 34px -16px rgba(109, 44, 244, 0.55);
   z-index: 2;
 }
 
-.integrations-page .integrations-hub-core-mark {
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 22px;
-  font-weight: 800;
-  line-height: 1;
-}
-
 .integrations-page .integrations-hub-core-name {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  opacity: 0.92;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  color: #fff;
 }
 
 .integrations-page .integrations-hub-node {
@@ -4548,20 +4574,6 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   pointer-events: none;
   z-index: 1;
   opacity: 0.9;
-}
-
-.integrations-page .integrations-hub-progress {
-  height: 5px;
-  border-radius: 999px;
-  background: #efe8fb;
-  overflow: hidden;
-}
-
-.integrations-page .integrations-hub-progress-bar {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--violet), #9b5de5);
-  transition: width 0.35s ease;
 }
 
 .integrations-page .integrations-hub-status {
@@ -4655,9 +4667,13 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .integrations-page .integrations-hub-node-mark,
-  .integrations-page .integrations-hub-progress-bar {
+  .integrations-page .integrations-hub-node-mark {
     transition: none;
+  }
+
+  .integrations-page .integrations-hub-ring,
+  .integrations-page .integrations-hub-ring--mid {
+    animation: none;
   }
 }
 

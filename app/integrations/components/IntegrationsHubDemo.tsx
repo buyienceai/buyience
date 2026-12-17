@@ -43,7 +43,6 @@ export default function IntegrationsHubDemo() {
   }, [reduceMotion, running, nodes.length]);
 
   const current = nodes[active] ?? nodes[0];
-  const progress = nodes.length ? Math.round(((active + 1) / nodes.length) * 100) : 0;
 
   return (
     <div className="integrations-hub-demo relative flex min-h-0 w-full flex-col items-center justify-center self-stretch">
@@ -57,9 +56,9 @@ export default function IntegrationsHubDemo() {
         <div className="aiq-body integrations-hub-body">
           <div className="integrations-hub-orbit" aria-hidden="true">
             <div className="integrations-hub-ring" />
+            <div className="integrations-hub-ring integrations-hub-ring--mid" />
             <div className="integrations-hub-ring integrations-hub-ring--inner" />
             <div className="integrations-hub-core">
-              <span className="integrations-hub-core-mark">N</span>
               <span className="integrations-hub-core-name">Nova Core</span>
             </div>
 
@@ -102,10 +101,6 @@ export default function IntegrationsHubDemo() {
                 style={{ "--hub-angle": `${(360 / nodes.length) * active - 90}deg` } as React.CSSProperties}
               />
             ) : null}
-          </div>
-
-          <div className="integrations-hub-progress" aria-hidden="true">
-            <div className="integrations-hub-progress-bar" style={{ width: `${progress}%` }} />
           </div>
 
           <div className="integrations-hub-status">
