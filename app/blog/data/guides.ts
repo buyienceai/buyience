@@ -1103,6 +1103,156 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const S2Q = "spreadsheet-to-quote-why-manual-b2b-quoting-is-costing-you-deals";
+const S2Q_IMG = `/blog/${S2Q}`;
+
+const s2qGuide: BlogGuide = {
+  seoTitle: "Spreadsheet-to-Quote: Why Manual B2B Quoting Is Costing You Deals | Buyience",
+  metaDescription:
+    "Manual B2B quoting loses deals the CRM blames on price. Where the time goes in a spreadsheet quote, how margin leaks alongside, what to fix first and how to measure it.",
+  dek: "No CRM lists the spreadsheet as a loss reason. Here is where a manual quote loses time, how it leaks margin, why working faster doesn't fix it, and the five fixes in order of return.",
+  updatedAt: "2026-12-17",
+  articleSection: "Quoting",
+  tags: ["B2B quoting", "Quote turnaround", "Margin"],
+  keywords: [
+    "manual B2B quoting",
+    "spreadsheet quoting",
+    "quote turnaround time",
+    "B2B quote process",
+    "quoting margin leakage",
+    "discount drift",
+    "quote approval bottleneck",
+    "automated pricing rules",
+    "quote automation",
+    "distributor quoting",
+  ],
+  audience: "Distributor owners, sales leaders and pricing managers",
+  wordCount: 1750,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${S2Q_IMG}/the-reason-field.webp`,
+      name: "The spreadsheet is never in the reason field",
+      alt: "A CRM list of four lost deals logged as lost to competitor, price and went quiet, each wired to what actually happened: a day-3 quote, a two-month-old cost sheet, an 18-hour approval wait and a stalled stock check",
+    },
+    {
+      src: `${S2Q_IMG}/better-quote-too-late.webp`,
+      name: "The best price, two days too late",
+      alt: "A 72-hour timeline for a 400-unit request: Supplier A quotes ₹18.40 at 4 hours, Supplier B ₹18.10 at 20 hours and wins when the buyer orders at 30 hours, and your ₹17.60 quote arrives at 62 hours; the CRM records lost to competitor",
+      caption: "Better pricing that arrives late is not better pricing. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/two-reps-two-prices.webp`,
+      name: "Same customer, same part, two prices",
+      alt: "Two reps pricing 600 M12 bolts for the same customer from a ₹4.46 list price: one misses the volume break and quotes ₹4.10, the other applies an expired contract rate and quotes ₹3.72, while the rule gives ₹3.90",
+      caption: "Pricing by interpretation gives different answers. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/five-stages-mostly-waiting.webp`,
+      name: "Four hours of work, a day of waiting",
+      alt: "A Gantt chart of five quoting stages totalling 29.5 hours: the request waits 5 hours, pricing takes 2.5, the stock check 3, approval 18 and the document 1, with only 4 hours of actual work",
+      caption: "Most of the time is waiting, not work. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/margin-leaks.webp`,
+      name: "A spreadsheet holds numbers. It enforces nothing.",
+      alt: "A margin pipe leaking from 21.5% intended to 19.8% achieved through three holes: a stale cost sheet 8% below today's cost, a one-off 5% discount that becomes expected, and a quote at 14.8% hiding a line at −2.1%",
+      caption: "Three leaks that pass through unchecked. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/work-faster-backfires.webp`,
+      name: "Pushing harder shrinks the work, not the wait",
+      alt: "Quote time falls only from 29.5 to 28.3 hours when work is done 30% faster because 25.5 hours of waiting is unchanged, while errors rise from 2 to 5 per 100 quotes",
+      caption: "Speed pressure on a manual process adds errors. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/fix-in-order.webp`,
+      name: "Five fixes, in order of return",
+      alt: "Five fixes in order: pricing rules, a margin floor before sending, real-time inventory, approval thresholds and document generation, cutting request-to-quote time from 29.5 to 5.1 hours",
+      caption: "Remove the structural waits. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/measure-three-numbers.webp`,
+      name: "Three numbers from records you already have",
+      alt: "Three measurements: a turnaround histogram with a 20-hour median and 41% over a day, revisions per quote averaging 2.1, and 21.5% intended against 19.8% achieved margin, a 1.7-point drift",
+      caption: "Measure before you fix. Illustrative example.",
+    },
+    {
+      src: `${S2Q_IMG}/connected-quoting.webp`,
+      name: "Pricing, stock, margin and approval on one quote",
+      alt: "A Nova Core quote built in 6 minutes where each line shows its pricing rule, warehouse stock and margin, a line below the 15% floor is routed and approved in 4 minutes, and the PDF is generated from the data",
+      caption: "Every check on one quote. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "lose-without-knowing", label: "The deal you lose unknowingly" },
+    { id: "five-stages", label: "Five stages where it leaks" },
+    { id: "margin-leak", label: "The margin leak" },
+    { id: "work-faster", label: "Why working faster fails" },
+    { id: "fix-first", label: "What to fix first" },
+    { id: "measure", label: "Measure what it costs" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quotes that price themselves",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Stop losing deals to the spreadsheet",
+    text: "Line-level pricing rules, live inventory, margin floors and approval routing on every quote. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to fix manual B2B quoting",
+    description: "Measure the problem, then remove the structural delays in order of return.",
+    steps: [
+      { id: "measure", name: "Measure turnaround, revisions and margin drift", text: "Clock from request received, count revisions per quote and compare achieved line margin with intended margin.", image: 7 },
+      { id: "fix-first", name: "Make pricing resolve itself", text: "Encode tier, volume and contract pricing as rules the system applies.", image: 6 },
+      { id: "fix-first", name: "Enforce a margin floor before sending", text: "Check every line against the floor and route anything below it for approval." },
+      { id: "fix-first", name: "Give reps real-time inventory", text: "Show available-to-promise stock by warehouse inside the quote." },
+      { id: "fix-first", name: "Set approval thresholds", text: "Let standard pricing go out without approval and route only genuine exceptions automatically." },
+      { id: "fix-first", name: "Generate the document from the data", text: "Produce the quote document instantly from structured pricing, quantities and terms." },
+    ],
+  },
+  glossary: {
+    name: "Quoting terms",
+    about: ["quote-turnaround-time"],
+    mentions: ["discount-drift", "available-to-promise", "margin-floor"],
+    terms: [
+      {
+        id: "quote-turnaround-time",
+        name: "Quote turnaround time",
+        description: "The time from a quote request being received to the quote being delivered to the buyer.",
+      },
+      {
+        id: "discount-drift",
+        name: "Discount drift",
+        description: "When a one-off discount becomes a customer's expected price because later quotes match it.",
+      },
+      {
+        id: "available-to-promise",
+        name: "Available-to-promise",
+        description: "Stock that can be committed to a new order after existing commitments are taken out.",
+      },
+      {
+        id: "margin-floor",
+        name: "Margin floor",
+        description: "The lowest margin a quote line may go to; prices below it are blocked or need approval.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "Resolves tier, volume and contract pricing at line level, pulls real-time inventory across warehouses, enforces margin floors before sending and generates the quote document from the data.",
+  },
+};
+
 const LEGACY = "when-to-replace-your-legacy-b2b-ecommerce-platform";
 const LEGACY_IMG = `/blog/${LEGACY}`;
 
@@ -1978,6 +2128,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [S2Q]: s2qGuide,
   [LEGACY]: legacyGuide,
   [CPQ]: cpqGuide,
   [MARGIN]: marginGuide,
