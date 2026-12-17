@@ -1103,6 +1103,135 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const GIFT_RFP = "corporate-gifting-rfps-streamlining-the-quote-to-order-process";
+const GIFT_RFP_IMG = `/blog/${GIFT_RFP}`;
+
+const giftRfpGuide: BlogGuide = {
+  seoTitle: "Corporate Gifting RFPs: From Quote to First Order | Buyience",
+  metaDescription:
+    "How to win and run corporate gifting RFPs: qualify before you respond, build answers from components, price the programme, reprice scenarios fast and hand over cleanly.",
+  dek: "Gifting RFPs are won on qualification, speed and structure, and lost in the gap after the award. How to bid less, price programmes properly and get from award to first order cleanly.",
+  updatedAt: "2026-12-17",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "RFPs", "Programme pricing"],
+  keywords: [
+    "corporate gifting RFP",
+    "gifting RFP response",
+    "bid no bid",
+    "RFP response library",
+    "programme pricing",
+    "volume bands",
+    "corporate gifting programme",
+    "quote to order",
+    "gifting rate card",
+    "B2B ordering portal",
+  ],
+  audience: "Corporate gifting and promotional products businesses, sales and bid teams",
+  wordCount: 1840,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_RFP_IMG}/rfp-to-repeat-orders.webp`,
+      name: "Won on speed and structure, kept after the award",
+      alt: "An RFP for an employee recognition programme across 6 offices at about 5,000 units a year, leading through five stages, qualify, respond, reprice, hand over and reorder, to a live programme where the client's own people place orders",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/qualify-before-you-respond.webp`,
+      name: "The most valuable RFP decision is no",
+      alt: "A bid/no-bid scorecard with five questions: an incumbent for six years, a cold start, embroidery-heavy requirements, acceptable volume at banded pricing and a missing mandatory certification, stamped no bid with 40 hours kept",
+      caption: "Qualify on day one. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/build-from-components.webp`,
+      name: "Assemble the answer, then tailor what scores",
+      alt: "A response library of capability statements, process, compliance documents, cleared case examples and a stale pricing framework feeding a response where library sections are drafted and the programme and pricing sections are written for this RFP",
+      caption: "Keep the library current; tailor where the client scores. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/price-the-programme.webp`,
+      name: "A forecast isn't a commitment. Price like it.",
+      alt: "A forecast of 5,000 units arriving as 2,000: one ₹480 rate drops margin from 14.6% to 5.2% and gross profit to ₹50,000, while volume bands price 2,000 units at ₹530 for 14.2% margin and ₹1,50,000, beside programme costs, a rate card and a 5% review trigger",
+      caption: "Volume bands, separate programme costs, a rate card and a review trigger. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/reprice-the-same-day.webp`,
+      name: "Shortlisted. Now reprice it by tonight.",
+      alt: "An evaluator asks on Monday for 3,000 units with a bamboo bottle in two colours; the change reprices to ₹512 from a ₹500 band, minus ₹18 and plus ₹30, in 40 minutes, while a bidder rebuilding a spreadsheet returns on Thursday after the Wednesday shortlist call",
+      caption: "A revised scenario is a configuration change. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/award-to-first-order.webp`,
+      name: "The writer hands over. The runner inherits it.",
+      alt: "A handover pack from bid writer to programme manager carrying every commitment, pricing as rules, client requirements and named contacts, above a timeline of award, kickoff, first proof approved and first delivery",
+      caption: "Kick off before the first order is in production. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/ordering-mechanism.webp`,
+      name: "Let the client order without asking for a quote",
+      alt: "Office managers ordering up to ₹50,000, an HR lead up to ₹2,00,000 and larger orders routed to finance, connected to a programme portal showing programme prices where a 120-unit order of ₹61,440 is routed to the HR lead, beside quarterly spend reporting by office",
+      caption: "Set orderers, limits and pricing before volume arrives. Illustrative example.",
+    },
+    {
+      src: `${GIFT_RFP_IMG}/nova-core-gifting-programme.webp`,
+      name: "One programme, priced by rules end to end",
+      alt: "Nova Core programme rules with three volume bands, a per-colour print charge, a rush surcharge and a review trigger, feeding CPQ scenario repricing from ₹480 to ₹512 during evaluation and the same programme price in the client portal after award",
+      caption: "How Nova Core supports gifting programmes. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "qualify", label: "Qualify first" },
+    { id: "components", label: "Build from components" },
+    { id: "programme-pricing", label: "Price the programme" },
+    { id: "respond-fast", label: "Respond fast" },
+    { id: "award-to-order", label: "Award to first order" },
+    { id: "ordering", label: "Set up ordering" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Price programmes by rules",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Win the RFP, then run the programme",
+    text: "Rule-driven scenario repricing during evaluation and programme pricing in a client portal after award. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to streamline a corporate gifting RFP from quote to order",
+    description: "Qualify, respond from components, price the programme, reprice fast, then hand over and set up ordering.",
+    steps: [
+      { id: "qualify", name: "Qualify before responding", text: "Check for an incumbent, a prior relationship, capability fit, volume and margin, and every mandatory compliance item.", image: 1 },
+      { id: "components", name: "Respond from reusable components", text: "Draft from a current library of capability, process, compliance, case and pricing components, then tailor what the client scores.", image: 2 },
+      { id: "programme-pricing", name: "Price the programme", text: "Use volume bands, show programme costs separately, add a rate card and a review trigger.", image: 3 },
+      { id: "respond-fast", name: "Reprice scenarios the same day", text: "Treat revised quantities, products and colours as configuration changes, not new quotes.", image: 4 },
+      { id: "award-to-order", name: "Run a kickoff before the first order", text: "Transfer commitments, pricing rules, client requirements and contacts to the programme team.", image: 5 },
+      { id: "ordering", name: "Set up the ordering mechanism", text: "Define authorised orderers and limits and give them a portal with programme pricing applied.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Gifting RFP terms",
+    about: ["rfp", "programme-pricing"],
+    mentions: ["bid-no-bid", "volume-band", "rate-card"],
+    terms: [
+      { id: "rfp", name: "Request for proposal (RFP)", description: "A formal competitive tender with requirements, a deadline and a scoring process." },
+      { id: "bid-no-bid", name: "Bid/no-bid decision", description: "Deciding whether an RFP is worth the cost of responding before any response work starts." },
+      { id: "programme-pricing", name: "Programme pricing", description: "Pricing for a run of orders over months or years rather than a single transaction." },
+      { id: "volume-band", name: "Volume band", description: "A quantity range with its own unit price, so the price follows the volume that actually arrives." },
+      { id: "rate-card", name: "Rate card", description: "Pre-agreed prices for foreseeable variations such as rush turnaround or extra decoration." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/cpq-configurator",
+    description:
+      "CPQ with rule-driven repricing for scenario changes, programme pricing stored as structured rules, and a self-service portal where authorised client contacts order at programme prices.",
+  },
+};
+
 const DSR = "digital-sales-room-dsr";
 const DSR_IMG = `/blog/${DSR}`;
 
@@ -2440,6 +2569,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [GIFT_RFP]: giftRfpGuide,
   [DSR]: dsrGuide,
   [HEADLESS]: headlessGuide,
   [S2Q]: s2qGuide,
