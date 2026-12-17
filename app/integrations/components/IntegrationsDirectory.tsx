@@ -201,8 +201,8 @@ export default function IntegrationsDirectory() {
                   Start with the record you need to share. Check which API operations and webhook events support your workflow before building a connector.
                 </p>
                 <span className="mono-line">REST API · Webhooks</span>
-                <a href="#architecture" className="hover:underline">
-                  Explore the architecture →
+                <a href="#how-it-works" className="hover:underline">
+                  See how connections work →
                 </a>
               </motion.div>
 

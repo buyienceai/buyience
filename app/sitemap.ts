@@ -12,7 +12,7 @@ const STATIC_ROUTES = [
   "/solutions",
   "/platform-overview",
   "/nova-core",
-  "/automotive-solutions",
+  "/solutions/by-industry/automotive",
   "/integrations",
   "/wordpress-plugin-buyience-novacore-b2b-quote-engine",
   "/cpq-configurator",

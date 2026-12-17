@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { contentMetadata, contentStaticParams, renderContentPage } from "@/lib/content-pages/route";
+import { notFound } from "next/navigation";
+import { contentMetadata, contentStaticParams } from "@/lib/content-pages/route";
+import { getContentMdxSource } from "@/lib/content-pages/mdx";
+import { getContentPage } from "@/lib/content-pages/registry";
+import IntegrationDetailShell from "../components/IntegrationDetailShell";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -16,5 +20,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function IntegrationDetailPage({ params }: PageProps) {
   const { slug } = await params;
-  return renderContentPage("integrations", slug);
+  const page = getContentPage("integrations", slug);
+  if (!page) notFound();
+  const source = await getContentMdxSource("integrations", slug);
+  if (!source) notFound();
+  return <IntegrationDetailShell page={page} source={source} />;
 }

@@ -5041,6 +5041,676 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   }
 }
 
+/* ── Integration detail hero + connection visual ── */
+.integrations-page .integration-detail-hero-inner {
+  flex: 0 1 auto;
+}
+
+.integrations-page .integration-detail-hero .integrations-hero-copy h1,
+.integrations-page .integration-detail-hero-title {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  line-height: 1.18;
+}
+
+@media (min-width: 640px) {
+  .integrations-page .integration-detail-hero .integrations-hero-copy h1,
+  .integrations-page .integration-detail-hero-title {
+    font-size: clamp(1.7rem, 2.6vw, 2.45rem);
+    line-height: 1.14;
+  }
+}
+
+.integrations-page .integration-detail-hero .integrations-hero-copy .lede {
+  margin: 0;
+  max-width: 38ch;
+}
+
+.integrations-page .integration-detail-hero .integrations-hero-copy-foot {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(28px, 4vh, 56px);
+  padding-top: 4px;
+}
+
+@media (min-width: 640px) {
+  .integrations-page .integration-detail-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: auto !important;
+    max-height: none;
+    min-height: var(--home-hero-h);
+    overflow: visible !important;
+  }
+
+  .integrations-page .integration-detail-hero-inner {
+    flex: 0 1 auto;
+    align-items: stretch;
+    height: auto;
+    padding-top: clamp(28px, 4vh, 48px);
+    padding-bottom: clamp(28px, 4vh, 48px);
+  }
+
+  .integrations-page .integration-detail-hero .integrations-hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    height: auto;
+    min-height: 0;
+    gap: clamp(22px, 2.6vh, 36px);
+  }
+
+  .integrations-page .integration-detail-hero .integrations-hero-copy-main {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .integrations-page .integration-detail-hero .integrations-hero-copy-foot {
+    margin-top: 0;
+    flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 640px) and (max-height: 820px) {
+  .integrations-page .integration-detail-hero {
+    min-height: 0;
+    height: auto !important;
+  }
+
+  .integrations-page .integration-detail-hero-inner {
+    padding-top: 24px;
+    padding-bottom: 28px;
+  }
+
+  .integrations-page .integration-detail-hero .integrations-hero-copy {
+    gap: 20px;
+  }
+}
+
+.integrations-page .integration-connect-card {
+  width: min(100%, 420px);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 28px 22px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: var(--shadow-2);
+}
+
+.integrations-page .integration-connect-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  min-width: 0;
+}
+
+.integrations-page .integration-connect-mark {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 18px;
+  background: var(--violet-tint);
+  color: var(--violet-deep);
+  border: 1px solid var(--border);
+}
+
+.integrations-page .integration-connect-mark--nova {
+  background: linear-gradient(135deg, #6e2cf4, #9b5de5);
+  color: #fff;
+  border-color: transparent;
+}
+
+.integrations-page .integration-connect-mark.has-logo {
+  padding: 12px;
+  background: #fff;
+}
+
+.integrations-page .integration-connect-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.integrations-page .integration-connect-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.integrations-page .integration-connect-rail {
+  position: relative;
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--violet), #9b5de5);
+  overflow: hidden;
+}
+
+.integrations-page .integration-connect-pulse {
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--violet-deep);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--violet) 22%, transparent);
+  animation: integration-connect-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes integration-connect-pulse {
+  0% { left: 0; opacity: .35; }
+  50% { opacity: 1; }
+  100% { left: calc(100% - 10px); opacity: .35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .integrations-page .integration-connect-pulse {
+    animation: none;
+    left: calc(50% - 5px);
+  }
+}
+
+.integrations-page .int-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .integrations-page .int-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .integrations-page .int-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .integrations-page .integration-connect-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 18px;
+  }
+
+  .integrations-page .integration-connect-rail {
+    width: 3px;
+    height: 40px;
+    justify-self: center;
+  }
+
+  .integrations-page .integration-connect-pulse {
+    left: -3px;
+    top: 0;
+    animation: integration-connect-pulse-v 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes integration-connect-pulse-v {
+  0% { top: 0; opacity: .35; }
+  50% { opacity: 1; }
+  100% { top: calc(100% - 10px); opacity: .35; }
+}
+
+/* ============ GUIDE MARKETING PAGES (alternatives, solutions guides, india, pricing) ============ */
+.guide-marketing-page {
+  --surface: #F4EFFF;
+  --ink: #1B1033;
+  --ink-soft: #4A3B6B;
+  --muted: #5A4B7C;
+  --border: #E8E4F4;
+  --border-strong: #D7D0EC;
+  --violet: #6E2CF4;
+  --violet-deep: #5B21D8;
+  --violet-tint: #F4EFFF;
+  --radius-card: 16px;
+  --shadow-1: 0 1px 2px rgba(23, 18, 65, .05), 0 4px 16px rgba(23, 18, 65, .07);
+  --shadow-2: 0 2px 4px rgba(23, 18, 65, .06), 0 12px 32px rgba(23, 18, 65, .11);
+  --w-text: 42rem;
+  color: var(--ink);
+}
+
+.guide-marketing-page .container {
+  width: min(100% - 40px, var(--w-max, 1200px));
+  margin-inline: auto;
+}
+
+.guide-marketing-page section {
+  padding-block: clamp(56px, 8vw, 96px);
+}
+
+/* Match integrations / packaging heading scale — without this, bare <h2> falls back to ~16px */
+.guide-marketing-page h1 {
+  font-weight: 800;
+  letter-spacing: normal;
+  color: var(--ink);
+}
+
+/* Hero titles are often long (alternatives/solutions) — keep smaller than home's short H1 */
+.guide-marketing-page .guide-marketing-hero-title {
+  font-size: 1.5rem;
+  line-height: 1.18;
+}
+
+@media (min-width: 640px) {
+  .guide-marketing-page .guide-marketing-hero-title {
+    font-size: clamp(1.7rem, 2.6vw, 2.45rem);
+    line-height: 1.14;
+  }
+}
+
+.guide-marketing-page h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0 0 16px;
+}
+
+.guide-marketing-page h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.guide-marketing-page .eyebrow {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--violet-deep);
+}
+
+.guide-marketing-page .center-head {
+  text-align: center;
+  max-width: var(--w-text);
+  margin: 0 auto;
+}
+
+.guide-marketing-page .center-head h2 {
+  margin-bottom: 14px;
+}
+
+.guide-marketing-page .center-head .lede,
+.guide-marketing-page .lede {
+  color: var(--muted);
+  font-size: 18.5px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.guide-marketing-page .cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .guide-marketing-page .cap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.guide-marketing-page .cap-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  text-align: left;
+  box-shadow: var(--shadow-1);
+}
+
+.guide-marketing-page .blog-table-wrap {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.guide-marketing-page .blog-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.guide-marketing-page .blog-table-wrap th,
+.guide-marketing-page .blog-table-wrap td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.guide-marketing-page .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.guide-marketing-page .trust-micro {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.guide-marketing-page .trust-micro .dot {
+  margin-inline: 8px;
+}
+
+.guide-marketing-page .guide-marketing-hero-inner {
+  flex: 0 1 auto;
+  width: 100%;
+  height: auto;
+}
+
+.guide-marketing-page .guide-marketing-hero-copy-foot {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(24px, 3.5vh, 40px);
+  padding-top: 4px; /* keep primary button shadow/top edge from painting under copy-main */
+}
+
+/* Long titles + dek + author: never use a fixed height (clips CTAs). min-height only. */
+@media (min-width: 640px) {
+  .guide-marketing-page .guide-marketing-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: auto !important;
+    max-height: none;
+    min-height: var(--home-hero-h);
+    overflow: visible !important;
+  }
+
+  .guide-marketing-page .guide-marketing-hero-inner {
+    flex: 0 1 auto;
+    padding-top: clamp(28px, 4vh, 48px);
+    padding-bottom: clamp(28px, 4vh, 48px);
+  }
+
+  .guide-marketing-page .guide-marketing-hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    height: auto;
+    min-height: 0;
+    gap: clamp(22px, 2.6vh, 36px);
+  }
+
+  .guide-marketing-page .guide-marketing-hero-copy-main {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .guide-marketing-page .guide-marketing-hero-copy-foot {
+    margin-top: 0;
+    flex: 0 0 auto;
+  }
+}
+
+/* Short landscape / short desktop: don't pin hero height */
+@media (min-width: 640px) and (max-height: 820px) {
+  .guide-marketing-page .guide-marketing-hero {
+    min-height: 0;
+    height: auto !important;
+  }
+
+  .guide-marketing-page .guide-marketing-hero-inner {
+    padding-top: 24px;
+    padding-bottom: 28px;
+  }
+
+  .guide-marketing-page .guide-marketing-hero-copy {
+    gap: 20px;
+  }
+}
+
+.guide-marketing-page .guide-hero-visual-card {
+  width: min(100%, 400px);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: var(--shadow-2);
+  padding: 28px 24px;
+}
+
+.guide-marketing-page .guide-hero-visual-card--stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guide-marketing-page .guide-hero-stack-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--violet-tint);
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.guide-marketing-page .guide-hero-stack-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--violet);
+  flex-shrink: 0;
+}
+
+.guide-marketing-page .guide-hero-stack-num {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--violet-deep);
+  min-width: 1.6rem;
+}
+
+.guide-marketing-page .guide-hero-cost-row {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.guide-marketing-page .guide-hero-cost-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.guide-marketing-page .guide-hero-cost-bar {
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--violet), #9b5de5);
+}
+
+.guide-marketing-page .guide-hero-cost-bar--a {
+  width: 92%;
+}
+
+.guide-marketing-page .guide-hero-cost-bar--b {
+  width: 58%;
+  opacity: 0.72;
+}
+
+.guide-marketing-page .guide-hero-visual-note {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.guide-marketing-page .guide-hero-connect {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 420px);
+}
+
+.guide-marketing-page .guide-hero-connect-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  min-width: 0;
+}
+
+.guide-marketing-page .guide-hero-connect-mark {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  background: var(--violet-tint);
+  color: var(--violet-deep);
+  border: 1px solid var(--border);
+}
+
+.guide-marketing-page .guide-hero-connect-mark--nova {
+  background: linear-gradient(135deg, #6e2cf4, #9b5de5);
+  color: #fff;
+  border-color: transparent;
+  font-size: 18px;
+}
+
+.guide-marketing-page .guide-hero-connect-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.guide-marketing-page .guide-hero-connect-rail {
+  position: relative;
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--violet), #9b5de5);
+  overflow: hidden;
+}
+
+.guide-marketing-page .guide-hero-connect-pulse {
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--violet-deep);
+  animation: guide-hero-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes guide-hero-pulse {
+  0% { left: 0; opacity: .35; }
+  50% { opacity: 1; }
+  100% { left: calc(100% - 10px); opacity: .35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-marketing-page .guide-hero-connect-pulse {
+    animation: none;
+    left: calc(50% - 5px);
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-marketing-page .guide-hero-connect {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .guide-marketing-page .guide-hero-connect-rail {
+    width: 3px;
+    height: 40px;
+    justify-self: center;
+  }
+
+  .guide-marketing-page .guide-hero-connect-pulse {
+    left: -3px;
+    top: 0;
+    animation: guide-hero-pulse-v 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes guide-hero-pulse-v {
+  0% { top: 0; opacity: .35; }
+  50% { opacity: 1; }
+  100% { top: calc(100% - 10px); opacity: .35; }
+}
+
+.guide-marketing-page .guide-related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+@media (min-width: 900px) {
+  .guide-marketing-page .guide-related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-marketing-page .guide-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.guide-marketing-page .guide-related-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: #fff;
+  padding: 22px;
+  box-shadow: var(--shadow-1);
+}
+
+/* Hub logo strip (white, post-hero) — reuses shared StackLogoMarquee */
+.integrations-page .integrations-logo-strip {
+  padding-block: 28px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.integrations-page .integrations-logo-strip .eyebrow {
+  margin: 0 auto 20px;
+}
+
+.integrations-page .integrations-logo-strip .stack-logo-marquee {
+  max-width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 
 /* ============ BUYIENCE PRICING PAGE SCOPED STYLES ============ */
 .pricing-page {

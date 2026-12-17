@@ -4,6 +4,7 @@ import MarketingLayout from "@/components/MarketingLayout";
 import FinalCTA from "@/components/FinalCTA";
 import { pageMetadata } from "@/lib/seo";
 import IntegrationsHero from "./components/IntegrationsHero";
+import IntegrationsLogoStrip from "./components/IntegrationsLogoStrip";
 import IntegrationsDirectory from "./components/IntegrationsDirectory";
 import HowItConnects from "./components/HowItConnects";
 import IntegrationsChallenge from "./components/IntegrationsChallenge";
@@ -20,10 +21,12 @@ export default function IntegrationsPage() {
   return (
     <MarketingLayout mainClassName="integrations-page" cta={false}>
       <IntegrationsHero />
+      {/* Logo strip stays white immediately after hero (AGENTS.md exception). */}
+      <IntegrationsLogoStrip />
       <IntegrationsDirectory />
-      <HowItConnects />
-      <IntegrationsChallenge purple />
-      <IntegrationsFAQ />
+      <HowItConnects purple />
+      <IntegrationsChallenge />
+      <IntegrationsFAQ purple />
       <FinalCTA
         title={
           <>
@@ -42,7 +45,6 @@ export default function IntegrationsPage() {
           href: "/pricing",
           variant: "ghost",
         }}
-        purple
       />
     </MarketingLayout>
   );

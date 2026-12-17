@@ -3,7 +3,7 @@
 import React from "react";
 import FaqSection from "@/components/FaqSection";
 
-export default function IntegrationsFAQ() {
+export default function IntegrationsFAQ({ purple = false }: { purple?: boolean }) {
   const faqs = [
     {
       q: "How do I connect an integration?",
@@ -28,6 +28,7 @@ export default function IntegrationsFAQ() {
       eyebrow="QUESTIONS, ANSWERED"
       title="Integration FAQs"
       items={faqs}
+      purple={purple}
     />
   );
 }

@@ -38,7 +38,7 @@ const INDUSTRIES: Industry[] = [
     href: "/solutions/manufacturers",
     icon: Factory,
   },
-  { label: "Automotive", title: "Automotive", description: "Help parts buyers identify the right variant and reorder at dealer prices.", href: "/automotive-solutions", icon: Car },
+  { label: "Automotive", title: "Automotive", description: "Help parts buyers identify the right variant and reorder at dealer prices.", href: "/solutions/by-industry/automotive", icon: Car },
   { label: "Industrial packaging", title: "Industrial packaging", description: "Quote custom dimensions, materials and production quantities.", href: "/industrial-packaging", icon: Package },
   { label: "Electrical & plumbing", title: "Electrical & plumbing", description: "Quote coils, lengths and boxes against a contractor’s materials list.", href: "/solutions/electrical-and-plumbing", icon: Cable },
   { label: "Chemicals & lubricants", title: "Chemicals & lubricants", description: "Compare grades, pack sizes and delivered margins.", href: "/solutions/chemicals-and-lubricants", icon: FlaskConical },
