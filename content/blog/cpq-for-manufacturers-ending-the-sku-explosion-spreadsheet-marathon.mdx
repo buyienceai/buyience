@@ -1,4 +1,17 @@
-SKU explosion isn't a catalogue management problem you can solve with better organisation — it's a combinatorial one. A product with five option groups of four choices each has 1,024 valid combinations, and no amount of tidying makes that maintainable as a SKU list. CPQ solves it by storing rules instead of rows: option groups, compatibility constraints and [pricing](/pricing) logic that generate a valid configuration on demand. This covers what that actually means in practice and what to model first.
+<KeyTakeaways>
+
+- SKU explosion is arithmetic: variants multiply, so one more option group of four turns 960 variants into 3,840.
+- Many combinations can't be built at all, and a flat SKU list can't say which ones.
+- CPQ stores option groups, constraint rules and pricing rules, and generates a valid, priced configuration on demand.
+- Start with one frequently quoted product family, capture its constraints before pricing, and check the model against 20 real quotes.
+
+</KeyTakeaways>
+
+<Answer question="How does CPQ solve SKU explosion for manufacturers?">
+
+Instead of storing every variant as a row, CPQ stores the rules that define the product: option groups, constraint rules that say which combinations are valid, and pricing rules for how each choice affects the price. A rep configures within the valid space, the configurator blocks anything that can't be built, and the price resolves from the rules, so adding an option group adds one rule instead of multiplying the catalogue.
+
+</Answer>
 
 A manufacturer sells a pump. It comes in four body materials, three impeller types, five motor ratings, two seal configurations and eight port fittings.
 
@@ -8,25 +21,21 @@ The usual answer is that they don't, quite. A subset gets created as real SKUs �
 
 This works. It also quietly sets a ceiling on [how fast the business can quote](/ai-quote-engine), how consistently it prices, and how reliably what gets sold is something the factory can actually build.
 
-## Why SKU explosion resists catalogue management
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-thousands-of-combinations.png" alt="Five pump option groups of four choices each multiplying into 1,024 combinations" />
-</figure>
+<h2 id="why-explosion">Why SKU explosion resists catalogue management</h2>
 
 The instinct is to treat this as an organisational problem — better naming conventions, a cleaner hierarchy, more disciplined catalogue hygiene. It isn't, and understanding why saves a lot of wasted effort.
 
 The variant count is the product of the option counts, not the sum. Adding one more option group with four choices to that pump doesn't add four SKUs; it multiplies the existing 960 by four, producing 3,840. A product line that feels manageable at launch becomes unmaintainable after two or three feature additions, and nothing about how you organise the catalogue changes that arithmetic.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-more-valid-products.png" alt="One pump configuration marked compatible and another marked incompatible because the seal does not work with that motor" />
-</figure>
+<Figure n="1" />
 
 Which leads to the second problem: most of those combinations are invalid. The 960 figure assumes every option works with every other option, and in engineered products it never does. A high motor rating may require a reinforced seal. A particular body material may be incompatible with certain fittings. A fitting size may constrain the impeller options.
 
 So the real list isn't 960 valid products. It's some unknowable subset, defined by engineering constraints that live in people's heads and in a few notes in the margin of a spreadsheet.
 
-## The actual cost of the spreadsheet approach
+<Figure n="2" />
+
+<h2 id="cost">The actual cost of the spreadsheet approach</h2>
 
 Quoting is slow, and the slowness scales with complexity. Every configured quote is built by hand, and a more complex product takes proportionally longer. The products with the best margins are often the ones that take longest to quote.
 
@@ -38,11 +47,9 @@ Knowledge concentrates in individuals. The person who knows which combinations a
 
 Lead times get guessed. Different configurations have genuinely different manufacturing lead times, but without that modelled anywhere, promised dates are estimates based on recollection.
 
-## What CPQ actually does differently
+<Figure n="3" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-with-cpq.png" alt="Thousands of spreadsheet SKUs replaced by option groups, compatibility rules, and pricing rules that produce one valid product" />
-</figure>
+<h2 id="what-cpq-does">What CPQ actually does differently</h2>
 
 CPQ — configure, price, quote — inverts the storage model. Instead of storing products and hoping the list covers what customers want, it stores rules that generate a valid product when someone configures one.
 
@@ -56,17 +63,15 @@ Four things make up that model:
 
 **Validation.** The configurator won't let a rep build something invalid in the first place. The constraint isn't a note to check; it's enforced at the point of selection.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-configure-validate.png" alt="Configure product options, run a compatibility check, then price and generate the quote" />
-</figure>
+<Figure n="4" />
 
 The shift is from enumerating products to describing the rules that define them. Store 1,024 rows and you maintain 1,024 rows. Store five option groups and a dozen constraints and you maintain seventeen things — and adding a sixth option group adds one more, rather than multiplying everything.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-maintain-rules.png" alt="Maintain option groups, compatibility rules, and pricing rules instead of thousands of SKU rows" />
-</figure>
+<Figure n="5" />
 
-## Why this matters more for manufacturers than distributors
+<InlineCta title="See a configurator block an invalid build" text="Configure a product with option groups and constraint rules, watch an invalid option lock, and get a priced quote from the rules." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="manufacturers">Why this matters more for manufacturers than distributors</h2>
 
 A distributor's complexity is usually in pricing — tiers, volume breaks, contract rates applied to a known product. The product itself is fixed.
 
@@ -74,11 +79,9 @@ A manufacturer's complexity is in the product definition. Configure-to-order and
 
 That's why CPQ tends to matter more, and earlier, for manufacturers. The downside of a bad configuration is operational, not just commercial.
 
-## What to model first
+<Figure n="6" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon-then-expand.png" alt="Model one product family, document constraints and pricing, validate against real quotes, then expand to more families" />
-</figure>
+<h2 id="model-first">What to model first</h2>
 
 The common failure in CPQ projects is attempting to model the entire catalogue before anything goes live. These projects stall, because the modelling work is substantial and the payoff only arrives at the end.
 
@@ -91,7 +94,9 @@ A more reliable sequence:
 5. **Add lead time to the model.** If configuration affects manufacturing time, that belongs in the rules too, so quoted dates come from the configuration rather than from an estimate.
 6. **Expand one family at a time.** Each addition is faster than the last, because the modelling patterns are established.
 
-## The thing people underestimate
+<Figure n="7" />
+
+<h2 id="underestimate">The thing people underestimate</h2>
 
 The hard part of CPQ isn't the software. It's the extraction — getting constraint knowledge out of experienced people's heads and into explicit rules.
 
@@ -99,13 +104,11 @@ That work is genuinely difficult, because the people who hold it often don't exp
 
 Worth budgeting for honestly. And worth noticing that it's valuable work independent of the software — a documented constraint model is an asset your business currently doesn't have.
 
-## How Nova Core handles configuration
+<Figure n="8" />
+
+<h2 id="buyience">How Nova Core handles configuration</h2>
 
 Nova Core's [CPQ configurator](/cpq-configurator) stores products as option groups with constraint and pricing rules rather than as enumerated variants, so a rep configures within the valid space and the price resolves from the rules. Invalid combinations can't be selected, pricing updates propagate from a single definition rather than from several spreadsheet copies, and the accepted configuration carries through to the order without re-entry.
-
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
-
-*Working out how your product family would model as configuration rules? [Request a demo](/request-a-demo) and we'll map one with you.*
 
 ## FAQ: CPQ for Manufacturers
 

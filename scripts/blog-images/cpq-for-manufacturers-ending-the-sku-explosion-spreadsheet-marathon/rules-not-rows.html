@@ -1,0 +1,61 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+.wb.xl{background:#e9f3ec;color:#2f6b45}
+
+.sheet{position:absolute;left:0;top:0;bottom:0;width:640px}
+.sh,.sr{display:grid;grid-template-columns:1fr 130px 30px;gap:10px;padding:0 20px;align-items:center}
+.sh{height:40px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--line);background:#fafbfd}
+.sr{height:36px;font-size:16px;color:var(--body);border-bottom:1px solid #f0eff7}
+.sr span:nth-child(2){text-align:right;color:var(--mute)}
+.sr.bad{background:var(--red-bg)}.sr.bad span:first-child{color:var(--red)}.sr.bad svg{color:var(--red)}
+.fade{position:absolute;left:0;right:0;bottom:56px;height:140px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
+.cnt{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;justify-content:space-between;align-items:center;padding:0 20px;border-top:1px solid var(--line);font-size:15px;color:var(--red);font-weight:600;background:#fff}
+.cnt b{color:var(--ink);font-size:17px}.cnt span{display:flex;gap:6px;align-items:center}
+.arrow{position:absolute;left:660px;top:236px;width:64px;height:64px;border-radius:50%;background:var(--p100);display:flex;align-items:center;justify-content:center}
+.rules{position:absolute;right:0;top:0;bottom:0;width:680px;padding:24px 28px;border:2px solid var(--p300)}
+.grp{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+.g{background:var(--p50);border:1px solid var(--p200);border-radius:14px;padding:12px 12px 14px}
+.g b{display:block;font-size:16px;color:var(--ink)}.g span{font-size:26px;font-weight:700;color:var(--p700)}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.dots i{width:12px;height:12px;border-radius:4px;background:var(--p400)}
+.rl{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.rr{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--ink);background:#f6f7fa;border:1px solid #e3e6ee;border-radius:10px;padding:7px 14px}
+.rr svg{color:var(--p700)}
+.out{position:absolute;left:28px;right:28px;bottom:24px;display:flex;align-items:center;gap:14px;background:var(--green-bg);border:2px solid var(--green-line);border-radius:16px;padding:14px 18px}
+.out b{display:block;font-size:19px;color:var(--ink)}.out small{font-size:14px;color:var(--mute)}
+.op{margin-left:auto;text-align:right}.op b{color:var(--green);font-size:24px}
+</style></head>
+<body class="slide"><div class="eyebrow">CPQ for manufacturers</div><div class="title">Store the rules, not 960 rows</div><div class="sub">Five option groups, a few constraints and pricing rules produce any valid pump on demand.</div>
+<div class="stage">
+<div class="win sheet">
+  <div class="wb xl"><i></i><i></i><i></i><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="3" x2="21" y1="15" y2="15"/><line x1="9" x2="9" y1="9" y2="21"/><line x1="15" x2="15" y1="9" y2="21"/></svg></span><span>pump_options_matrix_v7_FINAL.xlsx</span></div>
+  <div class="sh"><span>Variant SKU</span><span>Price</span><span></span></div>
+  <div class="sr"><span class="mono">PMP-CC-1.5-A-25</span><span class="mono">₹40,000</span><span></span></div><div class="sr"><span class="mono">PMP-CC-5.5-A-80</span><span class="mono">₹42,350</span><span></span></div><div class="sr"><span class="mono">PMP-CC-11-B-40</span><span class="mono">₹44,700</span><span></span></div><div class="sr"><span class="mono">PMP-CS-3-B-125</span><span class="mono">₹47,050</span><span></span></div><div class="sr bad"><span class="mono">PMP-CS-11-A-65</span><span class="mono">₹49,400</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span></div><div class="sr"><span class="mono">PMP-CV-3-B-32</span><span class="mono">₹51,750</span><span></span></div><div class="sr"><span class="mono">PMP-CV-7.5-B-100</span><span class="mono">₹54,100</span><span></span></div><div class="sr"><span class="mono">PMP-DC-3-A-50</span><span class="mono">₹56,450</span><span></span></div><div class="sr"><span class="mono">PMP-DC-7.5-B-25</span><span class="mono">₹58,800</span><span></span></div><div class="sr"><span class="mono">PMP-DS-1.5-B-80</span><span class="mono">₹61,150</span><span></span></div>
+  <div class="fade"></div>
+  <div class="cnt"><b class="mono">row 10 of 960</b><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg> can these be built?</span></div>
+</div>
+<div class="arrow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6d5df6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+<div class="card rules">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg> CPQ model</span>
+  <div class="grp"><div class="g"><b>Body</b><span class="mono">4</span><div class="dots"><i></i><i></i><i></i><i></i></div></div><div class="g"><b>Impeller</b><span class="mono">3</span><div class="dots"><i></i><i></i><i></i></div></div><div class="g"><b>Motor</b><span class="mono">5</span><div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div><div class="g"><b>Seal</b><span class="mono">2</span><div class="dots"><i></i><i></i></div></div><div class="g"><b>Port</b><span class="mono">8</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+  <div class="rl">
+    <div class="rr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="mono">motor &gt; 5.5 kW → seal B</span></div>
+    <div class="rr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M4.929 4.929 19.07 19.071"/></svg><span class="mono">bronze ✕ port 80, 100</span></div>
+    <div class="rr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="mono">semi-open impeller → port ≥ 40</span></div>
+    <div class="rr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/></svg><span class="mono">base + option premiums</span></div>
+  </div>
+  <div class="out">
+    <div class="oi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12a27e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+    <div><b class="mono">PMP-SV-7.5-B-65</b><small>Stainless · vortex · 7.5 kW · seal B · 65 mm</small></div>
+    <div class="op"><b class="mono">₹80,200</b><small>valid, priced</small></div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

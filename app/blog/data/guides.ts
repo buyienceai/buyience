@@ -1103,6 +1103,161 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const CPQ = "cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon";
+const CPQ_IMG = `/blog/${CPQ}`;
+
+const cpqGuide: BlogGuide = {
+  seoTitle: "CPQ for Manufacturers: Ending the SKU Explosion Spreadsheet Marathon | Buyience",
+  metaDescription:
+    "SKU explosion is arithmetic, not catalogue hygiene. How CPQ replaces thousands of variant rows with option groups, constraint rules and pricing rules, and what to model first.",
+  dek: "Five option groups make 960 variants, many of which can't be built. CPQ stores the rules instead of the rows, so a valid, priced configuration is generated on demand. Here is how it works and where to start.",
+  updatedAt: "2026-12-17",
+  articleSection: "CPQ & Configuration",
+  tags: ["CPQ", "Manufacturing", "Product configuration"],
+  keywords: [
+    "CPQ for manufacturers",
+    "SKU explosion",
+    "configure price quote",
+    "product configurator",
+    "constraint rules",
+    "option groups",
+    "configure-to-order",
+    "pricing rules",
+    "variant management",
+    "manufacturing quoting",
+  ],
+  audience: "Manufacturers' sales, product and engineering leads",
+  wordCount: 1900,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${CPQ_IMG}/rules-not-rows.webp`,
+      name: "Store the rules, not 960 rows",
+      alt: "A spreadsheet of pump variant SKUs at row 10 of 960 with one row flagged as possibly unbuildable, beside a CPQ model of five option groups, three constraint rules and a pricing rule that produces one valid configuration priced at ₹80,200",
+    },
+    {
+      src: `${CPQ_IMG}/variants-multiply.webp`,
+      name: "Options multiply. They don't add up.",
+      alt: "Pump option groups of 4 bodies, 3 impellers, 5 motors, 2 seals and 8 ports multiplied into 960 variants, with bars comparing 22 if options added up, 960 as they multiply and 3,840 after one more group of four",
+      caption: "Variant count is the product of the option counts. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/most-combinations-invalid.webp`,
+      name: "Many of the 960 can't be built",
+      alt: "Three compatibility grids for motor and seal, body and port, and impeller and port with invalid cells crossed out; three constraints leave 656 of 960 variants buildable and rule out 304",
+      caption: "Three constraints alone remove a third of the list. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/spreadsheet-marathon.webp`,
+      name: "Twenty minutes, one quote, five risks",
+      alt: "A rep builds a pump quote by hand in a spreadsheet over 20 minutes, with two older copies showing different stainless premiums and a missed ₹1,800 combination surcharge; beside it five risks: slow quoting, pricing drift, invalid builds reaching the factory, knowledge in one person and guessed lead times",
+      caption: "Every configured quote built by hand. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/what-cpq-stores.webp`,
+      name: "Rules in, a valid quote out",
+      alt: "Option groups, constraint rules and pricing rules wired into a configurator where seal A is locked above 5.5 kW and the configuration prices at ₹80,200 from base, options and a combination rule",
+      caption: "The configurator enforces the constraints at the point of selection. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/maintain-rules-not-rows.webp`,
+      name: "1,024 rows to maintain, or 17 things",
+      alt: "A block of 1,024 rows growing to 4,096 after a sixth option group, beside 17 rule tiles of five option groups and twelve constraints that grow to 18",
+      caption: "Adding an option group adds one rule instead of multiplying the list.",
+    },
+    {
+      src: `${CPQ_IMG}/manufacturers-vs-distributors.webp`,
+      name: "The quote is also a build instruction",
+      alt: "A distributor lane where a fixed product passes through customer tier, volume break and contract rate to a price, above a manufacturer lane where a specification becomes a quote that is both a commercial offer and a manufacturing instruction",
+      caption: "For a manufacturer, a wrong configuration is an operational problem. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/model-one-family-first.webp`,
+      name: "Prove it on one family, then expand",
+      alt: "Six rising steps: one product family, constraints first, pricing as rules, checking 20 real quotes where 16 match, 3 show model bugs and 1 was priced inconsistently, lead time in the model, then expanding family by family",
+      caption: "Validate against real quotes before expanding. Illustrative example.",
+    },
+    {
+      src: `${CPQ_IMG}/constraints-out-of-heads.webp`,
+      name: "The hard part is getting rules out of heads",
+      alt: "A senior engineer's unwritten rules of thumb pass through sessions, prototypes and corrections into a written constraint model of explicit IF-THEN rules",
+      caption: "A documented constraint model is an asset in its own right. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-explosion", label: "Why SKU explosion resists tidying" },
+    { id: "cost", label: "The cost of the spreadsheet" },
+    { id: "what-cpq-does", label: "What CPQ does differently" },
+    { id: "manufacturers", label: "Why manufacturers need it more" },
+    { id: "model-first", label: "What to model first" },
+    { id: "underestimate", label: "The part people underestimate" },
+    { id: "buyience", label: "How Nova Core does it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote configured products in minutes",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Store the rules, not the rows",
+    text: "Option groups, constraint rules and pricing rules that generate a valid, priced configuration and carry it to the order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to start a CPQ model for a manufactured product line",
+    description: "Six steps from one product family to the full catalogue.",
+    steps: [
+      { id: "model-first", name: "Start with one product family", text: "Pick the most frequently quoted family, not the most complex one." },
+      { id: "underestimate", name: "Capture the constraints before the pricing", text: "Sit with whoever knows which combinations are valid and write the rules down.", image: 8 },
+      { id: "model-first", name: "Model pricing as rules", text: "Base price plus option modifiers, with any combination surcharge written as its own rule." },
+      { id: "model-first", name: "Validate against historical quotes", text: "Rebuild twenty real quotes from the last quarter in the configurator and investigate every difference.", image: 7 },
+      { id: "model-first", name: "Add lead time to the model", text: "If configuration affects manufacturing time, quote dates from the configuration rather than an estimate." },
+      { id: "model-first", name: "Expand one family at a time", text: "Each new family goes faster because the modelling patterns are established." },
+    ],
+  },
+  glossary: {
+    name: "CPQ terms",
+    about: ["cpq", "sku-explosion"],
+    mentions: ["option-group", "constraint-rule", "configure-to-order"],
+    terms: [
+      {
+        id: "cpq",
+        name: "CPQ (configure, price, quote)",
+        description: "Software that builds a valid product configuration from rules, prices it and produces the quote.",
+      },
+      {
+        id: "sku-explosion",
+        name: "SKU explosion",
+        description: "The multiplying number of variants when a configurable product has several option groups.",
+      },
+      {
+        id: "option-group",
+        name: "Option group",
+        description: "One dimension of choice in a configurable product, such as body material or motor rating, with its available options.",
+      },
+      {
+        id: "constraint-rule",
+        name: "Constraint rule",
+        description: "A rule that says which option combinations are valid, such as a motor rating that requires a particular seal.",
+      },
+      {
+        id: "configure-to-order",
+        name: "Configure-to-order",
+        description: "Making a product to a customer's chosen configuration from a defined set of options.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/cpq-configurator",
+    description:
+      "A CPQ configurator that stores products as option groups with constraint and pricing rules, blocks invalid combinations, and carries the accepted configuration through to the order without re-entry.",
+  },
+};
+
 const MARGIN = "margin-guardrails-how-real-time-margin-protection-works-in-b2b-quoting";
 const MARGIN_IMG = `/blog/${MARGIN}`;
 
@@ -1671,6 +1826,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [CPQ]: cpqGuide,
   [MARGIN]: marginGuide,
   [SUPPLIER]: supplierGuide,
   [WINPROB]: winProbabilityGuide,
