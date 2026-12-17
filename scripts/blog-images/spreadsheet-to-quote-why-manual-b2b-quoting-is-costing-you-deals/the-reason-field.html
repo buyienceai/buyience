@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.crm{position:absolute;left:0;top:0;bottom:0;width:820px}
+.hd,.dr{display:grid;grid-template-columns:1fr 130px 210px;gap:14px;align-items:center;padding:0 22px}
+.hd{height:44px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--line)}
+.dr{height:108px;border-bottom:1px solid #f0eff7}.dr:last-child{border-bottom:0}
+.dn{font-size:18px;font-weight:600;color:var(--ink)}
+.st{font-size:14px;font-weight:600;color:var(--red);background:var(--red-bg);border-radius:999px;padding:4px 12px;width:fit-content}
+.rs{font-size:16px;color:#4b5470;background:#f3f4f7;border:1px dashed #c3c8d6;border-radius:10px;padding:8px 12px}
+.wr{position:absolute;left:820px;top:0}
+.side{position:absolute;left:940px;right:0;top:0;bottom:0;display:flex;flex-direction:column}
+.side .tag{position:absolute;top:30px;left:4px}
+.cz{position:absolute;left:0;right:0;height:80px;display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--p300);border-radius:14px;padding:0 18px}
+.cz svg{color:var(--p700);flex:none}
+</style></head>
+<body class="slide"><div class="eyebrow">Spreadsheet-to-quote</div><div class="title">The spreadsheet is never in the reason field</div><div class="sub">Manual quoting loses deals that get logged as price, competitor or silence.</div>
+<div class="stage">
+<div class="win crm">
+  <div class="wb"><i></i><i></i><i></i><span>CRM · Lost deals this quarter</span></div>
+  <div class="hd"><span>Deal</span><span>Stage</span><span>Loss reason</span></div>
+  <div class="dr"><span class="dn">Fab Works · 400 × M12 bolts</span><span class="st">Closed lost</span><span class="rs">Lost to competitor</span></div><div class="dr"><span class="dn">Delta Engineering · MRO kit</span><span class="st">Closed lost</span><span class="rs">Price</span></div><div class="dr"><span class="dn">Sunrise Pumps · fittings</span><span class="st">Closed lost</span><span class="rs">Went quiet</span></div><div class="dr"><span class="dn">Kaveri Tools · consumables</span><span class="st">Closed lost</span><span class="rs">Lost to competitor</span></div>
+</div>
+<svg class="wr" width="120" height="520" viewBox="0 0 120 520"><path d="M0 143 C60 143 60 143 120 143" stroke="#c9b8fa" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="0" cy="143" r="6" fill="#6d5df6"/><circle cx="120" cy="143" r="6" fill="#6d5df6"/><path d="M0 251 C60 251 60 251 120 251" stroke="#c9b8fa" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="0" cy="251" r="6" fill="#6d5df6"/><circle cx="120" cy="251" r="6" fill="#6d5df6"/><path d="M0 359 C60 359 60 359 120 359" stroke="#c9b8fa" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="0" cy="359" r="6" fill="#6d5df6"/><circle cx="120" cy="359" r="6" fill="#6d5df6"/><path d="M0 467 C60 467 60 467 120 467" stroke="#c9b8fa" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="0" cy="467" r="6" fill="#6d5df6"/><circle cx="120" cy="467" r="6" fill="#6d5df6"/></svg>
+<div class="side">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> What actually happened</span>
+  <div class="cz" style="top:103px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Quote sent on day 3, theirs on day 1</span></div><div class="cz" style="top:211px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Quoted on a 2-month-old cost sheet</span></div><div class="cz" style="top:319px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Complete quote waited 18 h for approval</span></div><div class="cz" style="top:427px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Stock check stalled the quote a day</span></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

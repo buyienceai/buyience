@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.fx{position:absolute;left:0;top:0;bottom:0;width:860px;display:flex;flex-direction:column;justify-content:space-between}
+.f{height:92px;display:flex;align-items:center;gap:16px;padding:0 20px}
+.f.one{border:2px solid var(--p300)}
+.ft b{display:block;font-size:19px;color:var(--ink)}.ft small{font-size:15px;color:var(--mute)}
+.f .chip{margin-left:auto;font-size:14px}
+.res{position:absolute;right:0;top:0;bottom:0;width:540px;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.rb{display:grid;grid-template-columns:70px 1fr 90px;align-items:center;gap:14px}
+.rb small{font-size:16px;color:var(--mute)}.rb b{font-size:24px;text-align:right}.rb b.rd{color:var(--red)}.rb b.p{color:var(--p700)}
+.bar{height:44px;background:#f3f4f7;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:repeating-linear-gradient(135deg,#f3a3a5 0 8px,#fde3e4 8px 16px)}.bar i.p{background:var(--p600)}
+.res .tag{margin-bottom:6px}
+.ps{display:flex;flex-direction:column;gap:6px}.pr{display:grid;grid-template-columns:1fr 70px 100px;font-size:15px;color:var(--body);padding:6px 0;border-bottom:1px solid #f3f2fa}.pr em{font-style:normal;color:var(--red);text-decoration:line-through}.pr b{color:var(--p700);text-align:right}
+.nt{margin-top:auto;display:flex;gap:8px;align-items:center;font-size:15px;color:var(--body);background:var(--p50);border-radius:12px;padding:12px 14px}
+</style></head>
+<body class="slide"><div class="eyebrow">What to fix first</div><div class="title">Five fixes, in order of return</div><div class="sub">Remove the structural waits instead of asking anyone to move faster.</div>
+<div class="stage">
+<div class="fx">
+  <div class="card f one"><span class="num">1</span><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></div><div class="ft"><b>Pricing resolves itself</b><small>tier, volume and contract rules</small></div><span class="chip g mono">2.5 h → 6 min</span></div><div class="card f"><span class="num">2</span><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="ft"><b>Margin floor before sending</b><small>below-floor lines routed</small></div><span class="chip g mono">drift stopped</span></div><div class="card f"><span class="num">3</span><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg></div><div class="ft"><b>Real-time inventory</b><small>available-to-promise by warehouse</small></div><span class="chip g mono">3 h → 0</span></div><div class="card f"><span class="num">4</span><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="ft"><b>Approval thresholds</b><small>only true exceptions wait</small></div><span class="chip g mono">18 h → exceptions</span></div><div class="card f"><span class="num">5</span><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div><div class="ft"><b>Document from the data</b><small>no retyping</small></div><span class="chip g mono">1 h → instant</span></div>
+</div>
+<div class="card res">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> Request to quote</span>
+  <div class="rb"><small>Before</small><div class="bar"><i style="width:100%"></i></div><b class="mono rd">29.5 h</b></div>
+  <div class="rb"><small>After</small><div class="bar"><i class="p" style="width:17.3%"></i></div><b class="mono p">5.1 h</b></div>
+  <div class="ps"><div class="pr"><span>Request waits</span><em class="mono">5 h</em><b class="mono">5 h</b></div><div class="pr"><span>Pricing</span><em class="mono">2.5 h</em><b class="mono">6 min</b></div><div class="pr"><span>Stock check</span><em class="mono">3 h</em><b class="mono">0</b></div><div class="pr"><span>Approval</span><em class="mono">18 h</em><b class="mono">exceptions</b></div><div class="pr"><span>Document</span><em class="mono">1 h</em><b class="mono">0</b></div></div>
+  <small class="nt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg> What's left is mostly the request waiting to be picked up</small>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
