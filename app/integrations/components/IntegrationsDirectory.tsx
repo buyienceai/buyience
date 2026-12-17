@@ -198,10 +198,9 @@ export default function IntegrationsDirectory() {
               >
                 <h3>Build your own with the API</h3>
                 <p>
-                  Everything in Nova Core is API-first: 80+ REST endpoints and 38 webhook events. If your tool can speak
-                  HTTP, it can speak to Nova Core.
+                  Start with the record you need to share. Check which API operations and webhook events support your workflow before building a connector.
                 </p>
-                <span className="mono-line">GET /api/v1/orders · webhook: quote.accepted</span>
+                <span className="mono-line">REST API · Webhooks</span>
                 <a href="#architecture" className="hover:underline">
                   Explore the architecture →
                 </a>

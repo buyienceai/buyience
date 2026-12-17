@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Protect the enquiry that looks unusual
 
-## What this integration is for
+A buyer pastes thirty part numbers into an enquiry from a shared office network. That is a valuable lead for a distributor. When testing spam protection, include the long, repetitive submissions that real procurement teams make.
 
-Keep bots out of storefront and signup forms without redesigning the forms.
+## Setting up the connection
 
-## How it works with Buyience
+1. Register the storefront domain in reCAPTCHA and obtain the matching site and secret keys.
+2. Open reCAPTCHA in Buyience. Put the public site key and private secret in their respective fields, save and enable the integration.
+3. Visit the public storefront on the registered domain. Test each form you depend on and confirm which submissions reach your team.
 
-- Protect storefront forms with reCAPTCHA.
-- Cover signup flows the same way.
-- Reduce spam submissions before they hit sales or support.
+## What to check before rolling out
 
-## Where it is not the answer
+Try a short enquiry on mobile and a multi-line request on a desktop. Include a buyer who pauses to look up a part number. If submissions fail, check the domain and key pair before changing other form settings.
 
-reCAPTCHA does not replace fraud review on payments — payment risk stays with your payment provider.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Review storefront features](/b2b-storefront) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Which forms?
+### How should we interpret a low score?
 
-Storefront and signup forms where reCAPTCHA is enabled.
+Treat it as a signal to investigate. Look at repeated submissions, missing contact details and the substance of the request before discarding a possible trade enquiry.
 
-### Visible challenge every time?
+### Can we reuse a staging setup on the live store?
 
-Behaviour depends on reCAPTCHA settings and risk scores.
+Check the registered domains before launch. Keep separate records for staging and production so a test change does not interrupt real enquiries.

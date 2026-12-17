@@ -24,8 +24,7 @@ export default function IntegrationsHero() {
               <span className="grad-text">the stack you already run.</span>
             </h1>
             <p className="lede">
-              Payments, commerce, marketing, shipping and analytics — each live integration opens to its own page.
-              Coming-soon tools stay listed until they ship. When a tool isn&apos;t here yet, the API is.
+              Import a catalogue, connect your payment gateway or track a storefront enquiry. Choose a service to see how to set it up and what to check before going live.
             </p>
           </div>
           <div className="integrations-hero-copy-foot">

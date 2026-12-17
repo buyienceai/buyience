@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Measure the moment an enquiry succeeds
 
-## What this integration is for
+A buyer clicks Request a Quote, misses a required field and tries again. A click trigger could count two leads for one enquiry. A tag tied to a confirmed success state gives the team a more useful number.
 
-Change marketing tags without a storefront release for every edit.
+## Setting up the connection
 
-## How it works with Buyience
+1. Choose the web container for the correct store. Copy its GTM identifier and the installation details supplied for that container.
+2. Open Google Tag Manager in Buyience. Enter the container ID and the corresponding body snippet where requested. Check for any existing installation.
+3. Use Preview to follow a test buyer from a category to a product. Inspect the events available after a successful request before choosing your trigger.
 
-- Deploy tags through Google Tag Manager on the Buyience storefront.
-- Let marketing iterate pixels and events without engineering on every change.
-- Keep tag configuration separate from application deploys.
+## What to check before rolling out
 
-## Where it is not the answer
+Submit the form with a missing field, correct it and submit again. The lead tag should fire only on success. Check that page refreshes do not create extra conversions and that the tag respects the visitor’s consent selection. Give the published version a descriptive name.
 
-GTM is not an analytics product by itself — pair it with GA4 or your ad platforms.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Plan Google Ads conversions](/integrations/google-ads) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Do developers still help?
+### Do I also need the direct GA4 integration?
 
-Yes for initial container setup; day-to-day tag edits can stay in GTM.
+If this container already sends the desired events to GA4, avoid adding a second sender for the same events. Verify the measurement ID on the receiving stream.
 
-### Works with Google Ads?
+### What belongs in a tag review?
 
-Yes. GTM is commonly used to manage Ads and analytics tags together.
+Check the destination account, trigger and data sent. Keep customer names, phone numbers, negotiated rates and private quote URLs out of analytics payloads.

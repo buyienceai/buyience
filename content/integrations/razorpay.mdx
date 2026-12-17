@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## When the person ordering is different from the person paying
 
-## What this integration is for
+A branch manager approves a replenishment order. Head office pays and sends a screenshot to the rep. Two branches bought the same quantity that day, so the amount alone cannot identify the right invoice. Start with the payment reference.
 
-India-first payment rails on the same orders Buyience already priced and negotiated.
+## Setting up the connection
 
-## How it works with Buyience
+1. Select Razorpay in Buyience payment settings. Enter the Key ID and Key Secret for the test environment.
+2. Place an order with a known amount due. For a store with INR as its base currency, confirm that the gateway shows the same rupee amount.
+3. Test a successful payment and an interrupted attempt. Find each attempt in Razorpay before enabling live credentials.
 
-- Accept cards, UPI and netbanking for INR settlement.
-- Collect on Buyience orders without a separate India checkout stack.
-- Keep payment state visible next to the order the sales team closed.
+## What to check before rolling out
 
-## Where it is not the answer
+Use a dealer order with a freight charge and a negotiated discount. Check the final payable total, then match the payment ID to that order. When finance reviews the settlement, separate the customer payment from fees deducted by the gateway.
 
-If you only sell and settle outside India, Stripe or PayPal may be the better primary rail.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Explore selling to Indian distributors](/b2b-ecommerce-platform-india) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Is UPI supported?
+### Will every dealer see UPI?
 
-Yes — Razorpay’s India methods including UPI, as enabled on your Razorpay account.
+Available payment methods depend on your Razorpay account and the checkout context. Check the options a buyer actually sees on their device before promising a particular method.
 
-### Currency?
+### What should a rep do with a pending payment?
 
-Built for INR settlement for India-first selling.
+Keep the payment reference and check its latest status before asking the dealer to retry. Hold dispatch until your payment or credit policy allows release.

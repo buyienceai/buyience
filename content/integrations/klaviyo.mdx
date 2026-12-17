@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Make the first email useful to a trade buyer
 
-## What this integration is for
+A contractor who signs up on a Friday might need a line card before a Monday tender. A welcome message with a catalogue link, pack sizes and a route to request project pricing gives them a reason to come back.
 
-Marketing should fire from real commerce events, not a weekly CSV export.
+## Setting up the connection
 
-## How it works with Buyience
+1. Choose a Klaviyo list for storefront newsletter signups. Copy its list ID, which is different from the list name.
+2. In Buyience, open Klaviyo and enter the private API key, list ID and sender email. Add a tag that distinguishes storefront signups from imported contacts.
+3. In Klaviyo, build a welcome flow for that list. Start with a single message and keep it in review while you test.
 
-- Send cart, order and customer activity events into Klaviyo.
-- Trigger email and SMS flows from those events.
-- Keep lifecycle messaging aligned with what happened in Buyience.
+## What to check before rolling out
 
-## Where it is not the answer
+Subscribe with a fresh address and complete any confirmation step. Check the profile, list membership and message history in Klaviyo. If two welcome emails arrive, look for an existing form or another flow targeting the same list.
 
-Klaviyo does not price quotes or enforce margin. It messages after the commercial system has moved.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Compare the Brevo connection](/integrations/brevo) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Which events?
+### Does requesting a quote enrol someone in marketing?
 
-Commerce events such as carts, orders and customer activity — confirm the exact set in setup.
+This connection is configured around newsletter subscribers. Use a separate opt-in for marketing and keep quote correspondence with the sales team.
 
-### SMS as well as email?
+### Can I trigger a reminder when a quote expires?
 
-Yes, through Klaviyo’s channels as you configure them.
+First check whether an expiry event reaches your Klaviyo account. List membership by itself supplies no quote date or status.

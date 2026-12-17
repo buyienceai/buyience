@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## A product visit can end in a conversation
 
-## What this integration is for
+A maintenance buyer arrives from a search for a bearing size, checks a specification and asks a rep for a volume price. If your report only counts online purchases, the page that brought in that opportunity gets little credit.
 
-See the storefront funnel end to end — visit to checkout — in GA4.
+## Setting up the connection
 
-## How it works with Buyience
+1. Choose the web data stream for the storefront in GA4. Copy its measurement ID beginning with G-.
+2. Open Google Analytics in Buyience and save the measurement ID. Check whether a Google Tag Manager container already sends data to that stream.
+3. Visit a distinctive product page with analytics consent enabled. Check the page path in Realtime and follow the next step a buyer would take.
 
-- Measure storefront traffic and funnel steps in GA4.
-- Connect behaviour data to checkout outcomes.
-- Give growth and product teams one analytics surface for the buyer site.
+## What to check before rolling out
 
-## Where it is not the answer
+Run two journeys, one direct purchase and one enquiry. Inspect which events actually arrive before building a funnel. A click on a request button and a completed form are different actions. Use a confirmed submission to count an enquiry.
 
-GA4 will not replace CRM reporting on quotes and margin. Use Buyience for the sale; GA4 for the storefront journey.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[See Google Tag Manager](/integrations/gtm) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Is GTM required?
+### Why do page views appear twice?
 
-Not strictly, but many teams deploy GA4 tags through Google Tag Manager.
+Check whether both the direct connection and a tag in your container send the same page view. Choose one route for that event and repeat a single visit.
 
-### What is measured?
+### Can GA4 tell me which enquiries became orders?
 
-Full-funnel storefront analytics from first visit through checkout.
+A web session alone cannot confirm a negotiated sale. Compare enquiry records with accepted quotes and orders before assigning revenue to a campaign.

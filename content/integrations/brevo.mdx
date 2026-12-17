@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Keep a stock bulletin relevant
 
-## What this integration is for
+A distributor emails a monthly list of replenished items. A new subscriber should receive the next bulletin. Someone who supplied an address solely for a delivery update should receive the delivery message without joining the mailing list.
 
-Transactional and marketing email driven by the same platform events as the sale.
+## Setting up the connection
 
-## How it works with Buyience
+1. In Brevo, choose the contact list for storefront subscribers and copy its numeric ID.
+2. Open Brevo in Buyience. Enter the API key and list ID, then add the sender address and tags that identify the signup source.
+3. In Brevo, select that audience for a draft bulletin. Include one product category, a date for the stock update and a clear link back to the catalogue.
 
-- Fire transactional sends from Buyience platform events.
-- Run marketing email from the same event stream where useful.
-- Avoid a second manual list for order-driven messages.
+## What to check before rolling out
 
-## Where it is not the answer
+Use a test address to subscribe twice. Inspect the contact record, check its list and tags, and preview the campaign audience. Unsubscribe the test address and check the next recipient list before scheduling a real mailing.
 
-If you already standardise on Klaviyo for all lifecycle mail, you may not need Brevo as well.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Explore the B2B storefront](/b2b-storefront) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Transactional only?
+### Does the list connection configure order emails?
 
-No — transactional and marketing email, driven by platform events.
+Order confirmations and shipment notices use a separate transactional email setup. Verify the sending account and test a message before changing your existing mail route.
 
-### Does this replace Klaviyo?
+### Should every branch have a separate list?
 
-No. Pick the ESP your team already runs; both are supported as separate integrations.
+Use separate lists if buyers subscribe to different bulletins. If everyone receives the same update, a source tag can help you see which branch attracted the signup.

@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Two campaigns can produce very different orders
 
-## What this integration is for
+A campaign for sample packs generates small online purchases. A second campaign for pallet quantities produces fewer visits and several requests for pricing. Counting both actions as sales would hide the work still needed to win the larger orders.
 
-Paid acquisition only improves when conversions are measured against real storefront outcomes.
+## Setting up the connection
 
-## How it works with Buyience
+1. Find the Google Ads tag ID beginning with AW- for the account that owns your campaigns.
+2. Enter the ID in the Buyience Google Ads settings. Review any tags already installed through Google Tag Manager.
+3. In Google Ads, define which actions you want to measure. Test a completed purchase separately from a submitted enquiry and inspect the signals received.
 
-- Pass storefront conversion signals into Google Ads.
-- Use server-side Enhanced Conversions where configured.
-- Judge campaigns on completed commercial outcomes, not clicks alone.
+## What to check before rolling out
 
-## Where it is not the answer
+Use a test order with a known total. Check the value and currency received, then revisit the confirmation page to look for a duplicate. For an enquiry, confirm that opening the form or leaving a required field blank does not count as a completed lead.
 
-Google Ads does not create the storefront or the quote. It reports on traffic you already send to Buyience.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Review storefront analytics](/integrations/ga4) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### Enhanced Conversions?
+### Is an AW identifier enough to measure every conversion?
 
-Supported server-side where configured on the account.
+The identifier selects a destination. Each action still needs the appropriate event and configuration. Check the diagnostics for the specific action before using it for bidding.
 
-### Do I need GA4 too?
+### How should I value a quote request?
 
-Often yes — GA4 for analytics, Google Ads for paid conversion optimisation.
+Keep requested value separate from booked revenue. Compare previous enquiries with won orders to estimate the commercial value of a lead, and review that estimate as your sales mix changes.

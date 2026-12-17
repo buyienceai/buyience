@@ -25,7 +25,13 @@ export default function AlternativesPage() {
       crumbs={[{ name: "Alternatives", path }]}
       back={{ label: "All comparisons", href: "/compare" }}
       beforeBody={<ContentLinkCards title="Which platform are you using today?" cards={cards} />}
-      source={`## What would make a switch worthwhile?
+      source={`## Where does the sale slow down?
+
+If buyers can find products but your reps still build every offer in a spreadsheet, start with the [SparkLayer alternative](/alternatives/sparklayer-alternative). If different dealers need different catalogues, use the [StoreHippo guide](/alternatives/storehippo-alternative) to separate account pricing from the need for several stores.
+
+When a price or stock figure has to come from another system, trace that handoff first. The [Zoho guide](/alternatives/zoho-alternative) covers inventory and accounting, while the [Cloudfy guide](/alternatives/cloudfy-alternative) looks at ERP-controlled orders. For a team taking orders on the road, start with the [Zoey field sales test](/alternatives/zoey-alternative).
+
+## What would make a switch worthwhile?
 
 Pick a repeat order, a quote that needed approval and a sale that went wrong. Run each through both systems with the same customer rates and quantities. Record how often someone has to retype a line, check a spreadsheet or call a manager.
 

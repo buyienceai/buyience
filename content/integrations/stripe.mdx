@@ -1,29 +1,25 @@
-{/* Live integration detail page. No Tally/Busy. Hub: /integrations */}
+## Collect the amount the buyer approved
 
-## What this integration is for
+A dealer negotiates a lower price on 60 cartons. The rep revises the quote and the buyer accepts. At payment time, accounts needs the amount due on the resulting order, including the agreed freight and any applicable credit. An earlier PDF may show a different figure.
 
-Buyience closes the commercial deal. Stripe collects the payment when the order is ready.
+## Setting up the connection
 
-## How it works with Buyience
+1. Open payment settings in Buyience and select Stripe. Start with a matching pair of test publishable and secret keys.
+2. Save the method and place a test order. Compare the amount due and charge currency on the payment screen with the order.
+3. Find the transaction in Stripe and record its reference against your test order. Repeat with an unsuccessful payment before switching to live credentials.
 
-- Collect card payments on orders and invoices.
-- Send payment links when the buyer is not on the storefront.
-- Push payment status back into Buyience automatically.
+## What to check before rolling out
 
-## Where it is not the answer
+Follow one successful live payment through to payout. Compare the gross charge with the order, then account for processing fees and other payout adjustments separately. A bank deposit may cover several transactions.
 
-Stripe does not replace quoting or margin control. It takes payment after the commercial terms are set in Buyience.
-
-## Get started
-
-[Browse all integrations](/integrations) · [Start free trial](https://app.buyience.com/register) · [Request a demo](/request-a-demo)
+[Review order management](/order-management) · [Browse all integrations](/integrations) · [Request a demo](/request-a-demo)
 
 ## FAQ
 
-### What payment methods?
+### Who receives the payment?
 
-Cards and Stripe payment links as configured on your Stripe account.
+Your connected Stripe account processes the charge. Your finance team can review fees and payouts there.
 
-### Is status automatic?
+### What if checkout closes after authorisation?
 
-Yes. Payment status updates flow back to the order or invoice in Buyience.
+Look up the transaction in Stripe and compare it with the Buyience order before requesting another payment. A closed tab alone cannot establish whether the charge succeeded.
