@@ -1103,6 +1103,158 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const LEGACY = "when-to-replace-your-legacy-b2b-ecommerce-platform";
+const LEGACY_IMG = `/blog/${LEGACY}`;
+
+const legacyGuide: BlogGuide = {
+  seoTitle: "When to Replace Your Legacy B2B Ecommerce Platform | Buyience",
+  metaDescription:
+    "Six signals that justify replacing a legacy B2B ecommerce platform, three triggers that usually don't, and how to price staying, moving and a partial move.",
+  dek: "Old or frustrating isn't the test. Replace a B2B platform when it blocks revenue or costs more to work around than to replace. Six signals that justify it, three that don't, and how to compare staying, moving and moving one layer.",
+  updatedAt: "2026-12-17",
+  articleSection: "B2B Platforms",
+  tags: ["Replatforming", "B2B ecommerce", "Platform evaluation"],
+  keywords: [
+    "replace legacy B2B ecommerce platform",
+    "B2B replatforming",
+    "when to replatform",
+    "legacy platform signals",
+    "B2B platform evaluation",
+    "integration cost",
+    "cost of staying vs replacing",
+    "partial replatform",
+    "pricing and quoting layer",
+    "B2B buyer expectations",
+  ],
+  audience: "Distributor and manufacturer owners, ecommerce and IT leads",
+  wordCount: 1750,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${LEGACY_IMG}/blocking-or-just-old.webp`,
+      name: "Not old. Is it in the way?",
+      alt: "A seesaw tipped down by the yearly cost of working around a platform, stacked as lost revenue, workaround dev time, manual labour, integration upkeep and errors, against the one-off cost of replacing it: implementation, data migration and training",
+    },
+    {
+      src: `${LEGACY_IMG}/decisions-made-elsewhere.webp`,
+      name: "The platform only records the outcome",
+      alt: "A quote-to-cash map where request, price, quote, approval and invoice happen in email, spreadsheets, documents and the ERP, with only the order inside the platform, beside a rate spreadsheet with a stale tier rate, a hand-typed contract price and an untraceable discount",
+      caption: "Signals 1 and 2: workarounds running the process and pricing outside the system. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/old-vs-unsupportable.webp`,
+      name: "Age isn't the problem. Support is.",
+      alt: "A ten-year-old platform passing four support checks beside a three-year-old platform failing them: end of life announced, one developer who knows it, security patches stopped and the ERP connector dropped",
+      caption: "Signal 3: unsupportable, not just old. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/integration-cost-crossover.webp`,
+      name: "The year the upkeep costs more than moving",
+      alt: "Stacked bars of yearly integration upkeep rising from ₹3.2 lakh to ₹9.4 lakh over five years, crossing a ₹7.0 lakh line for a modern platform with migration included in year four",
+      caption: "Signal 4: integration cost passing platform cost. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/buyer-requests-pattern.webp`,
+      name: "Not one request. A pattern.",
+      alt: "A year of account requests for self-service ordering, visible account pricing, real-time stock, order history and reorder lists that the platform can only meet with custom builds while competitors offer them, and three accounts lost for capability reasons",
+      caption: "Signal 5: buyer expectations you structurally can't meet. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/vendor-roadmap-diverged.webp`,
+      name: "Their roadmap no longer includes you",
+      alt: "A road forking as the vendor heads upmarket with five quarters of releases that do nothing for a mid-market distributor, while customer price lists, quote requests and bulk upload sit in maintenance mode",
+      caption: "Signal 6: the vendor's direction diverging from yours. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/three-false-alarms.webp`,
+      name: "Three alarms that rarely justify a replatform",
+      alt: "Three alarm cards stamped usually not: a dated look that a redesign fixes for a fraction of the cost, one person out of eight who hates the platform, and a competitor's replatform under different constraints",
+    },
+    {
+      src: `${LEGACY_IMG}/stay-vs-move-cost.webp`,
+      name: "Price staying, moving, and moving part",
+      alt: "Stacked cost bars: staying at ₹55 lakh a year including ₹20 lakh estimated lost revenue, a full replatform at ₹58 lakh in year one including ₹12 lakh contingency, and a partial move of the pricing and quoting layer at ₹21 lakh",
+      caption: "Annualise staying, add contingency to moving, and price the partial option. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/replace-one-layer.webp`,
+      name: "Replacement isn't all or nothing",
+      alt: "An existing storefront and ERP kept in place with a new pricing and quoting layer between them over an API, above three paths compared by cost, risk and time: keep the platform, replace pricing and quoting, or a full replatform",
+      caption: "Replace the layer that's the constraint. Illustrative example.",
+    },
+    {
+      src: `${LEGACY_IMG}/before-you-commit.webp`,
+      name: "Five questions before you sign",
+      alt: "A vendor evaluation scorecard for three shortlisted platforms across five questions: pricing model, data migration, realistic timeline, integration detail and a smaller first step, each with an action to take",
+      caption: "Test with your own pricing and data. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "six-signals", label: "Six signals that justify it" },
+    { id: "wrong-triggers", label: "Three triggers that usually don't" },
+    { id: "decide", label: "How to decide" },
+    { id: "before-committing", label: "Check before committing" },
+    { id: "buyience", label: "Where Buyience fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Fix quoting without a full replatform",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Replace the layer that's holding you back",
+    text: "Tier, volume and contract pricing per line, quoting with margin floors and live negotiation, beside the storefront you already run. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to decide whether to replace a legacy B2B platform",
+    description: "Five steps from the signals to a costed decision.",
+    steps: [
+      { id: "six-signals", name: "Check the six signals", text: "Map quote-to-cash, then check pricing, supportability, integration cost, buyer requests and the vendor roadmap.", image: 1 },
+      { id: "wrong-triggers", name: "Set aside the weak triggers", text: "A dated look, one person's dislike or a competitor's replatform isn't a business case on its own." },
+      { id: "decide", name: "Price staying, moving and a partial move", text: "Annualise the cost of staying, add contingency to the move, and cost replacing only the layer that's the constraint.", image: 7 },
+      { id: "decide", name: "Time it for a seasonal trough", text: "Plan any migration for your quietest period, never approaching a peak." },
+      { id: "before-committing", name: "Test vendors with your own data", text: "Run your real pricing, get the data migration map, call references, confirm sync fields and ask for a smaller first step.", image: 9 },
+    ],
+  },
+  glossary: {
+    name: "Replatforming terms",
+    about: ["replatforming"],
+    mentions: ["system-of-record", "end-of-life", "decoupled-front-end"],
+    terms: [
+      {
+        id: "replatforming",
+        name: "Replatforming",
+        description: "Moving an ecommerce operation from one platform to another, including data, integrations and processes.",
+      },
+      {
+        id: "system-of-record",
+        name: "System of record",
+        description: "The system that stores the official record of a transaction, even if the decisions were made elsewhere.",
+      },
+      {
+        id: "end-of-life",
+        name: "End of life",
+        description: "The date after which a vendor stops supporting, patching or updating a product version.",
+      },
+      {
+        id: "decoupled-front-end",
+        name: "Decoupled front end",
+        description: "A storefront built separately from the commerce back end, so it can be redesigned without replacing the platform.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "Tier, volume and contract pricing resolved per line, quoting with margin floors and live negotiation, with an API-first architecture that can sit alongside an existing storefront.",
+  },
+};
+
 const CPQ = "cpq-for-manufacturers-ending-the-sku-explosion-spreadsheet-marathon";
 const CPQ_IMG = `/blog/${CPQ}`;
 
@@ -1826,6 +1978,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [LEGACY]: legacyGuide,
   [CPQ]: cpqGuide,
   [MARGIN]: marginGuide,
   [SUPPLIER]: supplierGuide,
