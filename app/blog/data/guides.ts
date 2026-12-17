@@ -1103,6 +1103,160 @@ const supplierGuide: BlogGuide = {
   },
 };
 
+const HEADLESS = "headless-b2b-commerce-vs-traditional-platforms-whats-the-real-difference";
+const HEADLESS_IMG = `/blog/${HEADLESS}`;
+
+const headlessGuide: BlogGuide = {
+  seoTitle: "Headless vs Traditional B2B Commerce: The Real Difference | Buyience",
+  metaDescription:
+    "Headless vs traditional B2B commerce explained: what the architecture means, what headless really costs to maintain, and when SMB distributors should choose each.",
+  dek: "Headless separates the storefront from the backend; traditional ships them together. The real question is who builds and maintains the front end, and what that costs after launch.",
+  updatedAt: "2026-12-17",
+  articleSection: "Technology",
+  tags: ["Headless commerce", "B2B platforms", "Architecture"],
+  keywords: [
+    "headless B2B commerce",
+    "headless vs traditional commerce",
+    "headless commerce cost",
+    "monolithic commerce platform",
+    "decoupled storefront",
+    "composable commerce",
+    "MACH architecture",
+    "API-first commerce",
+    "B2B storefront",
+    "B2B platform choice",
+  ],
+  audience: "Distributor owners, ecommerce leads and IT managers choosing a B2B platform",
+  wordCount: 1780,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${HEADLESS_IMG}/who-owns-the-storefront.webp`,
+      name: "Same backend. The question is who builds the front.",
+      alt: "Traditional commerce shows the storefront and backend as one vendor system the vendor maintains; headless shows a commerce backend whose APIs feed web, mobile app, field sales and partner portal front ends your team maintains, with the question of who maintains the storefront in two years between them",
+    },
+    {
+      src: `${HEADLESS_IMG}/a-spectrum-not-two-camps.webp`,
+      name: "A position on a spectrum, not one of two camps",
+      alt: "Four architectures on a spectrum: traditional, decoupled front end with an integrated backend, headless, and composable or MACH with the backend split into services; the decoupled front end is marked as where a lot of mid-market B2B lands",
+      caption: "More separation means more freedom and more to build and maintain.",
+    },
+    {
+      src: `${HEADLESS_IMG}/one-backend-many-surfaces.webp`,
+      name: "One backend, every surface you sell through",
+      alt: "A commerce backend exposing catalogue, prices, orders and inventory APIs to a web storefront, mobile app, field sales tool, partner portal and procurement punchout, each on its own release version",
+      caption: "What headless genuinely gives you: multi-surface delivery and independent releases. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_IMG}/you-own-the-front-end.webp`,
+      name: "The APIs are the tip. The storefront is yours.",
+      alt: "An iceberg where the vendor's APIs are the tip and below the waterline sit category pages, search, faceted navigation, cart, checkout, accounts, SEO, structured data, accessibility, image optimisation, internationalisation, dependency patches, framework upgrades and performance regressions, beside a list of five vendors to call when checkout breaks",
+      caption: "Everything a traditional platform ships built becomes your backlog.",
+    },
+    {
+      src: `${HEADLESS_IMG}/cost-profiles-differ-in-shape.webp`,
+      name: "The build gets quoted. The upkeep usually doesn't.",
+      alt: "Cumulative three-year cost in ₹ lakh: traditional reaches ₹44 L, headless as quoted reaches ₹66 L, and headless actual reaches ₹117 L once front-end maintenance and a month-18 rebuild after the original developer leaves are included",
+      caption: "Headless carries two ongoing costs, not one. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_IMG}/who-should-choose-which.webp`,
+      name: "Capacity and surfaces decide it, not fashion",
+      alt: "A grid of front-end engineering capacity against the number of surfaces you deliver to, recommending traditional for little capacity and one storefront, lightly decoupled or API-first in the middle and headless for an in-house team with several surfaces; most SMB distributors sit at traditional",
+      caption: "Where most SMB distributors sit: no front-end developer, one web storefront.",
+    },
+    {
+      src: `${HEADLESS_IMG}/four-questions-not-architecture.webp`,
+      name: "Four questions, none of them about architecture",
+      alt: "A decision worksheet for an example distributor answering who maintains the storefront, what theming can't do, how many surfaces and the launch deadline, scoring 0 of 4 for headless and concluding start integrated and decouple later",
+      caption: "Answer them for your own business before anyone draws a diagram. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_IMG}/storefront-on-a-cracked-foundation.webp`,
+      name: "A beautiful front on a spreadsheet foundation",
+      alt: "A new headless storefront built on cracked foundations of pricing in a spreadsheet, quotes built by hand and stock checked by asking, beside bars showing pricing accuracy, quote speed, inventory visibility and negotiation weigh far more than storefront rendering",
+      caption: "Deals turn on pricing, quote speed and stock. Illustrative weights.",
+    },
+    {
+      src: `${HEADLESS_IMG}/start-integrated-decouple-later.webp`,
+      name: "Start with the storefront, keep the APIs open",
+      alt: "Nova Core's API-first backend powering a ready B2B storefront on day one, with a dashed slot for a later mobile app, field sales tool or custom front end built against the same APIs",
+      caption: "Start without front-end engineering; decouple later if the need is real.",
+    },
+  ],
+  toc: [
+    { id: "actual-difference", label: "The actual difference" },
+    { id: "what-headless-gives", label: "What headless gives you" },
+    { id: "what-it-costs", label: "What it costs" },
+    { id: "where-costs-land", label: "Where the costs land" },
+    { id: "who-chooses", label: "Who should choose which" },
+    { id: "decide", label: "How to decide" },
+    { id: "what-matters-more", label: "What matters more" },
+    { id: "buyience", label: "Where Buyience sits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Storefront included, APIs open",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Launch without a front-end team",
+    text: "A ready B2B storefront on an API-first backend, so you can decouple later only if you need to. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to choose between headless and traditional B2B commerce",
+    description: "Four questions that decide the architecture without an architecture debate.",
+    steps: [
+      { id: "decide", name: "Name who maintains the storefront in two years", text: "If you can't name a person or a retained agency with budget, headless is a risk without a mitigation.", image: 6 },
+      { id: "decide", name: "List what your theming specifically can't do", text: "Concrete blocked requirements are a case for decoupling; general dissatisfaction with appearance is a redesign." },
+      { id: "decide", name: "Count the surfaces you deliver to", text: "One web storefront is a weak case for headless; web, app, field tool and partner portal is a strong one.", image: 5 },
+      { id: "decide", name: "Set a realistic launch deadline", text: "A deadline inside three months with a small team constrains the decision on its own." },
+    ],
+  },
+  glossary: {
+    name: "Commerce architecture terms",
+    about: ["headless-commerce", "traditional-commerce"],
+    mentions: ["decoupled-front-end", "composable-commerce", "api-first"],
+    terms: [
+      {
+        id: "headless-commerce",
+        name: "Headless commerce",
+        description: "An architecture where the storefront is built separately and consumes the commerce backend through APIs.",
+      },
+      {
+        id: "traditional-commerce",
+        name: "Traditional (monolithic) commerce platform",
+        description: "A platform that ships the storefront and the commerce backend together as one connected system from one vendor.",
+      },
+      {
+        id: "decoupled-front-end",
+        name: "Decoupled front end",
+        description: "A custom storefront built against APIs while the backend components stay integrated.",
+      },
+      {
+        id: "composable-commerce",
+        name: "Composable commerce",
+        description: "An approach that also splits the backend into independently replaceable services; MACH is one version of it.",
+      },
+      {
+        id: "api-first",
+        name: "API-first",
+        description: "A platform whose commerce, pricing and order logic are all exposed through APIs, whether or not it ships a default storefront.",
+      },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "API-first B2B commerce backend for commerce, pricing, quoting and orders that ships a usable B2B storefront, so distributors can start without front-end engineering and decouple later.",
+  },
+};
+
 const S2Q = "spreadsheet-to-quote-why-manual-b2b-quoting-is-costing-you-deals";
 const S2Q_IMG = `/blog/${S2Q}`;
 
@@ -2128,6 +2282,7 @@ const wooGuide: BlogGuide = {
 };
 
 export const blogGuides: Record<string, BlogGuide> = {
+  [HEADLESS]: headlessGuide,
   [S2Q]: s2qGuide,
   [LEGACY]: legacyGuide,
   [CPQ]: cpqGuide,

@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.blk{border-radius:14px;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+.fe{background:var(--p50);border:2px solid var(--p300)}
+.be{background:#3b4363;border:2px solid #3b4363;color:#fff}
+.mini{display:flex;flex-wrap:wrap;gap:6px}
+.mini span{font-size:13px;font-weight:600;border-radius:8px;padding:3px 9px}
+.fe .mini span{background:#fff;color:var(--p700);border:1px solid var(--p200)}
+.be .mini span{background:rgba(255,255,255,.12);color:#dfe3f0}
+
+.sheet{position:absolute;left:0;top:0;bottom:0;width:964px;padding:20px 24px;display:flex;flex-direction:column;gap:8px}
+.sh{display:flex;justify-content:space-between;align-items:center;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.co{font-size:14px;color:var(--faint)}
+.qrow{flex:1;display:flex;align-items:center;gap:16px;border-bottom:1px dashed #e6e4f2}
+.qrow:last-child{border-bottom:0}
+.qn{width:36px;height:36px;border-radius:10px;background:var(--p100);color:var(--p700);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.qq{flex:1;display:flex;flex-direction:column;gap:6px}
+.qq b{font-size:19px;color:var(--ink)}
+.ans{display:flex;gap:8px;align-items:center;color:var(--p600);font-size:17px;font-weight:600;font-style:italic;border-bottom:2px solid var(--p200);width:fit-content;padding:0 6px 2px 0}
+.qrow .chip{font-size:15px;white-space:nowrap;flex:none}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.verdict{position:absolute;right:0;top:0;bottom:0;width:420px;padding:22px 26px 26px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.verdict .tag{align-self:flex-start}
+.meter{display:flex;gap:10px;margin-top:6px}
+.meter i{width:66px;height:22px;border-radius:6px;background:#eceaf5;border:2px dashed #d6d2ea}
+.sc0{font-size:40px;font-weight:800;color:var(--ink);margin-top:-6px}
+.cks{width:100%;display:flex;flex-direction:column;gap:8px}
+.ck{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:7px 12px}.ck svg{color:var(--red)}
+.stamp{margin-top:auto;transform:rotate(-3deg);border:4px solid var(--p600);color:var(--p700);border-radius:16px;padding:18px 22px;font-size:24px;font-weight:800;line-height:1.25;text-align:center;background:var(--p50)}
+</style></head>
+<body class="slide"><div class="eyebrow">How to decide without the architecture debate</div><div class="title">Four questions, none of them about architecture</div><div class="sub">Answer them honestly for your own business before anyone draws a diagram.</div>
+<div class="stage">
+<div class="sheet card">
+  <div class="sh"><span class="tag sl"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg> Platform decision worksheet</span><span class="mono co">Example distributor</span></div>
+  <div class="qrow"><span class="qn">1</span><div class="qq"><b>Who maintains the storefront in two years?</b><div class="ans"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg><span>Not named yet</span></div></div><span class="chip rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> A risk with no mitigation</span></div><div class="qrow"><span class="qn">2</span><div class="qq"><b>What specifically can't your theming do?</b><div class="ans"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg><span>It looks dated</span></div></div><span class="chip a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg> That's a redesign, not a replatform</span></div><div class="qrow"><span class="qn">3</span><div class="qq"><b>How many surfaces do you deliver to?</b><div class="ans"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg><span>One web storefront</span></div></div><span class="chip a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg> A weak case for headless</span></div><div class="qrow"><span class="qn">4</span><div class="qq"><b>What's your realistic launch deadline?</b><div class="ans"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg><span>10 weeks, team of two</span></div></div><span class="chip rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Constrains the choice on its own</span></div>
+</div>
+<div class="verdict card">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg> Case for headless</span>
+  <div class="meter"><i></i><i></i><i></i><i></i></div>
+  <div class="sc0">0 of 4</div>
+  <div class="cks"><div class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>A named maintainer</span></div><div class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>A blocked requirement</span></div><div class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Several surfaces</span></div><div class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Time to build</span></div></div>
+  <div class="stamp">Start integrated.<br>Decouple later if it's real.</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
