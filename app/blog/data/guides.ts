@@ -3996,7 +3996,129 @@ const volumeDiscountGuide: BlogGuide = {
   },
 };
 
+const MANUAL_MARGIN = "how-fastener-distributors-can-stop-losing-margin-on-manual-quotes";
+const MANUAL_MARGIN_IMG = `/blog/${MANUAL_MARGIN}`;
+
+const manualMarginGuide: BlogGuide = {
+  seoTitle: "How Fastener Distributors Can Stop Losing Margin on Manual Quotes | Buyience",
+  metaDescription:
+    "Where manual quoting leaks margin for fastener and MRO distributors, a five-question self-audit, why generic tools struggle, and what a governed quoting process looks like.",
+  dek: "Manual quoting doesn't fail loudly. How stale prices, inconsistent discounts and an invisible floor drain margin, and how a governed quoting process stops it.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Margin protection", "Fastener distribution", "Quoting"],
+  keywords: [
+    "fastener distributor quoting",
+    "manual quotes",
+    "margin leakage",
+    "margin floor",
+    "MRO pricing",
+    "tiered pricing",
+    "contract pricing",
+    "quote approval workflow",
+    "price history",
+    "AI quote engine",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, owners and sales leads",
+  wordCount: 1760,
+  timeRequired: "PT9M",
+  images: [
+    {
+      src: `${MANUAL_MARGIN_IMG}/margin-leaks-quote-by-quote.webp`,
+      name: "Manual quoting doesn't fail loudly. It leaks.",
+      alt: "A quarter's gross margin falling from an intended 22.0% to 18.0% through stale list prices, inconsistent discounting and deals below the floor, beside quotes lost to faster competitors",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/two-reps-two-prices.webp`,
+      name: "Same customer, same bolt, same month, two prices",
+      alt: "Against a current Tier 2 price of ₹5.60 and a ₹5.34 floor, one rep quotes ₹5.40 from last quarter's price sheet and another quotes ₹5.05 after an unrecorded 10% discount, a 6.9% margin below the 12% floor",
+      caption: "Where the margin actually leaks. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-time-opportunity-cost.webp`,
+      name: "Five hours to quote twelve lines",
+      alt: "A 12-line quote built by hand at 25 minutes a line, sent at 14:30 while a competitor's quote arrived at 11:00, with the per-line steps of checking cost, applying the tier, adjusting for volume, formatting and sending",
+      caption: "Time cost that becomes an opportunity cost. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-self-audit.webp`,
+      name: "Pull your last 25 quotes and check",
+      alt: "An audit of 25 quotes: 17 used consistent pricing logic, 14 used current cost data, 4 of 11 below-tier discounts had a recorded approval and 21 stayed above the floor, with a median build time of 2 hours 40 minutes",
+      caption: "A quick self-audit. Illustrative audit.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/line-level-pricing.webp`,
+      name: "One blanket discount can't price a fastener order",
+      alt: "Three lines on one order priced by a generic 8% blanket discount, which goes below the floor on one line, gives away margin on another and ignores a contract rate, compared with prices resolved per line",
+      caption: "Why fastener distribution is a hard case for generic tools. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/built-for-fastener-complexity.webp`,
+      name: "Thousands of variants, and approvals in minutes",
+      alt: "One hex bolt family multiplying to 6,720 SKUs across diameters, lengths, materials, finishes and grades, beside an exception approval taking 2 days by email and 20 minutes when routed in the quote",
+      caption: "What handling complexity well requires. Illustrative catalogue and timings.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/governed-quote-flow.webp`,
+      name: "From a manual task to a governed process",
+      alt: "A governed quoting flow from one price book through automatic pricing rules and a system-enforced floor to a sent quote and a saved record, contrasted with spreadsheets, recalculation and floors found after shipping",
+      caption: "What a structured quoting process looks like. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-price-history.webp`,
+      name: "Price questions answered in seconds",
+      alt: "Six months of prices quoted to one customer for a bolt, each with its reason and who set it, letting a rep explain a ₹0.15 increase from a zinc surcharge within seconds",
+      caption: "A record of what was actually quoted. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/nova-core-governed-quoting.webp`,
+      name: "Governed pricing on every quote, from one platform",
+      alt: "A Nova Core AI Quote Engine quote with tier, volume-break and contract lines all above the floor, beside Buyience product benchmarks of 80 to 90% faster quoting and 95%+ pricing accuracy and modules for inventory, portal, net terms and the Digital Sales Room",
+      caption: "What Buyience does for fastener and MRO distributors. Illustrative quote.",
+    },
+  ],
+  toc: [
+    { id: "leaks", label: "Where margin leaks" },
+    { id: "self-audit", label: "Self-audit" },
+    { id: "generic-tools", label: "Why generic tools fall short" },
+    { id: "structured", label: "A structured process" },
+    { id: "nova-core", label: "What Buyience does" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop margin leaking from quotes",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Turn quoting into a governed process",
+    text: "Line-level tier, volume and contract pricing, a system-enforced margin floor and a full quote history. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quoting and margin terms",
+    about: ["margin-leakage", "governed-quoting"],
+    mentions: ["margin-floor", "line-level-pricing", "price-book"],
+    terms: [
+      { id: "margin-leakage", name: "Margin leakage", description: "Margin lost through small, repeated gaps between intended pricing and what is actually quoted." },
+      { id: "governed-quoting", name: "Governed quoting", description: "A quoting process where pricing rules, margin floors and approvals are applied by the system and every quote is recorded." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin a quote line must clear before it can be sent without approval." },
+      { id: "line-level-pricing", name: "Line-level pricing", description: "Resolving each quote line's price on its own from customer, volume and contract rules." },
+      { id: "price-book", name: "Price book", description: "The single, current source of list prices and costs used by every quote." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "The AI Quote Engine resolves customer-specific, tiered, volume and contract pricing per line with margin protection on every quote, alongside multi-warehouse inventory, a self-service portal, net terms and the Digital Sales Room.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MANUAL_MARGIN]: manualMarginGuide,
   [VOLDISC]: volumeDiscountGuide,
   [TURNAROUND]: turnaroundGuide,
   [REPEAT]: repeatPricingGuide,
