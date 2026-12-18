@@ -3237,7 +3237,123 @@ const giftOrdersGuide: BlogGuide = {
   },
 };
 
+const OUTGROW = "why-corporate-gifting-companies-outgrow-shopify-and-what-to-use-instead";
+const OUTGROW_IMG = `/blog/${OUTGROW}`;
+
+const outgrowShopifyGuide: BlogGuide = {
+  seoTitle: "Why Corporate Gifting Companies Outgrow Shopify | Buyience",
+  metaDescription:
+    "Why corporate gifting companies outgrow Shopify as B2B accounts grow: quoting, tiered client pricing, custom order details, company accounts and multi-recipient shipping, and what to use instead.",
+  dek: "Shopify is built for one buyer paying a fixed price. Corporate gifting sells by negotiated quote to companies, and every gap gets a workaround that grows with each new account.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Shopify", "B2B platforms"],
+  keywords: [
+    "corporate gifting Shopify",
+    "outgrow Shopify",
+    "Shopify alternative for B2B",
+    "B2B gifting platform",
+    "custom quotes",
+    "tiered pricing",
+    "multi-recipient orders",
+    "headless commerce",
+    "API-first B2B",
+    "Shopify migration",
+  ],
+  audience: "Corporate gifting companies, founders and operations leads",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${OUTGROW_IMG}/built-for-the-cart.webp`,
+      name: "Built for the cart. Corporate gifting sells by quote.",
+      alt: "Consumer checkout in three steps (see the price, add to cart, pay) beside a corporate gifting purchase in five (brief for 300 gifts, custom quote, negotiate, approve, order to 300 addresses), with steps one to four happening in email before the order and a discount code are re-keyed",
+    },
+    {
+      src: `${OUTGROW_IMG}/needs-vs-workarounds.webp`,
+      name: "Every B2B need gets its own workaround",
+      alt: "Five B2B gifting needs, from a negotiable quote that becomes the order to one order shipped to 300 employee addresses, each patched with workarounds such as email quotes, a discount code per client, support tickets, personal logins and CSV uploads",
+      caption: "Where the mismatch first becomes visible.",
+    },
+    {
+      src: `${OUTGROW_IMG}/quote-turnaround.webp`,
+      name: "When the quote takes longer than the decision",
+      alt: "A Monday-to-Friday timeline where manual quoting takes 3.25 days (half a day reading the brief, three quarters working out pricing, a day on mockups and a day of email back and forth) against a 2-day client decision window, so the quote goes out Thursday after the client decided Wednesday",
+      caption: "The clearest signal the mismatch has become a cost. Illustrative example.",
+    },
+    {
+      src: `${OUTGROW_IMG}/overhead-compounds.webp`,
+      name: "Manageable at ten accounts. Unmanageable at fifty.",
+      alt: "A curve of weekly workaround hours by active B2B accounts, about 4.6 hours at 10 accounts and 35 at 50, crossing a 20-hour team capacity line at 34 accounts, beside 40 discount codes at 10 accounts and 200 at 50",
+      caption: "Overhead grows faster than the account count. Illustrative model.",
+    },
+    {
+      src: `${OUTGROW_IMG}/b2b-native-checklist.webp`,
+      name: "Six things to check before you switch",
+      alt: "Six native capabilities and the workarounds each replaces: quoting that becomes the order, tiered and volume pricing, structured order fields, company accounts, multi-recipient fulfilment, and a headless API that keeps the storefront",
+      caption: "What to look for in a B2B-native alternative.",
+    },
+    {
+      src: `${OUTGROW_IMG}/keep-the-storefront.webp`,
+      name: "Keep the storefront. Replace what's underneath.",
+      alt: "A gifting brand's existing storefront kept on top, connected through an API layer to a new B2B commerce engine with quoting, tiered pricing, structured order fields, company accounts and multi-recipient fulfilment",
+      caption: "Headless, API-first architecture keeps a customised frontend. Illustrative example.",
+    },
+    {
+      src: `${OUTGROW_IMG}/migrate-without-disruption.webp`,
+      name: "Migrate in the quiet months, one layer at a time",
+      alt: "A year plan: catalogue and order history move in February and March, quoting runs on the new system in April and May, orders and fulfilment cut over in June and July, and October to December peak season has no platform changes",
+      caption: "Making the switch without disrupting clients. Illustrative plan.",
+    },
+    {
+      src: `${OUTGROW_IMG}/nova-core-gifting.webp`,
+      name: "B2B engine under the storefront you have",
+      alt: "A Nova Core company account with four contacts, order history, tiered pricing and Net 30 terms, beside a quote for 250 engraved steel bottles with a volume break and client rate applied, accepted and turned into an order for 249 recipient addresses, available to the storefront over the API",
+      caption: "How Nova Core fits. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "mismatch", label: "Where it shows" },
+    { id: "cost", label: "What it costs" },
+    { id: "look-for", label: "What to look for" },
+    { id: "switch", label: "Making the switch" },
+    { id: "nova-core", label: "How Nova Core fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote and order in one place",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Put B2B infrastructure under your storefront",
+    text: "Quoting, tiered and client pricing, and multi-recipient orders, all reachable by API. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B gifting platform terms",
+    about: ["headless-commerce", "multi-recipient-order"],
+    mentions: ["tiered-pricing", "cpq", "account-based-selling"],
+    terms: [
+      { id: "headless-commerce", name: "Headless commerce", description: "A setup where the storefront frontend is separate from the commerce engine and talks to it through an API." },
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "tiered-pricing", name: "Tiered pricing", description: "Unit prices that change at set quantity breaks, often combined with client-specific rates." },
+      { id: "cpq", name: "CPQ", description: "Configure, price, quote: building a priced quote for a custom configuration of products and options." },
+      { id: "account-based-selling", name: "Account-based selling", description: "Selling to a company account with several contacts, shared history and negotiated terms." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "Headless, API-first B2B commerce with quoting, tiered and bulk pricing, CPQ for custom orders and account-based, multi-recipient order management.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [OUTGROW]: outgrowShopifyGuide,
   [GIFT_ORDERS]: giftOrdersGuide,
   [NETTERMS]: netTermsGuide,
   [MULTIWH]: multiWarehouseGuide,
