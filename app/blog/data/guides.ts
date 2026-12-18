@@ -3352,7 +3352,130 @@ const outgrowShopifyGuide: BlogGuide = {
   },
 };
 
+const GIFT_SCALE = "b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management";
+const GIFT_SCALE_IMG = `/blog/${GIFT_SCALE}`;
+
+const giftScaleGuide: BlogGuide = {
+  seoTitle: "B2B Corporate Gifting at Scale: Quoting, Bulk Pricing and Orders | Buyience",
+  metaDescription:
+    "How corporate gifting companies scale: quantity tiers and client rates, customisation priced as separate lines, specs carried to fulfilment, seasonal stock planning, available-to-promise and multi-recipient shipping.",
+  dek: "Past a few dozen clients, corporate gifting runs like a distribution operation. How to quote fast and consistently, keep custom details on the order, and ship to hundreds of addresses through the year-end peak.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Quoting", "Order management"],
+  keywords: [
+    "corporate gifting at scale",
+    "corporate gifting software",
+    "bulk gift pricing",
+    "quantity price tiers",
+    "client-specific pricing",
+    "customisation pricing",
+    "multi-recipient orders",
+    "available to promise",
+    "seasonal inventory planning",
+    "corporate gift quoting",
+  ],
+  audience: "Corporate gifting companies, founders, sales and operations leads",
+  wordCount: 1650,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_SCALE_IMG}/one-order-five-hundred-addresses.webp`,
+      name: "One gift order is a small distribution run",
+      alt: "From the outside a gift order looks like one box to one address; in practice order SO-1207 for 500 gift boxes carries branding per client, a quantity tier price, an 11 December arrival date and 500 recipients, fanning out to 500 individual shipments",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/where-gifting-operations-break.webp`,
+      name: "Five places a growing gifting business strains",
+      alt: "Along the brief, quote, order, fulfil and deliver journey: a 60-hour quote against a 48-hour decision window, three clients priced ₹150 apart for the same box, a logo instruction left in an email reply, 500 recipients tracked in a spreadsheet, and a November–December spike",
+      caption: "Where corporate gifting operations break. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/quantity-tiers-and-client-rates.webp`,
+      name: "Tiers set in advance, client rates on top",
+      alt: "A gift box priced ₹1,400 for 50–249 units, ₹1,250 for 250–999 and ₹1,100 for 1,000+, with a 500-box order in the middle tier and a repeat client's 4% contract rate at ₹1,200; prices worked out by hand differ by ₹150 for the same box, while tier-table prices differ only by contract",
+      caption: "Set bulk tiers in advance and layer client rates on top. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/price-customisation-separately.webp`,
+      name: "Price the logo, packaging and card as their own lines",
+      alt: "A blended ₹1,380 per-unit quote that has to be re-derived by hand when the client drops the personalised card, beside an itemised quote of ₹1,250 base, ₹45 logo, ₹60 packaging and ₹25 card where switching off the card line updates the unit price to ₹1,355 and the total to ₹6,77,500",
+      caption: "Separate base pricing from customisation costs. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/spec-travels-to-fulfilment.webp`,
+      name: "The same spec, from quote to packing table",
+      alt: "Quote, order and pick-and-pack list each carrying the same fields: logo centred on the lid, ship by 4 December to arrive by 11 December, recipient list v2 with 500 names, and exceptions of 3 removed and 2 addresses fixed at intake",
+      caption: "Custom specifications travel from quote to fulfilment. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/seasonal-concentration.webp`,
+      name: "Plan for the peak, not the average",
+      alt: "Monthly share of annual gift orders with November and December at 22% each, 44% of the year against a flat average of 8.3% a month; a flat plan covers 8.3% in November against 22% demand, while a seasonal plan builds stock by end of October and adds packers for November and December",
+      caption: "Plan inventory against seasonal patterns. Illustrative split.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/reserve-stock-while-quoting.webp`,
+      name: "A quote in negotiation should hold its stock",
+      alt: "With 800 bottles on hand, a 500-unit quote in negotiation that holds no stock lets a second 400-unit quote see 800 available, so 900 are promised and 100 are short; with a soft reservation the second quote sees 300 available to promise and is flagged to offer 300 now and 100 after restock",
+      caption: "Track available-to-promise as bulk orders are quoted. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/multi-recipient-fulfilment.webp`,
+      name: "One order, 500 parcels, each tracked",
+      alt: "A multi-recipient order board for 500 recipients: all addresses validated with 4 fixed at intake, 471 delivered, 23 in transit and 6 undeliverable in a re-ship queue, with per-recipient tracking rows",
+      caption: "Treat multi-recipient shipping as its own workflow. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/nova-core-quote-to-delivery.webp`,
+      name: "One system from quote to the last parcel",
+      alt: "A Nova Core CPQ quote for 500 gift boxes with the 250–999 tier and a 4% client contract rate, logo, packaging and card lines, 580 available to promise across Bengaluru and Delhi and a ₹6,65,000 total, carried to an order with ship-by date, logo, recipients, packaging, exceptions and 471 of 500 delivered",
+      caption: "How Nova Core supports corporate gifting operations. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "break", label: "Where operations break" },
+    { id: "quoting", label: "Quoting that scales" },
+    { id: "custom", label: "Custom and bulk orders" },
+    { id: "inventory", label: "Inventory and fulfilment" },
+    { id: "tools", label: "Where tools fall short" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote gift orders in minutes",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run corporate gifting from quote to delivery",
+    text: "Tiered and client pricing, customisation lines, live stock and multi-recipient orders in one system. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Corporate gifting terms",
+    about: ["quantity-tier", "multi-recipient-order"],
+    mentions: ["client-specific-pricing", "available-to-promise", "customisation-line"],
+    terms: [
+      { id: "quantity-tier", name: "Quantity tier", description: "A defined quantity range with its own unit price, such as 50–249, 250–999 and 1,000+ units." },
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "client-specific-pricing", name: "Client-specific pricing", description: "A negotiated rate for a repeat account, layered on top of the quantity tier." },
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock not already committed or reserved for open quotes and orders that can be promised to a new one." },
+      { id: "customisation-line", name: "Customisation line", description: "A separately priced quote line for logo application, packaging or personalisation." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "CPQ and the AI Quote Engine for bulk quantity pricing, customisation lines and client-specific rates, with multi-warehouse inventory and order management for custom requirements and multi-recipient fulfilment.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [GIFT_SCALE]: giftScaleGuide,
   [OUTGROW]: outgrowShopifyGuide,
   [GIFT_ORDERS]: giftOrdersGuide,
   [NETTERMS]: netTermsGuide,
