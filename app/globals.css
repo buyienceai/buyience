@@ -6679,8 +6679,7 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 
 /* Hub logo strip (white, post-hero) — reuses shared StackLogoMarquee */
 .integrations-page .integrations-logo-strip {
-  padding-block: 28px 8px;
-  border-bottom: 1px solid var(--border);
+  padding-block: 32px 36px;
   text-align: center;
 }
 

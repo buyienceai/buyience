@@ -23,11 +23,13 @@ export default function IntegrationsPage() {
       <IntegrationsHero />
       {/* Logo strip stays white immediately after hero (AGENTS.md exception). */}
       <IntegrationsLogoStrip />
+      {/* Directory is purple via its own `.dir` CSS rule. */}
       <IntegrationsDirectory />
-      <HowItConnects purple />
-      <IntegrationsChallenge />
-      <IntegrationsFAQ purple />
+      <HowItConnects />
+      <IntegrationsChallenge purple />
+      <IntegrationsFAQ />
       <FinalCTA
+        purple
         title={
           <>
             Your stack, connected{" "}
