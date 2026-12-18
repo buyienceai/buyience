@@ -1,0 +1,54 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.m{position:absolute;top:0;bottom:0;width:456px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.m:nth-child(1){left:0}.m:nth-child(2){left:484px}.m:nth-child(3){right:0}
+.m.hot{border:2px solid var(--red-line)}
+.hs{flex:1;display:flex;align-items:flex-end;gap:10px}
+.hc{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.hc i{display:block;width:100%;border-radius:8px 8px 0 0;background:var(--p400)}.hc i.late{background:var(--red)}
+.hc b{font-size:15px;color:var(--ink)}.hc span{font-size:13px;color:var(--mute);white-space:nowrap}
+.kp{display:flex;justify-content:space-between;font-size:16px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.kp b{color:var(--ink);font-size:18px}.kp .bad b{color:var(--red)}
+.rv{flex:1;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.rr{display:grid;grid-template-columns:34px 1fr 50px;align-items:center;gap:10px;font-size:16px}
+.rr span{color:var(--ink);font-weight:700}.rr b{text-align:right;color:var(--ink)}
+.rt{height:36px;background:#f3f4f7;border-radius:7px;overflow:hidden}.rt i{display:block;height:100%;background:var(--p400)}
+.mg{flex:1;display:flex;align-items:flex-end;gap:16px}
+.mb{display:flex;flex-direction:column-reverse;align-items:center;gap:6px;width:110px}
+.mb i{display:block;width:100%;border-radius:8px 8px 0 0}.mb i.g{background:var(--green)}.mb i.rd{background:var(--red)}
+.mb b{font-size:19px;color:var(--ink)}.mb span{font-size:13px;color:var(--mute)}
+.gap{margin-left:auto;align-self:center;display:flex;flex-direction:column;align-items:center;background:var(--red-bg);border-radius:14px;padding:14px}
+.gap b{font-size:40px;color:var(--red);line-height:1}.gap span{font-size:13px;color:var(--red)}
+</style></head>
+<body class="slide"><div class="eyebrow">How to find out what this is costing you</div><div class="title">Three numbers from records you already have</div><div class="sub">Measure from request received, count revisions, and audit margin per line.</div>
+<div class="stage">
+<div class="card m">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> 1 · Real turnaround</span>
+  <div class="hs"><div class="hc"><b class="mono">12%</b><i class="" style="height:62.400000000000006px"></i><span>< 4 h</span></div><div class="hc"><b class="mono">14%</b><i class="" style="height:72.8px"></i><span>4–8 h</span></div><div class="hc"><b class="mono">33%</b><i class="" style="height:171.6px"></i><span>8–24 h</span></div><div class="hc"><b class="mono">27%</b><i class="late" style="height:140.4px"></i><span>1–2 days</span></div><div class="hc"><b class="mono">14%</b><i class="late" style="height:72.8px"></i><span>> 2 days</span></div></div>
+  <div class="kp"><span>Median <b class="mono">20 h</b></span><span class="bad"><b class="mono">41%</b> over a day</span></div>
+</div>
+<div class="card m">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg> 2 · Revisions per quote</span>
+  <div class="rv"><div class="rr"><span class="mono">1</span><div class="rt"><i style="width:83.60000000000001%"></i></div><b class="mono">38%</b></div><div class="rr"><span class="mono">2</span><div class="rt"><i style="width:68.2%"></i></div><b class="mono">31%</b></div><div class="rr"><span class="mono">3</span><div class="rt"><i style="width:41.800000000000004%"></i></div><b class="mono">19%</b></div><div class="rr"><span class="mono">4+</span><div class="rt"><i style="width:26.400000000000002%"></i></div><b class="mono">12%</b></div></div>
+  <div class="kp"><span>Average <b class="mono">2.1</b> rounds</span></div>
+</div>
+<div class="card m hot">
+  <span class="tag rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> 3 · Effective vs intended margin</span>
+  <div class="mg">
+    <div class="mb"><i style="height:236.5px" class="g"></i><b class="mono">21.5%</b><span>intended</span></div>
+    <div class="mb"><i style="height:217.8px" class="rd"></i><b class="mono">19.8%</b><span>achieved</span></div>
+    <div class="gap"><b class="mono">1.7</b><span>points of drift</span></div>
+  </div>
+  <div class="kp"><span>The number that changes minds</span></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

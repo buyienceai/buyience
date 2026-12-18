@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css">
+<style>
+body{width:1600px;height:900px;overflow:hidden;position:relative;padding:0;
+background:radial-gradient(1200px 700px at 85% 110%,#e4dafd 0,rgba(228,218,253,0) 60%),linear-gradient(160deg,#fbfaff 0%,#f3efff 100%);font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+.shadow{box-shadow:0 30px 70px rgba(48,27,140,.16),0 6px 18px rgba(48,27,140,.08)}
+
+.win{position:absolute;left:150px;top:110px;width:1060px;height:680px;border-radius:36px;background:#fff;overflow:hidden;border:2px solid #e6e0fb}
+.bar{height:96px;display:flex;align-items:center;gap:16px;padding:0 36px;background:#1b1340}
+.bar i{width:22px;height:22px;border-radius:50%;background:#4a3f86}
+.live{margin-left:24px;display:flex;align-items:center;gap:12px;background:#e5484d;color:#fff;font-weight:800;font-size:30px;letter-spacing:.1em;border-radius:999px;padding:8px 22px}
+.live b{width:16px;height:16px;border-radius:50%;background:#fff}
+.tm{margin-left:auto;display:flex;align-items:center;gap:12px;color:#fff;font-size:36px;font-weight:600}
+.screen{position:absolute;left:0;right:0;top:96px;bottom:0;background:linear-gradient(180deg,#f7f5ff,#efeaff);display:flex;align-items:center;justify-content:center}
+.q{width:760px;background:#fff;border-radius:28px;border:2px solid #e6e0fb;padding:34px 40px;box-shadow:0 14px 36px rgba(48,27,140,.10)}
+.qh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.qh .k{font-size:28px;font-weight:800;letter-spacing:.16em;color:var(--mute)}
+.qh .chip{font-size:28px;padding:10px 20px}
+.ql{display:flex;justify-content:space-between;padding:18px 0;border-bottom:2px solid #f0edfb;font-size:40px;font-weight:600;color:var(--ink)}
+.mg{position:relative;height:36px;border-radius:18px;background:#ece8fb;margin:34px 0 22px}
+.mg .f{position:absolute;left:0;top:0;bottom:0;width:74%;border-radius:18px;background:linear-gradient(90deg,#c9b8fa,#6d5df6)}
+.mg .fl{position:absolute;left:56%;top:-12px;bottom:-12px;border-left:5px dashed var(--red)}
+.ok{display:flex;align-items:center;gap:14px;color:var(--green);font-size:36px;font-weight:700}
+.face{position:absolute;width:190px;height:190px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:10px solid #fff;box-shadow:0 20px 44px rgba(48,27,140,.2)}
+.f1{right:150px;top:170px;background:#fde7d2;color:#c2560a}
+.f2{right:250px;top:440px;background:#6d5df6;color:#fff}
+.cur{position:absolute;left:770px;top:650px;color:#1b1340;filter:drop-shadow(0 6px 10px rgba(0,0,0,.2))}
+</style></head><body>
+<div class="win shadow">
+  <div class="bar"><i></i><i></i><i></i><span class="live"><b></b>LIVE</span><span class="tm mono"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 30:00</span></div>
+  <div class="screen">
+    <div class="q">
+      <div class="qh"><span class="k">QUOTE</span><span class="chip p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg> AI draft</span></div>
+      <div class="ql"><span>Hex bolt M10</span><b class="mono">₹36</b></div>
+      <div class="ql"><span>Washer M10</span><b class="mono">₹4</b></div>
+      <div class="mg"><div class="f"></div><div class="fl"></div></div>
+      <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Above margin floor</div>
+    </div>
+  </div>
+</div>
+<div class="face f1"><svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
+<div class="face f2"><svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg></div>
+<div class="cur"><svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"/></svg></div>
+</body></html>

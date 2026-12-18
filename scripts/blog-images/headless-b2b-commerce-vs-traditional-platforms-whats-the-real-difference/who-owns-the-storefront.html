@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.blk{border-radius:14px;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+.fe{background:var(--p50);border:2px solid var(--p300)}
+.be{background:#3b4363;border:2px solid #3b4363;color:#fff}
+.mini{display:flex;flex-wrap:wrap;gap:6px}
+.mini span{font-size:13px;font-weight:600;border-radius:8px;padding:3px 9px}
+.fe .mini span{background:#fff;color:var(--p700);border:1px solid var(--p200)}
+.be .mini span{background:rgba(255,255,255,.12);color:#dfe3f0}
+
+.pane{position:absolute;top:0;bottom:0}
+.lp{left:0;width:500px}.rp{right:0;width:524px}
+.pane>.tag{position:absolute;top:0;left:0}
+.unit{position:absolute;top:40px;left:0;right:0;height:418px;display:flex;flex-direction:column;border:2px dashed #c3c8d6;border-radius:22px;padding:16px}
+.up,.dn{flex-direction:column;align-items:flex-start;gap:12px;padding:18px 20px}
+.up,.dn{flex:1;justify-content:center}
+.bh{display:flex;align-items:center;gap:10px;font-size:19px}
+.fe .bh{color:var(--p700)}
+.joint{height:22px;display:flex;justify-content:space-around;padding:0 40px}
+.joint i{width:10px;height:22px;background:#8b93ad;border-radius:2px}
+.vend{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 12px;font-size:14px;font-weight:600;color:#4b5470;white-space:nowrap}
+.ft{position:absolute;left:0;right:0;bottom:0;display:flex;gap:10px;flex-wrap:nowrap}
+.ft .chip{font-size:15px;white-space:nowrap}
+.mid{position:absolute;left:540px;width:344px;top:124px;height:250px;padding:26px;display:flex;flex-direction:column;gap:14px;border:2px solid var(--p300);box-shadow:0 16px 40px rgba(109,93,246,.14)}
+.mid b{font-size:24px;line-height:1.25;color:var(--ink)}
+.mid small{font-size:16px;color:var(--mute);line-height:1.45}
+.tiles{position:absolute;top:40px;left:0;right:0;display:flex;gap:10px}
+.tile{width:118px;height:122px;border-radius:14px;background:var(--p50);border:2px solid var(--p300);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--p700)}
+.tile span{font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}
+.hw{position:absolute;top:0;left:0}
+.bb{position:absolute;left:0;right:0;top:330px;height:128px;justify-content:center;flex-direction:column;align-items:flex-start;gap:10px;padding:14px 20px}
+</style></head>
+<body class="slide"><div class="eyebrow">Headless vs traditional B2B commerce</div><div class="title">Same backend. The question is who builds the front.</div><div class="sub">The architecture matters less than whether you have front-end engineering capacity.</div>
+<div class="stage">
+<div class="pane lp">
+  <span class="tag sl"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg> Traditional</span>
+  <div class="unit">
+    <div class="blk fe up"><div class="bh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/></svg> Storefront</div><div class="mini"><span>Themes</span><span>Search</span><span>Cart</span><span>Checkout</span><span>Accounts</span></div></div>
+    <div class="joint"><i></i><i></i><i></i><i></i></div>
+    <div class="blk be dn"><div class="bh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg> Commerce backend</div><div class="mini"><span>Catalogue</span><span>Pricing</span><span>Orders</span><span>Inventory</span></div></div>
+    <div class="vend">One vendor, one system</div>
+  </div>
+  <div class="ft"><span class="chip g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Vendor maintains the storefront</span><span class="chip sl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> Weeks to launch</span></div>
+</div>
+<div class="mid card">
+  <div class="ic p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 15H6a4 4 0 0 0-4 4v2"/><path d="m14.305 16.53.923-.382"/><path d="m15.228 13.852-.923-.383"/><path d="m16.852 12.228-.383-.923"/><path d="m16.852 17.772-.383.924"/><path d="m19.148 12.228.383-.923"/><path d="m19.53 18.696-.382-.924"/><path d="m20.772 13.852.924-.383"/><path d="m20.772 16.148.924.383"/><circle cx="18" cy="15" r="3"/><circle cx="9" cy="7" r="4"/></svg></div>
+  <b>Who maintains the storefront in two years?</b>
+  <small>Name a person or a retained agency with budget. If you can't, the cost of headless has no owner.</small>
+</div>
+<div class="pane rp">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect x="14" y="2" width="8" height="8" rx="1"/></svg> Headless</span>
+  <div class="tiles"><div class="tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>Web</span></div><div class="tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span>Mobile app</span></div><div class="tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg><span>Field sales</span></div><div class="tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg><span>Partner portal</span></div></div>
+  <svg class="hw" width="524" height="340" viewBox="0 0 524 340"><path d="M59 162 L59 322" stroke="#a07cf5" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="59" cy="162" r="5" fill="#6d5df6"/><rect x="43" y="318" width="32" height="14" rx="4" fill="#6d5df6"/><text x="59" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#6d5df6" font-family="JetBrains Mono" paint-order="stroke" stroke="#f9f8fe" stroke-width="8">API</text><path d="M187 162 L187 322" stroke="#a07cf5" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="187" cy="162" r="5" fill="#6d5df6"/><rect x="171" y="318" width="32" height="14" rx="4" fill="#6d5df6"/><text x="187" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#6d5df6" font-family="JetBrains Mono" paint-order="stroke" stroke="#f9f8fe" stroke-width="8">API</text><path d="M315 162 L315 322" stroke="#a07cf5" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="315" cy="162" r="5" fill="#6d5df6"/><rect x="299" y="318" width="32" height="14" rx="4" fill="#6d5df6"/><text x="315" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#6d5df6" font-family="JetBrains Mono" paint-order="stroke" stroke="#f9f8fe" stroke-width="8">API</text><path d="M443 162 L443 322" stroke="#a07cf5" stroke-width="3" fill="none" stroke-dasharray="7 6"/><circle cx="443" cy="162" r="5" fill="#6d5df6"/><rect x="427" y="318" width="32" height="14" rx="4" fill="#6d5df6"/><text x="443" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#6d5df6" font-family="JetBrains Mono" paint-order="stroke" stroke="#f9f8fe" stroke-width="8">API</text></svg>
+  <div class="blk be bb"><div class="bh"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg> Commerce backend · APIs</div><div class="mini"><span>Catalogue</span><span>Pricing</span><span>Orders</span><span>Inventory</span></div></div>
+  <div class="ft"><span class="chip a"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg> Your team maintains every front</span><span class="chip sl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> Months to launch</span></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

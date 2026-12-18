@@ -1,0 +1,43 @@
+{/* guide */}
+
+## In practice | When the person ordering is different from the person paying
+
+A branch manager approves a replenishment order. Head office pays and sends a screenshot to the rep. Two branches bought the same quantity that day, so the amount alone cannot identify the right invoice. Start with the payment reference.
+
+## Setup | Verify a dealer payment in Razorpay
+
+### Enter test credentials
+
+Select Razorpay in Buyience payment settings. Enter the Key ID and Key Secret for the test environment.
+
+### Review the currency
+
+Place an order with a known amount due. For a store with INR as its base currency, confirm that the gateway shows the same rupee amount.
+
+### Try both outcomes
+
+Test a successful payment and an interrupted attempt. Find each attempt in Razorpay before enabling live credentials.
+
+## Before launch | Trace one dealer payment
+
+Use a dealer order with a freight charge and a negotiated discount. Check the final payable total, then match the payment ID to that order. When finance reviews the settlement, separate the customer payment from fees deducted by the gateway.
+
+[Explore selling to Indian distributors](/b2b-ecommerce-platform-india)
+
+### Payment ID
+
+Use the gateway reference to distinguish two orders for the same amount.
+
+### Settlement
+
+Match each payment to its settlement entry before reconciling the bank credit.
+
+## FAQ
+
+### Will every dealer see UPI?
+
+Available payment methods depend on your Razorpay account and the checkout context. Check the options a buyer actually sees on their device before promising a particular method.
+
+### What should a rep do with a pending payment?
+
+Keep the payment reference and check its latest status before asking the dealer to retry. Hold dispatch until your payment or credit policy allows release.

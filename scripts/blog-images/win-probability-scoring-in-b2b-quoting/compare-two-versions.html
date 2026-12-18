@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.ver{position:absolute;top:0;width:420px;height:370px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.ver.a{left:0;border:2px solid #cfd4e2}.ver.b{right:0;border:2px solid var(--p300)}
+.vr{flex:1;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:14px;padding:0 18px;font-size:17px;color:var(--mute);gap:10px}
+.vr b{font-size:26px;color:var(--ink);display:flex;gap:6px;align-items:center}.vr b.o{font-size:20px}.vr b.up{color:var(--green)}
+.vr b.g{color:var(--green)}.vr b.am{color:var(--red);margin-left:auto}.vr .chip{font-size:13px}
+.saw{position:absolute;left:482px;width:460px;top:10px;height:360px;display:flex;flex-direction:column;align-items:center}
+.cap{font-size:17px;font-weight:700;color:var(--mute)}
+.ovr{position:absolute;left:0;right:0;bottom:0;height:118px;display:flex;gap:16px;align-items:center;padding:0 24px;background:var(--p50);border:1px solid var(--p200);border-radius:20px}
+.ovr b{display:block;font-size:19px;color:var(--ink)}.ovr small{font-size:16px;color:var(--body)}.ovr .chip{margin-left:auto;font-size:14px;white-space:nowrap}
+</style></head>
+<body class="slide"><div class="eyebrow">How a rep should use it</div><div class="title">Compare two versions of the quote, not two numbers</div><div class="sub">Odds and margin move in opposite directions. The floor is a hard line; the score is an estimate.</div>
+<div class="stage">
+<div class="card ver a">
+  <div class="tag n">Version A</div>
+  <div class="vr"><span>Discount</span><b class="mono">6%</b></div>
+  <div class="vr"><span>Odds</span><b class="o"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg> even</b></div>
+  <div class="vr"><span>Margin</span><b class="mono g">24%</b></div>
+</div>
+<div class="saw">
+  <svg width="460" height="300" viewBox="0 0 460 300">
+    <line x1="20" y1="240" x2="440" y2="240" stroke="#e5484d" stroke-width="3" stroke-dasharray="8 7"/>
+    <text x="440" y="268" text-anchor="end" font-size="15" font-weight="700" fill="#e5484d" font-family="Inter">margin floor 22% · hard line</text>
+    <path d="M230 150 L200 232 H260 Z" fill="#4b5470"/>
+    <g transform="rotate(11 230 150)">
+      <rect x="40" y="138" width="380" height="16" rx="8" fill="#6d5df6"/>
+      <rect x="40" y="70" width="120" height="66" rx="14" fill="#fff" stroke="#12a27e" stroke-width="3"/>
+      <text x="100" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#12a27e" font-family="Inter">ODDS</text>
+      <text x="100" y="124" text-anchor="middle" font-size="19" font-weight="800" fill="#1b1340" font-family="Inter">a bit higher</text>
+      <rect x="300" y="70" width="120" height="66" rx="14" fill="#fff" stroke="#c27803" stroke-width="3"/>
+      <text x="360" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#c27803" font-family="Inter">MARGIN</text>
+      <text x="360" y="124" text-anchor="middle" font-size="19" font-weight="800" fill="#1b1340" font-family="Inter">−3 pts</text>
+    </g>
+  </svg>
+  <div class="cap">another 3% off: what does it buy?</div>
+</div>
+<div class="card ver b">
+  <div class="tag p">Version B</div>
+  <div class="vr"><span>Discount</span><b class="mono">9%</b></div>
+  <div class="vr"><span>Odds</span><b class="o up"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg> a bit higher</b></div>
+  <div class="vr"><span>Margin</span><b class="mono am">21%</b><em class="chip r"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> below floor</em></div>
+</div>
+<div class="ovr">
+  <div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
+  <div><b>Rep override, reason captured</b><small>“Their procurement contact is new and asked for a quick yes on Version A.”</small></div>
+  <span class="chip p"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg> feeds better scoring</span>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

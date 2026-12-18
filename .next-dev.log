@@ -1,0 +1,1476 @@
+▲ Next.js 16.3.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.30.13:3000
+- Environments: .env
+✓ Ready in 2.0s
+@c15t/nextjs/build: skipped the consent manifest fetch because c15t.config.ts uses local(), which needs no backend.
+✓ Running next.config.ts took 2.0s
+- Experiments (use with caution):
+  · optimizePackageImports
+
+@c15t/nextjs/build: skipped the consent manifest fetch because c15t.config.ts uses local(), which needs no backend.
+○ Compiling /integrations ...
+ GET /integrations 200 in 17.5s (next.js: 11.4s, application-code: 6.1s)
+ GET /integrations 200 in 20.4s (next.js: 14.1s, application-code: 6.4s)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollHandlerNew focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="integrations/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/integrations" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                      <SegmentViewNode type="page" pagePath="integratio...">
+                        <SegmentTrieNode>
+                        <IntegrationsPage>
+                          <MarketingLayout>
+                            <div
+                              className="flex min-h-svh flex-col bg-white"
+-                             bis_skin_checked="1"
+                            >
+                              <AnnouncementBar>
+                                <div
+                                  className="announcement-bar relative w-full overflow-hidden select-none"
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="relative z-10 mx-auto flex max-w-[var(--w-max,1200px)] flex-row items-c..."
+-                                   bis_skin_checked="1"
+                                  >
+                              <Navbar>
+                                <AnimatePresence>
+                                <header className="sticky top..." onMouseLeave={function scheduleClose} ...>
+                                  <Container className="h-full">
+                                    <div
+                                      className="mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 h-full"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="flex h-full items-center gap-6 lg:gap-4 xl:gap-10"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <LinkComponent>
+                                        <nav>
+                                        <div
+                                          className="ml-auto hidden shrink-0 items-center gap-2 lg:flex"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="ml-auto flex lg:hidden"
+-                                         bis_skin_checked="1"
+                                        >
+                                  ...
+                                ...
+                              <main className="min-w-0 fl...">
+                                <IntegrationsHero>
+                                  <header className="integratio...">
+                                    <div
+                                      className="pointer-events-none absolute inset-0 bg-hero-glows"
+                                      aria-hidden="true"
+-                                     bis_skin_checked="1"
+                                    >
+                                    <div
+                                      className="integrations-hero-inner relative z-10 mx-auto grid w-full max-w-[var(..."
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="integrations-hero-copy flex min-h-0 flex-col justify-center self-st..."
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+                                          className="integrations-hero-copy-main"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="integrations-hero-copy-foot"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="cta-row"
+-                                           bis_skin_checked="1"
+                                          >
+                                      <IntegrationsHubDemo>
+                                        <div
+                                          className="integrations-hub-demo relative flex min-h-0 w-full flex-col items..."
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="aiq-console integrations-hub-console w-full"
+                                            aria-label="Live integrations map"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <div
+                                              className="aiq-head"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="aiq-body integrations-hub-body"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="integrations-hub-orbit"
+                                                aria-hidden="true"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="integrations-hub-ring"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="integrations-hub-ring integrations-hub-ring--mid"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="integrations-hub-ring integrations-hub-ring--inner"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="integrations-hub-core"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="integrations-hub-status"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="integrations-hub-status-copy"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                ...
+                                              <div
+                                                className="integrations-hub-result"
+-                                               bis_skin_checked="1"
+                                              >
+                                <IntegrationsLogoStrip>
+                                  <section className="integratio..." aria-label="Live integ...">
+                                    <div
+                                      className="container"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <p>
+                                      <StackLogoMarquee>
+                                        <div
+                                          className="stack-logo-marquee"
+                                          aria-label="Integrations"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="stack-logo-marquee__track"
+-                                           bis_skin_checked="1"
+                                          >
+                                <IntegrationsDirectory>
+                                  <section className="dir" id="directory">
+                                    <div
+                                      className="container"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                        <div
+                                          className="center-head reveal in"
+                                          style={{marginBottom:"40px",opacity:0,transform:"translateY..."}}
+                                          ref={function useMotionRef.useCallback}
+-                                         bis_skin_checked="1"
+                                        >
+                                      <div
+                                        className="dir-layout"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <aside className="dir-side t..." aria-label="Integratio...">
+                                          <p>
+                                          <div
+                                            className="pills"
+                                            id="pills"
+                                            role="group"
+                                            aria-label="Filter by category"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="side-req"
+-                                           bis_skin_checked="1"
+                                          >
+                                        <div
+                                          className="dir-main text-left"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="search"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <div
+                                            className="grid"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <AnimatePresence>
+                                              ...
+                                                <IntegrationCard item={{id:"paytm", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="payments" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"stripe", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="payments" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"razorpay", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="payments" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"paypal", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="payments" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"woocom...", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="commerce" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"shopify", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="commerce" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"wordpress", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="commerce" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <motion.article layout={true} initial={{opacity:0, ...}} ...>
+                                                  <MeasureLayout>
+                                                  <article className="int" data-cat="commerce" style={{opacity:0, ...}} ...>
+                                                    <div
+                                                      className="int-top"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <span>
+                                                      <div
+                                                        className="int-name"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    ...
+                                              ...
+                                                <IntegrationCard item={{id:"klaviyo", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="marketing" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"brevo", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="marketing" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"google...", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="marketing" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"shipro...", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="shipping" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"ga4", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="analytics" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"gtm", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="analytics" ref={function} ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"recaptcha", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="infrastruc..." ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                              ...
+                                                <IntegrationCard item={{id:"indexnow", ...}}>
+                                                  <motion.div layout={true} initial={{opacity:0, ...}} ...>
+                                                    <MeasureLayout>
+                                                    <div
+                                                      style={{opacity:0,transform:"scale(0.95)"}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <LinkComponent href="/integrati..." className="int int--l..." ...>
+                                                        <a className="int int--l..." data-cat="infrastruc..." ...>
+                                                          <div
+                                                            className="int-top"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <span>
+                                                            <div
+                                                              className="int-name"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                          ...
+                                          <div
+                                            className="byo"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                              <div
+                                                className="byo-card api"
+                                                style={{opacity:0,transform:"translateY..."}}
+                                                ref={function useMotionRef.useCallback}
+-                                               bis_skin_checked="1"
+                                              >
+                                            <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                              <div
+                                                className="byo-card req"
+                                                style={{opacity:0,transform:"translateY..."}}
+                                                ref={function useMotionRef.useCallback}
+-                                               bis_skin_checked="1"
+                                              >
+                                <HowItConnects>
+                                  <CapabilitiesChipGridSection id="how-it-works" eyebrow="HOW IT WORKS" ...>
+                                    <section id="how-it-works" className={undefined}>
+                                      <div
+                                        className="container"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                          <div
+                                            className="center-head reveal in"
+                                            style={{opacity:0,transform:"translateY..."}}
+                                            ref={function useMotionRef.useCallback}
+-                                           bis_skin_checked="1"
+                                          >
+                                        <div
+                                          className="cap-grid"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                            <div
+                                              className="cap-card"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="cap-icon"
+                                                aria-hidden="true"
+-                                               bis_skin_checked="1"
+                                              >
+                                              ...
+                                          <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                            <div
+                                              className="cap-card"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="cap-icon"
+                                                aria-hidden="true"
+-                                               bis_skin_checked="1"
+                                              >
+                                              ...
+                                          <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                            <div
+                                              className="cap-card"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="cap-icon"
+                                                aria-hidden="true"
+-                                               bis_skin_checked="1"
+                                              >
+                                              ...
+                                <IntegrationsChallenge purple={true}>
+                                  <ChallengeSection eyebrow="IN PRACTICE" heading="Follow one..." lede="Check the ..." ...>
+                                    <section className="challenge ...">
+                                      <div
+                                        className="container"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                          <div
+                                            className="center-head reveal in"
+                                            style={{opacity:0,transform:"translateY..."}}
+                                            ref={function useMotionRef.useCallback}
+-                                           bis_skin_checked="1"
+                                          >
+                                        <div
+                                          className="chal-grid"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                            <div
+                                              className="chal-card reveal in"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                            <div
+                                              className="chal-card reveal in"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                          <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                            <div
+                                              className="chal-card reveal in"
+                                              style={{opacity:0,transform:"translateY..."}}
+                                              ref={function useMotionRef.useCallback}
+-                                             bis_skin_checked="1"
+                                            >
+                                <IntegrationsFAQ>
+                                  <FaqSection eyebrow="QUESTIONS,..." title="Integratio..." items={[...]} purple={false}>
+                                    <section id="faq" className={undefined} style={undefined}>
+                                      <div
+                                        className="container"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                          <div
+                                            className="center-head reveal in"
+                                            style={{opacity:0,transform:"translateY..."}}
+                                            ref={function useMotionRef.useCallback}
+-                                           bis_skin_checked="1"
+                                          >
+                                        <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                          <div
+                                            className="faq-list faq-card-list reveal in"
+                                            style={{opacity:0,transform:"translateY..."}}
+                                            ref={function useMotionRef.useCallback}
+-                                           bis_skin_checked="1"
+                                          >
+                                            <details>
+                                              <summary>
+                                              <div
+                                                className="faq-a"
+-                                               bis_skin_checked="1"
+                                              >
+                                            <details>
+                                              <summary>
+                                              <div
+                                                className="faq-a"
+-                                               bis_skin_checked="1"
+                                              >
+                                            <details>
+                                              <summary>
+                                              <div
+                                                className="faq-a"
+-                                               bis_skin_checked="1"
+                                              >
+                                            <details>
+                                              <summary>
+                                              <div
+                                                className="faq-a"
+-                                               bis_skin_checked="1"
+                                              >
+                                <FinalCTA purple={true} title={[...]} description="Payments, ..." ...>
+                                  <section className="final-card..." id={undefined} style={{...}}>
+                                    <div
+                                      className="final-card-container"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="final-card"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+                                          className="final-card-copy"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <SectionCapsule>
+                                          <h2>
+                                          <p>
+                                          <div
+                                            className="final-card-actions"
+-                                           bis_skin_checked="1"
+                                          >
+                                          ...
+                              <Footer>
+                                <footer className="border-t b...">
+                                  <Container>
+                                    <div
+                                      className={"mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 "}
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="mb-14 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5 lg:gap-..."
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+                                          className="flex flex-col items-start gap-3.5 lg:max-w-[220px]"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <LinkComponent>
+                                          <p>
+                                          <div
+                                            className="mt-1.5 flex items-center gap-3"
+-                                           bis_skin_checked="1"
+                                          >
+                                          <a
+                                            href={"https://www.producthunt.com/products/buyience-nova-core?embed=true..."}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="mt-3 inline-block"
+-                                           bis_size={"{\"x\":107,\"y\":5731,\"w\":195,\"h\":42,\"abs_x\":107,\"abs_y..."}
+                                          >
+                                            <img
+                                              alt="Buyience - B2B Commerce Platform with AI Quoting | Product Hunt"
+                                              width={250}
+                                              height={54}
+                                              src={"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?p..."}
+-                                             bis_size={"{\"x\":107,\"y\":5731,\"w\":195,\"h\":42,\"abs_x\":107,\"abs..."}
+-                                             bis_id="bn_d12zcrq81lrulu674x66ml"
+                                            >
+                                        <div
+                                          className="flex flex-col items-start"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="flex flex-col items-start"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="flex flex-col items-start"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="flex flex-col items-start"
+-                                         bis_skin_checked="1"
+                                        >
+                                      <div
+                                        className="flex flex-col items-start justify-between gap-3 border-t border-[#e..."
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+-                                         bis_skin_checked="1"
+                                        >
++                                         Copyright © 2026 Buyience All rights reserved.
+                                        <div
+                                          className="flex flex-wrap items-center gap-x-2 gap-y-1"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="md:ml-auto lg:ml-0"
+-                                         bis_skin_checked="1"
+                                        >
++                                         Company No: 14871419. Registered in England and Wales.
+                      ...
+                    ...
+          ...
+    ...
+ 
+ GET /api/geo-currency?t=1797576202273 200 in 621ms (next.js: 437ms, application-code: 185ms)
+ GET /api/geo-currency?t=1797576202153 200 in 741ms (next.js: 678ms, application-code: 63ms)
+ GET /alternatives/sparklayer-alternative 200 in 31.0s (next.js: 15.0s, generate-params: 9.7s, application-code: 6.2s)
+ GET /api/geo-currency?t=1797576227209 200 in 96ms (next.js: 28ms, application-code: 68ms)
+ GET / 200 in 1214ms (next.js: 555ms, application-code: 658ms)
+ GET /api/geo-currency?t=1797576472150 200 in 31ms (next.js: 13ms, application-code: 18ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} ...>
+                      <RedirectBoundary>
+                        <RedirectErrorBoundary router={{...}}>
+                          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                            <SegmentViewNode type="page" pagePath="page.tsx">
+                              <SegmentTrieNode>
+                              <Home>
+                                <HomePageContent>
+                                  <MarketingLayout>
+                                    <div
+                                      className="flex min-h-svh flex-col bg-white"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <AnnouncementBar>
+                                        <div
+                                          className="announcement-bar relative w-full overflow-hidden select-none"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="relative z-10 mx-auto flex max-w-[var(--w-max,1200px)] flex-row..."
+-                                           bis_skin_checked="1"
+                                          >
+                                      <Navbar>
+                                        <AnimatePresence>
+                                        <header className="sticky top..." onMouseLeave={function scheduleClose} ...>
+                                          <Container className="h-full">
+                                            <div
+                                              className="mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 h-full"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex h-full items-center gap-6 lg:gap-4 xl:gap-10"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <LinkComponent>
+                                                <nav>
+                                                <div
+                                                  className="ml-auto hidden shrink-0 items-center gap-2 lg:flex"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="ml-auto flex lg:hidden"
+-                                                 bis_skin_checked="1"
+                                                >
+                                          ...
+                                        ...
+                                      <main className="min-w-0 fl...">
+                                        <HomeHero>
+                                          <header className="home-hero ...">
+                                            <div
+                                              className="pointer-events-none absolute inset-0 bg-hero-glows"
+                                              aria-hidden="true"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="home-hero-inner relative z-10 mx-auto grid w-full max-w-[var(..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="home-hero-copy flex min-h-0 flex-col text-left"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="home-hero-copy-main"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="home-hero-copy-foot"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="cta-row"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <dl className="home-hero-...">
+                                                    <div
+                                                      className={"flex min-w-0 flex-1 flex-col "}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="flex min-w-0 flex-1 flex-col border-l border-[#E7DEFB..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="flex min-w-0 flex-1 flex-col border-l border-[#E7DEFB..."
+-                                                     bis_skin_checked="1"
+                                                    >
+                                              <LoadableComponent>
+                                                <PreloadChunks>
+                                                <HomeQuoteDemo>
+                                                  <div
+                                                    className="home-hero-visual relative flex min-h-0 w-full flex-col"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="aiq-console flex min-h-0 flex-1 flex-col"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="aiq-head"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      <div
+                                                        className="aiq-body flex min-h-0 flex-1 flex-col justify-start..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="flex flex-col gap-2"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="aiq-label"
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           Select product
+                                                          <div
+                                                            className="aiq-tabs"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="aiq-customer-name"
+-                                                           bis_skin_checked="1"
+                                                          >
++                                                           Industrial Bearing — SKF 6205-2RS
+                                                        <div
+                                                          className="flex flex-col gap-2"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="aiq-price-row"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <input>
+                                                          <div
+                                                            className="aiq-range-lbls"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="home-demo-prices"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="aiq-stat"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <div
+                                                              className="aiq-stat-lab"
+-                                                             bis_skin_checked="1"
+                                                            >
++                                                             List price
+                                                            <div
+                                                              className="aiq-stat-val home-demo-list"
+-                                                             bis_skin_checked="1"
+                                                            >
++                                                             ₹4.20
+                                                          <div
+                                                            className="aiq-stat"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <div
+                                                              className="aiq-stat-lab"
+-                                                             bis_skin_checked="1"
+                                                            >
++                                                             Volume discount
+                                                            <div
+                                                              className="aiq-stat-val"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                        <div
+                                                          className="aiq-tip"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <div
+                                                          className="aiq-stats"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="aiq-stat"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <div
+                                                              className="aiq-stat-lab"
+-                                                             bis_skin_checked="1"
+                                                            >
++                                                             Order total
+                                                            <div
+                                                              className="aiq-stat-val"
+-                                                             bis_skin_checked="1"
+                                                            >
++                                                             ₹956
+                                                          <div
+                                                            className="aiq-stat aiq-stat--margin"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <div
+                                                              className="aiq-stat-lab"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                            <div
+                                                              className="aiq-stat-val"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                        ...
+                                                    <div
+                                                      className="aiq-drag-badge [@media(max-height:900px)]:hidden"
+                                                      aria-hidden="true"
+-                                                     bis_skin_checked="1"
+                                                    >
++                                                     Try it — drag the slider
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <section className="home-logos">
+                                            <div
+                                              className="container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <p>
+                                              <StackLogoMarquee>
+                                                <div
+                                                  className="stack-logo-marquee"
+                                                  aria-label="Integrations"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="stack-logo-marquee__track"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <HomeCapabilities purple={true}>
+                                            <CapabilitiesChipGridSection id="capabilities" eyebrow="CORE CAPAB..." ...>
+                                              <section id="capabilities" className="bg-(--surf...">
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-split-head reveal in"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-split-copy text-left"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      <div
+                                                        className="cap-split-video"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                  <div
+                                                    className="cap-grid"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="cap-card"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="cap-icon"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        ...
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <section className="home-stats..." aria-label="Platform o...">
+                                            <div
+                                              className="container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <dl className="home-stats...">
+                                                <div
+                                                  className="home-stats-item HomeStats-module__Si6mrW__item"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="home-stats-item HomeStats-module__Si6mrW__item"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="home-stats-item HomeStats-module__Si6mrW__item"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="home-stats-item HomeStats-module__Si6mrW__item"
+-                                                 bis_skin_checked="1"
+                                                >
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <HomeModuleTabs>
+                                            <section className="home-suite">
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="center-head"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="tabs-wrap"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="tablist"
+                                                    role="tablist"
+                                                    aria-label="Platform modules"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <div
+                                                    className="relative min-h-0 md:min-h-[280px]"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    ...
+                                                      <PopChildMeasure isPresent={true} childRef={{current:null}} ...>
+                                                        <motion.div initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} ...>
+                                                          <div
+                                                            className="panel on"
+                                                            role="tabpanel"
+                                                            id="unified-commerce"
+                                                            aria-labelledby="home-tab-1"
+                                                            style={{opacity:0,transform:"translateY..."}}
+                                                            ref={function useMotionRef.useCallback}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                            <div
+                                                              className="panel-card text-left"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                            <div
+                                                              className="panel-card features text-left"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                                              <div
+                                                                className="home-tab-stat"
+-                                                               bis_skin_checked="1"
+                                                              >
+                                                              ...
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <HomeMACH>
+                                            <MACHSection purple={true} eyebrow="OUR PLATFORM" title="Built on M..." ...>
+                                              <section className="mach mach-...">
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="center-head reveal in"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  <div
+                                                    className="mach-grid grid grid-cols-1 gap-[18px] mt-12 min-[641px]..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="mach-card reveal in bg-white text-left rounded-[18p..."
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="mach-card reveal in bg-white text-left rounded-[18p..."
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="mach-card reveal in bg-white text-left rounded-[18p..."
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="mach-card reveal in bg-white text-left rounded-[18p..."
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                  <motion.div initial={{opacity:0}} whileInView={{opacity:1}} ...>
+                                                    <div
+                                                      className="cta-row reveal in mt-8 flex justify-center"
+                                                      style={{opacity:0}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <HomeAudiences>
+                                            <section className={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <div
+                                                  className="mt-12 grid grid-cols-1 gap-5 min-[861px]:grid-cols-3"
+-                                                 bis_skin_checked="1"
+                                                >
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <HomeFAQ purple={true}>
+                                            <FaqSection eyebrow="FAQ" title="Questions,..." items={[...]} purple={true} ...>
+                                              <section id="faq" className="bg-(--surf..." style={undefined}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="center-head reveal in"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                  <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="faq-list faq-card-list reveal in"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                      <details>
+                                                        <summary>
+                                                        <div
+                                                          className="faq-a"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                        <LoadableComponent>
+                                          <PreloadChunks>
+                                          <FinalCTA>
+                                            <section className="final-card..." id={undefined} style={undefined}>
+                                              <div
+                                                className="final-card-container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="final-card"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="final-card-copy"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <SectionCapsule>
+                                                    <h2>
+                                                    <p>
+                                                    <div
+                                                      className="final-card-actions"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    ...
+                                      <Footer>
+                                        <footer className="border-t b...">
+                                          <Container>
+                                            <div
+                                              className={"mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 "}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="mb-14 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex flex-col items-start gap-3.5 lg:max-w-[220px]"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <LinkComponent>
+                                                  <p>
+                                                  <div
+                                                    className="mt-1.5 flex items-center gap-3"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <a
+                                                    href={"https://www.producthunt.com/products/buyience-nova-core?em..."}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="mt-3 inline-block"
+-                                                   bis_size={"{\"x\":107,\"y\":5970,\"w\":195,\"h\":42,\"abs_x\":107..."}
+                                                  >
+                                                    <img
+                                                      alt="Buyience - B2B Commerce Platform with AI Quoting | Product ..."
+                                                      width={250}
+                                                      height={54}
+                                                      src={"https://api.producthunt.com/widgets/embed-image/v1/featur..."}
+-                                                     bis_size={"{\"x\":107,\"y\":5970,\"w\":195,\"h\":42,\"abs_x\":1..."}
+-                                                     bis_id="bn_z57o8gapbip0iwqydqfmnl"
+                                                    >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="flex flex-col items-start justify-between gap-3 border-t bo..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Copyright © 2026 Buyience All rights reserved.
+                                                <div
+                                                  className="flex flex-wrap items-center gap-x-2 gap-y-1"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="md:ml-auto lg:ml-0"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Company No: 14871419. Registered in England and Wales.
+                            ...
+                          ...
+                  ...
+ 

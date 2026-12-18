@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.qt{position:absolute;left:0;top:0;bottom:0;width:650px;display:flex;flex-direction:column}
+.qt.ok{left:auto;right:0;border:2px solid var(--green-line)}
+.qb{flex:1;padding:18px 22px;display:flex;flex-direction:column;gap:12px}
+.qr{display:grid;grid-template-columns:1.6fr .7fr 1fr 1fr;align-items:center;font-size:17px;color:var(--ink);border-bottom:1px solid var(--line);padding:10px 0}
+.qr.hd{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:0}
+.qr .chip{font-size:14px;padding:4px 12px}
+.ev{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--amber);font-weight:600;background:var(--amber-bg);border-radius:10px;padding:10px 14px}
+.out{margin-top:auto;display:flex;gap:12px;align-items:flex-start;border-radius:12px;padding:14px 16px}
+.out b{display:block;font-size:18px;color:var(--ink)}.out span{font-size:15px}
+.out.bad{background:var(--red-bg);border:1px solid var(--red-line);color:var(--red)}
+.out.good{background:var(--green-bg);border:1px solid var(--green-line);color:var(--green)}
+.vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;color:var(--faint)}
+</style></head>
+<body class="slide"><div class="eyebrow">Step 3: Real-time visibility in quoting and sales</div><div class="title">Quote from live stock, not this morning's export</div><div class="sub">The warehouse team knows what's where. The rep building the quote needs to know it too, at that moment.</div>
+<div class="stage">
+<div class="qt win">
+  <div class="wb"><i></i><i></i><i></i><span>Quote Q-7710 · built 14:32 from the 09:00 export</span></div>
+  <div class="qb">
+    <div class="qr hd"><span>Item</span><span>Qty</span><span>Pune stock</span><span>Promise</span></div>
+    <div class="qr"><span>M10 hex bolt</span><b class="mono">120</b><b class="mono">140</b><span class="chip g">Next day</span></div>
+    <div class="qr"><span>M10 flat washer</span><b class="mono">120</b><b class="mono">460</b><span class="chip g">Next day</span></div>
+    <div class="qr"><span>M10 hex nut</span><b class="mono">120</b><b class="mono">380</b><span class="chip g">Next day</span></div>
+    <div class="ev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Since 09:00 two orders took <b class="mono">78</b> boxes from Pune</div>
+    <div class="out bad"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg><div><b>Pune has 62. The quote promised 120.</b><span>58 boxes short and a missed delivery date</span></div></div>
+  </div>
+</div>
+<div class="vs">vs</div>
+<div class="qt win ok">
+  <div class="wb"><i></i><i></i><i></i><span>Quote Q-7710 · live available to promise, 14:32</span></div>
+  <div class="qb">
+    <div class="qr hd"><span>Item</span><span>Qty</span><span>ATP now</span><span>Ships from</span></div>
+    <div class="qr"><span>M10 hex bolt</span><b class="mono">62</b><b class="mono">62</b><span class="chip p">Pune</span></div>
+    <div class="qr"><span>M10 hex bolt</span><b class="mono">58</b><b class="mono">80</b><span class="chip p">Chennai</span></div>
+    <div class="qr"><span>M10 flat washer</span><b class="mono">120</b><b class="mono">412</b><span class="chip p">Pune</span></div>
+    <div class="qr"><span>M10 hex nut</span><b class="mono">120</b><b class="mono">351</b><span class="chip p">Pune</span></div>
+    <div class="out good"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>120 boxes, split across two warehouses</b><span>Promise date set from where it really ships</span></div></div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

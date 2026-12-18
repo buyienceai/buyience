@@ -1,0 +1,43 @@
+{/* guide */}
+
+## In practice | A dealer calls while the payment screen is still loading
+
+The buyer has approved a payment on a phone, but the browser never returned to the order. Before anyone asks for another payment, the rep needs the order number, the time of the attempt and the amount due. Accounts can use those details to locate the transaction.
+
+## Setup | Test Paytm in staging
+
+### Choose staging
+
+Open Paytm in Buyience payment settings. Select staging and enter the Merchant ID and merchant key from your Paytm Business account.
+
+### Confirm the website value
+
+Check the Website field against the environment. Buyience suggests WEBSTAGING for staging and DEFAULT for production. Use the value assigned to your account.
+
+### Test both outcomes
+
+Save the settings. Run one completed payment and one cancelled attempt, then compare both records with the corresponding orders.
+
+## Before launch | Prepare the production account
+
+Switch to production with the matching merchant credentials. For the first authorised live purchase, have accounts check the gross payment and transaction reference in Paytm. Reconcile the subsequent bank credit against settlement details, including any fees.
+
+[Compare payment options in India](/b2b-ecommerce-platform-india)
+
+### Merchant details
+
+Check that the production ID, key and website value belong together.
+
+### Payment enquiry
+
+Have the order number, amount and time available when tracing an interrupted checkout.
+
+## FAQ
+
+### Why does staging work while production fails?
+
+Check the selected mode, Merchant ID, key and Website value together. A staging value left in one field can point the request at the wrong configuration.
+
+### What information can support safely request?
+
+Ask for the order number, timestamp and transaction reference. Keep merchant keys private and never ask a buyer for a PIN or one-time code.

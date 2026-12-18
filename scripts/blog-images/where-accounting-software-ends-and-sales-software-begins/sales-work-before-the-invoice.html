@@ -1,0 +1,107 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.sn{background:#4b5470;color:#fff}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.pin{width:32px;height:32px;border-radius:50%;background:#c847e9;color:#fff;font-weight:800;font-size:15px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+
+.grid{position:absolute;left:0;top:0;bottom:0;right:190px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:18px}
+.j{padding:18px 20px;display:flex;flex-direction:column;gap:16px}
+.cap{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.jh{display:flex;gap:12px;align-items:center}.jh b{font-size:18px;color:var(--ink);line-height:1.2}
+.tiers{display:flex;flex-direction:column;gap:6px}
+.tr{display:flex;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:15px;color:var(--body)}
+.tr.on{border:2px solid var(--p700);background:var(--p50);color:var(--ink);font-weight:700}.tr b{color:var(--ink)}
+.race{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.rr{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:10px;font-size:15px;color:var(--mute)}
+.bw{position:relative;height:18px}
+.rr i{display:block;height:18px;border-radius:9px;background:#dde1ea}
+.rr.you span{color:var(--ink);font-weight:700}.rr.you i{background:var(--p400)}
+.rr em{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;display:flex;gap:4px;align-items:center;white-space:nowrap}
+.rr em.g{background:var(--green-bg);color:var(--green)}
+.rr em.r{background:var(--red-bg);color:var(--red)}
+.neg{display:flex;flex-direction:column;gap:14px}
+.nb{width:fit-content;display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:16px;font-weight:600;color:var(--ink)}
+.bar{position:relative;height:26px;border-radius:13px;background:#eceaf8}
+.fill{position:absolute;left:0;top:0;bottom:0;width:72%;border-radius:13px;background:linear-gradient(90deg,#c9b8fa,#6d5df6)}
+.fl{position:absolute;left:58%;top:-8px;bottom:-8px;border-left:3px dashed var(--red)}
+.flt{position:absolute;left:58%;top:32px;transform:translateX(-50%);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.stk{display:flex;flex-direction:column;gap:12px}
+.bx{display:flex;gap:6px;color:var(--amber)}.bx svg{background:var(--amber-bg);border-radius:10px;padding:8px;width:48px;height:48px}
+.cl{display:flex;gap:8px;flex-wrap:wrap}.cl .chip{font-size:14px;padding:5px 10px}
+.portal{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pb{display:flex;gap:5px;align-items:center;background:#f3f1fd;padding:7px 10px;font-size:12px;color:var(--mute)}
+.pb i{width:8px;height:8px;border-radius:50%;background:var(--p300)}.pb span{margin-left:6px}
+.pr{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:15px;color:var(--ink)}
+.pr b{margin-left:auto}.pr em{font-style:normal;display:flex;gap:4px;align-items:center;background:var(--p700);color:#fff;border-radius:8px;padding:5px 9px;font-size:13px;font-weight:700}
+.pipe{display:flex;flex-direction:column;gap:8px}
+.pq{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:15px;color:var(--ink)}
+.pq .chip{font-size:13px;padding:4px 9px}
+.end{position:absolute;right:0;top:0;bottom:0;width:170px;display:flex;align-items:center;justify-content:center}
+.el{position:absolute;left:0;top:0;bottom:0;border-left:3px dashed #1b1340;opacity:.25}
+.eg{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:2px solid #4b5470;color:#4b5470;border-radius:18px;padding:20px 18px;text-align:center}
+.eg span{font-size:20px;font-weight:800;color:var(--ink)}.eg small{font-size:14px;color:var(--mute)}
+</style></head>
+<body class="slide"><div class="eyebrow">Where the sales work actually happens</div><div class="title">Six jobs happen before an invoice exists</div><div class="sub">None of them is what accounting software is designed for.</div>
+<div class="stage">
+<div class="grid">
+  <div class="card j">
+    <div class="jh"><span class="pin">1</span><b>Deciding the price</b></div>
+    <div class="tiers">
+      <div class="tr"><span>Contractor tier</span><b class="mono">₹40</b></div>
+      <div class="tr on"><span>Contract price</span><b class="mono">₹36</b></div>
+      <div class="tr"><span>500+ break</span><b class="mono">₹38</b></div>
+    </div>
+    <div class="cap">This customer, this quantity, today</div>
+  </div>
+  <div class="card j">
+    <div class="jh"><span class="pin">2</span><b>Getting the quote out</b></div>
+    <div class="race">
+      <div class="rr"><span>Supplier A</span><div class="bw"><i style="width:34%"></i><em class="g" style="left:calc(34% + 8px)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></svg> first, won</em></div></div>
+      <div class="rr"><span>Supplier B</span><div class="bw"><i style="width:58%"></i></div></div>
+      <div class="rr you"><span>You</span><div class="bw"><i style="width:84%"></i><em class="r" style="left:calc(84% + 8px)">late</em></div></div>
+    </div>
+    <div class="cap">A slow answer loses before prices are compared</div>
+  </div>
+  <div class="card j">
+    <div class="jh"><span class="pin">3</span><b>Protecting margin</b></div>
+    <div class="neg">
+      <div class="nb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg> 8% off?</div>
+      <div class="bar"><div class="fill"></div><div class="fl"></div><span class="flt">floor</span></div>
+    </div>
+    <div class="cap">Who approves it, and how low can it go?</div>
+  </div>
+  <div class="card j">
+    <div class="jh"><span class="pin">4</span><b>Committing stock</b></div>
+    <div class="stk">
+      <div class="bx"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div>
+      <div class="cl"><span class="chip g"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> 500 held · Fri</span><span class="chip r"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> promised twice</span></div>
+    </div>
+    <div class="cap">Hold it the moment you promise it</div>
+  </div>
+  <div class="card j">
+    <div class="jh"><span class="pin">5</span><b>Letting buyers order</b></div>
+    <div class="portal">
+      <div class="pb"><i></i><i></i><i></i><span>portal · your account</span></div>
+      <div class="pr"><span>M10 hex bolt</span><b class="mono">₹36</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg> Reorder</em></div>
+    </div>
+    <div class="cap">Their prices and stock, without a phone call</div>
+  </div>
+  <div class="card j">
+    <div class="jh"><span class="pin">6</span><b>Following up</b></div>
+    <div class="pipe">
+      <div class="pq"><span class="mono">Q-1042</span><span class="chip a"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> expires in 2 days</span></div>
+      <div class="pq"><span class="mono">Q-1039</span><span class="chip s"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg> quiet 9 days</span></div>
+    </div>
+    <div class="cap">A pipeline, not a ledger</div>
+  </div>
+</div>
+<div class="end">
+  <div class="el"></div>
+  <div class="eg"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 16H8"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/></svg><span>Invoice</span><small>then the books</small></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.nv{position:absolute;left:0;top:0;bottom:0;width:780px;display:flex;flex-direction:column}
+.nvb{flex:1;padding:16px 20px;display:flex;flex-direction:column;gap:14px}
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);text-align:right;padding:10px 12px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td{font-size:18px;color:var(--ink);text-align:right;padding:0 12px;height:76px;border-bottom:1px solid var(--line)}
+tr.tt td{font-weight:700;background:var(--bg);border-bottom:none}
+td.atp{font-weight:700;color:var(--green)}td.tr{color:var(--amber)}
+.lv{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--green);background:var(--green-bg);border-radius:10px;padding:10px 14px}
+.cn9{position:absolute;left:784px;top:0}
+.uses{position:absolute;right:0;top:0;bottom:0;width:556px;display:flex;flex-direction:column;gap:14px}
+.u{flex:1;padding:16px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.ql{display:flex;align-items:center;justify-content:space-between;gap:10px}.ql b{font-size:19px;color:var(--ink)}.ql em{font-style:normal;color:var(--green)}
+.ql .chip{font-size:14px;padding:4px 12px}
+.u small{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--green);font-weight:600}
+</style></head>
+<body class="slide"><div class="eyebrow">How Nova Core handles this</div><div class="title">One live count, every location, straight into quotes</div><div class="sub">Multi-warehouse stock updates in real time and feeds quoting and the storefront from the same record.</div>
+<div class="stage">
+<div class="win nv">
+  <div class="wb"><i></i><i></i><i></i><span>Nova Core · Inventory · M10 hex bolt, zinc · box of 100</span></div>
+  <div class="nvb">
+    <table><thead><tr><th>Warehouse</th><th>On hand</th><th>Allocated</th><th>In transit</th><th>ATP</th></tr></thead><tbody><tr><td>Pune</td><td class="mono">210</td><td class="mono">60</td><td class="mono tr">—</td><td class="mono atp">150</td></tr><tr><td>Chennai</td><td class="mono">140</td><td class="mono">45</td><td class="mono tr">100</td><td class="mono atp">95</td></tr><tr><td>Delhi</td><td class="mono">30</td><td class="mono">0</td><td class="mono tr">15</td><td class="mono atp">30</td></tr><tr class="tt"><td>All warehouses</td><td class="mono">380</td><td class="mono">105</td><td class="mono tr">115</td><td class="mono atp">275</td></tr></tbody></table>
+    <div class="lv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg> Live · every sale, receipt, transfer and adjustment updates its own location</div>
+  </div>
+</div>
+<svg class="cn9" width="76" height="520" viewBox="0 0 76 520"><path d="M0 260 C34 260 30 80 62 80" stroke="#6d5df6" stroke-width="4" fill="none"/><path d="M58 70 L72 80 L58 90 Z" fill="#6d5df6"/><path d="M0 260 L62 260" stroke="#6d5df6" stroke-width="4" fill="none"/><path d="M58 250 L72 260 L58 270 Z" fill="#6d5df6"/><path d="M0 260 C34 260 30 440 62 440" stroke="#6d5df6" stroke-width="4" fill="none"/><path d="M58 430 L72 440 L58 450 Z" fill="#6d5df6"/><circle cx="4" cy="260" r="7" fill="#6d5df6"/></svg>
+<div class="uses">
+  <div class="u card">
+    <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg> Quote Q-7710</span>
+    <div class="ql"><b>M10 hex bolt × 120</b><span class="chip p">Pune 120 of 150</span></div>
+    <small><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Priced and promised against ATP at 14:32</small>
+  </div>
+  <div class="u card">
+    <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg> Storefront</span>
+    <div class="ql"><b>In stock: <em class="mono">275</em></b><span class="chip g">Ships from Pune in 1 day</span></div>
+    <small><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Available to promise, not raw on hand</small>
+  </div>
+  <div class="u card">
+    <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> Orders & suppliers</span>
+    <div class="ql"><b>PO-883 receiving at Chennai</b><span class="chip sl">100 in transit</span></div>
+    <small><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Added to Chennai ATP once counted</small>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

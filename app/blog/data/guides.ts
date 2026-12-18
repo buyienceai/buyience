@@ -2841,7 +2841,1293 @@ const wooGuide: BlogGuide = {
   },
 };
 
+const MULTIWH = "multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide";
+const MULTIWH_IMG = `/blog/${MULTIWH}`;
+
+const multiWarehouseGuide: BlogGuide = {
+  seoTitle: "Multi-Warehouse Inventory for Industrial Suppliers: A Practical Guide | Buyience",
+  metaDescription:
+    "Run inventory across several warehouses without overselling: define available to promise, set fulfilment rules, quote from live stock, track transfers and set reorder points per location.",
+  dek: "A second warehouse turns one stock number into a question of where and as of when. How fastener and MRO suppliers keep multi-location counts trustworthy, from available-to-promise to per-warehouse reorder points.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Multi-warehouse inventory", "Industrial distribution", "Available to promise"],
+  keywords: [
+    "multi-warehouse inventory",
+    "multi-location inventory management",
+    "available to promise",
+    "inventory synchronisation",
+    "overselling",
+    "fulfilment rules",
+    "warehouse transfers",
+    "in-transit inventory",
+    "reorder point per warehouse",
+    "industrial supplier inventory",
+  ],
+  audience: "Fastener, MRO and industrial supply distributors, operations and inventory managers",
+  wordCount: 1550,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MULTIWH_IMG}/fifty-units-where.webp`,
+      name: "50 in stock: where, and as of when?",
+      alt: "A storefront shows 50 M10 hex bolt boxes in stock by adding up last counts from three warehouses: Pune has 30 counted with 12 allocated, Chennai 20 at a sync four hours old with 9 sold since, and Delhi an empty shelf with 15 inbound, so only 29 are actually free to promise",
+    },
+    {
+      src: `${MULTIWH_IMG}/four-ways-it-breaks.webp`,
+      name: "Four ways multi-warehouse stock goes wrong",
+      alt: "Four failures when counts lag: overselling a 40-box order from a warehouse with 11 free, a phantom stockout where 15 boxes sit on the Delhi shelf but the system shows 0, three warehouse spreadsheets reconciled by hand, and an order shipped 2,150 km from Delhi instead of 840 km from Pune",
+      caption: "Synchronisation, not storage, is the problem. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/what-available-means.webp`,
+      name: "On hand is not the number to sell from",
+      alt: "Waterfall from 200 boxes on hand, minus 60 allocated to open orders, 15 on quality hold and returns and 25 of safety stock, to 100 available to promise; an on-hand view would quote 200 and an allocations-only view 140, with 40 inbound boxes not counted until received",
+      caption: "Define available per location. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/fulfilment-rules.webp`,
+      name: "Every order runs the same rules",
+      alt: "Order SO-2291 for 120 boxes to Bengaluru runs four rules in order: no customer override, Chennai at 340 km has only 80 free, Pune at 840 km has 150 free, and splitting costs ₹2,950 against ₹2,100 from Pune, so it ships from Pune",
+      caption: "One consistent rule set, applied automatically. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/quote-on-live-stock.webp`,
+      name: "Quote from live stock, not this morning's export",
+      alt: "A quote built at 14:32 from a 09:00 export promises 120 bolts next day from Pune's 140, but two orders have since taken 78, leaving 62 and a 58-box shortfall; the same quote on live available to promise ships 62 from Pune and 58 from Chennai",
+      caption: "Sales and quoting need the live number too. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/in-transit-is-its-own-state.webp`,
+      name: "Stock on a truck belongs to neither warehouse",
+      alt: "Moving 100 boxes from Pune to Chennai in four stages: Pune's available drops from 300 to 200 when the transfer starts, 100 show as in transit on the road and on the dock, and Chennai rises from 40 to 140 only once the boxes are received and counted; the network total stays 340",
+      caption: "Track transfers as their own state. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/reorder-per-location.webp`,
+      name: "One reorder point is wrong for at least one warehouse",
+      alt: "Three stock tanks for the same SKU: Pune selling 420 a week needs a reorder point of 1,020, Chennai at 180 a week needs 450 and Delhi at 60 a week needs 220, so a company-wide 500 reorders Pune too late and makes Delhi carry 280 boxes it does not need",
+      caption: "Reorder point = weekly demand × lead time + safety stock, per location. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/works-small-breaks-at-scale.webp`,
+      name: "Workarounds that crack as you grow",
+      alt: "A spreadsheet per warehouse with mismatched master counts, a storefront showing one total with no location, and a phone request left waiting two hours: each works at one warehouse and 300 SKUs and breaks at three warehouses and 4,000 SKUs",
+      caption: "Fine at small scale, a liability at three sites. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/nova-core-live-stock.webp`,
+      name: "One live count, straight into quotes",
+      alt: "Nova Core inventory for M10 hex bolts across Pune, Chennai and Delhi showing on hand, allocated, in transit and 275 available to promise, feeding a quote for 120 from Pune, a storefront showing 275 in stock, and a purchase order of 100 receiving at Chennai",
+      caption: "How Nova Core handles multi-warehouse stock. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why", label: "Why it gets complicated" },
+    { id: "available", label: "1. Define available" },
+    { id: "fulfillment", label: "2. Fulfilment logic" },
+    { id: "visibility", label: "3. Live stock in quoting" },
+    { id: "transfers", label: "4. Transfers" },
+    { id: "reorder", label: "5. Reorder per location" },
+    { id: "breakdown", label: "Where it breaks down" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote from live stock",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "One live stock count across every warehouse",
+    text: "Available-to-promise inventory by location, flowing straight into quotes and your storefront. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to set up multi-warehouse inventory for an industrial supplier",
+    description: "Define available stock, set fulfilment rules, show live stock in quoting, track transfers and set reorder points per warehouse.",
+    steps: [
+      { id: "available", name: "Define what available means", text: "Subtract allocated, held and safety stock from on-hand, and count in-transit stock only once received.", image: 2 },
+      { id: "fulfillment", name: "Set fulfilment logic per warehouse", text: "Combine proximity, stock level, cost and overrides into one rule set applied to every order.", image: 3 },
+      { id: "visibility", name: "Put live stock into quoting and sales", text: "Show available-to-promise by location at the moment a quote is built.", image: 4 },
+      { id: "transfers", name: "Track transfers as their own state", text: "Deduct from the origin when a transfer starts and add to the destination once it is received and counted.", image: 5 },
+      { id: "reorder", name: "Set reorder points per location", text: "Size reorder points and safety stock from each warehouse's demand and lead time, and revisit them.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Multi-warehouse inventory terms",
+    about: ["available-to-promise", "in-transit"],
+    mentions: ["allocated-stock", "safety-stock", "reorder-point"],
+    terms: [
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock at a location that is not allocated, held or reserved as safety stock and can be committed to a new order." },
+      { id: "in-transit", name: "In-transit inventory", description: "Stock moving between warehouses: already deducted from the origin and not yet received and counted at the destination." },
+      { id: "allocated-stock", name: "Allocated stock", description: "Units on the shelf that are already committed to unfulfilled orders." },
+      { id: "safety-stock", name: "Safety stock", description: "A buffer the business has decided not to sell below, to absorb demand and lead-time swings." },
+      { id: "reorder-point", name: "Reorder point", description: "The stock level that triggers a replenishment order, typically demand during lead time plus safety stock." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/inventory-management",
+    description:
+      "Multi-warehouse inventory with live available-to-promise stock by location, flowing into quoting and the customer storefront, alongside order tracking and supplier management.",
+  },
+};
+
+const NETTERMS = "net-30-60-90-terms-in-industrial-distribution-what-actually-works";
+const NETTERMS_IMG = `/blog/${NETTERMS}`;
+
+const netTermsGuide: BlogGuide = {
+  seoTitle: "Net 30/60/90 Terms in Industrial Distribution: What Works | Buyience",
+  metaDescription:
+    "Net 30, 60 and 90 terms explained for fastener and MRO distributors: why growth can outrun cash, how to build a credit policy, separate credit from sales and review terms over time.",
+  dek: "Every invoice on terms is a short-term loan to your customer. How fastener and MRO distributors set Net 30/60/90 by policy, keep credit out of the sales negotiation and stop terms drifting.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Payment terms", "Industrial distribution", "Cash flow"],
+  keywords: [
+    "net 30 terms",
+    "net 60 net 90",
+    "payment terms for distributors",
+    "trade credit",
+    "credit policy",
+    "cash conversion cycle",
+    "working capital",
+    "fastener distribution",
+    "MRO distribution",
+    "accounts receivable",
+  ],
+  audience: "Fastener, MRO and industrial distributors, finance, credit and sales leaders",
+  wordCount: 1690,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${NETTERMS_IMG}/every-invoice-is-a-loan.webp`,
+      name: "Every invoice on terms is a short-term loan",
+      alt: "A ₹4.8 lakh Net 60 invoice stamped as a 60-day loan at 0% interest beside a timeline: stock paid for on 24 February, shipped and invoiced on 6 March, due on 5 May and paid 11 days late on 16 May, leaving the distributor's cash out for 81 days",
+    },
+    {
+      src: `${NETTERMS_IMG}/what-net-terms-mean.webp`,
+      name: "The clock starts at the invoice, not the order",
+      alt: "Calendar from March to June: an order placed 2 March, shipped 5 March and invoiced 6 March is due 5 April on Net 30, 5 May on Net 60 and 4 June on Net 90, with a note that invoicing late adds the delay to every term",
+      caption: "Terms count from the invoice date. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/growth-outpaces-cash.webp`,
+      name: "Profitable on paper, short of cash in the bank",
+      alt: "Twelve months of a distributor at 22% gross margin: monthly revenue grows from ₹40 lakh to ₹61.6 lakh and monthly profit from ₹2.8 lakh to ₹7.5 lakh, while cash falls from ₹30 lakh to ₹3.7 lakh as Net 60 and Net 90 grow from 10% to 65% of sales",
+      caption: "Growth can outrun the cash conversion cycle. Illustrative model.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-ladder.webp`,
+      name: "Terms are earned, one step at a time",
+      alt: "A staircase from prepay for new accounts, to Net 30 after six months paid on time and a credit check, Net 60 after twelve months and steady volume, and Net 90 with finance approval and six-monthly review, with a review trigger that dropped one late-paying account from Net 60 to prepay",
+      caption: "Tier terms to written criteria. Illustrative policy.",
+    },
+    {
+      src: `${NETTERMS_IMG}/sales-vs-credit.webp`,
+      name: "When reps set terms, the hardest negotiator wins",
+      alt: "Five accounts compared: when reps set terms, an account paying 21 days late holds Net 90 and an on-time payer sits on Net 30; when the credit policy sets them, the late payer drops to Net 30 and the on-time payer earns Net 60",
+      caption: "Keep the credit decision out of the negotiation. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-on-every-document.webp`,
+      name: "Terms live on the customer, not in someone's memory",
+      alt: "A customer record with price tier, credit limit and Net 30 payment terms feeding a quote, an order and an invoice that each show Net 30, with the invoice due 5 April",
+      caption: "Track terms with every order and show them at every stage. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/review-triggers.webp`,
+      name: "Watch the drift, not just the default",
+      alt: "Days to pay across twelve invoices for one Net 30 account, drifting from 24 days to 41, beside four review triggers: paying at the edge of terms, asking for longer terms after a large order, terms agreed verbally outside the credit process, and terms not reviewed in 12 to 18 months",
+      caption: "Signals that call for a review. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-in-three-places.webp`,
+      name: "Three places, three versions of the same terms",
+      alt: "Accounting shows terms tightened to Net 30 after three late payments, a sales spreadsheet still says Net 60, and collections cannot see a ₹9 lakh order in negotiation, so reps quote old terms, a late payer keeps generous terms and cash forecasting is a guess",
+      caption: "What breaks when terms live outside the order system. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/nova-core-terms.webp`,
+      name: "What a customer pays, and when, in one place",
+      alt: "Nova Core customer record with Tier B pricing, Net 30 selected from prepay, Net 30, Net 60 and Net 90, and orders carrying Net 30, feeding a new quote that applies Tier B and Net 30 from the account",
+      caption: "How Nova Core handles payment terms. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "meaning", label: "What Net 30/60/90 means" },
+    { id: "why", label: "Why it matters in distribution" },
+    { id: "policy", label: "A terms policy that holds" },
+    { id: "when", label: "When to extend terms" },
+    { id: "disconnected", label: "Disconnected terms" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Terms on every quote",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Manage what customers pay, and when, in one place",
+    text: "Net 30/60/90 on the same customer record as tiered pricing, carried onto every quote and order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to build a payment terms policy for an industrial distributor",
+    description: "Tier terms by credit policy, separate credit from sales, track terms with every order, review them and show them to the customer.",
+    steps: [
+      { id: "tier", name: "Tier terms to a defined credit policy", text: "Start new accounts on short terms or prepayment and move them up against written criteria.", image: 3 },
+      { id: "separate", name: "Separate the sales decision from the credit decision", text: "Let credit, not the rep closing the deal, decide who qualifies for longer terms.", image: 4 },
+      { id: "track", name: "Track terms alongside every order", text: "Keep terms on the customer record that quoting and orders already use.", image: 5 },
+      { id: "review", name: "Build in a review trigger", text: "Review terms against payment history and tighten them when reliability drops.", image: 6 },
+      { id: "visible", name: "Make terms visible at every stage", text: "State the terms on every quote and invoice instead of relying on an old conversation.", image: 5 },
+    ],
+  },
+  glossary: {
+    name: "Payment terms glossary",
+    about: ["net-terms", "trade-credit"],
+    mentions: ["cash-conversion-cycle", "credit-policy", "accounts-receivable"],
+    terms: [
+      { id: "net-terms", name: "Net 30/60/90", description: "Payment due 30, 60 or 90 days after the invoice date." },
+      { id: "trade-credit", name: "Trade credit", description: "Letting a business customer receive goods now and pay later on agreed terms." },
+      { id: "cash-conversion-cycle", name: "Cash conversion cycle", description: "The time between paying for stock and collecting cash from the customer who bought it." },
+      { id: "credit-policy", name: "Credit policy", description: "Written criteria that decide which customers get which payment terms, and when terms change." },
+      { id: "accounts-receivable", name: "Accounts receivable", description: "Money customers owe for goods already invoiced." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/order-management",
+    description:
+      "Net 30/60/90 payment terms built into order management and tied to the same customer record as tiered pricing and quoting, with real-time order tracking.",
+  },
+};
+
+const GIFT_ORDERS = "managing-custom-and-bulk-orders-for-corporate-gift-programs";
+const GIFT_ORDERS_IMG = `/blog/${GIFT_ORDERS}`;
+
+const giftOrdersGuide: BlogGuide = {
+  seoTitle: "Managing Custom and Bulk Corporate Gift Orders | Buyience",
+  metaDescription:
+    "Stop custom gift order details getting lost: structured intake, versioned recipient lists, recorded proof approval, stock checked against the deadline at quoting, and backward scheduling.",
+  dek: "A bulk gift order is a logo, packaging, a recipient list, a fixed date, a proof and the stock, and every one can go missing between sale and delivery. How to keep them all on the order.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Order management", "Custom orders"],
+  keywords: [
+    "corporate gift orders",
+    "bulk gift orders",
+    "custom gift order management",
+    "multi-recipient orders",
+    "recipient list management",
+    "proof approval",
+    "order intake",
+    "available to promise",
+    "backward scheduling",
+    "corporate gifting operations",
+  ],
+  audience: "Corporate gifting companies, operations and account managers",
+  wordCount: 1530,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_ORDERS_IMG}/one-order-many-details.webp`,
+      name: "One gift order, six details that can go missing",
+      alt: "A gift box for a 250-bottle year-end client order wired to six details and where each one lives: logo placement in an email reply, packaging in call notes, 250 recipients in a third spreadsheet version, the arrive-by date in a note, proof approval given on a call, and stock not yet checked",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/where-gift-orders-leak.webp`,
+      name: "Details leak out between the sale and the delivery",
+      alt: "A pipe from sale agreed to gift arrives leaking at five points: specs in email, a recipient list changed twice, informal proofing, a soft ship-by date and a stock shortfall, each with its consequence, from 250 gifts engraved wrong to 60 bottles short past the deadline",
+      caption: "Five places custom gift orders go wrong. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/structured-order-intake.webp`,
+      name: "Capture every requirement as a field",
+      alt: "A gift order intake form with product and quantity, customisation, packaging, recipients, a hard arrive-by date and proof approver; the approver is missing, so the order cannot go to production with five of six required fields complete",
+      caption: "Structure intake so nothing depends on memory. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/recipient-list-versions.webp`,
+      name: "One current list, a lock date, and checked addresses",
+      alt: "Recipient list versions: v1 with 250 names and 3 addresses failing validation, v2 with 251 after a new hire, and current v3 with 249 after two leavers and three fixed PIN codes, locked on 16 October; four names added after the lock are handled as an exception with a cost and later ship date",
+      caption: "Treat recipient lists as versioned data. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/recorded-proof-approval.webp`,
+      name: "Approve a version, not a conversation",
+      alt: "Three bottle proofs: v1 with the logo in the corner superseded, v2 with the logo centred approved by a named client contact on 9 October, and v3 with a larger name needing new approval, beside the approval record and trail",
+      caption: "Record approval against a specific proof version. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/check-stock-against-the-date.webp`,
+      name: "Ask whether it arrives in time, not just whether it's in stock",
+      alt: "A 400-bottle order with 340 available to promise and 60 short: checked at quoting on 20 October, the shortfall lands on 30 November after 28 days of supplier lead time and 10 days of engraving, before the 11 December deadline; found at packing on 10 November it lands on 21 December, too late",
+      caption: "Check availability against the deadline at quoting. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/finalise-by-date.webp`,
+      name: "The real deadline is weeks before the event",
+      alt: "Counting back from an 11 December event through 3 days of transit, 12 days of production and engraving and 5 days of proofing to final details due on 21 November, six days earlier than the client's assumed 27 November, with the date stated in the order confirmation",
+      caption: "Schedule backward and tell the client when details are due. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/nova-core-gift-order.webp`,
+      name: "The spec travels with the order",
+      alt: "A Nova Core CPQ quote line for 250 steel bottles with variant split, laser engraving with the logo centred, gift box packaging and a printed insert card, showing 340 available to promise across Bengaluru and Delhi, carried to an order record with the ship-by date, recipient list v3, customisation and packaging",
+      caption: "How Nova Core supports custom and bulk gift orders. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "wrong", label: "Where orders go wrong" },
+    { id: "intake", label: "Structured intake" },
+    { id: "recipients", label: "Recipient lists" },
+    { id: "proofing", label: "Recorded proofing" },
+    { id: "availability", label: "Stock vs deadline" },
+    { id: "backward", label: "Schedule backward" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Keep gift specs on the order",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run custom gift orders without relying on memory",
+    text: "Custom options as line-item data, live stock at quoting, and ship-by dates and recipients kept on the order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to manage custom and bulk corporate gift orders",
+    description: "Structure intake, version recipient lists, record proof approval, check stock against the deadline and schedule backward from the arrival date.",
+    steps: [
+      { id: "intake", name: "Structure order intake", text: "Capture product, customisation, packaging, recipients, the hard date and the approver as required fields.", image: 2 },
+      { id: "recipients", name: "Version recipient lists", text: "Keep one current list on the order, validate addresses on arrival and set a list-lock date.", image: 3 },
+      { id: "proofing", name: "Record proof approval", text: "Tie a named client approval to a specific proof version before production.", image: 4 },
+      { id: "availability", name: "Check stock against the deadline at quoting", text: "Confirm available-to-promise stock and supplier lead time against the client's hard date.", image: 5 },
+      { id: "backward", name: "Schedule backward from arrival", text: "Subtract transit, production and proofing from the arrive-by date and tell the client when details are due.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Gift order terms",
+    about: ["multi-recipient-order", "proof-approval"],
+    mentions: ["list-lock", "available-to-promise", "arrive-by-date"],
+    terms: [
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "proof-approval", name: "Proof approval", description: "A recorded client sign-off on a specific version of the customised design before production." },
+      { id: "list-lock", name: "List-lock date", description: "The date after which recipient list changes are handled as exceptions with cost and schedule impact." },
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock not already committed to other orders that can be promised to a new one." },
+      { id: "arrive-by-date", name: "Arrive-by date", description: "A fixed delivery deadline, usually tied to a client event, treated as a hard constraint." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/order-management",
+    description:
+      "CPQ that captures custom configuration as structured line-item data, multi-warehouse available-to-promise stock at quoting, and order management that keeps ship-by dates, recipients and specifications on the order.",
+  },
+};
+
+const OUTGROW = "why-corporate-gifting-companies-outgrow-shopify-and-what-to-use-instead";
+const OUTGROW_IMG = `/blog/${OUTGROW}`;
+
+const outgrowShopifyGuide: BlogGuide = {
+  seoTitle: "Why Corporate Gifting Companies Outgrow Shopify | Buyience",
+  metaDescription:
+    "Why corporate gifting companies outgrow Shopify as B2B accounts grow: quoting, tiered client pricing, custom order details, company accounts and multi-recipient shipping, and what to use instead.",
+  dek: "Shopify is built for one buyer paying a fixed price. Corporate gifting sells by negotiated quote to companies, and every gap gets a workaround that grows with each new account.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Shopify", "B2B platforms"],
+  keywords: [
+    "corporate gifting Shopify",
+    "outgrow Shopify",
+    "Shopify alternative for B2B",
+    "B2B gifting platform",
+    "custom quotes",
+    "tiered pricing",
+    "multi-recipient orders",
+    "headless commerce",
+    "API-first B2B",
+    "Shopify migration",
+  ],
+  audience: "Corporate gifting companies, founders and operations leads",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${OUTGROW_IMG}/built-for-the-cart.webp`,
+      name: "Built for the cart. Corporate gifting sells by quote.",
+      alt: "Consumer checkout in three steps (see the price, add to cart, pay) beside a corporate gifting purchase in five (brief for 300 gifts, custom quote, negotiate, approve, order to 300 addresses), with steps one to four happening in email before the order and a discount code are re-keyed",
+    },
+    {
+      src: `${OUTGROW_IMG}/needs-vs-workarounds.webp`,
+      name: "Every B2B need gets its own workaround",
+      alt: "Five B2B gifting needs, from a negotiable quote that becomes the order to one order shipped to 300 employee addresses, each patched with workarounds such as email quotes, a discount code per client, support tickets, personal logins and CSV uploads",
+      caption: "Where the mismatch first becomes visible.",
+    },
+    {
+      src: `${OUTGROW_IMG}/quote-turnaround.webp`,
+      name: "When the quote takes longer than the decision",
+      alt: "A Monday-to-Friday timeline where manual quoting takes 3.25 days (half a day reading the brief, three quarters working out pricing, a day on mockups and a day of email back and forth) against a 2-day client decision window, so the quote goes out Thursday after the client decided Wednesday",
+      caption: "The clearest signal the mismatch has become a cost. Illustrative example.",
+    },
+    {
+      src: `${OUTGROW_IMG}/overhead-compounds.webp`,
+      name: "Manageable at ten accounts. Unmanageable at fifty.",
+      alt: "A curve of weekly workaround hours by active B2B accounts, about 4.6 hours at 10 accounts and 35 at 50, crossing a 20-hour team capacity line at 34 accounts, beside 40 discount codes at 10 accounts and 200 at 50",
+      caption: "Overhead grows faster than the account count. Illustrative model.",
+    },
+    {
+      src: `${OUTGROW_IMG}/b2b-native-checklist.webp`,
+      name: "Six things to check before you switch",
+      alt: "Six native capabilities and the workarounds each replaces: quoting that becomes the order, tiered and volume pricing, structured order fields, company accounts, multi-recipient fulfilment, and a headless API that keeps the storefront",
+      caption: "What to look for in a B2B-native alternative.",
+    },
+    {
+      src: `${OUTGROW_IMG}/keep-the-storefront.webp`,
+      name: "Keep the storefront. Replace what's underneath.",
+      alt: "A gifting brand's existing storefront kept on top, connected through an API layer to a new B2B commerce engine with quoting, tiered pricing, structured order fields, company accounts and multi-recipient fulfilment",
+      caption: "Headless, API-first architecture keeps a customised frontend. Illustrative example.",
+    },
+    {
+      src: `${OUTGROW_IMG}/migrate-without-disruption.webp`,
+      name: "Migrate in the quiet months, one layer at a time",
+      alt: "A year plan: catalogue and order history move in February and March, quoting runs on the new system in April and May, orders and fulfilment cut over in June and July, and October to December peak season has no platform changes",
+      caption: "Making the switch without disrupting clients. Illustrative plan.",
+    },
+    {
+      src: `${OUTGROW_IMG}/nova-core-gifting.webp`,
+      name: "B2B engine under the storefront you have",
+      alt: "A Nova Core company account with four contacts, order history, tiered pricing and Net 30 terms, beside a quote for 250 engraved steel bottles with a volume break and client rate applied, accepted and turned into an order for 249 recipient addresses, available to the storefront over the API",
+      caption: "How Nova Core fits. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "mismatch", label: "Where it shows" },
+    { id: "cost", label: "What it costs" },
+    { id: "look-for", label: "What to look for" },
+    { id: "switch", label: "Making the switch" },
+    { id: "nova-core", label: "How Nova Core fits" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote and order in one place",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Put B2B infrastructure under your storefront",
+    text: "Quoting, tiered and client pricing, and multi-recipient orders, all reachable by API. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B gifting platform terms",
+    about: ["headless-commerce", "multi-recipient-order"],
+    mentions: ["tiered-pricing", "cpq", "account-based-selling"],
+    terms: [
+      { id: "headless-commerce", name: "Headless commerce", description: "A setup where the storefront frontend is separate from the commerce engine and talks to it through an API." },
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "tiered-pricing", name: "Tiered pricing", description: "Unit prices that change at set quantity breaks, often combined with client-specific rates." },
+      { id: "cpq", name: "CPQ", description: "Configure, price, quote: building a priced quote for a custom configuration of products and options." },
+      { id: "account-based-selling", name: "Account-based selling", description: "Selling to a company account with several contacts, shared history and negotiated terms." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "Headless, API-first B2B commerce with quoting, tiered and bulk pricing, CPQ for custom orders and account-based, multi-recipient order management.",
+  },
+};
+
+const GIFT_SCALE = "b2b-corporate-gifting-at-scale-quoting-bulk-pricing-and-order-management";
+const GIFT_SCALE_IMG = `/blog/${GIFT_SCALE}`;
+
+const giftScaleGuide: BlogGuide = {
+  seoTitle: "B2B Corporate Gifting at Scale: Quoting, Bulk Pricing and Orders | Buyience",
+  metaDescription:
+    "How corporate gifting companies scale: quantity tiers and client rates, customisation priced as separate lines, specs carried to fulfilment, seasonal stock planning, available-to-promise and multi-recipient shipping.",
+  dek: "Past a few dozen clients, corporate gifting runs like a distribution operation. How to quote fast and consistently, keep custom details on the order, and ship to hundreds of addresses through the year-end peak.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Quoting", "Order management"],
+  keywords: [
+    "corporate gifting at scale",
+    "corporate gifting software",
+    "bulk gift pricing",
+    "quantity price tiers",
+    "client-specific pricing",
+    "customisation pricing",
+    "multi-recipient orders",
+    "available to promise",
+    "seasonal inventory planning",
+    "corporate gift quoting",
+  ],
+  audience: "Corporate gifting companies, founders, sales and operations leads",
+  wordCount: 1650,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_SCALE_IMG}/one-order-five-hundred-addresses.webp`,
+      name: "One gift order is a small distribution run",
+      alt: "From the outside a gift order looks like one box to one address; in practice order SO-1207 for 500 gift boxes carries branding per client, a quantity tier price, an 11 December arrival date and 500 recipients, fanning out to 500 individual shipments",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/where-gifting-operations-break.webp`,
+      name: "Five places a growing gifting business strains",
+      alt: "Along the brief, quote, order, fulfil and deliver journey: a 60-hour quote against a 48-hour decision window, three clients priced ₹150 apart for the same box, a logo instruction left in an email reply, 500 recipients tracked in a spreadsheet, and a November–December spike",
+      caption: "Where corporate gifting operations break. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/quantity-tiers-and-client-rates.webp`,
+      name: "Tiers set in advance, client rates on top",
+      alt: "A gift box priced ₹1,400 for 50–249 units, ₹1,250 for 250–999 and ₹1,100 for 1,000+, with a 500-box order in the middle tier and a repeat client's 4% contract rate at ₹1,200; prices worked out by hand differ by ₹150 for the same box, while tier-table prices differ only by contract",
+      caption: "Set bulk tiers in advance and layer client rates on top. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/price-customisation-separately.webp`,
+      name: "Price the logo, packaging and card as their own lines",
+      alt: "A blended ₹1,380 per-unit quote that has to be re-derived by hand when the client drops the personalised card, beside an itemised quote of ₹1,250 base, ₹45 logo, ₹60 packaging and ₹25 card where switching off the card line updates the unit price to ₹1,355 and the total to ₹6,77,500",
+      caption: "Separate base pricing from customisation costs. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/spec-travels-to-fulfilment.webp`,
+      name: "The same spec, from quote to packing table",
+      alt: "Quote, order and pick-and-pack list each carrying the same fields: logo centred on the lid, ship by 4 December to arrive by 11 December, recipient list v2 with 500 names, and exceptions of 3 removed and 2 addresses fixed at intake",
+      caption: "Custom specifications travel from quote to fulfilment. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/seasonal-concentration.webp`,
+      name: "Plan for the peak, not the average",
+      alt: "Monthly share of annual gift orders with November and December at 22% each, 44% of the year against a flat average of 8.3% a month; a flat plan covers 8.3% in November against 22% demand, while a seasonal plan builds stock by end of October and adds packers for November and December",
+      caption: "Plan inventory against seasonal patterns. Illustrative split.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/reserve-stock-while-quoting.webp`,
+      name: "A quote in negotiation should hold its stock",
+      alt: "With 800 bottles on hand, a 500-unit quote in negotiation that holds no stock lets a second 400-unit quote see 800 available, so 900 are promised and 100 are short; with a soft reservation the second quote sees 300 available to promise and is flagged to offer 300 now and 100 after restock",
+      caption: "Track available-to-promise as bulk orders are quoted. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/multi-recipient-fulfilment.webp`,
+      name: "One order, 500 parcels, each tracked",
+      alt: "A multi-recipient order board for 500 recipients: all addresses validated with 4 fixed at intake, 471 delivered, 23 in transit and 6 undeliverable in a re-ship queue, with per-recipient tracking rows",
+      caption: "Treat multi-recipient shipping as its own workflow. Illustrative example.",
+    },
+    {
+      src: `${GIFT_SCALE_IMG}/nova-core-quote-to-delivery.webp`,
+      name: "One system from quote to the last parcel",
+      alt: "A Nova Core CPQ quote for 500 gift boxes with the 250–999 tier and a 4% client contract rate, logo, packaging and card lines, 580 available to promise across Bengaluru and Delhi and a ₹6,65,000 total, carried to an order with ship-by date, logo, recipients, packaging, exceptions and 471 of 500 delivered",
+      caption: "How Nova Core supports corporate gifting operations. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "break", label: "Where operations break" },
+    { id: "quoting", label: "Quoting that scales" },
+    { id: "custom", label: "Custom and bulk orders" },
+    { id: "inventory", label: "Inventory and fulfilment" },
+    { id: "tools", label: "Where tools fall short" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote gift orders in minutes",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run corporate gifting from quote to delivery",
+    text: "Tiered and client pricing, customisation lines, live stock and multi-recipient orders in one system. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Corporate gifting terms",
+    about: ["quantity-tier", "multi-recipient-order"],
+    mentions: ["client-specific-pricing", "available-to-promise", "customisation-line"],
+    terms: [
+      { id: "quantity-tier", name: "Quantity tier", description: "A defined quantity range with its own unit price, such as 50–249, 250–999 and 1,000+ units." },
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "client-specific-pricing", name: "Client-specific pricing", description: "A negotiated rate for a repeat account, layered on top of the quantity tier." },
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock not already committed or reserved for open quotes and orders that can be promised to a new one." },
+      { id: "customisation-line", name: "Customisation line", description: "A separately priced quote line for logo application, packaging or personalisation." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "CPQ and the AI Quote Engine for bulk quantity pricing, customisation lines and client-specific rates, with multi-warehouse inventory and order management for custom requirements and multi-recipient fulfilment.",
+  },
+};
+
+const SELFSERVE = "industrial-supply-distributors-moving-from-phone-email-orders-to-self-service";
+const SELFSERVE_IMG = `/blog/${SELFSERVE}`;
+
+const selfServiceGuide: BlogGuide = {
+  seoTitle: "Moving Industrial Distributors from Phone Orders to Self-Service | Buyience",
+  metaDescription:
+    "How industrial and fastener distributors add self-service ordering without losing relationships: which orders to move first, live account pricing and stock, a gradual rollout and where rep time goes.",
+  dek: "Not every reorder needs a phone call. How to give repeat buyers a fast self-service path, with their own price and live stock, while keeping conversations for the orders that need them.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Self-service ordering", "Industrial distribution", "Customer portal"],
+  keywords: [
+    "self-service ordering",
+    "B2B customer portal",
+    "industrial supply distributor",
+    "phone and email orders",
+    "repeat orders",
+    "account-specific pricing",
+    "real-time inventory",
+    "B2B reordering",
+    "self-service rollout",
+    "fastener distributor",
+  ],
+  audience: "Industrial supply, fastener and MRO distributors, sales and operations leads",
+  wordCount: 1660,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${SELFSERVE_IMG}/routine-reorder-at-9pm.webp`,
+      name: "A routine reorder shouldn't wait for office hours",
+      alt: "A bearing shortage found at 9:04 pm: by phone it goes to voicemail, is read out on an 8:40 am callback, re-keyed at 10:15 and ships the next afternoon; through a self-service portal the buyer logs in, reorders 40 at their account price by 9:07 pm and it ships first thing",
+    },
+    {
+      src: `${SELFSERVE_IMG}/phone-orders-bottleneck.webp`,
+      name: "Every order needs a person",
+      alt: "Orders a day growing from 40 to 200 over five years with order-desk staff growing from 1 to 5, beside four problems: a 40-unit order entered as 14, pricing kept in one rep's spreadsheet, no ordering outside 8 to 6, and hold, voicemail and phone tag",
+      caption: "Why phone and email ordering becomes a bottleneck. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/route-orders-by-type.webp`,
+      name: "Let each order find its channel",
+      alt: "Of 100 orders in a week, 52 repeat orders of known SKUs and 16 standard catalogue items flow to a self-service portal, while first-time customers, custom specifications, large strategic orders and customers who prefer to call, 32 in all, go to reps by phone and email",
+      caption: "Self-service is a choice, not a replacement. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/self-service-candidates.webp`,
+      name: "Start where orders are frequent and simple",
+      alt: "A frequency-by-complexity matrix with repeat orders of known SKUs, established accounts with agreed pricing and standard catalogue items in the start-here zone, and first-time customers, custom specifications and negotiated large orders kept assisted for now",
+      caption: "Step 1: identify good self-service candidates.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/live-price-and-stock.webp`,
+      name: "Show the buyer what they would have phoned to ask",
+      alt: "A static March price list with an out-of-date price and 'call to confirm' stock, beside a portal view of a bearing showing the buyer's tier 2 price, volume breaks, live stock in Pune and Chennai, stock in transit, same-day shipping and a reorder button",
+      caption: "Step 2: make pricing and availability visible. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/same-sku-different-prices.webp`,
+      name: "One product, a different price for each account",
+      alt: "The same bearing shown at ₹22.00 to a guest paying by card, ₹16.90 on Net 30 to a tier 2 account and ₹15.40 on Net 60 to an annual-contract account",
+      caption: "Step 3: preserve account-specific pricing and terms. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/gradual-rollout.webp`,
+      name: "Add self-service in waves, and let adoption decide",
+      alt: "Routine reorders placed online rising to 22%, 41% and 58% across three rollout waves inviting 18, 45 and 120 accounts, each wave expanding only if adoption grows, with phone and email open throughout",
+      caption: "Step 4: roll out gradually. Illustrative rollout.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/rep-time-shifts.webp`,
+      name: "Same team, time spent where a conversation matters",
+      alt: "Rep time before self-service, 60% on routine reorders, and after, 15%, with time on new accounts, complex specifications, large strategic orders and customers who prefer to call all rising",
+      caption: "Step 5: keep the relationship for what needs it. Illustrative split.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/nova-core-two-paths.webp`,
+      name: "Two ways to order, one platform behind them",
+      alt: "A Nova Core self-service portal reorder at tier 2 price with live stock, and a custom kit negotiated through the AI Quote Engine and Digital Sales Room, both landing in one order management list tagged by channel",
+      caption: "How Nova Core supports the transition. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "bottleneck", label: "Why it's a bottleneck" },
+    { id: "replace", label: "What to replace" },
+    { id: "candidates", label: "1. Pick candidates" },
+    { id: "visibility", label: "2. Show price and stock" },
+    { id: "account-pricing", label: "3. Account pricing" },
+    { id: "rollout", label: "4. Roll out gradually" },
+    { id: "relationship", label: "5. Keep the relationship" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Let repeat buyers reorder online",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add self-service without losing the relationship",
+    text: "Account pricing, live stock and reorders in a portal, with quoting for complex orders on the same platform. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to move from phone and email orders to self-service",
+    description: "Pick the right orders, show live account pricing and stock, roll out gradually and refocus rep time.",
+    steps: [
+      { id: "candidates", name: "Identify self-service candidates", text: "Start with repeat orders of known SKUs, standard catalogue items and accounts with agreed pricing.", image: 3 },
+      { id: "visibility", name: "Show pricing and availability", text: "Give buyers their current price, available stock and lead time without a phone call.", image: 4 },
+      { id: "account-pricing", name: "Preserve account pricing and terms", text: "Show each logged-in buyer their own tier, volume breaks and payment terms.", image: 5 },
+      { id: "rollout", name: "Roll out gradually", text: "Start with high-frequency, low-complexity accounts, keep phone and email open and expand where adoption grows.", image: 6 },
+      { id: "relationship", name: "Keep the relationship for what needs it", text: "Move rep time to new accounts, complex specifications and large strategic orders.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Self-service ordering terms",
+    about: ["self-service-portal", "account-specific-pricing"],
+    mentions: ["repeat-order", "assisted-ordering", "real-time-inventory"],
+    terms: [
+      { id: "self-service-portal", name: "Self-service portal", description: "A logged-in site where B2B buyers check prices and stock and place orders without contacting a rep." },
+      { id: "account-specific-pricing", name: "Account-specific pricing", description: "Prices and terms that depend on the logged-in customer's tier, volume breaks or contract." },
+      { id: "repeat-order", name: "Repeat order", description: "A reorder of a SKU the customer has bought before, where quantity and timing are the main variables." },
+      { id: "assisted-ordering", name: "Assisted ordering", description: "Orders placed with a rep's help by phone, email or quote, for complex or negotiated purchases." },
+      { id: "real-time-inventory", name: "Real-time inventory", description: "Stock levels updated as orders and receipts happen, shown per warehouse." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "A self-service customer portal with account-specific pricing and live inventory, alongside the AI Quote Engine and Digital Sales Room, sharing one order management system.",
+  },
+};
+
+const REPEAT = "how-to-price-fasteners-and-mro-parts-for-repeat-b2b-buyers";
+const REPEAT_IMG = `/blog/${REPEAT}`;
+
+const repeatPricingGuide: BlogGuide = {
+  seoTitle: "How to Price Fasteners and MRO Parts for Repeat B2B Buyers | Buyience",
+  metaDescription:
+    "Repeat-buyer pricing for fastener and MRO distributors: price what the relationship is worth, build tiers with volume breaks on top, scope standing agreements and stop margin drift.",
+  dek: "Repeat business deserves a pricing policy, not a habit. How to build tiers, standing prices and reviews that reward real relationship value without letting prices drift.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Repeat-buyer pricing", "Fastener distribution", "Margin control"],
+  keywords: [
+    "repeat buyer pricing",
+    "MRO pricing",
+    "fastener pricing",
+    "customer tier pricing",
+    "volume breaks",
+    "standing price agreement",
+    "price drift",
+    "margin floor",
+    "B2B loyalty discount",
+    "pricing review",
+  ],
+  audience: "Fastener, bearing and MRO distributors, pricing and sales leads",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${REPEAT_IMG}/repeat-pricing-by-habit.webp`,
+      name: "Repeat business deserves a pricing policy, not a habit",
+      alt: "Twelve monthly reorders of 200 Bearing 6205-2RS by one customer, handled by three reps, with the price charged sliding from the ₹16.42 Tier 2 price to ₹15.00 by December, ₹1.42 a unit below tier",
+    },
+    {
+      src: `${REPEAT_IMG}/what-repeat-is-worth.webp`,
+      name: "Price the value, not the years",
+      alt: "A crossed-out 'loyal for years, give them 10%' beside four measurable values of a repeat customer: lower acquisition cost, predictable demand, lower credit risk from a payment history, and consolidated shipments",
+      caption: "Separate what a repeat relationship is actually worth. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/tiers-from-criteria.webp`,
+      name: "Tiers move on numbers, not feelings",
+      alt: "Standard, Tier 2 at 4% off and Tier 3 at 7% off defined by 12-month volume, orders a year, payment history and relationship length, with a review moving one customer up, one down and leaving one unchanged",
+      caption: "Build repeat pricing as tiers. Illustrative criteria and discounts.",
+    },
+    {
+      src: `${REPEAT_IMG}/tier-and-volume-layers.webp`,
+      name: "Tier sets the baseline. Volume breaks still apply on top.",
+      alt: "A tier-by-volume price grid for a bearing listed at ₹18.00, where two Tier 2 customers pay ₹16.42 at 100 to 499 units and ₹15.55 at 500 or more, the ₹0.87 gap coming from the volume break",
+      caption: "Combine tier pricing with volume breaks. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/standing-agreement-scope.webp`,
+      name: "A standing price for the pattern, and only the pattern",
+      alt: "A standing agreement of ₹15.90 for 150 to 250 bearings a month covering twelve monthly orders of 200, while a different product and a one-off order of 900 fall outside it and are priced through tier and volume pricing",
+      caption: "Keep standing agreements scoped. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/standing-price-needs-review.webp`,
+      name: "A price locked a year ago can end up below cost",
+      alt: "A standing price fixed at ₹15.90 while landed cost rises from ₹13.20 to ₹16.08 over twelve months, margin falling from 17% to 8% at the six-month review and to minus 1% if never reviewed",
+      caption: "Build in a review for standing agreements. Illustrative cost trend.",
+    },
+    {
+      src: `${REPEAT_IMG}/exceptions-become-baseline.webp`,
+      name: "One-time exceptions quietly become the price",
+      alt: "A Tier 2 price of ₹16.42 stepping down through a goodwill price, a matched price and an unapproved 'bit better' price to an effective ₹15.60 that nobody decided, below a ₹15.80 margin floor, beside guards: a floor, approval below tier and review of what is charged",
+      caption: "Avoid the drift that erodes margin. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/annual-pricing-review.webp`,
+      name: "Review tiers and real prices at least once a year",
+      alt: "An annual review table comparing tier price with average price charged, 12-month volume and payments for five customers, with decisions to reset one to tier price, move one up, move one down and leave two unchanged",
+      caption: "Renewing and reviewing repeat-buyer pricing. Illustrative review.",
+    },
+    {
+      src: `${REPEAT_IMG}/nova-core-repeat-pricing.webp`,
+      name: "The right repeat price on every line, every time",
+      alt: "A Nova Core quote line resolving list price, Tier 2, a volume break and a standing agreement to ₹15.90 with a margin floor check, beside price history flagging one customer's drift",
+      caption: "How Nova Core supports repeat-buyer pricing. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "value", label: "What repeat is worth" },
+    { id: "tiers", label: "Build tiers" },
+    { id: "recurring", label: "Recurring orders" },
+    { id: "drift", label: "Avoid drift" },
+    { id: "review", label: "Review pricing" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Price repeat buyers consistently",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Turn repeat pricing into a policy",
+    text: "Tier, volume and standing prices resolved on every quote line, with margin floors and price tracking. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Repeat-buyer pricing terms",
+    about: ["customer-tier", "standing-price-agreement"],
+    mentions: ["volume-break", "margin-floor", "effective-price"],
+    terms: [
+      { id: "customer-tier", name: "Customer tier", description: "A pricing level assigned from measurable criteria such as 12-month volume, order frequency, payment history and tenure." },
+      { id: "standing-price-agreement", name: "Standing price agreement", description: "A pre-agreed price for a specific recurring SKU and quantity pattern, reviewed on a set schedule." },
+      { id: "volume-break", name: "Volume break", description: "A lower unit price that applies once an order reaches a quantity threshold." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin any price or exception has to clear before it can be offered." },
+      { id: "effective-price", name: "Effective price", description: "What a customer is actually charged in practice, as opposed to the price set by policy." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "Resolves customer-tier pricing, volume breaks and standing rates on each quote line, enforces margin floors and tracks every price charged.",
+  },
+};
+
+const TURNAROUND = "quote-turnaround-time-the-metric-fastener-distributors-ignore";
+const TURNAROUND_IMG = `/blog/${TURNAROUND}`;
+
+const turnaroundGuide: BlogGuide = {
+  seoTitle: "Quote Turnaround Time: The Metric Fastener Distributors Ignore | Buyience",
+  metaDescription:
+    "Why quote turnaround time drives win rate in fastener and MRO distribution, how to measure it properly, what benchmark to set, where the time goes and what actually shortens it.",
+  dek: "Buyers often order from the first credible quote. How to measure turnaround from request to inbox, set targets by complexity and remove the waits that make up most of the time.",
+  updatedAt: "2026-12-18",
+  articleSection: "Quoting",
+  tags: ["Quote turnaround", "Fastener distribution", "Sales metrics"],
+  keywords: [
+    "quote turnaround time",
+    "quote response time",
+    "fastener distributor",
+    "MRO quoting",
+    "win rate",
+    "RFQ response",
+    "quoting benchmark",
+    "quote approval",
+    "automated pricing",
+    "AI quote engine",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, sales and operations leads",
+  wordCount: 1680,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${TURNAROUND_IMG}/first-credible-quote-wins.webp`,
+      name: "The first credible quote usually wins",
+      alt: "One RFQ for 2,000 M12 hex bolts sent to three suppliers: Supplier A quotes ₹6.85 in 2.5 hours and gets the order at 14:20, while a ₹6.78 quote at 16:52 and a ₹6.62 quote three days later both arrive after the PO",
+    },
+    {
+      src: `${TURNAROUND_IMG}/win-rate-by-turnaround.webp`,
+      name: "Turnaround time is an input into win rate",
+      alt: "Share of quotes won falling from 46% for quotes sent within 4 hours to 6% for quotes taking 4 or more days, beside a waiting production line, a part available from three suppliers and the first credible quote",
+      caption: "Why quote speed matters in fastener and MRO distribution. Illustrative win rates.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/start-and-stop-the-clock.webp`,
+      name: "Start the clock at the request. Stop it at the buyer.",
+      alt: "A quote timeline from request received at 09:12 to quote delivered at 16:52: the rep's 1 hour 20 minutes of drafting compared with the buyer's 7 hours 40 minute wait",
+      caption: "How to measure quote turnaround time. Illustrative quote.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/distribution-not-average.webp`,
+      name: "An average can look fine while a quarter of buyers wait",
+      alt: "A histogram of 40 quotes where the 17.8-hour average looks under a day and the median is 5 hours, but 10 quotes, 25%, took longer than the 24-hour target",
+      caption: "Track the distribution, not just the mean. Illustrative month of quotes.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/benchmark-by-complexity.webp`,
+      name: "Set your own targets, one per kind of quote",
+      alt: "Internal targets of same day for simple quotes, 24 hours for standard multi-line quotes and 72 hours for complex or custom quotes, with each segment's median and share missing target",
+      caption: "What a reasonable benchmark looks like. Illustrative targets and results.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/where-the-time-goes.webp`,
+      name: "No step looks broken. Together they take a working day.",
+      alt: "One 7 hour 40 minute quote broken into 2 hours 18 minutes in the inbox, 45 minutes checking pricing, 35 minutes checking stock, 3 hours 5 minutes waiting for approval and 57 minutes formatting and sending",
+      caption: "Where the time actually goes. Illustrative quote.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/what-moves-the-needle.webp`,
+      name: "Take the manual steps out, not the effort",
+      alt: "The same quote before and after automating pricing, live stock, approvals within pricing rules and quote formatting, falling from 7 hours 40 minutes to 2 hours 21 minutes with inbox waiting left untouched",
+      caption: "What actually moves the needle. Illustrative example.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/review-turnaround-regularly.webp`,
+      name: "Left alone, turnaround drifts back",
+      alt: "Median time to quote falling from about 7.5 hours to 2.3 hours after fixes in April, drifting back to 4.6 hours by October while nobody reviewed it, then recovering when a monthly review restarts",
+      caption: "Measure and review it regularly. Illustrative trend.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/nova-core-quote-in-seconds.webp`,
+      name: "A complete quote while the buyer is still deciding",
+      alt: "A Nova Core AI Quote Engine quote for bolts, nuts and washers with tier, volume and contract prices resolved per line, stock checked across two warehouses and the margin floor passed with no approval needed",
+      caption: "How Nova Core helps. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "speed", label: "Why speed matters" },
+    { id: "measure", label: "How to measure it" },
+    { id: "benchmark", label: "Set a benchmark" },
+    { id: "time", label: "Where time goes" },
+    { id: "needle", label: "What moves the needle" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote while the buyer is still deciding",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Cut quote turnaround without asking reps to rush",
+    text: "Automatic pricing, live stock, rule-based approvals and instant quote documents. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quote turnaround terms",
+    about: ["quote-turnaround-time", "turnaround-benchmark"],
+    mentions: ["median-turnaround", "approval-threshold", "rfq"],
+    terms: [
+      { id: "quote-turnaround-time", name: "Quote turnaround time", description: "The time from a customer's quote request being received to the quote being delivered to them." },
+      { id: "turnaround-benchmark", name: "Turnaround benchmark", description: "An internal target window for delivering quotes, set separately for simple and complex requests." },
+      { id: "median-turnaround", name: "Median turnaround", description: "The middle quote's turnaround time, less distorted by a few very fast or very slow quotes than the average." },
+      { id: "approval-threshold", name: "Approval threshold", description: "The pricing rule a quote must stay within to go out without a manager's sign-off." },
+      { id: "rfq", name: "RFQ", description: "Request for quotation: a buyer's request for price and availability, often sent to several suppliers at once." },
+    ],
+  },
+  product: {
+    name: "Buyience AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "Resolves tiered, volume and contract pricing per line, pulls live inventory across warehouses, routes only genuine exceptions for approval and generates the formatted quote in seconds.",
+  },
+};
+
+const VOLDISC = "volume-discount-structures-that-actually-protect-your-margin";
+const VOLDISC_IMG = `/blog/${VOLDISC}`;
+
+const volumeDiscountGuide: BlogGuide = {
+  seoTitle: "Volume Discount Structures That Protect Your Margin | Buyience",
+  metaDescription:
+    "A six-step guide for fastener and MRO distributors: set the margin floor, model real cost-to-serve savings, place break points on real order sizes, define tier stacking, add negotiation guardrails and review against costs.",
+  dek: "A discount that looks reasonable on a price sheet can still lose money. How to size volume breaks against real costs and keep them intact through negotiations.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Volume discounts", "Margin floor", "Fastener distribution"],
+  keywords: [
+    "volume discount structure",
+    "volume break pricing",
+    "margin floor",
+    "cost to serve",
+    "landed cost",
+    "break points",
+    "tiered pricing",
+    "discount stacking",
+    "discount approval",
+    "MRO pricing",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, pricing and sales leads",
+  wordCount: 1690,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${VOLDISC_IMG}/round-number-discount.webp`,
+      name: "A discount that sounds right can still lose money",
+      alt: "A price sheet offering 10% off 1,000 or more bolts at ₹9.00, below the ₹9.15 margin floor price for a 1,000-unit order that costs ₹8.05 a bolt to serve, giving a 10.6% margin against a 12% floor",
+    },
+    {
+      src: `${VOLDISC_IMG}/volume-saves-some-costs.webp`,
+      name: "Volume cuts some costs, not all of them",
+      alt: "Cost to serve per bolt falling from ₹8.65 on a 250-unit order to ₹8.05 on a 1,000-unit order as freight and fixed order costs shrink while base cost stays at ₹7.50, a ₹0.60 saving against a ₹1.00 discount",
+      caption: "The mistake most volume discount structures make. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/margin-floor-build-up.webp`,
+      name: "Build the floor first. Then set the breaks.",
+      alt: "A floor price of ₹9.15 built from ₹7.50 base cost, ₹0.40 freight and handling, ₹0.15 fixed order costs and ₹1.10 minimum margin, beside minimum margins set by product category",
+      caption: "Step 1: Know your true margin floor. Illustrative costs.",
+    },
+    {
+      src: `${VOLDISC_IMG}/supportable-discount-by-sku.webp`,
+      name: "Each SKU supports its own discount curve",
+      alt: "The deepest discount that clears a 12% floor rising from 1.7% to 9.4% with order size for a bolt with high fixed per-order costs, but only from 1.5% to 3.0% for a stainless bolt with mostly per-unit costs, against one flat curve for all SKUs",
+      caption: "Step 2: Model what volume actually saves you. Illustrative costs.",
+    },
+    {
+      src: `${VOLDISC_IMG}/breaks-around-real-orders.webp`,
+      name: "Put the breaks where orders actually cluster",
+      alt: "A histogram of 196 orders by size where a break at 100 is reached by 96% of orders, a break at 2,500 by 3%, and breaks at 500 and 1,000 by 43% and 24%",
+      caption: "Step 3: Set break points around real order-size patterns. Illustrative order history.",
+    },
+    {
+      src: `${VOLDISC_IMG}/tier-and-volume-rule.webp`,
+      name: "Write the stacking rule down before a rep improvises it",
+      alt: "A Preferred-tier customer ordering 1,000 bolts priced three ways: stacking both discounts gives ₹9.02 below the floor, better of the two gives ₹9.40, and a combined ceiling stops at the ₹9.15 floor",
+      caption: "Step 4: Decide how volume breaks interact with customer tiers. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/negotiation-guardrail.webp`,
+      name: "Below the floor, the quote waits for approval",
+      alt: "A buyer's request for 12% off, ₹8.80 against a ₹9.15 floor, routed to the sales manager for approval, beside exception requests by break point showing 11 of 14 granted at the 1,000+ break",
+      caption: "Step 5: Build in negotiation guardrails. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/review-against-cost-data.webp`,
+      name: "A break set once slips under the floor",
+      alt: "A ₹9.40 break price held for three years while cost to serve rises from ₹8.05 to ₹8.55 and the floor price from ₹9.15 to ₹9.72, margin falling from 14.4% to 9.0%",
+      caption: "Step 6: Revisit the structure against real cost data. Illustrative cost trend.",
+    },
+    {
+      src: `${VOLDISC_IMG}/paper-vs-quoted.webp`,
+      name: "The sheet says 6%. The quotes say something else.",
+      alt: "Discounts actually quoted on thirty 1,000-plus orders spread from 6% to 14%, with 10 below the 8.5% floor and 3 agreed by phone and never recorded",
+      caption: "Where this breaks down without a system. Illustrative quarter.",
+    },
+    {
+      src: `${VOLDISC_IMG}/nova-core-floor-on-every-line.webp`,
+      name: "The floor follows every quote line",
+      alt: "A Nova Core quote line applying a 6% volume break under a better-of tier rule, with a negotiated ₹8.80 request below the ₹9.15 floor routed for approval, beside a Digital Sales Room conversation holding ₹9.40",
+      caption: "How Nova Core handles this. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "mistake", label: "The common mistake" },
+    { id: "floor", label: "1. Margin floor" },
+    { id: "savings", label: "2. Model savings" },
+    { id: "break-points", label: "3. Break points" },
+    { id: "tiers", label: "4. Tier interaction" },
+    { id: "guardrails", label: "5. Guardrails" },
+    { id: "review", label: "6. Review costs" },
+    { id: "breaks-down", label: "Without a system" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Enforce margin floors on every quote",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Keep volume discounts above the floor",
+    text: "Line-level margin floors across volume breaks, tiers and negotiated exceptions, with approval routing. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to build a volume discount structure that protects margin",
+    description: "Set the floor, model savings, place breaks on real order sizes, define tier stacking, add guardrails and review against costs.",
+    steps: [
+      { id: "floor", name: "Know your true margin floor", text: "Include landed cost, fixed costs that don't scale down and your minimum healthy margin, per category.", image: 2 },
+      { id: "savings", name: "Model what volume actually saves", text: "Quantify freight, picking and fixed per-order savings at each order size, SKU by SKU.", image: 3 },
+      { id: "break-points", name: "Set break points on real order sizes", text: "Place breaks where orders cluster so they reward larger commitments without lowering the base price.", image: 4 },
+      { id: "tiers", name: "Decide how breaks and tiers combine", text: "Choose stacking, better-of or a combined ceiling, and write it down.", image: 5 },
+      { id: "guardrails", name: "Build in negotiation guardrails", text: "Route anything below the floor for approval and track exceptions by break point.", image: 6 },
+      { id: "review", name: "Review against current costs", text: "Revisit breaks and depths at least annually, or when freight or supplier costs move.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Volume discount terms",
+    about: ["volume-break", "margin-floor"],
+    mentions: ["cost-to-serve", "landed-cost", "discount-stacking"],
+    terms: [
+      { id: "volume-break", name: "Volume break", description: "A quantity threshold at which a lower unit price applies." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin a price must clear, below which a discount needs approval." },
+      { id: "cost-to-serve", name: "Cost to serve", description: "The full cost of fulfilling an order per unit, including freight, handling and per-order costs." },
+      { id: "landed-cost", name: "Landed cost", description: "The unit cost from the supplier plus freight and handling to get it into stock." },
+      { id: "discount-stacking", name: "Discount stacking", description: "Applying a customer-tier discount and a volume discount together on the same line." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "Enforces margin floors on every quote line across volume breaks, customer tiers and negotiated exceptions, routes below-floor quotes for approval and shows deal position live in the Digital Sales Room.",
+  },
+};
+
+const MANUAL_MARGIN = "how-fastener-distributors-can-stop-losing-margin-on-manual-quotes";
+const MANUAL_MARGIN_IMG = `/blog/${MANUAL_MARGIN}`;
+
+const manualMarginGuide: BlogGuide = {
+  seoTitle: "How Fastener Distributors Can Stop Losing Margin on Manual Quotes | Buyience",
+  metaDescription:
+    "Where manual quoting leaks margin for fastener and MRO distributors, a five-question self-audit, why generic tools struggle, and what a governed quoting process looks like.",
+  dek: "Manual quoting doesn't fail loudly. How stale prices, inconsistent discounts and an invisible floor drain margin, and how a governed quoting process stops it.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Margin protection", "Fastener distribution", "Quoting"],
+  keywords: [
+    "fastener distributor quoting",
+    "manual quotes",
+    "margin leakage",
+    "margin floor",
+    "MRO pricing",
+    "tiered pricing",
+    "contract pricing",
+    "quote approval workflow",
+    "price history",
+    "AI quote engine",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, owners and sales leads",
+  wordCount: 1760,
+  timeRequired: "PT9M",
+  images: [
+    {
+      src: `${MANUAL_MARGIN_IMG}/margin-leaks-quote-by-quote.webp`,
+      name: "Manual quoting doesn't fail loudly. It leaks.",
+      alt: "A quarter's gross margin falling from an intended 22.0% to 18.0% through stale list prices, inconsistent discounting and deals below the floor, beside quotes lost to faster competitors",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/two-reps-two-prices.webp`,
+      name: "Same customer, same bolt, same month, two prices",
+      alt: "Against a current Tier 2 price of ₹5.60 and a ₹5.34 floor, one rep quotes ₹5.40 from last quarter's price sheet and another quotes ₹5.05 after an unrecorded 10% discount, a 6.9% margin below the 12% floor",
+      caption: "Where the margin actually leaks. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-time-opportunity-cost.webp`,
+      name: "Five hours to quote twelve lines",
+      alt: "A 12-line quote built by hand at 25 minutes a line, sent at 14:30 while a competitor's quote arrived at 11:00, with the per-line steps of checking cost, applying the tier, adjusting for volume, formatting and sending",
+      caption: "Time cost that becomes an opportunity cost. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-self-audit.webp`,
+      name: "Pull your last 25 quotes and check",
+      alt: "An audit of 25 quotes: 17 used consistent pricing logic, 14 used current cost data, 4 of 11 below-tier discounts had a recorded approval and 21 stayed above the floor, with a median build time of 2 hours 40 minutes",
+      caption: "A quick self-audit. Illustrative audit.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/line-level-pricing.webp`,
+      name: "One blanket discount can't price a fastener order",
+      alt: "Three lines on one order priced by a generic 8% blanket discount, which goes below the floor on one line, gives away margin on another and ignores a contract rate, compared with prices resolved per line",
+      caption: "Why fastener distribution is a hard case for generic tools. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/built-for-fastener-complexity.webp`,
+      name: "Thousands of variants, and approvals in minutes",
+      alt: "One hex bolt family multiplying to 6,720 SKUs across diameters, lengths, materials, finishes and grades, beside an exception approval taking 2 days by email and 20 minutes when routed in the quote",
+      caption: "What handling complexity well requires. Illustrative catalogue and timings.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/governed-quote-flow.webp`,
+      name: "From a manual task to a governed process",
+      alt: "A governed quoting flow from one price book through automatic pricing rules and a system-enforced floor to a sent quote and a saved record, contrasted with spreadsheets, recalculation and floors found after shipping",
+      caption: "What a structured quoting process looks like. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/quote-price-history.webp`,
+      name: "Price questions answered in seconds",
+      alt: "Six months of prices quoted to one customer for a bolt, each with its reason and who set it, letting a rep explain a ₹0.15 increase from a zinc surcharge within seconds",
+      caption: "A record of what was actually quoted. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_MARGIN_IMG}/nova-core-governed-quoting.webp`,
+      name: "Governed pricing on every quote, from one platform",
+      alt: "A Nova Core AI Quote Engine quote with tier, volume-break and contract lines all above the floor, beside Buyience product benchmarks of 80 to 90% faster quoting and 95%+ pricing accuracy and modules for inventory, portal, net terms and the Digital Sales Room",
+      caption: "What Buyience does for fastener and MRO distributors. Illustrative quote.",
+    },
+  ],
+  toc: [
+    { id: "leaks", label: "Where margin leaks" },
+    { id: "self-audit", label: "Self-audit" },
+    { id: "generic-tools", label: "Why generic tools fall short" },
+    { id: "structured", label: "A structured process" },
+    { id: "nova-core", label: "What Buyience does" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop margin leaking from quotes",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Turn quoting into a governed process",
+    text: "Line-level tier, volume and contract pricing, a system-enforced margin floor and a full quote history. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quoting and margin terms",
+    about: ["margin-leakage", "governed-quoting"],
+    mentions: ["margin-floor", "line-level-pricing", "price-book"],
+    terms: [
+      { id: "margin-leakage", name: "Margin leakage", description: "Margin lost through small, repeated gaps between intended pricing and what is actually quoted." },
+      { id: "governed-quoting", name: "Governed quoting", description: "A quoting process where pricing rules, margin floors and approvals are applied by the system and every quote is recorded." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin a quote line must clear before it can be sent without approval." },
+      { id: "line-level-pricing", name: "Line-level pricing", description: "Resolving each quote line's price on its own from customer, volume and contract rules." },
+      { id: "price-book", name: "Price book", description: "The single, current source of list prices and costs used by every quote." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "The AI Quote Engine resolves customer-specific, tiered, volume and contract pricing per line with margin protection on every quote, alongside multi-warehouse inventory, a self-service portal, net terms and the Digital Sales Room.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MANUAL_MARGIN]: manualMarginGuide,
+  [VOLDISC]: volumeDiscountGuide,
+  [TURNAROUND]: turnaroundGuide,
+  [REPEAT]: repeatPricingGuide,
+  [SELFSERVE]: selfServiceGuide,
+  [GIFT_SCALE]: giftScaleGuide,
+  [OUTGROW]: outgrowShopifyGuide,
+  [GIFT_ORDERS]: giftOrdersGuide,
+  [NETTERMS]: netTermsGuide,
+  [MULTIWH]: multiWarehouseGuide,
   [SEASONAL]: seasonalGuide,
   [GIFT_QUOTE]: giftQuoteGuide,
   [GIFT_RFP]: giftRfpGuide,

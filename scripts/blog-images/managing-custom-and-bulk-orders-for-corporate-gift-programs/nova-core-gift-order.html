@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.qx{position:absolute;left:0;top:0;bottom:0;width:790px;display:flex;flex-direction:column}
+.qxb{flex:1;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.ln2.sm b,.ln2.sm span{font-size:18px}
+.ln2{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}.ln2 b{font-size:22px;color:var(--ink)}.ln2 span{font-size:22px;font-weight:700;color:var(--ink)}
+.cfg{display:flex;flex-direction:column;gap:10px;border-left:3px solid var(--p300);padding-left:16px}
+.cfg div{display:grid;grid-template-columns:170px 1fr;align-items:center;font-size:17px}.cfg span{color:var(--mute)}.cfg b{color:var(--ink);background:var(--p50);border-radius:8px;padding:8px 12px}
+.stk{margin-top:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px;color:var(--body);background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:12px 14px}.stk b{color:var(--green)}.stk .chip{margin-left:auto;font-size:13px;padding:3px 10px}
+.ar2{position:absolute;left:800px;top:0}
+.od2{position:absolute;right:0;top:0;bottom:0;width:550px;padding:24px;display:flex;flex-direction:column;gap:12px;border:2px solid var(--p300)}
+.of{display:flex;justify-content:space-between;font-size:17px;border-bottom:1px solid var(--line);padding:6px 0 12px}.of span{color:var(--mute)}.of b{color:var(--ink)}
+.ok3{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;color:var(--green);background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:12px 14px}
+</style></head>
+<body class="slide"><div class="eyebrow">How Nova Core supports custom and bulk gift orders</div><div class="title">The spec travels with the order, not in an email</div><div class="sub">Custom options captured as line-item data on the quote, live stock at quoting, and the order record keeps it all.</div>
+<div class="stage">
+<div class="win qx">
+  <div class="wb"><i></i><i></i><i></i><span>Nova Core · CPQ · Quote Q-6127 · Halden Consulting</span></div>
+  <div class="qxb">
+    <div class="ln2"><b>Steel bottle 750 ml</b><span class="mono">250</span></div>
+    <div class="cfg">
+      <div><span>Variant split</span><b>Black 150 · Silver 100</b></div>
+      <div><span>Customisation</span><b>Laser engraving · logo centred</b></div>
+      <div><span>Packaging</span><b>Gift box + insert card</b></div>
+    </div>
+    <div class="ln2 sm"><b>Printed insert card</b><span class="mono">250</span></div>
+    <div class="cfg"><div><span>Message</span><b>“Thank you for 2026”</b></div></div>
+    <div class="stk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg> Available to promise now: <b class="mono">Bengaluru 180 · Delhi 160</b><span class="chip g">340 ≥ 250 needed</span></div>
+  </div>
+</div>
+<svg class="ar2" width="70" height="520" viewBox="0 0 70 520"><path d="M0 260 L52 260" stroke="#6d5df6" stroke-width="4"/><path d="M50 248 L66 260 L50 272 Z" fill="#6d5df6"/><circle cx="4" cy="260" r="7" fill="#6d5df6"/></svg>
+<div class="od2 card">
+  <span class="tag p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg> Order SO-9944 · for fulfilment</span>
+  <div class="of"><span>Ship-by</span><b>8 Dec · hard date</b></div>
+  <div class="of"><span>Recipients</span><b>249 · list v3 attached</b></div>
+  <div class="of"><span>Customisation</span><b>Laser · logo centred</b></div>
+  <div class="of"><span>Packaging</span><b>Gift box + insert card</b></div>
+  <div class="of"><span>Arrive-by</span><b>11 Dec · client event</b></div>
+  <div class="of"><span>Ships from</span><b>Bengaluru 180 · Delhi 70</b></div>
+  <div class="ok3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Whoever fulfils it sees what was agreed</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

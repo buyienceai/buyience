@@ -1,0 +1,43 @@
+{/* guide */}
+
+## In practice | Two campaigns can produce very different orders
+
+A campaign for sample packs generates small online purchases. A second campaign for pallet quantities produces fewer visits and several requests for pricing. Counting both actions as sales would hide the work still needed to win the larger orders.
+
+## Setup | Connect the Ads account that owns your campaigns
+
+### Find the account ID
+
+Find the Google Ads tag ID beginning with AW- for the account that owns your campaigns.
+
+### Check existing tags
+
+Enter the ID in the Buyience Google Ads settings. Review any tags already installed through Google Tag Manager.
+
+### Define the actions
+
+In Google Ads, define which actions you want to measure. Test a completed purchase separately from a submitted enquiry and inspect the signals received.
+
+## Before launch | Can you distinguish a lead from revenue?
+
+Use a test order with a known total. Check the value and currency received, then revisit the confirmation page to look for a duplicate. For an enquiry, confirm that opening the form or leaving a required field blank does not count as a completed lead.
+
+[Review storefront analytics](/integrations/ga4)
+
+### Enquiry action
+
+A buyer who opens the form and leaves should not count as a submitted lead.
+
+### Purchase action
+
+Compare the recorded value with the test order and check for repeated conversions.
+
+## FAQ
+
+### Is an AW identifier enough to measure every conversion?
+
+The identifier selects a destination. Each action still needs the appropriate event and configuration. Check the diagnostics for the specific action before using it for bidding.
+
+### How should I value a quote request?
+
+Keep requested value separate from booked revenue. Compare previous enquiries with won orders to estimate the commercial value of a lead, and review that estimate as your sales mix changes.

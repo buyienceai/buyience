@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.blk{border-radius:14px;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+.fe{background:var(--p50);border:2px solid var(--p300)}
+.be{background:#3b4363;border:2px solid #3b4363;color:#fff}
+.mini{display:flex;flex-wrap:wrap;gap:6px}
+.mini span{font-size:13px;font-weight:600;border-radius:8px;padding:3px 9px}
+.fe .mini span{background:#fff;color:var(--p700);border:1px solid var(--p200)}
+.be .mini span{background:rgba(255,255,255,.12);color:#dfe3f0}
+
+.sc{position:absolute;top:14px;width:332px;height:280px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(27,19,64,.05)}
+.dia{height:100%;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.ab{height:64px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+.ab.sm{flex:1;height:56px;font-size:14px}
+.fe2{background:var(--p50);border:2px solid var(--p300);color:var(--p700)}
+.be2{background:#3b4363;color:#fff}
+.tight{margin-top:-8px;border-top:2px solid #8b93ad}
+.row3,.row4{display:flex;gap:8px}
+.api{align-self:center;font:700 12px var(--mono);color:#6d5df6;border:2px dashed var(--p400);border-radius:999px;padding:2px 12px;background:#fff}
+.track{position:absolute;left:166px;right:166px;top:337px;height:6px;border-radius:3px;background:linear-gradient(90deg,#c3c8d6,#6d5df6)}
+.dot{position:absolute;top:325px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#fff;border:5px solid #6d5df6;z-index:2}
+.lab{position:absolute;top:372px;width:332px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.lab b{font-size:21px;color:var(--ink)}.lab small{font-size:16px;color:var(--mute)}
+.arrow{position:absolute;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:17px;font-weight:600;color:#4b5470;background:#fff;border:1px solid var(--line);border-radius:999px}
+.arrow svg{color:var(--p700)}
+.sc.hot{border:3px solid var(--amber)}
+.bdg{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:700;display:flex;gap:6px;align-items:center}
+.band{position:absolute;left:150px;width:396px;top:244px;height:20px;border-top:3px solid var(--amber);border-left:3px solid var(--amber);border-right:3px solid var(--amber);border-radius:10px 10px 0 0}
+.band span{position:absolute;top:-16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:700;display:flex;gap:6px;align-items:center}
+</style></head>
+<body class="slide"><div class="eyebrow">The actual technical difference</div><div class="title">A position on a spectrum, not one of two camps</div><div class="sub">How far you separate the storefront from the backend, and whether you split the backend too.</div>
+<div class="stage">
+<div class="sc" style="left:0px"><div class="dia"><div class="ab fe2">Storefront</div><div class="ab be2 tight">Backend</div></div></div><div class="dot" style="left:166px"></div><div class="lab" style="left:0px"><b>Traditional</b><small>Storefront and backend ship together</small></div><div class="sc hot" style="left:364px"><span class="bdg"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> Where a lot of mid-market B2B lands</span><div class="dia"><div class="ab fe2">Own front end</div><div class="api">API</div><div class="ab be2">Integrated backend</div></div></div><div class="dot" style="left:530px"></div><div class="lab" style="left:364px"><b>Decoupled front end</b><small>Own front end, backend stays integrated</small></div><div class="sc" style="left:728px"><div class="dia"><div class="row3"><div class="ab fe2 sm">Web</div><div class="ab fe2 sm">App</div><div class="ab fe2 sm">Portal</div></div><div class="api">APIs</div><div class="ab be2">Commerce backend</div></div></div><div class="dot" style="left:894px"></div><div class="lab" style="left:728px"><b>Headless</b><small>Every front end built against APIs</small></div><div class="sc" style="left:1092px"><div class="dia"><div class="row3"><div class="ab fe2 sm">Web</div><div class="ab fe2 sm">App</div><div class="ab fe2 sm">Portal</div></div><div class="api">APIs</div><div class="row4"><div class="ab be2 sm">Cart</div><div class="ab be2 sm">Price</div><div class="ab be2 sm">Search</div><div class="ab be2 sm">CMS</div></div></div></div><div class="dot" style="left:1258px"></div><div class="lab" style="left:1092px"><b>Composable / MACH</b><small>Backend split into replaceable services</small></div>
+<div class="track"></div>
+<div class="arrow"><span>More separation · more freedom · more to build and maintain</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

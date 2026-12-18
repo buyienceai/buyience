@@ -59,7 +59,9 @@ export default async function CompareHubPage() {
           cards={[
             { href: "/pricing", title: "Buyience pricing", blurb: "Published plans, no setup fee, no per-order fee." },
             { href: "/solutions", title: "Solutions by industry", blurb: "How Buyience fits distributors, wholesalers and manufacturers." },
-            { href: "/alternatives/sparklayer-alternative", title: "SparkLayer alternative", blurb: "When a B2B app on your store stops being enough." },
+            { href: "/alternatives", title: "Platform alternatives", blurb: "Decide whether to stay or switch." },
+            { href: "/b2b-ecommerce-platform-india", title: "Buyience in India", blurb: "Dealer orders, payments and accounting handoffs." },
+            { href: "/pricing/b2b-ecommerce-platform-cost-comparison", title: "Compare costs", blurb: "Work out first-year and renewal costs." },
           ]}
           columns={3}
         />

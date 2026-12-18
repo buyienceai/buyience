@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.wf{position:absolute;left:0;top:0;bottom:0;width:980px;padding:6px 20px 0}
+.wf svg{position:absolute;left:20px;top:0}
+.wl2{position:absolute;top:438px;width:160px;margin-left:20px;text-align:center;font-size:15px;font-weight:600;line-height:1.25;color:var(--body)}
+.vw{position:absolute;left:1004px;right:0;top:0;bottom:0;display:flex;flex-direction:column;gap:12px}
+.v{flex:1;padding:0 20px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.v b{font-size:40px;line-height:1.1;color:var(--ink)}.v small{font-size:14px;color:var(--mute)}
+.v.bad b{color:var(--red);text-decoration:line-through;text-decoration-thickness:3px}.v.mid b{color:var(--amber)}.v.ok{border:2px solid var(--green-line)}.v.ok b{color:var(--green)}
+.ib{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#4b5470;background:#eef0f5;border:1px dashed #c3c8d6;border-radius:12px;padding:10px 14px}
+</style></head>
+<body class="slide"><div class="eyebrow">Step 1: Decide what “available” actually means</div><div class="title">On hand is not the number to sell from</div><div class="sub">One warehouse, one SKU: 200 boxes on the shelf, 100 you can actually promise.</div>
+<div class="stage">
+<div class="wf card">
+  <svg width="940" height="470" viewBox="0 0 940 470"><rect x="30" y="64.5" width="128" height="345.5" rx="8" fill="#4b5470"/><line x1="158" x2="208" y1="64.5" y2="64.5" stroke="#c3c8d6" stroke-dasharray="5 5" stroke-width="2"/><rect x="208" y="64.5" width="128" height="103.6" rx="8" fill="#e5484d"/><line x1="336" x2="386" y1="168.2" y2="168.2" stroke="#c3c8d6" stroke-dasharray="5 5" stroke-width="2"/><rect x="386" y="168.2" width="128" height="25.9" rx="8" fill="#c27803"/><line x1="514" x2="564" y1="194.1" y2="194.1" stroke="#c3c8d6" stroke-dasharray="5 5" stroke-width="2"/><rect x="564" y="194.1" width="128" height="43.2" rx="8" fill="#8a90a8"/><line x1="692" x2="742" y1="237.3" y2="237.3" stroke="#c3c8d6" stroke-dasharray="5 5" stroke-width="2"/><rect x="742" y="237.3" width="128" height="172.7" rx="8" fill="#12a27e"/><line x1="0" x2="940" y1="410" y2="410" stroke="#c3c8d6" stroke-width="2"/><text x="94" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#1b1340" font-family="JetBrains Mono">200</text><text x="272" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#e5484d" font-family="JetBrains Mono">−60</text><text x="450" y="156" text-anchor="middle" font-size="26" font-weight="700" fill="#c27803" font-family="JetBrains Mono">−15</text><text x="628" y="182" text-anchor="middle" font-size="26" font-weight="700" fill="#8a90a8" font-family="JetBrains Mono">−25</text><text x="806" y="225" text-anchor="middle" font-size="26" font-weight="700" fill="#12a27e" font-family="JetBrains Mono">100</text></svg>
+  <div class="wl2" style="left:14px">On hand</div><div class="wl2" style="left:192px">Allocated to open orders</div><div class="wl2" style="left:370px">Quality hold & returns</div><div class="wl2" style="left:548px">Safety stock</div><div class="wl2" style="left:726px">Available to promise</div>
+</div>
+<div class="vw">
+  <div class="v card bad"><span class="tag rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> On-hand view quotes</span><b class="mono">200</b><small>Oversells everything already promised</small></div>
+  <div class="v card mid"><span class="tag a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Allocations-only view quotes</span><b class="mono">140</b><small>Still sells held and safety stock</small></div>
+  <div class="v card ok"><span class="tag g"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Available to promise</span><b class="mono">100</b><small>The number every quote and listing uses</small></div>
+  <div class="ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> +40 inbound from Pune: not counted until received</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

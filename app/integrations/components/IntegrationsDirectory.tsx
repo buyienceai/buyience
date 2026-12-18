@@ -2,8 +2,75 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { integrationsData, Integration } from "../data/integrations";
+import { ArrowRight } from "lucide-react";
+import { integrationsData, integrationHref, type Integration } from "../data/integrations";
+
+function IntegrationCard({ item }: { item: Integration }) {
+  const href = integrationHref(item);
+  const inner = (
+    <>
+      <div className="int-top">
+        <span className={`tile${item.logo ? " has-logo" : ""}`}>
+          {item.logo ? (
+            <Image src={item.logo} alt="" width={28} height={28} className="tile-logo" />
+          ) : (
+            item.tileText
+          )}
+        </span>
+        <div className="int-name">
+          <b>{item.name}</b>
+          <span>{item.category}</span>
+        </div>
+      </div>
+      <p>{item.description}</p>
+      <span className={`int-status ${item.status}`}>
+        {item.status === "live" ? "LIVE" : "COMING SOON"}
+      </span>
+      {href ? (
+        <span className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-(--violet-deep)">
+          View integration
+          <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
+        </span>
+      ) : null}
+    </>
+  );
+
+  if (href) {
+    return (
+      <motion.div
+        layout
+        initial={{ opacity: 0, scale: 0.95 }}
+        animate={{ opacity: 1, scale: 1 }}
+        exit={{ opacity: 0, scale: 0.95 }}
+        transition={{ duration: 0.25 }}
+      >
+        <Link
+          href={href}
+          className="int int--link group flex h-full flex-col text-(--ink) no-underline transition-[border-color,box-shadow,transform] duration-180 hover:-translate-y-0.5 hover:border-(--violet) hover:shadow-(--shadow-1) hover:no-underline"
+          data-cat={item.category}
+        >
+          {inner}
+        </Link>
+      </motion.div>
+    );
+  }
+
+  return (
+    <motion.article
+      layout
+      initial={{ opacity: 0, scale: 0.95 }}
+      animate={{ opacity: 1, scale: 1 }}
+      exit={{ opacity: 0, scale: 0.95 }}
+      transition={{ duration: 0.25 }}
+      className="int"
+      data-cat={item.category}
+    >
+      {inner}
+    </motion.article>
+  );
+}
 
 export default function IntegrationsDirectory() {
   const [activeCat, setActiveCat] = useState("all");
@@ -19,13 +86,11 @@ export default function IntegrationsDirectory() {
     { id: "infrastructure", label: "Infrastructure" },
   ];
 
-  // Calculate counts for each category pill
   const getCatCount = (catId: string) => {
     if (catId === "all") return integrationsData.length;
     return integrationsData.filter((i) => i.category === catId).length;
   };
 
-  // Perform search and category filtering
   const filteredIntegrations = integrationsData.filter((item) => {
     const matchesCat = activeCat === "all" || item.category === activeCat;
     const matchesSearch =
@@ -39,7 +104,6 @@ export default function IntegrationsDirectory() {
   return (
     <section className="dir" id="directory">
       <div className="container">
-        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -51,14 +115,12 @@ export default function IntegrationsDirectory() {
           <p className="eyebrow">THE DIRECTORY</p>
           <h2>Every integration, by category.</h2>
           <p className="lede">
-            Every name below is live in the product today — except where marked coming soon. This directory grows as we
-            ship.
+            Live integrations open to a detail page. Coming-soon names stay listed until they ship — we do not publish
+            a page early.
           </p>
         </motion.div>
 
-        {/* Directory Layout: Sidebar + Main content */}
         <div className="dir-layout">
-          {/* Sidebar Filters */}
           <aside className="dir-side text-left" aria-label="Integration categories">
             <p className="side-label">CATEGORIES</p>
             <div className="pills" id="pills" role="group" aria-label="Filter by category">
@@ -75,18 +137,16 @@ export default function IntegrationsDirectory() {
               ))}
             </div>
             <div className="side-req">
-              Don't see your tool?
+              Don&apos;t see your tool?
               <br />
               Requests shape what ships next.
-              <a href="/contact" className="text-violet-600 block mt-1.5 font-bold hover:underline">
+              <a href="/contact" className="text-violet-600 mt-1.5 block font-bold hover:underline">
                 Request an integration →
               </a>
             </div>
           </aside>
 
-          {/* Main Grid */}
           <div className="dir-main text-left">
-            {/* Search Bar */}
             <div className="search">
               <svg
                 width="16"
@@ -109,49 +169,14 @@ export default function IntegrationsDirectory() {
               />
             </div>
 
-            {/* Grid Container */}
             <div className="grid">
               <AnimatePresence>
                 {filteredIntegrations.map((item) => (
-                  <motion.article
-                    layout
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.95 }}
-                    transition={{ duration: 0.25 }}
-                    key={item.id}
-                    className="int"
-                    data-cat={item.category}
-                  >
-                    <div className="int-top">
-                      <span className={`tile${item.logo ? " has-logo" : ""}`}>
-                        {item.logo ? (
-                          <Image
-                            src={item.logo}
-                            alt=""
-                            width={28}
-                            height={28}
-                            className="tile-logo"
-                          />
-                        ) : (
-                          item.tileText
-                        )}
-                      </span>
-                      <div className="int-name">
-                        <b>{item.name}</b>
-                        <span>{item.category}</span>
-                      </div>
-                    </div>
-                    <p>{item.description}</p>
-                    <span className={`int-status ${item.status}`}>
-                      {item.status === "live" ? "LIVE" : "COMING SOON"}
-                    </span>
-                  </motion.article>
+                  <IntegrationCard key={item.id} item={item} />
                 ))}
               </AnimatePresence>
             </div>
 
-            {/* Empty State */}
             {filteredIntegrations.length === 0 && (
               <motion.div
                 initial={{ opacity: 0 }}
@@ -164,7 +189,6 @@ export default function IntegrationsDirectory() {
               </motion.div>
             )}
 
-            {/* Build your own row */}
             <div className="byo">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -174,12 +198,11 @@ export default function IntegrationsDirectory() {
               >
                 <h3>Build your own with the API</h3>
                 <p>
-                  Everything in Nova Core is API-first: 80+ REST endpoints and 38 webhook events. If your tool can speak
-                  HTTP, it can speak to Nova Core.
+                  Start with the record you need to share. Check which API operations and webhook events support your workflow before building a connector.
                 </p>
-                <span className="mono-line">GET /api/v1/orders · webhook: quote.accepted</span>
-                <a href="#architecture" className="hover:underline">
-                  Explore the architecture →
+                <span className="mono-line">REST API · Webhooks</span>
+                <a href="#how-it-works" className="hover:underline">
+                  See how connections work →
                 </a>
               </motion.div>
 
@@ -189,12 +212,12 @@ export default function IntegrationsDirectory() {
                 viewport={{ once: true }}
                 className="byo-card req"
               >
-                <h3>Don't see your tool?</h3>
+                <h3>Don&apos;t see your tool?</h3>
                 <p>
                   Tell us what you need connected. Integration requests from customers directly shape what we ship next
                   — this directory grows in the order you ask for it.
                 </p>
-                <a href="/contact" className="text-violet-600 font-bold hover:underline">
+                <a href="/contact" className="font-bold text-violet-600 hover:underline">
                   Request an integration →
                 </a>
               </motion.div>

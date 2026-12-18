@@ -35,21 +35,35 @@ function relatedComparisons(current: ContentPage) {
     .map((p) => ({ href: contentPagePath(p), title: p.shortName, blurb: p.cardBlurb }));
 }
 
+function relatedGuides(page: ContentPage) {
+  const integrations = page.section === "integrations";
+  const pages = integrations
+    ? getContentPages("integrations").filter(p => p.label === page.label && p.slug !== page.slug)
+    : getContentPages("alternatives").filter(p => p.slug !== page.slug);
+
+  if (!pages.length) return null;
+  return (
+    <ContentLinkCards
+      eyebrow={integrations ? page.label : "Alternatives"}
+      title={integrations ? "Related integrations" : "Other platform guides"}
+      cards={pages.map(p => ({ href: contentPagePath(p), title: p.shortName, blurb: p.cardBlurb }))}
+      columns={pages.length === 3 ? 3 : 2}
+    />
+  );
+}
+
 export async function renderContentPage(section: ContentSection, slug: string) {
   const page = getContentPage(section, slug);
   if (!page) notFound();
   const source = await getContentMdxSource(section, slug);
   if (!source) notFound();
 
-  return (
-    <ContentArticlePage
-      page={page}
-      source={source}
-      afterBody={
-        section === "solutions" ? null : (
-          <ContentLinkCards eyebrow="Compare" title="More comparisons" cards={relatedComparisons(page)} />
-        )
-      }
-    />
-  );
+  let afterBody = null;
+  if (section === "integrations" || section === "alternatives") {
+    afterBody = relatedGuides(page);
+  } else if (section === "compare") {
+    afterBody = <ContentLinkCards eyebrow="Compare" title="More comparisons" cards={relatedComparisons(page)} />;
+  }
+
+  return <ContentArticlePage page={page} source={source} afterBody={afterBody} />;
 }

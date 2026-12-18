@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#f0eef8;color:var(--mute)}.ic.s{background:var(--p700);color:#fff}
+.hatch{background:repeating-linear-gradient(135deg,#ebe7fd 0 10px,#fff 10px 20px);border:2px dashed var(--p300)}
+
+.shelf{position:absolute;left:0;top:0;bottom:0;width:250px;background:linear-gradient(160deg,#8b5cf6,#6d5df6);border-radius:22px;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:30px;box-shadow:0 20px 44px rgba(109,93,246,.3)}
+.shelf .ic.s{background:rgba(255,255,255,.2);width:60px;height:60px}.big{font-size:72px;font-weight:800;line-height:1}.shelf .m{color:#ddd5fc;font-size:18px;margin-top:6px}
+.lane{position:absolute;left:280px;right:0;height:242px;border-radius:22px;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:#fff}
+.bad{top:0;background:linear-gradient(90deg,#fff,#fff6f6)}.good{bottom:0;background:linear-gradient(90deg,#fff,#f2fbf8)}
+.lt .chip{font-size:16px}
+.steps{margin-bottom:14px;display:grid;grid-template-columns:1fr 1fr 1.15fr 1.05fr;gap:18px;align-items:center}
+.rep{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px}
+.rep .h{font-size:18px}.rep .m{font-size:15px}
+.av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:18px;flex:none}.av.a{background:#8662f2}.av.b{background:#c847e9}
+.meter{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.mt{display:flex;justify-content:space-between;font-size:15px;color:var(--mute);margin-bottom:10px}.mt b{color:var(--ink);font-size:17px}
+.mb{display:flex;height:22px;border-radius:11px;overflow:hidden;background:#f0eef8}
+.mb .ok{flex:1;background:#8b5cf6}.mb .over{flex:1;background:repeating-linear-gradient(135deg,#e5484d 0 8px,#f7b4b6 8px 16px)}.mb .full{flex:1;background:var(--green)}
+.out{display:flex;gap:10px;align-items:center;justify-content:center;border-radius:16px;padding:20px 14px;font-size:18px;font-weight:700;text-align:center}
+.out.r{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}.out.g{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line)}
+</style></head>
+<body class="slide"><div class="eyebrow">Problem 4 · The same stock promised twice</div><div class="title">300 units on the shelf. 600 units promised.</div><div class="sub">If stock only leaves the system when it ships, every rep still sees it as free.</div>
+<div class="stage">
+<div class="shelf"><div class="ic s"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg></div><div><div class="big mono">300</div><div class="m">units in one batch</div></div></div>
+<div class="lane bad">
+  <div class="lt"><span class="chip r"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> Deducted when it ships</span></div>
+  <div class="steps">
+    <div class="rep"><div class="av a">A</div><div><div class="h">Rep A sees 300</div><div class="m">Confirms 300</div></div></div>
+    <div class="rep"><div class="av b">B</div><div><div class="h">Rep B sees 300</div><div class="m">Confirms 300</div></div></div>
+    <div class="meter"><div class="mt"><span>Promised</span><b class="mono">600 / 300</b></div><div class="mb"><i class="ok"></i><i class="over"></i></div></div>
+    <div class="out r"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> “Sorry, we oversold”</div>
+  </div>
+</div>
+<div class="lane good">
+  <div class="lt"><span class="chip g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Reserved when confirmed</span></div>
+  <div class="steps">
+    <div class="rep"><div class="av a">A</div><div><div class="h">Rep A sees 300</div><div class="m">Confirms 300, held</div></div></div>
+    <div class="rep"><div class="av b">B</div><div><div class="h">Rep B sees 0</div><div class="m">Offers the next date</div></div></div>
+    <div class="meter"><div class="mt"><span>Promised</span><b class="mono">300 / 300</b></div><div class="mb"><i class="full"></i></div></div>
+    <div class="out g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> Both told the truth</div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

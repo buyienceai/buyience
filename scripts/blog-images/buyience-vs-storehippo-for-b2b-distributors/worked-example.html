@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.a{background:#fff4d6;color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+
+.room{position:absolute;left:0;top:0;bottom:0;width:900px;padding:22px 26px;display:flex;flex-direction:column}
+.rh{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}.rh>div:nth-child(2){flex:1}.rh .h{font-size:20px}.rh .m{font-size:15px}
+.th{flex:1;display:flex;flex-direction:column;justify-content:space-around;padding-top:10px}
+.msg{display:flex;gap:12px;align-items:center}.msg.them{align-self:flex-end}
+.av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;flex:none}
+.av.s{background:#8662f2}.av.b{background:#f08c2e}.av.o{background:var(--ink)}
+.bb{background:#f3f1fd;border-radius:16px;padding:11px 16px;font-size:17px;color:var(--ink)}.bb b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.them .bb{background:#fff1e4}
+.sys{align-self:center;display:flex;gap:8px;align-items:center;font-size:15px;font-weight:700;border-radius:999px;padding:8px 16px}
+.sys.r{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}.sys.g{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line)}
+.meter{position:absolute;left:930px;right:0;top:0;bottom:0;padding:24px 26px}
+.mt{font-size:20px}
+.scale{position:relative;height:330px;margin:34px 0 0 0}
+.track{position:absolute;left:40px;top:0;bottom:0;width:26px;border-radius:13px;overflow:hidden;display:flex;flex-direction:column-reverse}
+.safe{height:60%;background:linear-gradient(0deg,#ddd5fc,#8b5cf6)}.risk{flex:1;background:repeating-linear-gradient(135deg,#e5484d 0 8px,#f7b4b6 8px 16px)}
+.floor{position:absolute;left:28px;right:0;bottom:60%;border-top:3px dashed var(--ink)}
+.floor span{position:absolute;right:0;top:-30px;font-size:14px;font-weight:800;color:var(--ink)}
+.mk{position:absolute;left:66px;height:0}
+.mk:before{content:"";position:absolute;left:0;top:-8px;border:8px solid transparent;border-right:12px solid currentColor;transform:translateX(-12px)}
+.mk span{position:absolute;left:12px;top:-17px;white-space:nowrap;font-size:15px;font-weight:700;color:#fff;border-radius:8px;padding:6px 10px}
+.mk.ask{bottom:80%;color:var(--red)}.mk.ask span{background:var(--red)}
+.mk.ok{bottom:50%;color:var(--green)}.mk.ok span{background:var(--green)}
+.tk{position:absolute;left:0;font-size:13px;color:var(--faint);font-family:var(--mono)}.t0{bottom:-6px}.t10{top:-6px}
+.leg{display:flex;flex-direction:column;gap:8px;margin-top:22px;font-size:14px;color:var(--mute)}.leg span{display:flex;gap:8px;align-items:center}
+.leg i{width:14px;height:14px;border-radius:4px}.leg i.s{background:#a07cf5}.leg i.r{background:#e5484d}
+</style></head>
+<body class="slide"><div class="eyebrow">A worked example</div><div class="title">The buyer asks for 8% off. What happens next?</div><div class="sub">In Buyience the counter, the approval and the margin check all happen on the same quote.</div>
+<div class="stage">
+<div class="card room">
+  <div class="rh"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg></div><div><div class="h">Deal room · Contractor account</div><div class="m">2,000 units across 6 SKUs · quote v2</div></div><span class="chip p"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg> 3 revisions</span></div>
+  <div class="th">
+    <div class="msg me"><div class="av s">R</div><div class="bb"><b>Rep</b> Quote sent at the contractor’s tier price</div></div>
+    <div class="msg them"><div class="bb"><b>Buyer</b> Can you do 8% off the whole order?</div><div class="av b">C</div></div>
+    <div class="sys r"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg> 8% goes below the margin floor · needs approval</div>
+    <div class="msg me"><div class="av o">O</div><div class="bb"><b>Owner</b> Approved 5%. Still above the floor.</div></div>
+    <div class="sys g"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="m16 17 2 2 4-4"/><path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753"/><path d="M3.29 7 12 12l8.71-5"/><path d="m7.5 4.27 8.997 5.148"/></svg> Agreed · order created, stock reserved in the right warehouse</div>
+  </div>
+</div>
+<div class="card meter">
+  <div class="h mt">Discount vs margin floor</div>
+  <div class="scale">
+    <div class="track"><div class="safe"></div><div class="risk"></div></div>
+    <div class="floor"><span>Margin floor</span></div>
+    <div class="mk ask"><span>8% asked</span></div>
+    <div class="mk ok"><span>5% approved</span></div>
+    <div class="tk t0">0%</div><div class="tk t10">10%</div>
+  </div>
+  <div class="leg"><span><i class="s"></i>Room to agree</span><span><i class="r"></i>Below the floor</span></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

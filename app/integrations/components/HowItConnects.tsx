@@ -7,7 +7,7 @@ const STEPS = [
   {
     title: "Connect",
     description:
-      "Add your keys in settings — no code, no consultants. Each connection is scoped to your tenant.",
+      "Choose the account, store or property you want to connect. Enter the credentials requested for that service.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 22v-5" />
@@ -18,8 +18,8 @@ const STEPS = [
     ),
   },
   {
-    title: "Sync",
-    description: "Products, orders, customers, and payments flow between systems automatically.",
+    title: "Test",
+    description: "Run a small test, such as importing a product, joining a mailing list or completing a sandbox payment.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
@@ -30,9 +30,9 @@ const STEPS = [
     ),
   },
   {
-    title: "React",
+    title: "Verify",
     description:
-      "38 webhook events keep everything current — a paid order in Nova Core becomes a triggered flow in Klaviyo, a label in Shiprocket, a conversion in Google Ads.",
+      "Check the result in the receiving system. Match the SKU, subscriber or payment reference before inviting the rest of your team.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
@@ -46,7 +46,7 @@ export default function HowItConnects({ purple = false }: { purple?: boolean }) 
     <CapabilitiesChipGridSection
       id="how-it-works"
       eyebrow="HOW IT WORKS"
-      heading="Connected in settings. Kept alive by events."
+      heading="From setup to your first verified result"
       items={STEPS}
       purple={purple}
     />

@@ -1,0 +1,99 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+import Button from "@/components/Button";
+import SectionCapsule from "@/components/SectionCapsule";
+import type { ContentPage } from "@/lib/content-pages/registry";
+import type { Integration } from "../data/integrations";
+import IntegrationConnectDemo from "./IntegrationConnectDemo";
+
+type Props = {
+  page: Pick<ContentPage, "h1" | "dek" | "label" | "shortName">;
+  item?: Integration;
+};
+
+export default function IntegrationDetailHero({ page, item }: Props) {
+  const status = item?.status ?? "live";
+
+  return (
+    <header className="integration-detail-hero relative flex flex-col overflow-hidden bg-hero-grid sm:min-h-[var(--home-hero-h)] sm:justify-center">
+      <div className="pointer-events-none absolute inset-0 bg-hero-glows" aria-hidden="true" />
+      <div className="integration-detail-hero-inner relative z-10 mx-auto grid w-full max-w-[var(--w-max,1200px)] grid-cols-1 items-stretch gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8">
+        <div className="integrations-hero-copy flex min-h-0 flex-col justify-center self-stretch text-left">
+          <div className="integrations-hero-copy-main">
+            <nav aria-label="Breadcrumb" className="mb-4 text-[13px] text-(--muted)">
+              <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
+                <li>
+                  <Link href="/" className="text-(--muted) no-underline hover:text-(--violet-deep)">
+                    Home
+                  </Link>
+                </li>
+                <li className="flex items-center gap-1.5">
+                  <span aria-hidden="true">/</span>
+                  <Link href="/integrations" className="text-(--muted) no-underline hover:text-(--violet-deep)">
+                    Integrations
+                  </Link>
+                </li>
+                <li className="flex items-center gap-1.5">
+                  <span aria-hidden="true">/</span>
+                  <span aria-current="page" className="text-(--ink)">
+                    {page.shortName}
+                  </span>
+                </li>
+              </ol>
+            </nav>
+
+            <div className="mb-3 flex flex-wrap items-center gap-2.5">
+              <SectionCapsule>{page.label}</SectionCapsule>
+              <span
+                className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-extrabold tracking-[0.06em] uppercase ${
+                  status === "live"
+                    ? "bg-[color-mix(in_srgb,var(--success)_14%,white)] text-[var(--success,#15803d)]"
+                    : "bg-(--surface) text-(--muted)"
+                }`}
+              >
+                {status === "live" ? "Live" : "Coming soon"}
+              </span>
+            </div>
+
+            <h1 className="integration-detail-hero-title mt-0 font-extrabold tracking-normal">
+              {(() => {
+                const short = page.shortName;
+                const rest =
+                  short && page.h1.toLowerCase().startsWith(short.toLowerCase())
+                    ? page.h1.slice(short.length).trim()
+                    : "";
+                if (!short) return page.h1;
+                return (
+                  <>
+                    <span className="grad-text">{short}</span>
+                    {rest ? ` ${rest}` : null}
+                  </>
+                );
+              })()}
+            </h1>
+            <p className="lede">{page.dek}</p>
+          </div>
+
+          <div className="integrations-hero-copy-foot">
+            <div className="cta-row">
+              <Button variant="primary" size="lg" href="https://app.buyience.com/register">
+                Start free trial →
+              </Button>
+              <Button variant="ghost" size="lg" href="/request-a-demo">
+                Request a demo
+              </Button>
+            </div>
+            <p className="trust-micro">
+              <span className="trust-live" aria-hidden="true" />
+              14-day trial · No card required
+            </p>
+          </div>
+        </div>
+
+        <IntegrationConnectDemo item={item} shortName={page.shortName} />
+      </div>
+    </header>
+  );
+}
