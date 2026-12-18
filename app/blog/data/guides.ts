@@ -2976,7 +2976,141 @@ const multiWarehouseGuide: BlogGuide = {
   },
 };
 
+const NETTERMS = "net-30-60-90-terms-in-industrial-distribution-what-actually-works";
+const NETTERMS_IMG = `/blog/${NETTERMS}`;
+
+const netTermsGuide: BlogGuide = {
+  seoTitle: "Net 30/60/90 Terms in Industrial Distribution: What Works | Buyience",
+  metaDescription:
+    "Net 30, 60 and 90 terms explained for fastener and MRO distributors: why growth can outrun cash, how to build a credit policy, separate credit from sales and review terms over time.",
+  dek: "Every invoice on terms is a short-term loan to your customer. How fastener and MRO distributors set Net 30/60/90 by policy, keep credit out of the sales negotiation and stop terms drifting.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Payment terms", "Industrial distribution", "Cash flow"],
+  keywords: [
+    "net 30 terms",
+    "net 60 net 90",
+    "payment terms for distributors",
+    "trade credit",
+    "credit policy",
+    "cash conversion cycle",
+    "working capital",
+    "fastener distribution",
+    "MRO distribution",
+    "accounts receivable",
+  ],
+  audience: "Fastener, MRO and industrial distributors, finance, credit and sales leaders",
+  wordCount: 1690,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${NETTERMS_IMG}/every-invoice-is-a-loan.webp`,
+      name: "Every invoice on terms is a short-term loan",
+      alt: "A ₹4.8 lakh Net 60 invoice stamped as a 60-day loan at 0% interest beside a timeline: stock paid for on 24 February, shipped and invoiced on 6 March, due on 5 May and paid 11 days late on 16 May, leaving the distributor's cash out for 81 days",
+    },
+    {
+      src: `${NETTERMS_IMG}/what-net-terms-mean.webp`,
+      name: "The clock starts at the invoice, not the order",
+      alt: "Calendar from March to June: an order placed 2 March, shipped 5 March and invoiced 6 March is due 5 April on Net 30, 5 May on Net 60 and 4 June on Net 90, with a note that invoicing late adds the delay to every term",
+      caption: "Terms count from the invoice date. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/growth-outpaces-cash.webp`,
+      name: "Profitable on paper, short of cash in the bank",
+      alt: "Twelve months of a distributor at 22% gross margin: monthly revenue grows from ₹40 lakh to ₹61.6 lakh and monthly profit from ₹2.8 lakh to ₹7.5 lakh, while cash falls from ₹30 lakh to ₹3.7 lakh as Net 60 and Net 90 grow from 10% to 65% of sales",
+      caption: "Growth can outrun the cash conversion cycle. Illustrative model.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-ladder.webp`,
+      name: "Terms are earned, one step at a time",
+      alt: "A staircase from prepay for new accounts, to Net 30 after six months paid on time and a credit check, Net 60 after twelve months and steady volume, and Net 90 with finance approval and six-monthly review, with a review trigger that dropped one late-paying account from Net 60 to prepay",
+      caption: "Tier terms to written criteria. Illustrative policy.",
+    },
+    {
+      src: `${NETTERMS_IMG}/sales-vs-credit.webp`,
+      name: "When reps set terms, the hardest negotiator wins",
+      alt: "Five accounts compared: when reps set terms, an account paying 21 days late holds Net 90 and an on-time payer sits on Net 30; when the credit policy sets them, the late payer drops to Net 30 and the on-time payer earns Net 60",
+      caption: "Keep the credit decision out of the negotiation. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-on-every-document.webp`,
+      name: "Terms live on the customer, not in someone's memory",
+      alt: "A customer record with price tier, credit limit and Net 30 payment terms feeding a quote, an order and an invoice that each show Net 30, with the invoice due 5 April",
+      caption: "Track terms with every order and show them at every stage. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/review-triggers.webp`,
+      name: "Watch the drift, not just the default",
+      alt: "Days to pay across twelve invoices for one Net 30 account, drifting from 24 days to 41, beside four review triggers: paying at the edge of terms, asking for longer terms after a large order, terms agreed verbally outside the credit process, and terms not reviewed in 12 to 18 months",
+      caption: "Signals that call for a review. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/terms-in-three-places.webp`,
+      name: "Three places, three versions of the same terms",
+      alt: "Accounting shows terms tightened to Net 30 after three late payments, a sales spreadsheet still says Net 60, and collections cannot see a ₹9 lakh order in negotiation, so reps quote old terms, a late payer keeps generous terms and cash forecasting is a guess",
+      caption: "What breaks when terms live outside the order system. Illustrative example.",
+    },
+    {
+      src: `${NETTERMS_IMG}/nova-core-terms.webp`,
+      name: "What a customer pays, and when, in one place",
+      alt: "Nova Core customer record with Tier B pricing, Net 30 selected from prepay, Net 30, Net 60 and Net 90, and orders carrying Net 30, feeding a new quote that applies Tier B and Net 30 from the account",
+      caption: "How Nova Core handles payment terms. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "meaning", label: "What Net 30/60/90 means" },
+    { id: "why", label: "Why it matters in distribution" },
+    { id: "policy", label: "A terms policy that holds" },
+    { id: "when", label: "When to extend terms" },
+    { id: "disconnected", label: "Disconnected terms" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Terms on every quote",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Manage what customers pay, and when, in one place",
+    text: "Net 30/60/90 on the same customer record as tiered pricing, carried onto every quote and order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to build a payment terms policy for an industrial distributor",
+    description: "Tier terms by credit policy, separate credit from sales, track terms with every order, review them and show them to the customer.",
+    steps: [
+      { id: "tier", name: "Tier terms to a defined credit policy", text: "Start new accounts on short terms or prepayment and move them up against written criteria.", image: 3 },
+      { id: "separate", name: "Separate the sales decision from the credit decision", text: "Let credit, not the rep closing the deal, decide who qualifies for longer terms.", image: 4 },
+      { id: "track", name: "Track terms alongside every order", text: "Keep terms on the customer record that quoting and orders already use.", image: 5 },
+      { id: "review", name: "Build in a review trigger", text: "Review terms against payment history and tighten them when reliability drops.", image: 6 },
+      { id: "visible", name: "Make terms visible at every stage", text: "State the terms on every quote and invoice instead of relying on an old conversation.", image: 5 },
+    ],
+  },
+  glossary: {
+    name: "Payment terms glossary",
+    about: ["net-terms", "trade-credit"],
+    mentions: ["cash-conversion-cycle", "credit-policy", "accounts-receivable"],
+    terms: [
+      { id: "net-terms", name: "Net 30/60/90", description: "Payment due 30, 60 or 90 days after the invoice date." },
+      { id: "trade-credit", name: "Trade credit", description: "Letting a business customer receive goods now and pay later on agreed terms." },
+      { id: "cash-conversion-cycle", name: "Cash conversion cycle", description: "The time between paying for stock and collecting cash from the customer who bought it." },
+      { id: "credit-policy", name: "Credit policy", description: "Written criteria that decide which customers get which payment terms, and when terms change." },
+      { id: "accounts-receivable", name: "Accounts receivable", description: "Money customers owe for goods already invoiced." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/order-management",
+    description:
+      "Net 30/60/90 payment terms built into order management and tied to the same customer record as tiered pricing and quoting, with real-time order tracking.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [NETTERMS]: netTermsGuide,
   [MULTIWH]: multiWarehouseGuide,
   [SEASONAL]: seasonalGuide,
   [GIFT_QUOTE]: giftQuoteGuide,

@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.tb{position:absolute;left:0;right:0;top:0;height:430px;padding:6px 26px;display:flex;flex-direction:column}
+.tr{flex:1;display:grid;grid-template-columns:2.2fr 1.2fr 1.4fr 1.2fr 1.2fr;align-items:center;border-bottom:1px solid var(--line);font-size:18px;color:var(--ink)}
+.tr:last-child{border-bottom:none}
+.tr.hd{flex:0 0 52px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.tr .chip{font-size:15px;padding:4px 14px}
+.mono.g{color:var(--green);font-weight:700}.mono.a{color:var(--amber);font-weight:700}.mono.rd{color:var(--red);font-weight:700}
+.ng{display:flex;gap:5px}.ng i{width:30px;height:10px;border-radius:999px;background:#eef0f5}.ng i.on{background:var(--p600)}
+.nt2{position:absolute;left:0;right:0;bottom:0;display:flex;gap:16px}
+.cl2{flex:1;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;border-radius:14px;padding:12px 18px}
+.cl2.bad{background:var(--red-bg);border:1px solid var(--red-line);color:var(--red)}
+.cl2.good{background:var(--green-bg);border:1px solid var(--green-line);color:var(--green)}
+</style></head>
+<body class="slide"><div class="eyebrow">Policy 2: Separate the sales decision from the credit decision</div><div class="title">When reps set terms, the hardest negotiator wins</div><div class="sub">The same five accounts: terms agreed while closing a deal, against terms set by the credit policy.</div>
+<div class="stage">
+<div class="tb card">
+  <div class="tr hd"><span>Account</span><span>Avg days late</span><span>Pushed on terms</span><span>Set by the rep</span><span>Set by credit</span></div>
+  <div class="tr"><span>Apex Plant Services</span><span class="mono g">2d</span><span class="ng"><i class="on"></i><i></i><i></i></span>
+<span class="chip sl">Net 30</span><span class="chip g">Net 60</span></div><div class="tr"><span>Kaveri Engineering</span><span class="mono rd">21d</span><span class="ng"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span class="chip rd">Net 90</span><span class="chip g">Net 30</span></div><div class="tr"><span>Delta Fabricators</span><span class="mono g">0d</span><span class="ng"><i class="on"></i><i class="on"></i><i></i></span>
+<span class="chip sl">Net 60</span><span class="chip g">Net 60</span></div><div class="tr"><span>Sunrise Pumps</span><span class="mono a">14d</span><span class="ng"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span class="chip rd">Net 60</span><span class="chip a">Prepay</span></div><div class="tr"><span>Metro MRO Stores</span><span class="mono g">3d</span><span class="ng"><i class="on"></i><i></i><i></i></span>
+<span class="chip sl">Net 30</span><span class="chip g">Net 30</span></div>
+</div>
+<div class="nt2">
+  <div class="cl2 bad"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Kaveri pays 21 days late and holds Net 90</div>
+  <div class="cl2 good"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Apex pays on time and earns Net 60</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.pc{position:absolute;top:0;width:436px;height:520px;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.ph2{display:flex;align-items:center;gap:12px}.ph2 b{font-size:22px;color:var(--ink)}
+.pv{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.pv span{display:block;font-size:14px;color:var(--mute)}.pv b{font-size:19px;color:var(--ink)}
+.mk3{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.g3{display:grid;grid-template-columns:1fr 1.5fr .9fr;font-size:14px;color:var(--ink);border-bottom:1px solid var(--line)}.g3:last-child{border-bottom:none}
+.g3 span{padding:9px 12px}.g3.h span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);background:#f6f7fa}
+.g3.hi{background:var(--green-bg);font-weight:700}.g3.bad{background:var(--red-bg);color:var(--red);font-weight:700}
+.cal3{padding:14px;display:flex;flex-direction:column;gap:10px}
+.wks{display:flex;align-items:flex-end;gap:10px;height:150px}
+.wk{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}.wk i{width:100%;border-radius:6px 6px 0 0;background:#c9b8fa}
+.wk i.unk{background:repeating-linear-gradient(45deg,#fde3e4 0 8px,#fff 8px 16px);border:2px dashed var(--red)}
+.wk span{font-size:12px;font-weight:700;color:var(--faint)}.cal3 small{font-size:13px;font-weight:600;color:var(--red)}
+.bk{position:absolute;left:0;top:105px}
+.fx3{position:absolute;left:0;right:0;bottom:0;height:150px;display:grid;grid-template-columns:repeat(3,1fr);gap:58px}
+.fi{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;color:var(--red);background:var(--red-bg);border:1px solid var(--red-line);border-radius:14px;padding:14px 16px}
+</style></head>
+<body class="slide"><div class="eyebrow">What breaks when terms live outside your order system</div><div class="title">Three places, three versions of the same terms</div><div class="sub">A note in accounting, a column in a spreadsheet, and whatever collections remembers.</div>
+<div class="stage">
+<div class="pc card" style="left:0px"><div class="ph2"><div class="ic sl"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg></div><b>Accounting</b></div>
+<div class="pv"><span>Metro MRO</span><b>Net 30 · tightened 12 Jan</b></div>
+<div class="mk3"><div class="g3 h"><span>Date</span><span>Entry</span><span>Terms</span></div>
+<div class="g3"><span class="mono">08 Nov</span><span>Paid 9 days late</span><span>Net 60</span></div>
+<div class="g3"><span class="mono">19 Dec</span><span>Paid 12 days late</span><span>Net 60</span></div>
+<div class="g3 hi"><span class="mono">12 Jan</span><span>Terms tightened</span><span>Net 30</span></div></div>
+<div class="fi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Rep quotes terms that no longer apply</div></div><div class="pc card" style="left:494px"><div class="ph2"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg></div><b>Sales spreadsheet</b></div>
+<div class="pv"><span>Metro MRO</span><b>Net 60</b></div>
+<div class="mk3"><div class="g3 h"><span>Customer</span><span>Tier</span><span>Terms</span></div>
+<div class="g3"><span>Apex Plant</span><span>A</span><span>Net 60</span></div>
+<div class="g3 bad"><span>Metro MRO</span><span>B</span><span>Net 60</span></div>
+<div class="g3"><span>Delta Fab</span><span>B</span><span>Net 30</span></div></div>
+<div class="fi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Late payer keeps generous terms</div></div><div class="pc card" style="left:988px"><div class="ph2"><div class="ic a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></div><b>Collections</b></div>
+<div class="pv"><span>Next week</span><b>Expecting ₹4.1 L</b></div>
+<div class="mk3 cal3"><div class="wks"><div class="wk"><i style="height:50px" class=""></i><span>Mon</span></div><div class="wk"><i style="height:34px" class=""></i><span>Tue</span></div><div class="wk"><i style="height:70px" class=""></i><span>Wed</span></div><div class="wk"><i style="height:22px" class=""></i><span>Thu</span></div><div class="wk"><i style="height:40px" class=""></i><span>Fri</span></div><div class="wk"><i style="height:120px" class="unk"></i><span>?</span></div></div><small>Expected receipts next week · ₹9 L order not in view</small></div>
+<div class="fi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Collections can't plan for big orders</div></div>
+<svg class="bk" width="1424" height="120" viewBox="0 0 1424 120">
+  <path d="M436 60 L486 60" stroke="#c3c8d6" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M930 60 L980 60" stroke="#c3c8d6" stroke-width="4" stroke-dasharray="10 8"/>
+  <g stroke="#e5484d" stroke-width="4" stroke-linecap="round"><path d="M452 46 L470 74 M470 46 L452 74"/><path d="M946 46 L964 74 M964 46 L946 74"/></g>
+</svg>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
