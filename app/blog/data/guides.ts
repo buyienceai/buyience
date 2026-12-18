@@ -3474,7 +3474,143 @@ const giftScaleGuide: BlogGuide = {
   },
 };
 
+const SELFSERVE = "industrial-supply-distributors-moving-from-phone-email-orders-to-self-service";
+const SELFSERVE_IMG = `/blog/${SELFSERVE}`;
+
+const selfServiceGuide: BlogGuide = {
+  seoTitle: "Moving Industrial Distributors from Phone Orders to Self-Service | Buyience",
+  metaDescription:
+    "How industrial and fastener distributors add self-service ordering without losing relationships: which orders to move first, live account pricing and stock, a gradual rollout and where rep time goes.",
+  dek: "Not every reorder needs a phone call. How to give repeat buyers a fast self-service path, with their own price and live stock, while keeping conversations for the orders that need them.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Self-service ordering", "Industrial distribution", "Customer portal"],
+  keywords: [
+    "self-service ordering",
+    "B2B customer portal",
+    "industrial supply distributor",
+    "phone and email orders",
+    "repeat orders",
+    "account-specific pricing",
+    "real-time inventory",
+    "B2B reordering",
+    "self-service rollout",
+    "fastener distributor",
+  ],
+  audience: "Industrial supply, fastener and MRO distributors, sales and operations leads",
+  wordCount: 1660,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${SELFSERVE_IMG}/routine-reorder-at-9pm.webp`,
+      name: "A routine reorder shouldn't wait for office hours",
+      alt: "A bearing shortage found at 9:04 pm: by phone it goes to voicemail, is read out on an 8:40 am callback, re-keyed at 10:15 and ships the next afternoon; through a self-service portal the buyer logs in, reorders 40 at their account price by 9:07 pm and it ships first thing",
+    },
+    {
+      src: `${SELFSERVE_IMG}/phone-orders-bottleneck.webp`,
+      name: "Every order needs a person",
+      alt: "Orders a day growing from 40 to 200 over five years with order-desk staff growing from 1 to 5, beside four problems: a 40-unit order entered as 14, pricing kept in one rep's spreadsheet, no ordering outside 8 to 6, and hold, voicemail and phone tag",
+      caption: "Why phone and email ordering becomes a bottleneck. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/route-orders-by-type.webp`,
+      name: "Let each order find its channel",
+      alt: "Of 100 orders in a week, 52 repeat orders of known SKUs and 16 standard catalogue items flow to a self-service portal, while first-time customers, custom specifications, large strategic orders and customers who prefer to call, 32 in all, go to reps by phone and email",
+      caption: "Self-service is a choice, not a replacement. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/self-service-candidates.webp`,
+      name: "Start where orders are frequent and simple",
+      alt: "A frequency-by-complexity matrix with repeat orders of known SKUs, established accounts with agreed pricing and standard catalogue items in the start-here zone, and first-time customers, custom specifications and negotiated large orders kept assisted for now",
+      caption: "Step 1: identify good self-service candidates.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/live-price-and-stock.webp`,
+      name: "Show the buyer what they would have phoned to ask",
+      alt: "A static March price list with an out-of-date price and 'call to confirm' stock, beside a portal view of a bearing showing the buyer's tier 2 price, volume breaks, live stock in Pune and Chennai, stock in transit, same-day shipping and a reorder button",
+      caption: "Step 2: make pricing and availability visible. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/same-sku-different-prices.webp`,
+      name: "One product, a different price for each account",
+      alt: "The same bearing shown at ₹22.00 to a guest paying by card, ₹16.90 on Net 30 to a tier 2 account and ₹15.40 on Net 60 to an annual-contract account",
+      caption: "Step 3: preserve account-specific pricing and terms. Illustrative example.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/gradual-rollout.webp`,
+      name: "Add self-service in waves, and let adoption decide",
+      alt: "Routine reorders placed online rising to 22%, 41% and 58% across three rollout waves inviting 18, 45 and 120 accounts, each wave expanding only if adoption grows, with phone and email open throughout",
+      caption: "Step 4: roll out gradually. Illustrative rollout.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/rep-time-shifts.webp`,
+      name: "Same team, time spent where a conversation matters",
+      alt: "Rep time before self-service, 60% on routine reorders, and after, 15%, with time on new accounts, complex specifications, large strategic orders and customers who prefer to call all rising",
+      caption: "Step 5: keep the relationship for what needs it. Illustrative split.",
+    },
+    {
+      src: `${SELFSERVE_IMG}/nova-core-two-paths.webp`,
+      name: "Two ways to order, one platform behind them",
+      alt: "A Nova Core self-service portal reorder at tier 2 price with live stock, and a custom kit negotiated through the AI Quote Engine and Digital Sales Room, both landing in one order management list tagged by channel",
+      caption: "How Nova Core supports the transition. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "bottleneck", label: "Why it's a bottleneck" },
+    { id: "replace", label: "What to replace" },
+    { id: "candidates", label: "1. Pick candidates" },
+    { id: "visibility", label: "2. Show price and stock" },
+    { id: "account-pricing", label: "3. Account pricing" },
+    { id: "rollout", label: "4. Roll out gradually" },
+    { id: "relationship", label: "5. Keep the relationship" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Let repeat buyers reorder online",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add self-service without losing the relationship",
+    text: "Account pricing, live stock and reorders in a portal, with quoting for complex orders on the same platform. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to move from phone and email orders to self-service",
+    description: "Pick the right orders, show live account pricing and stock, roll out gradually and refocus rep time.",
+    steps: [
+      { id: "candidates", name: "Identify self-service candidates", text: "Start with repeat orders of known SKUs, standard catalogue items and accounts with agreed pricing.", image: 3 },
+      { id: "visibility", name: "Show pricing and availability", text: "Give buyers their current price, available stock and lead time without a phone call.", image: 4 },
+      { id: "account-pricing", name: "Preserve account pricing and terms", text: "Show each logged-in buyer their own tier, volume breaks and payment terms.", image: 5 },
+      { id: "rollout", name: "Roll out gradually", text: "Start with high-frequency, low-complexity accounts, keep phone and email open and expand where adoption grows.", image: 6 },
+      { id: "relationship", name: "Keep the relationship for what needs it", text: "Move rep time to new accounts, complex specifications and large strategic orders.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Self-service ordering terms",
+    about: ["self-service-portal", "account-specific-pricing"],
+    mentions: ["repeat-order", "assisted-ordering", "real-time-inventory"],
+    terms: [
+      { id: "self-service-portal", name: "Self-service portal", description: "A logged-in site where B2B buyers check prices and stock and place orders without contacting a rep." },
+      { id: "account-specific-pricing", name: "Account-specific pricing", description: "Prices and terms that depend on the logged-in customer's tier, volume breaks or contract." },
+      { id: "repeat-order", name: "Repeat order", description: "A reorder of a SKU the customer has bought before, where quantity and timing are the main variables." },
+      { id: "assisted-ordering", name: "Assisted ordering", description: "Orders placed with a rep's help by phone, email or quote, for complex or negotiated purchases." },
+      { id: "real-time-inventory", name: "Real-time inventory", description: "Stock levels updated as orders and receipts happen, shown per warehouse." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "A self-service customer portal with account-specific pricing and live inventory, alongside the AI Quote Engine and Digital Sales Room, sharing one order management system.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [SELFSERVE]: selfServiceGuide,
   [GIFT_SCALE]: giftScaleGuide,
   [OUTGROW]: outgrowShopifyGuide,
   [GIFT_ORDERS]: giftOrdersGuide,
