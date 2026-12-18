@@ -3853,7 +3853,151 @@ const turnaroundGuide: BlogGuide = {
   },
 };
 
+const VOLDISC = "volume-discount-structures-that-actually-protect-your-margin";
+const VOLDISC_IMG = `/blog/${VOLDISC}`;
+
+const volumeDiscountGuide: BlogGuide = {
+  seoTitle: "Volume Discount Structures That Protect Your Margin | Buyience",
+  metaDescription:
+    "A six-step guide for fastener and MRO distributors: set the margin floor, model real cost-to-serve savings, place break points on real order sizes, define tier stacking, add negotiation guardrails and review against costs.",
+  dek: "A discount that looks reasonable on a price sheet can still lose money. How to size volume breaks against real costs and keep them intact through negotiations.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Volume discounts", "Margin floor", "Fastener distribution"],
+  keywords: [
+    "volume discount structure",
+    "volume break pricing",
+    "margin floor",
+    "cost to serve",
+    "landed cost",
+    "break points",
+    "tiered pricing",
+    "discount stacking",
+    "discount approval",
+    "MRO pricing",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, pricing and sales leads",
+  wordCount: 1690,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${VOLDISC_IMG}/round-number-discount.webp`,
+      name: "A discount that sounds right can still lose money",
+      alt: "A price sheet offering 10% off 1,000 or more bolts at ₹9.00, below the ₹9.15 margin floor price for a 1,000-unit order that costs ₹8.05 a bolt to serve, giving a 10.6% margin against a 12% floor",
+    },
+    {
+      src: `${VOLDISC_IMG}/volume-saves-some-costs.webp`,
+      name: "Volume cuts some costs, not all of them",
+      alt: "Cost to serve per bolt falling from ₹8.65 on a 250-unit order to ₹8.05 on a 1,000-unit order as freight and fixed order costs shrink while base cost stays at ₹7.50, a ₹0.60 saving against a ₹1.00 discount",
+      caption: "The mistake most volume discount structures make. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/margin-floor-build-up.webp`,
+      name: "Build the floor first. Then set the breaks.",
+      alt: "A floor price of ₹9.15 built from ₹7.50 base cost, ₹0.40 freight and handling, ₹0.15 fixed order costs and ₹1.10 minimum margin, beside minimum margins set by product category",
+      caption: "Step 1: Know your true margin floor. Illustrative costs.",
+    },
+    {
+      src: `${VOLDISC_IMG}/supportable-discount-by-sku.webp`,
+      name: "Each SKU supports its own discount curve",
+      alt: "The deepest discount that clears a 12% floor rising from 1.7% to 9.4% with order size for a bolt with high fixed per-order costs, but only from 1.5% to 3.0% for a stainless bolt with mostly per-unit costs, against one flat curve for all SKUs",
+      caption: "Step 2: Model what volume actually saves you. Illustrative costs.",
+    },
+    {
+      src: `${VOLDISC_IMG}/breaks-around-real-orders.webp`,
+      name: "Put the breaks where orders actually cluster",
+      alt: "A histogram of 196 orders by size where a break at 100 is reached by 96% of orders, a break at 2,500 by 3%, and breaks at 500 and 1,000 by 43% and 24%",
+      caption: "Step 3: Set break points around real order-size patterns. Illustrative order history.",
+    },
+    {
+      src: `${VOLDISC_IMG}/tier-and-volume-rule.webp`,
+      name: "Write the stacking rule down before a rep improvises it",
+      alt: "A Preferred-tier customer ordering 1,000 bolts priced three ways: stacking both discounts gives ₹9.02 below the floor, better of the two gives ₹9.40, and a combined ceiling stops at the ₹9.15 floor",
+      caption: "Step 4: Decide how volume breaks interact with customer tiers. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/negotiation-guardrail.webp`,
+      name: "Below the floor, the quote waits for approval",
+      alt: "A buyer's request for 12% off, ₹8.80 against a ₹9.15 floor, routed to the sales manager for approval, beside exception requests by break point showing 11 of 14 granted at the 1,000+ break",
+      caption: "Step 5: Build in negotiation guardrails. Illustrative example.",
+    },
+    {
+      src: `${VOLDISC_IMG}/review-against-cost-data.webp`,
+      name: "A break set once slips under the floor",
+      alt: "A ₹9.40 break price held for three years while cost to serve rises from ₹8.05 to ₹8.55 and the floor price from ₹9.15 to ₹9.72, margin falling from 14.4% to 9.0%",
+      caption: "Step 6: Revisit the structure against real cost data. Illustrative cost trend.",
+    },
+    {
+      src: `${VOLDISC_IMG}/paper-vs-quoted.webp`,
+      name: "The sheet says 6%. The quotes say something else.",
+      alt: "Discounts actually quoted on thirty 1,000-plus orders spread from 6% to 14%, with 10 below the 8.5% floor and 3 agreed by phone and never recorded",
+      caption: "Where this breaks down without a system. Illustrative quarter.",
+    },
+    {
+      src: `${VOLDISC_IMG}/nova-core-floor-on-every-line.webp`,
+      name: "The floor follows every quote line",
+      alt: "A Nova Core quote line applying a 6% volume break under a better-of tier rule, with a negotiated ₹8.80 request below the ₹9.15 floor routed for approval, beside a Digital Sales Room conversation holding ₹9.40",
+      caption: "How Nova Core handles this. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "mistake", label: "The common mistake" },
+    { id: "floor", label: "1. Margin floor" },
+    { id: "savings", label: "2. Model savings" },
+    { id: "break-points", label: "3. Break points" },
+    { id: "tiers", label: "4. Tier interaction" },
+    { id: "guardrails", label: "5. Guardrails" },
+    { id: "review", label: "6. Review costs" },
+    { id: "breaks-down", label: "Without a system" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Enforce margin floors on every quote",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Keep volume discounts above the floor",
+    text: "Line-level margin floors across volume breaks, tiers and negotiated exceptions, with approval routing. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to build a volume discount structure that protects margin",
+    description: "Set the floor, model savings, place breaks on real order sizes, define tier stacking, add guardrails and review against costs.",
+    steps: [
+      { id: "floor", name: "Know your true margin floor", text: "Include landed cost, fixed costs that don't scale down and your minimum healthy margin, per category.", image: 2 },
+      { id: "savings", name: "Model what volume actually saves", text: "Quantify freight, picking and fixed per-order savings at each order size, SKU by SKU.", image: 3 },
+      { id: "break-points", name: "Set break points on real order sizes", text: "Place breaks where orders cluster so they reward larger commitments without lowering the base price.", image: 4 },
+      { id: "tiers", name: "Decide how breaks and tiers combine", text: "Choose stacking, better-of or a combined ceiling, and write it down.", image: 5 },
+      { id: "guardrails", name: "Build in negotiation guardrails", text: "Route anything below the floor for approval and track exceptions by break point.", image: 6 },
+      { id: "review", name: "Review against current costs", text: "Revisit breaks and depths at least annually, or when freight or supplier costs move.", image: 7 },
+    ],
+  },
+  glossary: {
+    name: "Volume discount terms",
+    about: ["volume-break", "margin-floor"],
+    mentions: ["cost-to-serve", "landed-cost", "discount-stacking"],
+    terms: [
+      { id: "volume-break", name: "Volume break", description: "A quantity threshold at which a lower unit price applies." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin a price must clear, below which a discount needs approval." },
+      { id: "cost-to-serve", name: "Cost to serve", description: "The full cost of fulfilling an order per unit, including freight, handling and per-order costs." },
+      { id: "landed-cost", name: "Landed cost", description: "The unit cost from the supplier plus freight and handling to get it into stock." },
+      { id: "discount-stacking", name: "Discount stacking", description: "Applying a customer-tier discount and a volume discount together on the same line." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "Enforces margin floors on every quote line across volume breaks, customer tiers and negotiated exceptions, routes below-floor quotes for approval and shows deal position live in the Digital Sales Room.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [VOLDISC]: volumeDiscountGuide,
   [TURNAROUND]: turnaroundGuide,
   [REPEAT]: repeatPricingGuide,
   [SELFSERVE]: selfServiceGuide,
