@@ -285,6 +285,8 @@ export const contentPages: ContentPage[] = [
     h1: "A SparkLayer alternative for sellers whose orders start as quotes",
     dek: "If SparkLayer already does what you need, stay with it: it is cheaper than Buyience and far better proven. The reason to look for an alternative is narrower. Your buyers do not reorder from a price list, they ask for a quote, negotiate it and then order. That needs a B2B platform built around quoting, not an ordering layer on top of a store.",
     shortName: "SparkLayer alternative",
+    cardBlurb:
+      "When a B2B ordering layer on top of your store is enough, and when quote-led selling needs a platform built around quoting.",
     label: "Alternative",
     authorName: TEAM,
     publishedAt: "2026-12-15",
@@ -301,6 +303,8 @@ export const contentPages: ContentPage[] = [
     h1: "B2B quoting and commerce software for fastener and MRO distributors",
     dek: "Fastener and MRO distribution has a particular shape: tens of thousands of near-identical parts, orders with fifty low-value lines, and per-line margins thin enough that a two percent discount matters. Buyience handles the quoting, pricing and stock side of that — holding your margin floor while a rep discounts, and letting repeat buyers reorder without a phone call.",
     shortName: "Fasteners & MRO",
+    cardBlurb:
+      "Quoting, tiered pricing, margin floors and multi-warehouse stock for large catalogues on thin per-line margins.",
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-16",
@@ -315,6 +319,8 @@ export const contentPages: ContentPage[] = [
     h1: "Quoting and order software for corporate gifting companies",
     dek: "Corporate gifting runs on custom quotes. Every enquiry is a different combination of product, branding, quantity and deadline, and most of the year’s revenue arrives in a few weeks. Buyience handles the quoting and order side: building a priced quote quickly, holding margin while the client negotiates, and keeping stock honest through the peak.",
     shortName: "Corporate gifting",
+    cardBlurb:
+      "Bespoke quoting, quantity price breaks, margin control and seasonal stock for branded corporate gifts.",
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-16",
@@ -329,6 +335,8 @@ export const contentPages: ContentPage[] = [
     h1: "Quoting and commerce software for manufacturers selling to distributors",
     dek: "Manufacturers selling through distributors quote differently from distributors selling to end users: configurable products, tiered pricing per distributor, and a quote that has to survive the trip to production and fulfilment. Buyience handles the quoting and order side, with your margin floor enforced before the quote leaves.",
     shortName: "Manufacturers",
+    cardBlurb:
+      "Configurable products, tiered pricing per distributor, and margin floors enforced before the quote leaves.",
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-15",

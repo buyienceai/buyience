@@ -5929,26 +5929,77 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
 }
 
 .guide-marketing-page .blog-table-wrap,
-.guide-marketing-page .guide-prose .blog-table-wrap {
+.integrations-page .blog-table-wrap {
   overflow-x: auto;
-  margin: 20px 0;
+  margin: 24px 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card, 16px);
+  box-shadow: 0 18px 40px -28px rgba(27, 16, 51, 0.28);
 }
 
 .guide-marketing-page .blog-table-wrap table,
-.guide-marketing-page .guide-prose table {
+.integrations-page .blog-table-wrap table {
   width: 100%;
-  border-collapse: collapse;
+  min-width: 560px;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 14.5px;
+  line-height: 1.55;
 }
 
 .guide-marketing-page .blog-table-wrap th,
 .guide-marketing-page .blog-table-wrap td,
-.guide-marketing-page .guide-prose th,
-.guide-marketing-page .guide-prose td {
-  border: 1px solid var(--border);
-  padding: 10px 12px;
+.integrations-page .blog-table-wrap th,
+.integrations-page .blog-table-wrap td {
+  padding: 14px 18px;
   text-align: left;
   vertical-align: top;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink-soft, #4a3b6b);
+}
+
+.guide-marketing-page .blog-table-wrap tbody tr:last-child td,
+.integrations-page .blog-table-wrap tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.guide-marketing-page .blog-table-wrap thead th,
+.integrations-page .blog-table-wrap thead th {
+  background: color-mix(in srgb, var(--violet, #6e2cf4) 7%, white);
+  border-bottom-color: color-mix(in srgb, var(--violet, #6e2cf4) 18%, white);
+  color: var(--violet-deep, #5b21d8);
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.guide-marketing-page .blog-table-wrap tbody td:first-child,
+.integrations-page .blog-table-wrap tbody td:first-child {
+  width: 30%;
+  color: var(--ink, #1b1033);
+  font-weight: 700;
+}
+
+/* Last column is the Buyience column on comparison tables. */
+.guide-marketing-page .blog-table-wrap th:last-child,
+.guide-marketing-page .blog-table-wrap td:last-child,
+.integrations-page .blog-table-wrap th:last-child,
+.integrations-page .blog-table-wrap td:last-child {
+  background: color-mix(in srgb, var(--violet, #6e2cf4) 4%, white);
+}
+
+.guide-marketing-page .blog-table-wrap thead th:last-child,
+.integrations-page .blog-table-wrap thead th:last-child {
+  background: color-mix(in srgb, var(--violet, #6e2cf4) 12%, white);
+}
+
+.guide-marketing-page .blog-table-wrap tbody tr:hover td,
+.integrations-page .blog-table-wrap tbody tr:hover td {
+  background: color-mix(in srgb, var(--violet, #6e2cf4) 6%, white);
 }
 
 .guide-marketing-page .guide-prose ul,
