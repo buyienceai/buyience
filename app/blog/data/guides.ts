@@ -3731,7 +3731,130 @@ const repeatPricingGuide: BlogGuide = {
   },
 };
 
+const TURNAROUND = "quote-turnaround-time-the-metric-fastener-distributors-ignore";
+const TURNAROUND_IMG = `/blog/${TURNAROUND}`;
+
+const turnaroundGuide: BlogGuide = {
+  seoTitle: "Quote Turnaround Time: The Metric Fastener Distributors Ignore | Buyience",
+  metaDescription:
+    "Why quote turnaround time drives win rate in fastener and MRO distribution, how to measure it properly, what benchmark to set, where the time goes and what actually shortens it.",
+  dek: "Buyers often order from the first credible quote. How to measure turnaround from request to inbox, set targets by complexity and remove the waits that make up most of the time.",
+  updatedAt: "2026-12-18",
+  articleSection: "Quoting",
+  tags: ["Quote turnaround", "Fastener distribution", "Sales metrics"],
+  keywords: [
+    "quote turnaround time",
+    "quote response time",
+    "fastener distributor",
+    "MRO quoting",
+    "win rate",
+    "RFQ response",
+    "quoting benchmark",
+    "quote approval",
+    "automated pricing",
+    "AI quote engine",
+  ],
+  audience: "Fastener, industrial supply and MRO distributors, sales and operations leads",
+  wordCount: 1680,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${TURNAROUND_IMG}/first-credible-quote-wins.webp`,
+      name: "The first credible quote usually wins",
+      alt: "One RFQ for 2,000 M12 hex bolts sent to three suppliers: Supplier A quotes ₹6.85 in 2.5 hours and gets the order at 14:20, while a ₹6.78 quote at 16:52 and a ₹6.62 quote three days later both arrive after the PO",
+    },
+    {
+      src: `${TURNAROUND_IMG}/win-rate-by-turnaround.webp`,
+      name: "Turnaround time is an input into win rate",
+      alt: "Share of quotes won falling from 46% for quotes sent within 4 hours to 6% for quotes taking 4 or more days, beside a waiting production line, a part available from three suppliers and the first credible quote",
+      caption: "Why quote speed matters in fastener and MRO distribution. Illustrative win rates.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/start-and-stop-the-clock.webp`,
+      name: "Start the clock at the request. Stop it at the buyer.",
+      alt: "A quote timeline from request received at 09:12 to quote delivered at 16:52: the rep's 1 hour 20 minutes of drafting compared with the buyer's 7 hours 40 minute wait",
+      caption: "How to measure quote turnaround time. Illustrative quote.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/distribution-not-average.webp`,
+      name: "An average can look fine while a quarter of buyers wait",
+      alt: "A histogram of 40 quotes where the 17.8-hour average looks under a day and the median is 5 hours, but 10 quotes, 25%, took longer than the 24-hour target",
+      caption: "Track the distribution, not just the mean. Illustrative month of quotes.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/benchmark-by-complexity.webp`,
+      name: "Set your own targets, one per kind of quote",
+      alt: "Internal targets of same day for simple quotes, 24 hours for standard multi-line quotes and 72 hours for complex or custom quotes, with each segment's median and share missing target",
+      caption: "What a reasonable benchmark looks like. Illustrative targets and results.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/where-the-time-goes.webp`,
+      name: "No step looks broken. Together they take a working day.",
+      alt: "One 7 hour 40 minute quote broken into 2 hours 18 minutes in the inbox, 45 minutes checking pricing, 35 minutes checking stock, 3 hours 5 minutes waiting for approval and 57 minutes formatting and sending",
+      caption: "Where the time actually goes. Illustrative quote.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/what-moves-the-needle.webp`,
+      name: "Take the manual steps out, not the effort",
+      alt: "The same quote before and after automating pricing, live stock, approvals within pricing rules and quote formatting, falling from 7 hours 40 minutes to 2 hours 21 minutes with inbox waiting left untouched",
+      caption: "What actually moves the needle. Illustrative example.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/review-turnaround-regularly.webp`,
+      name: "Left alone, turnaround drifts back",
+      alt: "Median time to quote falling from about 7.5 hours to 2.3 hours after fixes in April, drifting back to 4.6 hours by October while nobody reviewed it, then recovering when a monthly review restarts",
+      caption: "Measure and review it regularly. Illustrative trend.",
+    },
+    {
+      src: `${TURNAROUND_IMG}/nova-core-quote-in-seconds.webp`,
+      name: "A complete quote while the buyer is still deciding",
+      alt: "A Nova Core AI Quote Engine quote for bolts, nuts and washers with tier, volume and contract prices resolved per line, stock checked across two warehouses and the margin floor passed with no approval needed",
+      caption: "How Nova Core helps. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "speed", label: "Why speed matters" },
+    { id: "measure", label: "How to measure it" },
+    { id: "benchmark", label: "Set a benchmark" },
+    { id: "time", label: "Where time goes" },
+    { id: "needle", label: "What moves the needle" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote while the buyer is still deciding",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Cut quote turnaround without asking reps to rush",
+    text: "Automatic pricing, live stock, rule-based approvals and instant quote documents. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quote turnaround terms",
+    about: ["quote-turnaround-time", "turnaround-benchmark"],
+    mentions: ["median-turnaround", "approval-threshold", "rfq"],
+    terms: [
+      { id: "quote-turnaround-time", name: "Quote turnaround time", description: "The time from a customer's quote request being received to the quote being delivered to them." },
+      { id: "turnaround-benchmark", name: "Turnaround benchmark", description: "An internal target window for delivering quotes, set separately for simple and complex requests." },
+      { id: "median-turnaround", name: "Median turnaround", description: "The middle quote's turnaround time, less distorted by a few very fast or very slow quotes than the average." },
+      { id: "approval-threshold", name: "Approval threshold", description: "The pricing rule a quote must stay within to go out without a manager's sign-off." },
+      { id: "rfq", name: "RFQ", description: "Request for quotation: a buyer's request for price and availability, often sent to several suppliers at once." },
+    ],
+  },
+  product: {
+    name: "Buyience AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "Resolves tiered, volume and contract pricing per line, pulls live inventory across warehouses, routes only genuine exceptions for approval and generates the formatted quote in seconds.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [TURNAROUND]: turnaroundGuide,
   [REPEAT]: repeatPricingGuide,
   [SELFSERVE]: selfServiceGuide,
   [GIFT_SCALE]: giftScaleGuide,
