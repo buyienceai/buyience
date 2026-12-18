@@ -3609,7 +3609,130 @@ const selfServiceGuide: BlogGuide = {
   },
 };
 
+const REPEAT = "how-to-price-fasteners-and-mro-parts-for-repeat-b2b-buyers";
+const REPEAT_IMG = `/blog/${REPEAT}`;
+
+const repeatPricingGuide: BlogGuide = {
+  seoTitle: "How to Price Fasteners and MRO Parts for Repeat B2B Buyers | Buyience",
+  metaDescription:
+    "Repeat-buyer pricing for fastener and MRO distributors: price what the relationship is worth, build tiers with volume breaks on top, scope standing agreements and stop margin drift.",
+  dek: "Repeat business deserves a pricing policy, not a habit. How to build tiers, standing prices and reviews that reward real relationship value without letting prices drift.",
+  updatedAt: "2026-12-18",
+  articleSection: "Pricing & Margin",
+  tags: ["Repeat-buyer pricing", "Fastener distribution", "Margin control"],
+  keywords: [
+    "repeat buyer pricing",
+    "MRO pricing",
+    "fastener pricing",
+    "customer tier pricing",
+    "volume breaks",
+    "standing price agreement",
+    "price drift",
+    "margin floor",
+    "B2B loyalty discount",
+    "pricing review",
+  ],
+  audience: "Fastener, bearing and MRO distributors, pricing and sales leads",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${REPEAT_IMG}/repeat-pricing-by-habit.webp`,
+      name: "Repeat business deserves a pricing policy, not a habit",
+      alt: "Twelve monthly reorders of 200 Bearing 6205-2RS by one customer, handled by three reps, with the price charged sliding from the ₹16.42 Tier 2 price to ₹15.00 by December, ₹1.42 a unit below tier",
+    },
+    {
+      src: `${REPEAT_IMG}/what-repeat-is-worth.webp`,
+      name: "Price the value, not the years",
+      alt: "A crossed-out 'loyal for years, give them 10%' beside four measurable values of a repeat customer: lower acquisition cost, predictable demand, lower credit risk from a payment history, and consolidated shipments",
+      caption: "Separate what a repeat relationship is actually worth. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/tiers-from-criteria.webp`,
+      name: "Tiers move on numbers, not feelings",
+      alt: "Standard, Tier 2 at 4% off and Tier 3 at 7% off defined by 12-month volume, orders a year, payment history and relationship length, with a review moving one customer up, one down and leaving one unchanged",
+      caption: "Build repeat pricing as tiers. Illustrative criteria and discounts.",
+    },
+    {
+      src: `${REPEAT_IMG}/tier-and-volume-layers.webp`,
+      name: "Tier sets the baseline. Volume breaks still apply on top.",
+      alt: "A tier-by-volume price grid for a bearing listed at ₹18.00, where two Tier 2 customers pay ₹16.42 at 100 to 499 units and ₹15.55 at 500 or more, the ₹0.87 gap coming from the volume break",
+      caption: "Combine tier pricing with volume breaks. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/standing-agreement-scope.webp`,
+      name: "A standing price for the pattern, and only the pattern",
+      alt: "A standing agreement of ₹15.90 for 150 to 250 bearings a month covering twelve monthly orders of 200, while a different product and a one-off order of 900 fall outside it and are priced through tier and volume pricing",
+      caption: "Keep standing agreements scoped. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/standing-price-needs-review.webp`,
+      name: "A price locked a year ago can end up below cost",
+      alt: "A standing price fixed at ₹15.90 while landed cost rises from ₹13.20 to ₹16.08 over twelve months, margin falling from 17% to 8% at the six-month review and to minus 1% if never reviewed",
+      caption: "Build in a review for standing agreements. Illustrative cost trend.",
+    },
+    {
+      src: `${REPEAT_IMG}/exceptions-become-baseline.webp`,
+      name: "One-time exceptions quietly become the price",
+      alt: "A Tier 2 price of ₹16.42 stepping down through a goodwill price, a matched price and an unapproved 'bit better' price to an effective ₹15.60 that nobody decided, below a ₹15.80 margin floor, beside guards: a floor, approval below tier and review of what is charged",
+      caption: "Avoid the drift that erodes margin. Illustrative example.",
+    },
+    {
+      src: `${REPEAT_IMG}/annual-pricing-review.webp`,
+      name: "Review tiers and real prices at least once a year",
+      alt: "An annual review table comparing tier price with average price charged, 12-month volume and payments for five customers, with decisions to reset one to tier price, move one up, move one down and leave two unchanged",
+      caption: "Renewing and reviewing repeat-buyer pricing. Illustrative review.",
+    },
+    {
+      src: `${REPEAT_IMG}/nova-core-repeat-pricing.webp`,
+      name: "The right repeat price on every line, every time",
+      alt: "A Nova Core quote line resolving list price, Tier 2, a volume break and a standing agreement to ₹15.90 with a margin floor check, beside price history flagging one customer's drift",
+      caption: "How Nova Core supports repeat-buyer pricing. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "value", label: "What repeat is worth" },
+    { id: "tiers", label: "Build tiers" },
+    { id: "recurring", label: "Recurring orders" },
+    { id: "drift", label: "Avoid drift" },
+    { id: "review", label: "Review pricing" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Price repeat buyers consistently",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Turn repeat pricing into a policy",
+    text: "Tier, volume and standing prices resolved on every quote line, with margin floors and price tracking. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Repeat-buyer pricing terms",
+    about: ["customer-tier", "standing-price-agreement"],
+    mentions: ["volume-break", "margin-floor", "effective-price"],
+    terms: [
+      { id: "customer-tier", name: "Customer tier", description: "A pricing level assigned from measurable criteria such as 12-month volume, order frequency, payment history and tenure." },
+      { id: "standing-price-agreement", name: "Standing price agreement", description: "A pre-agreed price for a specific recurring SKU and quantity pattern, reviewed on a set schedule." },
+      { id: "volume-break", name: "Volume break", description: "A lower unit price that applies once an order reaches a quantity threshold." },
+      { id: "margin-floor", name: "Margin floor", description: "The minimum margin any price or exception has to clear before it can be offered." },
+      { id: "effective-price", name: "Effective price", description: "What a customer is actually charged in practice, as opposed to the price set by policy." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/pricing-and-margin-control",
+    description:
+      "Resolves customer-tier pricing, volume breaks and standing rates on each quote line, enforces margin floors and tracks every price charged.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [REPEAT]: repeatPricingGuide,
   [SELFSERVE]: selfServiceGuide,
   [GIFT_SCALE]: giftScaleGuide,
   [OUTGROW]: outgrowShopifyGuide,
