@@ -3109,7 +3109,136 @@ const netTermsGuide: BlogGuide = {
   },
 };
 
+const GIFT_ORDERS = "managing-custom-and-bulk-orders-for-corporate-gift-programs";
+const GIFT_ORDERS_IMG = `/blog/${GIFT_ORDERS}`;
+
+const giftOrdersGuide: BlogGuide = {
+  seoTitle: "Managing Custom and Bulk Corporate Gift Orders | Buyience",
+  metaDescription:
+    "Stop custom gift order details getting lost: structured intake, versioned recipient lists, recorded proof approval, stock checked against the deadline at quoting, and backward scheduling.",
+  dek: "A bulk gift order is a logo, packaging, a recipient list, a fixed date, a proof and the stock, and every one can go missing between sale and delivery. How to keep them all on the order.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Corporate gifting", "Order management", "Custom orders"],
+  keywords: [
+    "corporate gift orders",
+    "bulk gift orders",
+    "custom gift order management",
+    "multi-recipient orders",
+    "recipient list management",
+    "proof approval",
+    "order intake",
+    "available to promise",
+    "backward scheduling",
+    "corporate gifting operations",
+  ],
+  audience: "Corporate gifting companies, operations and account managers",
+  wordCount: 1530,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${GIFT_ORDERS_IMG}/one-order-many-details.webp`,
+      name: "One gift order, six details that can go missing",
+      alt: "A gift box for a 250-bottle year-end client order wired to six details and where each one lives: logo placement in an email reply, packaging in call notes, 250 recipients in a third spreadsheet version, the arrive-by date in a note, proof approval given on a call, and stock not yet checked",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/where-gift-orders-leak.webp`,
+      name: "Details leak out between the sale and the delivery",
+      alt: "A pipe from sale agreed to gift arrives leaking at five points: specs in email, a recipient list changed twice, informal proofing, a soft ship-by date and a stock shortfall, each with its consequence, from 250 gifts engraved wrong to 60 bottles short past the deadline",
+      caption: "Five places custom gift orders go wrong. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/structured-order-intake.webp`,
+      name: "Capture every requirement as a field",
+      alt: "A gift order intake form with product and quantity, customisation, packaging, recipients, a hard arrive-by date and proof approver; the approver is missing, so the order cannot go to production with five of six required fields complete",
+      caption: "Structure intake so nothing depends on memory. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/recipient-list-versions.webp`,
+      name: "One current list, a lock date, and checked addresses",
+      alt: "Recipient list versions: v1 with 250 names and 3 addresses failing validation, v2 with 251 after a new hire, and current v3 with 249 after two leavers and three fixed PIN codes, locked on 16 October; four names added after the lock are handled as an exception with a cost and later ship date",
+      caption: "Treat recipient lists as versioned data. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/recorded-proof-approval.webp`,
+      name: "Approve a version, not a conversation",
+      alt: "Three bottle proofs: v1 with the logo in the corner superseded, v2 with the logo centred approved by a named client contact on 9 October, and v3 with a larger name needing new approval, beside the approval record and trail",
+      caption: "Record approval against a specific proof version. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/check-stock-against-the-date.webp`,
+      name: "Ask whether it arrives in time, not just whether it's in stock",
+      alt: "A 400-bottle order with 340 available to promise and 60 short: checked at quoting on 20 October, the shortfall lands on 30 November after 28 days of supplier lead time and 10 days of engraving, before the 11 December deadline; found at packing on 10 November it lands on 21 December, too late",
+      caption: "Check availability against the deadline at quoting. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/finalise-by-date.webp`,
+      name: "The real deadline is weeks before the event",
+      alt: "Counting back from an 11 December event through 3 days of transit, 12 days of production and engraving and 5 days of proofing to final details due on 21 November, six days earlier than the client's assumed 27 November, with the date stated in the order confirmation",
+      caption: "Schedule backward and tell the client when details are due. Illustrative example.",
+    },
+    {
+      src: `${GIFT_ORDERS_IMG}/nova-core-gift-order.webp`,
+      name: "The spec travels with the order",
+      alt: "A Nova Core CPQ quote line for 250 steel bottles with variant split, laser engraving with the logo centred, gift box packaging and a printed insert card, showing 340 available to promise across Bengaluru and Delhi, carried to an order record with the ship-by date, recipient list v3, customisation and packaging",
+      caption: "How Nova Core supports custom and bulk gift orders. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "wrong", label: "Where orders go wrong" },
+    { id: "intake", label: "Structured intake" },
+    { id: "recipients", label: "Recipient lists" },
+    { id: "proofing", label: "Recorded proofing" },
+    { id: "availability", label: "Stock vs deadline" },
+    { id: "backward", label: "Schedule backward" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Keep gift specs on the order",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Run custom gift orders without relying on memory",
+    text: "Custom options as line-item data, live stock at quoting, and ship-by dates and recipients kept on the order. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to manage custom and bulk corporate gift orders",
+    description: "Structure intake, version recipient lists, record proof approval, check stock against the deadline and schedule backward from the arrival date.",
+    steps: [
+      { id: "intake", name: "Structure order intake", text: "Capture product, customisation, packaging, recipients, the hard date and the approver as required fields.", image: 2 },
+      { id: "recipients", name: "Version recipient lists", text: "Keep one current list on the order, validate addresses on arrival and set a list-lock date.", image: 3 },
+      { id: "proofing", name: "Record proof approval", text: "Tie a named client approval to a specific proof version before production.", image: 4 },
+      { id: "availability", name: "Check stock against the deadline at quoting", text: "Confirm available-to-promise stock and supplier lead time against the client's hard date.", image: 5 },
+      { id: "backward", name: "Schedule backward from arrival", text: "Subtract transit, production and proofing from the arrive-by date and tell the client when details are due.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Gift order terms",
+    about: ["multi-recipient-order", "proof-approval"],
+    mentions: ["list-lock", "available-to-promise", "arrive-by-date"],
+    terms: [
+      { id: "multi-recipient-order", name: "Multi-recipient order", description: "One order shipped to many individual recipients from a supplied list." },
+      { id: "proof-approval", name: "Proof approval", description: "A recorded client sign-off on a specific version of the customised design before production." },
+      { id: "list-lock", name: "List-lock date", description: "The date after which recipient list changes are handled as exceptions with cost and schedule impact." },
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock not already committed to other orders that can be promised to a new one." },
+      { id: "arrive-by-date", name: "Arrive-by date", description: "A fixed delivery deadline, usually tied to a client event, treated as a hard constraint." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/order-management",
+    description:
+      "CPQ that captures custom configuration as structured line-item data, multi-warehouse available-to-promise stock at quoting, and order management that keeps ship-by dates, recipients and specifications on the order.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [GIFT_ORDERS]: giftOrdersGuide,
   [NETTERMS]: netTermsGuide,
   [MULTIWH]: multiWarehouseGuide,
   [SEASONAL]: seasonalGuide,
