@@ -1,6 +1,21 @@
+<KeyTakeaways>
+
+- In a multi-warehouse setup the hard part is synchronisation: every sale, transfer, receipt and adjustment has to update the right location at once, everywhere.
+- Sell from available to promise, not on-hand: subtract allocated orders, held stock and safety stock, and leave in-transit stock out until it is received.
+- Route orders with one consistent rule set (proximity, stock, cost, overrides), and feed live per-location stock into quoting and the storefront.
+- Track transfers as their own in-transit state, and set reorder points per warehouse rather than one company-wide rule.
+
+</KeyTakeaways>
+
+<Answer question="How should industrial suppliers manage inventory across multiple warehouses?">
+
+Define available inventory per location as on-hand minus allocated, held and safety stock, with in-transit stock counted only once it is received. Apply a consistent fulfilment rule to decide which warehouse ships each order, show live available-to-promise stock in quoting and on the storefront, track transfers as their own state, and set reorder points per warehouse from each location's demand and lead time.
+
+</Answer>
+
 Growing past a single warehouse is usually a good sign — it means you're covering more territory, serving more customers, or reducing the risk of a single point of failure in your supply chain. It's also the point where inventory management stops being simple. A fastener or MRO distributor running one location can generally trust that "50 units in stock" means 50 units, full stop. Add a second location, and that number splits into a question: 50 units where, and is that number actually current right now?
 
-## Why multi-warehouse inventory gets complicated fast
+<h2 id="why">Why multi-warehouse inventory gets complicated fast</h2>
 
 The core challenge isn't storage — it's synchronization. Every sale, transfer, receipt, and adjustment needs to update the right location's count immediately, and every other part of the business that relies on that number — your storefront, your quoting system, your sales team — needs to see the update at the same time everyone else does.
 
@@ -11,11 +26,9 @@ When that synchronization lags or breaks, a few predictable problems show up:
 - **Manual reconciliation becoming a full-time job** — Without a system built for multi-location tracking, someone ends up manually cross-checking spreadsheets or separate systems per warehouse — a process that doesn't scale as SKU count or warehouse count grows, and that introduces its own errors.
 - **Inconsistent fulfillment logic** — Without clear rules for which warehouse fulfills a given order, decisions end up made ad hoc — sometimes by whichever warehouse manager happens to see the order first, which doesn't necessarily produce the fastest or most cost-effective outcome for the customer.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide-why-multi-warehouse-inventory-gets-complicated.png" alt="Why multi-warehouse inventory gets complicated for industrial distributors" />
-</figure>
+<Figure n="1" />
 
-## Step 1: Decide what "available" actually means
+<h2 id="available">Step 1: Decide what "available" actually means</h2>
 
 Before anything else, define what counts as available inventory at a given location — because it's rarely just "units physically on the shelf." Available stock typically needs to exclude:
 
@@ -26,11 +39,9 @@ Before anything else, define what counts as available inventory at a given locat
 
 Getting this definition wrong is one of the most common causes of overselling — a warehouse shows 200 units, but 60 of those are already committed to orders in process, meaning true available inventory is 140. If your systems don't distinguish between total on-hand and available-to-promise, every quote and every storefront listing built on that number is slightly wrong.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide-what-actually-available.png" alt="Define what available inventory actually means across warehouses" />
-</figure>
+<Figure n="2" />
 
-## Step 2: Set clear fulfillment logic per warehouse
+<h2 id="fulfillment">Step 2: Set clear fulfillment logic per warehouse</h2>
 
 Once you can trust the numbers, the next question is which warehouse fulfills which order. Common approaches, often combined:
 
@@ -41,43 +52,45 @@ Once you can trust the numbers, the next question is which warehouse fulfills wh
 
 The specific logic matters less than having one that's consistent and applied automatically. Ad hoc fulfillment decisions, made order by order without a defined rule set, are where inconsistent delivery times and unnecessary shipping costs creep in.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide-fulfillment-logic-for-multi-warehouse-inventory.png" alt="Clear fulfillment logic for which warehouse ships each order" />
-</figure>
+<Figure n="3" />
 
-## Step 3: Build real-time visibility into quoting and sales, not just operations
+<h2 id="visibility">Step 3: Build real-time visibility into quoting and sales, not just operations</h2>
 
 A lot of distributors get [multi-warehouse inventory](/inventory-management) right on the operations side — the warehouse team knows what's where — but the information doesn't make it back to sales and quoting in real time. A rep quoting a customer needs to know, at the moment of quoting, what's actually available and where it would ship from, not a number that was accurate as of this morning's manual export.
 
 This connects directly to the same pattern that shows up in [manual quoting and pricing](/blog/how-fastener-distributors-can-stop-losing-margin-on-manual-quotes): whenever a number that changes in real time is only updated manually or periodically, the gap between what the system shows and what's actually true becomes a source of errors — overselling, missed delivery expectations, and quotes built on stale information.
 
-## Step 4: Handle transfers deliberately, not as an afterthought
+<Figure n="4" />
+
+<InlineCta title="See live stock flow into a quote" text="Walk through how available-to-promise inventory across your warehouses shows up while a rep is building a quote." label="Book a demo" href="/request-a-demo" />
+
+<h2 id="transfers">Step 4: Handle transfers deliberately, not as an afterthought</h2>
 
 Moving stock between warehouses — to rebalance inventory, respond to [seasonal demand spikes](/blog/seasonal-demand-spikes-inventory-planning-for-corporate-gifting-brands) or regional demand shifts, or consolidate for a large order — needs its own clear process, because a transfer in progress is inventory that exists but isn't cleanly assignable to either location's available count.
 
 A workable approach treats a transfer as its own tracked state: stock is deducted from the originating warehouse's available count as soon as the transfer is initiated (even before physical pickup, in most cases), and only added to the destination warehouse's available count once received and counted there — not the moment it arrives on a truck. The gap in between should be visible in reporting, not invisible, so nobody assumes stock is available at either end when it's actually in transit.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide-in-transit-is-its-own-state.png" alt="Treat inventory in transit between warehouses as its own tracked state" />
-</figure>
+<Figure n="5" />
 
-## Step 5: Set stockout and reorder rules per location, not just company-wide
+<h2 id="reorder">Step 5: Set stockout and reorder rules per location, not just company-wide</h2>
 
 A single reorder point across your whole business will be wrong for at least one location. A warehouse serving a high-volume region needs a different safety stock threshold than one serving a smaller or less predictable territory. Setting reorder points per warehouse, per SKU category — rather than one blanket rule — keeps you from carrying excess inventory in a slow location while running consistently tight at a fast-moving one.
 
 This is also where good historical data pays off: reorder points set once and never revisited tend to drift out of alignment with actual demand patterns, especially for a growing distributor whose regional mix is shifting over time.
 
-## Where this typically breaks down
+<Figure n="6" />
+
+<h2 id="breakdown">Where this typically breaks down</h2>
 
 Distributors managing [multi-warehouse inventory](/inventory-management) without a system built for it usually end up with some combination of: a spreadsheet per warehouse that someone manually reconciles, a storefront or quoting tool that shows one aggregated number regardless of location, and a fulfillment process that depends on whoever happens to answer the phone knowing where stock actually sits. Each of these works at small scale and becomes a liability as SKU count, warehouse count, or order volume grows.
 
-## How Nova Core handles this
+<Figure n="7" />
+
+<h2 id="nova-core">How Nova Core handles this</h2>
 
 Nova Core's multi-warehouse inventory tracks live stock across locations with real-time updates that flow directly into quoting and the customer storefront — so a quote reflects actual, available-to-promise inventory at the moment it's built, not a stale snapshot. Combined with order tracking and supplier management, it gives distributors one system of record for inventory rather than a set of disconnected spreadsheets per location.
 
-[Start your free trial →](https://app.buyience.com/register) — 14 days, no card required.
-
-Want to see how live multi-warehouse inventory flows into quoting in Nova Core? [Request a demo](/request-a-demo).
+<Figure n="8" />
 
 ## FAQ: Multi-Warehouse Inventory for Distributors
 

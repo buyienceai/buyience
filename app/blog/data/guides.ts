@@ -2841,7 +2841,143 @@ const wooGuide: BlogGuide = {
   },
 };
 
+const MULTIWH = "multi-warehouse-inventory-for-industrial-suppliers-a-practical-guide";
+const MULTIWH_IMG = `/blog/${MULTIWH}`;
+
+const multiWarehouseGuide: BlogGuide = {
+  seoTitle: "Multi-Warehouse Inventory for Industrial Suppliers: A Practical Guide | Buyience",
+  metaDescription:
+    "Run inventory across several warehouses without overselling: define available to promise, set fulfilment rules, quote from live stock, track transfers and set reorder points per location.",
+  dek: "A second warehouse turns one stock number into a question of where and as of when. How fastener and MRO suppliers keep multi-location counts trustworthy, from available-to-promise to per-warehouse reorder points.",
+  updatedAt: "2026-12-18",
+  articleSection: "B2B",
+  tags: ["Multi-warehouse inventory", "Industrial distribution", "Available to promise"],
+  keywords: [
+    "multi-warehouse inventory",
+    "multi-location inventory management",
+    "available to promise",
+    "inventory synchronisation",
+    "overselling",
+    "fulfilment rules",
+    "warehouse transfers",
+    "in-transit inventory",
+    "reorder point per warehouse",
+    "industrial supplier inventory",
+  ],
+  audience: "Fastener, MRO and industrial supply distributors, operations and inventory managers",
+  wordCount: 1550,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MULTIWH_IMG}/fifty-units-where.webp`,
+      name: "50 in stock: where, and as of when?",
+      alt: "A storefront shows 50 M10 hex bolt boxes in stock by adding up last counts from three warehouses: Pune has 30 counted with 12 allocated, Chennai 20 at a sync four hours old with 9 sold since, and Delhi an empty shelf with 15 inbound, so only 29 are actually free to promise",
+    },
+    {
+      src: `${MULTIWH_IMG}/four-ways-it-breaks.webp`,
+      name: "Four ways multi-warehouse stock goes wrong",
+      alt: "Four failures when counts lag: overselling a 40-box order from a warehouse with 11 free, a phantom stockout where 15 boxes sit on the Delhi shelf but the system shows 0, three warehouse spreadsheets reconciled by hand, and an order shipped 2,150 km from Delhi instead of 840 km from Pune",
+      caption: "Synchronisation, not storage, is the problem. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/what-available-means.webp`,
+      name: "On hand is not the number to sell from",
+      alt: "Waterfall from 200 boxes on hand, minus 60 allocated to open orders, 15 on quality hold and returns and 25 of safety stock, to 100 available to promise; an on-hand view would quote 200 and an allocations-only view 140, with 40 inbound boxes not counted until received",
+      caption: "Define available per location. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/fulfilment-rules.webp`,
+      name: "Every order runs the same rules",
+      alt: "Order SO-2291 for 120 boxes to Bengaluru runs four rules in order: no customer override, Chennai at 340 km has only 80 free, Pune at 840 km has 150 free, and splitting costs ₹2,950 against ₹2,100 from Pune, so it ships from Pune",
+      caption: "One consistent rule set, applied automatically. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/quote-on-live-stock.webp`,
+      name: "Quote from live stock, not this morning's export",
+      alt: "A quote built at 14:32 from a 09:00 export promises 120 bolts next day from Pune's 140, but two orders have since taken 78, leaving 62 and a 58-box shortfall; the same quote on live available to promise ships 62 from Pune and 58 from Chennai",
+      caption: "Sales and quoting need the live number too. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/in-transit-is-its-own-state.webp`,
+      name: "Stock on a truck belongs to neither warehouse",
+      alt: "Moving 100 boxes from Pune to Chennai in four stages: Pune's available drops from 300 to 200 when the transfer starts, 100 show as in transit on the road and on the dock, and Chennai rises from 40 to 140 only once the boxes are received and counted; the network total stays 340",
+      caption: "Track transfers as their own state. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/reorder-per-location.webp`,
+      name: "One reorder point is wrong for at least one warehouse",
+      alt: "Three stock tanks for the same SKU: Pune selling 420 a week needs a reorder point of 1,020, Chennai at 180 a week needs 450 and Delhi at 60 a week needs 220, so a company-wide 500 reorders Pune too late and makes Delhi carry 280 boxes it does not need",
+      caption: "Reorder point = weekly demand × lead time + safety stock, per location. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/works-small-breaks-at-scale.webp`,
+      name: "Workarounds that crack as you grow",
+      alt: "A spreadsheet per warehouse with mismatched master counts, a storefront showing one total with no location, and a phone request left waiting two hours: each works at one warehouse and 300 SKUs and breaks at three warehouses and 4,000 SKUs",
+      caption: "Fine at small scale, a liability at three sites. Illustrative example.",
+    },
+    {
+      src: `${MULTIWH_IMG}/nova-core-live-stock.webp`,
+      name: "One live count, straight into quotes",
+      alt: "Nova Core inventory for M10 hex bolts across Pune, Chennai and Delhi showing on hand, allocated, in transit and 275 available to promise, feeding a quote for 120 from Pune, a storefront showing 275 in stock, and a purchase order of 100 receiving at Chennai",
+      caption: "How Nova Core handles multi-warehouse stock. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why", label: "Why it gets complicated" },
+    { id: "available", label: "1. Define available" },
+    { id: "fulfillment", label: "2. Fulfilment logic" },
+    { id: "visibility", label: "3. Live stock in quoting" },
+    { id: "transfers", label: "4. Transfers" },
+    { id: "reorder", label: "5. Reorder per location" },
+    { id: "breakdown", label: "Where it breaks down" },
+    { id: "nova-core", label: "How Nova Core helps" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote from live stock",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "One live stock count across every warehouse",
+    text: "Available-to-promise inventory by location, flowing straight into quotes and your storefront. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  howTo: {
+    name: "How to set up multi-warehouse inventory for an industrial supplier",
+    description: "Define available stock, set fulfilment rules, show live stock in quoting, track transfers and set reorder points per warehouse.",
+    steps: [
+      { id: "available", name: "Define what available means", text: "Subtract allocated, held and safety stock from on-hand, and count in-transit stock only once received.", image: 2 },
+      { id: "fulfillment", name: "Set fulfilment logic per warehouse", text: "Combine proximity, stock level, cost and overrides into one rule set applied to every order.", image: 3 },
+      { id: "visibility", name: "Put live stock into quoting and sales", text: "Show available-to-promise by location at the moment a quote is built.", image: 4 },
+      { id: "transfers", name: "Track transfers as their own state", text: "Deduct from the origin when a transfer starts and add to the destination once it is received and counted.", image: 5 },
+      { id: "reorder", name: "Set reorder points per location", text: "Size reorder points and safety stock from each warehouse's demand and lead time, and revisit them.", image: 6 },
+    ],
+  },
+  glossary: {
+    name: "Multi-warehouse inventory terms",
+    about: ["available-to-promise", "in-transit"],
+    mentions: ["allocated-stock", "safety-stock", "reorder-point"],
+    terms: [
+      { id: "available-to-promise", name: "Available to promise (ATP)", description: "Stock at a location that is not allocated, held or reserved as safety stock and can be committed to a new order." },
+      { id: "in-transit", name: "In-transit inventory", description: "Stock moving between warehouses: already deducted from the origin and not yet received and counted at the destination." },
+      { id: "allocated-stock", name: "Allocated stock", description: "Units on the shelf that are already committed to unfulfilled orders." },
+      { id: "safety-stock", name: "Safety stock", description: "A buffer the business has decided not to sell below, to absorb demand and lead-time swings." },
+      { id: "reorder-point", name: "Reorder point", description: "The stock level that triggers a replenishment order, typically demand during lead time plus safety stock." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/inventory-management",
+    description:
+      "Multi-warehouse inventory with live available-to-promise stock by location, flowing into quoting and the customer storefront, alongside order tracking and supplier management.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MULTIWH]: multiWarehouseGuide,
   [SEASONAL]: seasonalGuide,
   [GIFT_QUOTE]: giftQuoteGuide,
   [GIFT_RFP]: giftRfpGuide,

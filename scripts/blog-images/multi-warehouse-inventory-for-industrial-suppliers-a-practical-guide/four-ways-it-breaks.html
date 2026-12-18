@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.fw{position:absolute;left:0;top:0;width:700px;height:252px;padding:18px 24px;display:flex;flex-direction:column;gap:12px}
+.fw-r{left:auto;right:0}.fw-b{top:auto;bottom:0}
+.vz{flex:1;display:grid;grid-template-columns:auto auto auto 1fr;align-items:center;gap:18px}
+.vz>svg{flex:none}
+.od,.sys{width:150px;height:120px;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--bg)}
+.od span,.sys span{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.od b,.sys b{font-size:30px;color:var(--ink);line-height:1.1}.od b.mono{font-size:24px}
+.sys b{font-size:40px;color:var(--red)}
+.od small,.sys small,.bin small,.who small{font-size:13px;color:var(--mute);text-align:center}
+.bin{width:120px;height:120px;position:relative;border:2px solid #c3c8d6;border-top:none;border-radius:0 0 12px 12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:6px}
+.bf{position:absolute;left:0;right:0;bottom:0;background:#fbd5d6;border-radius:0 0 10px 10px}
+.bin b{position:relative;font-size:28px;color:var(--red)}.bin small{position:relative}
+.shelf{width:170px;height:120px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:end;border-bottom:6px solid #c3c8d6;padding:0 8px}
+.bx{height:44px;background:#f3dcb2;border:2px solid #d9b26f;border-radius:4px}
+.shelf b{grid-column:1/4;font-size:14px;color:var(--ink);text-align:center;margin-bottom:4px;order:-1}
+.shs{display:flex;flex-direction:column;gap:6px}
+.sh{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);background:var(--green-bg);border:1px solid var(--green-line);border-radius:8px;padding:5px 10px}
+.who{width:170px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.rt{display:flex;flex-direction:column;gap:8px}
+.rt div{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:15px;color:var(--mute)}
+.rt em{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:700;color:var(--green);width:84px}.rt em.bad{color:var(--red)}
+.cap{font-size:16px;line-height:1.4;color:var(--body)}.cap em{font-style:normal;font-weight:700;color:var(--red)}
+</style></head>
+<body class="slide"><div class="eyebrow">Why multi-warehouse inventory gets complicated</div><div class="title">It isn't storage. It's keeping every count in sync.</div><div class="sub">When updates lag between locations, four predictable failures show up.</div>
+<div class="stage">
+<div class="fw card">
+  <span class="tag rd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg> Overselling</span>
+  <div class="vz">
+    <div class="od"><span>Order</span><b class="mono">40</b><small>ships from Chennai</small></div>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9b8fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <div class="bin"><div class="bf" style="height:28%"></div><b class="mono">11</b><small>free in Chennai</small></div>
+    <div class="cap">Network total said 50. The shipping warehouse had 11: <em>29 short.</em></div>
+  </div>
+</div>
+<div class="fw card fw-r">
+  <span class="tag a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13.5 8.5-5 5"/><path d="m8.5 8.5 5 5"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Phantom stockout</span>
+  <div class="vz">
+    <div class="shelf"><div class="bx"></div><div class="bx"></div><div class="bx"></div><b>Delhi shelf: 15 boxes</b></div>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9b8fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <div class="sys"><span>System</span><b class="mono">0</b><small>receipt not posted</small></div>
+    <div class="cap">Stock was there. The sale was declined anyway.</div>
+  </div>
+</div>
+<div class="fw card fw-b">
+  <span class="tag sl"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg> Reconciliation as a job</span>
+  <div class="vz">
+    <div class="shs"><div class="sh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12a27e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Pune.xlsx</span></div><div class="sh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12a27e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Chennai.xlsx</span></div><div class="sh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12a27e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg><span>Delhi.xlsx</span></div></div>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9b8fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <div class="who"><div class="ic sl"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><small>Someone cross-checks them, every day</small></div>
+    <div class="cap">Grows with every SKU and every location, and adds its own errors.</div>
+  </div>
+</div>
+<div class="fw card fw-r fw-b">
+  <span class="tag a"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg> Ad hoc fulfilment</span>
+  <div class="vz">
+    <div class="od"><span>Order</span><b class="mono">Bengaluru</b><small>no rule set</small></div>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9b8fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <div class="rt"><div><em class="bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> Delhi</em><span class="mono">2,150 km</span></div><div><em><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> Pune</em><span class="mono">840 km</span></div></div>
+    <div class="cap">The first manager to see it ships it, not the best warehouse.</div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

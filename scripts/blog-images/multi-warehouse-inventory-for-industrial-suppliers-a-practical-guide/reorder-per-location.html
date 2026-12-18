@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.sl{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tag.sl{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.sl{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.chip.rd{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:11px 16px;font-size:14px;color:var(--mute);white-space:nowrap}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6;flex:none}.wb span{margin-left:10px}
+
+.tns{position:absolute;left:0;top:0;bottom:0;width:1010px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tn{padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.th{display:flex;justify-content:space-between;align-items:baseline}.th b{font-size:22px;color:var(--ink)}.th span{font-size:14px;color:var(--mute)}
+.tb{position:relative;height:380px;margin:0 104px 0 16px;border:3px solid #c3c8d6;border-top:none;border-radius:0 0 18px 18px;background:#fafbfd}
+.tf{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#ddd5fc,#c9b8fa);border-radius:0 0 15px 15px}
+.rpl{position:absolute;left:-6px;right:-6px;height:0;border-top:3px solid #6d5df6}
+.rpl em{position:absolute;right:-100px;top:-12px;font-style:normal;font-size:14px;font-weight:700;color:var(--p700);background:#fff;padding:1px 4px;border-radius:4px}
+.bkl{position:absolute;left:-12px;right:-12px;height:0;border-top:3px dashed #1b1340}
+.vd{font-size:15px;font-weight:600;line-height:1.3;border-radius:10px;padding:8px 12px}
+.vd.rd{background:var(--red-bg);color:var(--red)}.vd.a{background:var(--amber-bg);color:var(--amber)}.vd.sl{background:#eef0f5;color:#4b5470}
+.lg{position:absolute;right:0;top:0;bottom:0;width:390px;padding:24px;display:flex;flex-direction:column;gap:20px}
+.li{display:flex;gap:14px;align-items:flex-start}.li b{display:block;font-size:17px;color:var(--ink)}.li span{font-size:15px;color:var(--mute)}
+.li i{flex:none;width:36px;margin-top:11px}
+.k1{border-top:3px dashed #1b1340}.k2{border-top:3px solid #6d5df6}.k3{height:20px;margin-top:2px !important;border-radius:4px;background:#c9b8fa}
+.fm{display:flex;flex-direction:column;gap:6px;background:var(--bg);border-radius:12px;padding:12px 14px}.fm div{display:flex;justify-content:space-between;font-size:15px}.fm b{color:var(--ink)}.fm span{color:var(--p700);font-weight:600}
+.rv{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--p700);background:var(--p50);border-radius:10px;padding:10px 14px}
+</style></head>
+<body class="slide"><div class="eyebrow">Step 5: Stockout and reorder rules per location</div><div class="title">One reorder point is wrong for at least one warehouse</div><div class="sub">Same SKU, three demand patterns. Each warehouse gets its own reorder point and safety stock.</div>
+<div class="stage">
+<div class="tns"><div class="tn card">
+<div class="th"><b>Pune</b><span class="mono">420/wk · 2 wk lead</span></div>
+<div class="tb"><div class="tf" style="height:203px"></div>
+<div class="rpl" style="top:57px"><em class="mono">own 1,020</em></div>
+<div class="bkl" style="top:222px"></div></div>
+<div class="vd rd">Blanket 500 reorders too late: runs out</div></div><div class="tn card">
+<div class="th"><b>Chennai</b><span class="mono">180/wk · 2 wk lead</span></div>
+<div class="tb"><div class="tf" style="height:136px"></div>
+<div class="rpl" style="top:238px"><em class="mono">own 450</em></div>
+<div class="bkl" style="top:222px"></div></div>
+<div class="vd sl">Close to the blanket rule, by luck</div></div><div class="tn card">
+<div class="th"><b>Delhi</b><span class="mono">60/wk · 3 wk lead</span></div>
+<div class="tb"><div class="tf" style="height:165px"></div>
+<div class="rpl" style="top:310px"><em class="mono">own 220</em></div>
+<div class="bkl" style="top:222px"></div></div>
+<div class="vd a">Blanket 500 carries 280 boxes it doesn't need</div></div></div>
+<div class="lg card">
+  <div class="li"><i class="k1"></i><div><b>Company-wide reorder point</b><span class="mono">500 boxes everywhere</span></div></div>
+  <div class="li"><i class="k2"></i><div><b>Reorder point per warehouse</b><span>weekly demand × lead time + safety stock</span></div></div>
+  <div class="li"><i class="k3"></i><div><b>Stock on hand now</b><span>boxes of 100</span></div></div>
+  <div class="fm"><div><b>Pune</b><span class="mono">420 × 2 + 180 = 1,020</span></div><div><b>Chennai</b><span class="mono">180 × 2 + 90 = 450</span></div><div><b>Delhi</b><span class="mono">60 × 3 + 40 = 220</span></div></div>
+  <div class="rv"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg> Revisit each quarter as the regional mix shifts</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
