@@ -115,7 +115,7 @@ def burger(cx, top, patty):
          + "".join(f'<ellipse cx="{x + 90 + k * 70}" cy="{top + 60 + (k % 2) * 16}" rx="9" ry="5" fill="#fff3d6"/>' for k in range(5)))
     y = top + 110
     if patty:
-        g += (f'<path d="M{x - 10} {y + 4} q 40 22 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 L {x + w + 10} {y + 22} L {x - 10} {y + 22} Z" fill="#6fcf8f"/>'
+        g += (f'<path d="M{x - 10} {y + 4} q 38.57 22 77.14 0 t 77.14 0 t 77.14 0 t 77.14 0 t 77.14 0 t 77.14 0 t 77.14 0 L {x + w + 10} {y + 22} L {x - 10} {y + 22} Z" fill="#6fcf8f"/>'
               f'<rect x="{x}" y="{y + 18}" width="{w}" height="70" rx="22" fill="#6d5df6"/>')
         y += 90
     else:
@@ -126,16 +126,16 @@ def burger(cx, top, patty):
 
 b1, by = burger(430, 20, False)
 P(
-    "a-burger-with-no-patty",
+    "the-buns-without-the-filling",
     "The core problem: a missing workflow layer",
     "Headless gives you the buns, not the filling",
     "Frontend on top, ERP underneath, and nothing in between to run B2B pricing, approvals and reordering.",
     f"""
-<svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520"><g transform="translate(-216.5 -29) scale(1.45)">{b1}
+<svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520"><g transform="translate(-216.5 41) scale(1.45)">{b1}
   <rect x="170" y="140" width="520" height="90" rx="22" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-dasharray="10 10"/></g>
 </svg>
-<div class="bl" style="left:30px;top:76px;width:754px">Headless frontend</div>
-<div class="bl" style="left:30px;top:326px;width:754px">ERP</div>
+<div class="bl" style="left:30px;top:146px;width:754px">Headless frontend</div>
+<div class="bl" style="left:30px;top:396px;width:754px">ERP</div>
 <div class="miss">{icon("triangle-alert", 18)} pricing · approvals · reordering · customer rules</div>
 <div class="spill">
   <div class="lbl" style="color:var(--mute)">so the logic ends up in</div>
@@ -147,8 +147,8 @@ P(
 """,
     css="""
 .bl{position:absolute;text-align:center;font-size:28px;font-weight:800;color:#5b3a0e}
-.miss{position:absolute;left:30px;top:204px;width:754px;display:flex;gap:8px;justify-content:center;align-items:center;font-size:17px;font-weight:700;color:var(--red)}
-.spill{position:absolute;left:830px;top:40px;width:594px;display:flex;flex-direction:column;gap:14px}
+.miss{position:absolute;left:30px;top:274px;width:754px;display:flex;gap:8px;justify-content:center;align-items:center;font-size:17px;font-weight:700;color:var(--red)}
+.spill{position:absolute;left:830px;top:120px;width:594px;display:flex;flex-direction:column;gap:14px}
 .sp{display:grid;grid-template-columns:52px 170px 1fr;align-items:center;gap:12px;font-size:17px}
 .sp span{width:52px;height:52px;border-radius:50%;background:#fff;border:2px dashed #d6d2e6;display:flex;align-items:center;justify-content:center;color:var(--mute)}
 .sp b{font-size:20px;color:var(--ink)}.sp em{font-style:normal;color:var(--mute)}
@@ -254,23 +254,23 @@ P(
 # ---------------------------------------------------------------- 6 complete burger: headless + workflow layer
 b2, _ = burger(500, 10, True)
 P(
-    "headless-with-the-filling",
+    "the-burger-with-the-filling",
     "The right approach",
     "Headless works with a workflow layer in the middle",
     "Give every layer one job: ERP holds the data, the workflow layer runs the logic, the frontend owns the experience.",
     f"""
-<svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520"><g transform="translate(-318 -14.5) scale(1.45)">{b2}</g>
-  <path d="M790 90 H 830 M790 232 H 830 M790 340 H 830" stroke="#c9c4e4" stroke-width="2" stroke-dasharray="4 6"/>
+<svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520"><g transform="translate(-318 45.5) scale(1.45)">{b2}</g>
+  <path d="M790 150 H 830 M790 292 H 830 M790 400 H 830" stroke="#c9c4e4" stroke-width="2" stroke-dasharray="4 6"/>
 </svg>
-<div class="ly" style="top:62px"><b>{icon("monitor", 20)} Commerce → experience</b><em>headless storefront, portals, apps</em></div>
-<div class="ly g" style="top:204px"><b>{icon("workflow", 20)} Workflow layer → logic</b><em>pricing, approvals, reordering, customer rules</em></div>
-<div class="ly" style="top:312px"><b>{icon("database", 20)} ERP → data</b><em>inventory, orders, financials</em></div>
+<div class="ly" style="top:122px"><b>{icon("monitor", 20)} Commerce → experience</b><em>headless storefront, portals, apps</em></div>
+<div class="ly g" style="top:264px"><b>{icon("workflow", 20)} Workflow layer → logic</b><em>pricing, approvals, reordering, customer rules</em></div>
+<div class="ly" style="top:372px"><b>{icon("database", 20)} ERP → data</b><em>inventory, orders, financials</em></div>
 <div class="inlay">Workflow layer</div>
 """,
     css="""
 .ly{position:absolute;left:846px;width:578px}.ly b{display:flex;gap:8px;align-items:center;font-size:21px;color:var(--ink)}.ly em{font-style:normal;font-size:17px;color:var(--mute)}
 .ly.g b{color:var(--p700)}
-.inlay{position:absolute;left:30px;top:212px;width:754px;text-align:center;color:#fff;font-size:30px;font-weight:800}
+.inlay{position:absolute;left:30px;top:272px;width:754px;text-align:center;color:#fff;font-size:30px;font-weight:800}
 """,
 )
 
