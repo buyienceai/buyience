@@ -282,39 +282,73 @@ P(
 """,
 )
 
-# ---------------------------------------------------------------- 7 assemble vs resolve
+# ---------------------------------------------------------------- 7 assemble vs resolve: loose puzzle pieces vs one snapped puzzle
+PS = 170  # piece body size
+KR = 24   # knob radius
+
+
+def piece_svg(fill, out=(), hole=(), bg="#f9f8fe", stroke="#ffffff"):
+    """A jigsaw piece: square body, knobs on `out` sides, sockets on `hole` sides."""
+    pad = KR * 2
+    w = PS + pad * 2
+    c = pad + PS / 2
+    pos = {"r": (pad + PS, c), "l": (pad, c), "t": (c, pad), "b": (c, pad + PS)}
+    off = {"r": (KR * .55, 0), "l": (-KR * .55, 0), "t": (0, -KR * .55), "b": (0, KR * .55)}
+    g = f'<rect x="{pad}" y="{pad}" width="{PS}" height="{PS}" rx="14" fill="{fill}"/>'
+    for side in out:
+        x, y = pos[side]; dx, dy = off[side]
+        g += f'<circle cx="{x + dx}" cy="{y + dy}" r="{KR}" fill="{fill}"/>'
+    for side in hole:
+        x, y = pos[side]; dx, dy = off[side]
+        g += f'<circle cx="{x - dx}" cy="{y - dy}" r="{KR}" fill="{bg}"/>'
+    return f'<svg class="pz" width="{w}" height="{w}" viewBox="0 0 {w} {w}">{g}</svg>'
+
+
+PIECES = {"product": ("#ddd5fc", "package", "Product", "PIM"), "pricing": ("#fde2e3", "badge-percent", "Pricing", "price sheet"),
+          "stock": ("#fff1d6", "warehouse", "Stock", "WMS"), "terms": ("#dcefe8", "file-check", "Terms", "CRM")}
+
+
+def piece(key, x, y, rot, out, hole, when=None, bad=False):
+    fill, ic, t, sys_ = PIECES[key]
+    clock = (f'<div class="clk{" bad" if bad else ""}">{icon("clock", 15)} {when}</div>' if when else "")
+    return (f'<div class="pc" style="left:{x}px;top:{y}px;transform:rotate({rot}deg)">{piece_svg(fill, out, hole)}'
+            f'<div class="pt"><span>{icon(ic, 26)}</span><b>{t}</b><em>{sys_}</em>{clock}</div></div>')
+
+
+loose = (piece("product", 0, 10, -9, "rb", "", "09:00 today", True)
+         + piece("pricing", 300, -10, 7, "b", "l", "yesterday", True)
+         + piece("stock", 40, 270, 6, "r", "t", "02:00 sync", True)
+         + piece("terms", 330, 250, -6, "", "lt", "last week", True))
+G = PS  # snapped pieces sit edge to edge
+snapped = (piece("terms", G, G, 0, "", "")
+           + piece("stock", 0, G, 0, "r", "")
+           + piece("pricing", G, 0, 0, "b", "")
+           + piece("product", 0, 0, 0, "rb", ""))
 P(
-    "assemble-or-resolve",
+    "loose-pieces-or-one-puzzle",
     "Where this connects to platform architecture",
     "Assemble from four systems, or resolve in one",
     "When the platform owns pricing, stock, terms and approvals, the AI reads live data in a single transaction.",
     f"""
-<div class="side l">
-  <div class="lbl" style="color:var(--red)">{icon("puzzle", 16)} Assemble</div>
-  <svg width="600" height="380" viewBox="0 0 600 380">
-    {''.join(f'<g transform="translate({x} {y}) rotate({r})"><path d="M0 0 H50 C50 -20 80 -20 80 0 H130 V50 C150 50 150 80 130 80 V130 H0 Z" fill="{c}" stroke="#fff" stroke-width="4"/><text x="62" y="70" text-anchor="middle" font-family="Inter" font-size="15" font-weight="700" fill="#1b1340">{t}</text><text x="62" y="92" text-anchor="middle" font-family="JetBrains Mono" font-size="12" fill="#3e3a63">{tm}</text></g>' for x, y, r, c, t, tm in [(40, 60, -8, "#ddd5fc", "Product", "PIM · 09:00"), (250, 30, 6, "#fde2e3", "Pricing", "sheet · yesterday"), (90, 230, 10, "#fff1d6", "Stock", "WMS · 02:00"), (330, 210, -5, "#e6e8ef", "Terms", "CRM · last week")])}
-  </svg>
-  <div class="cap">sequential queries, mismatched snapshots</div>
-</div>
-<div class="side r">
-  <div class="lbl" style="color:var(--green)">{icon("box", 16)} Resolve</div>
-  <div class="cube">
-    <div class="ct">Buyience Nova Core</div>
-    <div class="cg"><span>{icon("package", 18)} Product</span><span>{icon("badge-percent", 18)} Customer pricing</span><span>{icon("warehouse", 18)} Multi-warehouse stock</span><span>{icon("file-check", 18)} Contract terms</span></div>
-    <div class="cl mono">{icon("zap", 16)} one transaction · live</div>
-  </div>
-  <div class="cap">the AI doesn't assemble, it resolves</div>
-</div>
+<div class="loose">{loose}</div>
+<div class="cap l"><b style="color:var(--red)">{icon("puzzle", 18)} Assembled</b>four systems, four snapshots, and they don't fit</div>
+<div class="vs">vs</div>
+<div class="snap">{snapped}</div>
+<div class="cap r"><b style="color:var(--green)">{icon("circle-check", 18)} Resolved in Buyience Nova Core</b>one data layer, everything live at 10:15</div>
 """,
     css="""
-.side{position:absolute;top:0;width:680px;height:520px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px 26px}
-.side.l{left:0}.side.r{right:0}.side .lbl{display:flex;gap:8px;align-items:center}
-.side svg{margin:6px 0 0 20px}
-.cap{position:absolute;left:26px;bottom:20px;font-size:17px;color:var(--mute)}
-.cube{margin:40px auto 0;width:470px;background:#1b1340;border-radius:24px;padding:24px;color:#fff;box-shadow:0 26px 50px rgba(27,19,64,.25)}
-.ct{font-weight:800;font-size:22px;margin-bottom:14px}
-.cg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cg span{display:flex;gap:8px;align-items:center;background:rgba(201,184,250,.14);color:#e6e0ff;border-radius:12px;padding:14px 12px;font-size:16px;font-weight:600}
-.cl{margin-top:16px;display:flex;gap:8px;align-items:center;justify-content:center;color:#7ce0bf;font-size:16px}
+.pc{position:absolute;width:266px;height:266px}
+.pz{position:absolute;left:0;top:0;filter:drop-shadow(0 10px 16px rgba(27,19,64,.10))}
+.pt{position:absolute;left:48px;top:48px;width:170px;height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center}
+.pt span{color:var(--ink);opacity:.75}.pt b{font-size:22px;color:var(--ink)}.pt em{font-style:normal;font-size:15px;color:var(--body)}
+.clk{margin-top:8px;display:flex;gap:5px;align-items:center;font-family:var(--mono);font-size:13px;background:#fff;border-radius:999px;padding:3px 10px;color:var(--mute)}
+.clk.bad{color:var(--red)}
+.loose{position:absolute;left:0;top:-14px;width:620px;height:500px}
+.snap{position:absolute;left:900px;top:-40px;width:440px;height:440px}
+.live{position:absolute;left:96px;top:430px;width:300px;display:flex;gap:8px;align-items:center;justify-content:center;font-family:var(--mono);font-size:16px;color:var(--green);background:var(--green-bg);border:1px solid var(--green-line);border-radius:999px;padding:6px 14px}
+.vs{position:absolute;left:700px;top:200px;width:72px;height:72px;border-radius:50%;background:#fff;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:var(--mute)}
+.cap{position:absolute;bottom:-6px;font-size:17px;color:var(--mute)}.cap b{display:flex;gap:8px;align-items:center;font-size:19px}
+.cap.l{left:0}.cap.r{left:930px}
 """,
 )
 

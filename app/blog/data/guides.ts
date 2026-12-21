@@ -4435,9 +4435,9 @@ const aiQuoteRealityGuide: BlogGuide = {
       caption: "What to evaluate when buying AI quoting. Illustrative example.",
     },
     {
-      src: `${AIQ_REAL_IMG}/assemble-or-resolve.webp`,
+      src: `${AIQ_REAL_IMG}/loose-pieces-or-one-puzzle.webp`,
       name: "Assemble from four systems, or resolve in one",
-      alt: "Scattered puzzle pieces for product, pricing, stock and terms with different timestamps beside Buyience Nova Core resolving product, customer pricing, multi-warehouse stock and contract terms in one live transaction",
+      alt: "Four loose jigsaw pieces for product, pricing, stock and terms, each from a different system with a different timestamp, beside the same four pieces snapped together in Buyience Nova Core with everything live at 10:15",
       caption: "Where this connects to platform architecture. Illustrative example.",
     },
     {
