@@ -5751,7 +5751,119 @@ const aiQuoteEngineGuide: BlogGuide = {
   },
 };
 
+const HEADLESS_ARCH = "b2b-commerce-and-headless-architecture";
+const HEADLESS_ARCH_IMG = `/blog/${HEADLESS_ARCH}`;
+
+const headlessArchGuide: BlogGuide = {
+  seoTitle: "B2B Commerce and Headless Architecture: What It Solves | Buyience",
+  metaDescription:
+    "What headless architecture solves for B2B commerce, what it doesn't, how it differs from composable and monolithic, and when a B2B business actually needs it.",
+  dek: "Headless changes how buyers reach your commerce, not what it can do. In B2B, the hard part is the backend.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["Headless commerce", "Composable commerce", "B2B platforms"],
+  keywords: [
+    "headless B2B commerce",
+    "headless architecture",
+    "headless vs composable",
+    "monolithic commerce",
+    "composable commerce",
+    "B2B buyer portal",
+    "B2B commerce architecture",
+    "API-first commerce",
+    "B2B sales tools",
+    "when to go headless",
+  ],
+  audience: "B2B commerce, IT and operations leaders deciding whether headless architecture is worth it",
+  wordCount: 1900,
+  timeRequired: "PT9M",
+  images: [
+    {
+      src: `${HEADLESS_ARCH_IMG}/one-motor-many-attachments.webp`,
+      name: "Headless swaps the attachment, not the motor",
+      alt: "A stand mixer whose motor is labelled backend: pricing, quotes, orders, approvals, with a whisk labelled buyer portal fitted and a dough hook and beater labelled sales tool and partner portal hanging on a rail of frontends you can swap",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/repainting-meant-rewiring.webp`,
+      name: "In a monolith, repainting meant rewiring",
+      alt: "A painter on a ladder repaints a house front while a cutaway shows tangled wires behind the wall, and an electrician says a new paint colour means rewiring pricing and orders first, six weeks",
+      caption: "Why headless emerged. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/a-new-front-on-the-same-back-room.webp`,
+      name: "A new storefront doesn't fix what's behind it",
+      alt: "A shiny buyer portal facade propped up by wooden struts, while behind it a person works at a desk with price_list_FINAL_v7.xlsx, a pile of approvals and notes saying check the spreadsheet and email Ravi",
+      caption: "Why headless alone doesn't solve B2B. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/one-backend-many-frontends.webp`,
+      name: "One backend powering every interface you need",
+      alt: "One backend socket feeds a power strip that runs a laptop buyer portal, a tablet sales tool, a phone partner portal and a monitor regional site",
+      caption: "Where headless adds value in B2B. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/monolith-headless-composable.webp`,
+      name: "Three ways to build the same commerce system",
+      alt: "Three figurines on plinths: a monolithic one cast in one grey piece, a headless one whose coloured head floats above a grey body joined by an API line, and a composable one built from separate coloured blocks",
+      caption: "Headless vs composable vs monolithic. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/off-the-rack-or-tailor-made.webp`,
+      name: "Off the rack fits most. Tailor-made when it pays.",
+      alt: "A rail of ready-made shirts listing when a standard storefront is enough, and a tailor at a dress form listing when to go headless: several buyer segments, custom tools, regions on one backend and developers to run it",
+      caption: "When a B2B business needs headless. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/table-stakes-and-the-winning-hand.webp`,
+      name: "Headless becomes table stakes. Workflows win.",
+      alt: "A card table where a chip stack labelled API-first and headless is the ante everyone pays, and the winning hand is four cards: customer pricing, quote workflow, approvals and ERP integration",
+      caption: "The future of headless in B2B. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-headless", label: "What is headless?" },
+    { id: "why-headless-emerged", label: "Why headless emerged" },
+    { id: "headless-alone", label: "Why headless alone isn't enough" },
+    { id: "where-headless-helps", label: "Where headless helps" },
+    { id: "headless-vs-composable", label: "Headless vs composable" },
+    { id: "how-buyience-thinks", label: "How Buyience thinks about it" },
+    { id: "when-you-need-headless", label: "When you need headless" },
+    { id: "future-of-headless", label: "The future" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B workflows first, any frontend on top",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Fix the backend that every frontend depends on",
+    text: "Buyience handles customer pricing, quotes, approvals and orders, and exposes them through APIs for any portal or tool. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Commerce architecture terms",
+    about: ["headless-architecture", "composable-commerce"],
+    mentions: ["monolithic-architecture", "api"],
+    terms: [
+      { id: "headless-architecture", name: "Headless architecture", description: "A setup where the frontend is separate from the backend and talks to it through APIs." },
+      { id: "composable-commerce", name: "Composable commerce", description: "Commerce built from independent, swappable components such as pricing, catalog, orders and payments." },
+      { id: "monolithic-architecture", name: "Monolithic architecture", description: "Frontend, business logic and data built and deployed as one application." },
+      { id: "api", name: "API", description: "A defined interface that lets one system request data or actions from another." },
+    ],
+  },
+  product: {
+    name: "Buyience platform",
+    url: "/platform-overview",
+    description:
+      "Workflow-first B2B commerce layer for customer pricing, quoting, CPQ, approvals and orders, with APIs for custom buyer portals, sales tools and partner interfaces.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [HEADLESS_ARCH]: headlessArchGuide,
   [AI_QUOTE_ENGINE]: aiQuoteEngineGuide,
   [MACH_MODERN]: machModernGuide,
   [MANUAL_QUOTING]: manualQuotingGuide,
