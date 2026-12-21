@@ -4516,9 +4516,9 @@ const composableDecisionGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${COMPOSABLE_DG_IMG}/modular-services-manual-workflow.webp`,
+      src: `${COMPOSABLE_DG_IMG}/rep-walking-between-services.webp`,
       name: "Modular services, a rep running between them",
-      alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, and a sales rep walking a dotted path between them carrying a quote that is still being assembled by hand",
+      alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, joined only by dotted lines to a road, where a sales rep walks from stop to stop carrying a quote that is still being assembled by hand",
     },
     {
       src: `${COMPOSABLE_DG_IMG}/checkout-vs-negotiation.webp`,

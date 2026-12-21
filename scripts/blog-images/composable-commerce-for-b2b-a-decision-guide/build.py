@@ -53,37 +53,45 @@ def gear(cx, cy, r, teeth, fill, rot=0.0):
             "")
 
 
-# ---------------------------------------------------------------- 0 hero: modular bricks, a rep as middleware
+# ---------------------------------------------------------------- 0 hero: modular bricks, a rep walking the road between them
 bricks = [("tag", "Pricing"), ("book-open", "Catalog"), ("warehouse", "Inventory"), ("stamp", "Approvals"), ("file-signature", "Terms")]
+ROAD = 410
 bh = ""
+stems = ""
 for i, (ic, t) in enumerate(bricks):
     x = 30 + i * 280
-    studs = "".join(f'<i style="left:{30 + k * 62}px"></i>' for k in range(4))
+    cx = x + 120
+    studs = "".join(f'<i style="left:{24 + k * 54}px"></i>' for k in range(4))
     bh += (f'<div class="brk" style="left:{x}px">{studs}<span>{icon(ic, 24)}</span><b>{t}</b>'
            f'<em class="mono">API ✓</em></div>')
-path = "M150 175 C 160 300, 360 300, 430 175 C 470 300, 650 330, 710 175 C 760 300, 930 330, 990 175 C 1040 300, 1210 300, 1270 175"
-foot_dots = ""
+    stems += (f'<path d="M{cx} 164 V {ROAD - 22}" stroke="#c9b8fa" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>'
+              f'<circle cx="{cx}" cy="{ROAD}" r="13" fill="#fff" stroke="#8662f2" stroke-width="4"/>')
+steps = "".join(f'<ellipse cx="{x}" cy="{ROAD + (6 if k % 2 else -6)}" rx="7" ry="4" fill="#b39bf7" opacity="{0.25 + k * 0.1:.2f}"/>'
+                for k, x in enumerate(range(440, 560, 22)))
 P(
-    "modular-services-manual-workflow",
+    "rep-walking-between-services",
     "Composable commerce for B2B",
     "Modular services, a rep running between them",
     "Composable at the service layer, still hand-carried at the workflow layer.",
     f"""
-{bh}
 <svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520">
-  <path d="{path}" fill="none" stroke="#b39bf7" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
-  {person(560, 470, "#e8833a", paper=True)}
+  <path d="M0 {ROAD} H 1424" stroke="#ece9f6" stroke-width="40" stroke-linecap="round"/>
+  <path d="M20 {ROAD} H 1404" stroke="#fff" stroke-width="3" stroke-dasharray="18 16"/>
+  {stems}
+  {steps}
+  {person(600, ROAD + 14, "#e8833a", s=.9, paper=True)}
 </svg>
-<div class="bubble" style="left:640px;top:280px;width:420px">“Pricing says ₹1,240. Let me check stock, then finance, then the contract…”</div>
+{bh}
+<div class="bubble" style="left:680px;top:236px;width:420px">“Pricing says ₹1,240. Now stock, then finance, then the contract…”</div>
 <div class="wait"><span>{icon("hourglass", 20)}</span><div><b>Quote Q-4417</b><em>still being assembled by hand</em></div></div>
-<div class="tag" style="left:40px;top:440px;color:var(--mute)">{icon("route", 18)} the workflow nobody composed</div>
+<div class="tag" style="left:20px;top:452px;color:var(--mute)">{icon("route", 18)} the workflow nobody composed</div>
 """,
     css="""
 .brk{position:absolute;top:40px;width:240px;height:120px;background:var(--p100);border:2px solid var(--p300);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:2px;color:var(--p700)}
 .brk i{position:absolute;top:-14px;width:40px;height:14px;border-radius:8px 8px 0 0;background:var(--p200);border:2px solid var(--p300);border-bottom:none}
 .brk b{font-size:22px;color:var(--ink)}.brk em{font-style:normal;font-size:14px;color:var(--green);font-weight:600}
-.wait{position:absolute;left:1100px;top:330px;width:300px;display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 10px 26px rgba(27,19,64,.08)}
-.wait span{color:var(--amber)}.wait b{display:block;color:var(--ink);font-size:18px}.wait em{font-style:normal;font-size:16px;color:var(--mute)}
+.wait{position:absolute;left:1124px;top:444px;width:300px;display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:0 10px 26px rgba(27,19,64,.08)}
+.wait span{color:var(--amber)}.wait b{display:block;color:var(--ink);font-size:18px}.wait em{font-style:normal;font-size:15px;color:var(--mute)}
 """,
 )
 
