@@ -4745,7 +4745,123 @@ const ucpReadinessGuide: BlogGuide = {
   },
 };
 
+const ERP_FAIL = "why-most-b2b-erp-integrations-fail";
+const ERP_FAIL_IMG = `/blog/${ERP_FAIL}`;
+
+const erpIntegrationsFailGuide: BlogGuide = {
+  seoTitle: "Why Most B2B ERP Integrations Fail (and How to Avoid It) | Buyience",
+  metaDescription:
+    "B2B ERP integrations fail on scope, not tools: ERP overloaded with real-time requests, split pricing ownership and point-to-point wiring. How to fix it with architecture first.",
+  dek: "Integration isn't the problem. Scope is. Give every system one job before you connect anything.",
+  updatedAt: "2026-12-21",
+  articleSection: "Integrations",
+  tags: ["ERP integration", "Architecture", "Workflows"],
+  keywords: [
+    "B2B ERP integration challenges",
+    "why ERP integrations fail",
+    "ERP ecommerce integration",
+    "ERP bottleneck",
+    "point-to-point integration",
+    "workflow layer",
+    "system ownership",
+    "B2B integration architecture",
+    "ERP real-time dependency",
+    "avoid ERP integration failure",
+  ],
+  audience: "B2B operations, IT and ecommerce leaders planning or fixing an ERP integration",
+  wordCount: 1050,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${ERP_FAIL_IMG}/connected-but-leaking.webp`,
+      name: "The connection works. The plumbing doesn't.",
+      alt: "A pipe from ecommerce to ERP with a perfect purple integration joint marked connected, while cracks upstream leak pricing in spreadsheets, approvals in email and no owner for the rules into a puddle and a bucket",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/everything-through-erp.webp`,
+      name: "When everything goes through ERP, ERP jams",
+      alt: "A funnel filled with storefront, CRM, pricing engine, reorders, quotes, stock checks, approvals, order sync and customer data requests all squeezing through one narrow ERP neck while everything else waits",
+      caption: "Why ERP integrations are so critical. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/a-price-with-three-owners.webp`,
+      name: "Pricing split three ways has no owner",
+      alt: "Three price tags for the same M8 hex bolt for Delta Fab: ERP says ₹1,240, ecommerce says ₹1,190 and the spreadsheet says ₹1,265",
+      caption: "No clear ownership of logic. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/every-click-waits-for-erp.webp`,
+      name: "Every click waits for ERP",
+      alt: "A storefront product page stuck loading the buyer's price and stock with a greyed-out add to cart button, waiting on an ERP server that answers 8 seconds later while also running month-end",
+      caption: "Real-time dependency on ERP. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/point-to-point-spaghetti.webp`,
+      name: "Every new system adds more wires to untangle",
+      alt: "A tangle of 16 coloured point-to-point connections between ERP, storefront, CRM, pricing, WMS, quoting, accounting, marketplace and reorders",
+      caption: "Fragile point-to-point integrations. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/one-job-per-system.webp`,
+      name: "Give every system one job",
+      alt: "A restaurant in three parts: a pantry for ERP holding inventory, orders and financial data, a chef for the workflow layer applying pricing, approvals and reordering rules, and front of house for ecommerce serving the buyer",
+      caption: "What successful ERP integrations do differently. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/a-tower-of-patches.webp`,
+      name: "Failed integrations pile up as patches",
+      alt: "A tower of workaround blocks such as custom sync script, manual price fix, retry job, email approval and hotfix, with one block being pulled out by someone asking to add one more tier, beside delays, operational load and technical debt",
+      caption: "The hidden cost of failed ERP integrations. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/plan-before-pipes.webp`,
+      name: "Draw the plan before you lay the pipes",
+      alt: "A blueprint with ecommerce for experience, a workflow layer for logic and ERP for data and four planning steps, beside a person standing on a stack of pipes asking where pricing lives",
+      caption: "How to avoid ERP integration failure. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-critical", label: "Why ERP integrations matter" },
+    { id: "challenges", label: "Top challenges" },
+    { id: "why-fail", label: "Why they fail" },
+    { id: "what-works", label: "What works instead" },
+    { id: "hidden-cost", label: "The hidden cost" },
+    { id: "avoid", label: "How to avoid failure" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Keep ERP for data, not every click",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A workflow layer that works with your ERP",
+    text: "Customer pricing, quoting, approvals and reorders run in Buyience and sync with your ERP, so buyers never wait on it. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "ERP integration terms",
+    about: ["erp-integration", "workflow-layer"],
+    mentions: ["point-to-point", "system-ownership"],
+    terms: [
+      { id: "erp-integration", name: "ERP integration", description: "Connecting an ERP with ecommerce, CRM, pricing and other tools so data moves between them." },
+      { id: "workflow-layer", name: "Workflow layer", description: "A layer between ERP and ecommerce that runs pricing, approvals and reordering logic." },
+      { id: "point-to-point", name: "Point-to-point integration", description: "Each system wired directly to the others, which couples them tightly and makes change risky." },
+      { id: "system-ownership", name: "System ownership", description: "A clear decision about which system is the source of truth for each piece of data or logic." },
+    ],
+  },
+  product: {
+    name: "Buyience integrations",
+    url: "/integrations",
+    description:
+      "Buyience runs B2B pricing, quoting, approvals and reorders in its own workflow layer and syncs orders, stock and customers with your ERP.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [ERP_FAIL]: erpIntegrationsFailGuide,
   [UCP_READY]: ucpReadinessGuide,
   [COMPOSABLE_DG]: composableDecisionGuide,
   [AIQ_REAL]: aiQuoteRealityGuide,
