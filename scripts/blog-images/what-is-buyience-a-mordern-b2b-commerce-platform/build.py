@@ -131,15 +131,15 @@ P(
 
 # ---------------------------------------------------------------- 3 communicating vessels
 LV = 210
-tubes = [(220, "Customer portal"), (520, "Sales tool"), (820, "Warehouse"), (1120, "Reports")]
-v = ""
-for x, _ in tubes:
-    v += f'<rect x="{x}" y="{LV}" width="130" height="{430 - LV}" fill="#b39bf7"/><rect x="{x}" y="80" width="130" height="350" rx="10" fill="none" stroke="#8f89b0" stroke-width="6"/>'
-v += f'<rect x="250" y="420" width="1000" height="36" fill="#b39bf7"/><path d="M250 420 V456 H1220 V420" fill="none" stroke="#8f89b0" stroke-width="6"/>'
-v += f'<line x1="180" y1="{LV}" x2="1300" y2="{LV}" stroke="#6d5df6" stroke-width="2" stroke-dasharray="8 8"/>'
-v += '<path d="M555 10 H615 L595 50 V80 H575 V50 Z" fill="#e8833a"/>'
+tubes = [(130, "Customer portal"), (430, "Sales tool"), (730, "Warehouse"), (1030, "Reports")]
+v = "".join(f'<rect x="{x}" y="{LV}" width="130" height="{470 - LV}" fill="#b39bf7"/>' for x, _ in tubes)
+v += '<rect x="130" y="420" width="1030" height="50" fill="#b39bf7"/>'
+v += '<path d="M130 80 V470 H1160 V80" fill="none" stroke="#8f89b0" stroke-width="6" stroke-linejoin="round"/>'
+v += "".join(f'<path d="M{x + 130} 80 V420 H{nx} V80" fill="none" stroke="#8f89b0" stroke-width="6" stroke-linejoin="round"/>' for (x, _), (nx, _) in zip(tubes, tubes[1:]))
+v += f'<line x1="130" y1="{LV}" x2="1180" y2="{LV}" stroke="#6d5df6" stroke-width="2" stroke-dasharray="8 8"/>'
+v += '<path d="M465 10 H525 L505 50 V80 H485 V50 Z" fill="#e8833a"/>'
 P(
-    "one-level-everywhere",
+    "one-level-in-every-tube",
     "One source of truth for B2B commerce",
     "Stock changes once. Every screen shows it.",
     "One data model, so an update reaches portals, sales tools and reports at the same time.",
@@ -148,9 +148,9 @@ P(
     + f'<div class="lvl" style="top:{LV - 34}px">620 in stock</div>'
     + '<div class="up">Order shipped<span>stock updated once</span></div>',
     css="""
-.tl{position:absolute;top:470px;transform:translateX(-50%);font-size:20px;font-weight:800;color:var(--ink);white-space:nowrap}
-.lvl{position:absolute;left:1270px;font-family:'JetBrains Mono';font-size:20px;font-weight:700;color:var(--acc)}
-.up{position:absolute;left:640px;top:8px;width:220px;font-size:18px;font-weight:800;color:#e8833a}.up span{display:block;font-size:15px;font-weight:500;color:var(--body)}
+.tl{position:absolute;top:484px;transform:translateX(-50%);font-size:20px;font-weight:800;color:var(--ink);white-space:nowrap}
+.lvl{position:absolute;left:1194px;font-family:'JetBrains Mono';font-size:20px;font-weight:700;color:var(--acc)}
+.up{position:absolute;left:550px;top:8px;width:220px;font-size:18px;font-weight:800;color:#e8833a}.up span{display:block;font-size:15px;font-weight:500;color:var(--body)}
 """,
 )
 

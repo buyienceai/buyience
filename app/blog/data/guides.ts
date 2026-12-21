@@ -6231,7 +6231,7 @@ const whatIsBuyienceGuide: BlogGuide = {
       caption: "The Buyience philosophy. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_BUYIENCE_IMG}/one-level-everywhere.webp`,
+      src: `${WHAT_IS_BUYIENCE_IMG}/one-level-in-every-tube.webp`,
       name: "Stock changes once. Every screen shows it.",
       alt: "Four connected glass vessels labelled customer portal, sales tool, warehouse and reports all show the same level of 620 in stock after an order shipped updates stock once",
       caption: "One source of truth. Illustrative example.",
