@@ -234,38 +234,62 @@ P(
 )
 
 # ---------------------------------------------------------------- 5 chain links
-links = [("Catalog", "via MCP", 0), ("Pricing", "via UCP", 0), ("Inventory", "syncs every 24 h", 1), ("Delivery", "via A2A", 0), ("Payment", "via AP2", 0)]
-lk = ""
-edge = ""
-full = ""
-for i, (t, s, weak) in enumerate(links):
-    x = 165 + i * 273
-    col = "#e5484d" if weak else "#8662f2"
-    if i % 2:
-        edge += f'<rect x="{x - 150}" y="193" width="300" height="34" rx="17" fill="{col}"/><rect x="{x - 130}" y="203" width="260" height="8" rx="4" fill="#fff" opacity=".25"/>'
-    else:
-        dash = ' stroke-dasharray="330 60 1000"' if weak else ""
-        full += f'<rect x="{x - 150}" y="135" width="300" height="150" rx="75" fill="none" stroke="{col}" stroke-width="28"{dash}/>'
-    lk += f'<div class="ln{" weak" if weak else ""}" style="left:{x - 130}px"><b>{t}</b><em>{s}</em></div>'
-svgl = edge + full
+links = [("Catalog", "via MCP"), ("Pricing", "via UCP"), ("Inventory", "syncs every 24 h"), ("Delivery", "via A2A"), ("Payment", "via AP2")]
+CY = 190
+STEP = 270
+X0 = 172
+W, H, SW = 250, 130, 26      # front-facing link
+SWW, SH = 330, 46            # side-on link
+PUR, DARK, RED = "#8662f2", "#6d5df6", "#e5484d"
+
+
+def front(cx, col, extra=""):
+    return f'<rect x="{cx - W / 2}" y="{CY - H / 2}" width="{W}" height="{H}" rx="{H / 2}" fill="none" stroke="{col}" stroke-width="{SW}"{extra}/>'
+
+
+def side(cx, col):
+    return (f'<rect x="{cx - SWW / 2}" y="{CY - SH / 2}" width="{SWW}" height="{SH}" rx="{SH / 2}" fill="none" stroke="{col}" stroke-width="20"/>'
+            f'<path d="M{cx - SWW / 2 + 30} {CY - SH / 2 - 4} H {cx + SWW / 2 - 30}" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".35"/>')
+
+
+xs = [X0 + i * STEP for i in range(5)]
+clips = "".join(f'<clipPath id="lc{i}"><rect x="{x - W / 2 - 20}" y="0" width="{W / 2 - 40}" height="400"/></clipPath>' for i, x in enumerate(xs))
+clips += f'<clipPath id="bl"><rect x="0" y="0" width="{xs[2]}" height="400"/></clipPath><clipPath id="br"><rect x="{xs[2]}" y="0" width="1424" height="400"/></clipPath>'
+g = ""
+# front links (broken one split in two halves pulled apart)
+for i in (0, 4):
+    g += front(xs[i], PUR)
+g += f'<g clip-path="url(#bl)" transform="translate(-16 6) rotate(-4 {xs[2]} {CY})">{front(xs[2], RED)}</g>'
+g += f'<g clip-path="url(#br)" transform="translate(16 -6) rotate(4 {xs[2]} {CY})">{front(xs[2], RED)}</g>'
+# side links pass through the front links
+for i in (1, 3):
+    g += side(xs[i], DARK)
+# over-under: redraw the left arc of the right-hand front links on top
+for i in (4,):
+    g += f'<g clip-path="url(#lc{i})">{front(xs[i], PUR)}</g>'
+g += f'<g clip-path="url(#br)" transform="translate(16 -6) rotate(4 {xs[2]} {CY})"><g clip-path="url(#lc2)">{front(xs[2], RED)}</g></g>'
+# crack sparks at the break
+bx = xs[2]
+g += (f'<path d="M{bx - 6} {CY - H / 2 - 40} L {bx + 6} {CY - H / 2 - 18} M{bx - 26} {CY - H / 2 - 30} L {bx - 12} {CY - H / 2 - 12} M{bx + 26} {CY - H / 2 - 32} L {bx + 14} {CY - H / 2 - 12}"'
+      f' stroke="{RED}" stroke-width="4" stroke-linecap="round"/>'
+      f'<path d="M{bx - 6} {CY + H / 2 + 40} L {bx + 6} {CY + H / 2 + 18} M{bx - 26} {CY + H / 2 + 30} L {bx - 12} {CY + H / 2 + 12}" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>')
+svgl = f"<defs>{clips}</defs>{g}"
+lk = "".join(f'<div class="ln{" weak" if i == 2 else ""}" style="left:{x - 130}px"><b>{t}</b><em>{sub}</em></div>' for i, ((t, sub), x) in enumerate(zip(links, xs)))
 P(
-    "the-weakest-link",
+    "one-weak-link",
     "The protocol stack is deeper than it appears",
     "The chain is only as strong as its weakest link",
     "An agent can use four protocols in one purchase. One stale system anywhere breaks the whole transaction.",
     f"""
-<svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520">
-  {svgl}
-  
-</svg>
+<svg class="abs" style="left:0;top:0" width="1424" height="400" viewBox="0 0 1424 400">{svgl}</svg>
 {lk}
-<div class="why">{icon("triangle-alert", 20)}<div><b>Pricing is API-ready, but inventory syncs every 24 hours</b><em>so the delivery promise is wrong and the agent escalates to a human, or picks a competitor whose system answers.</em></div></div>
+<div class="why">{icon("triangle-alert", 22)}<div><b>Pricing is API-ready, but inventory syncs every 24 hours</b><em>so the delivery promise is wrong, and the agent escalates to a human or picks a supplier whose system answers.</em></div></div>
 """,
     css="""
-.ln{position:absolute;top:300px;width:260px;text-align:center}.ln b{display:block;font-size:26px;color:var(--ink)}.ln em{font-style:normal;font-size:16px;color:var(--mute)}
-.ln.weak b{color:var(--red)}
-.why{position:absolute;left:300px;top:410px;width:824px;display:flex;gap:14px;background:var(--red-bg);border:1px solid var(--red-line);border-radius:16px;padding:16px 20px;color:var(--red)}
-.why svg{flex:none;margin-top:2px}.why b{display:block;font-size:19px;color:var(--ink)}.why em{font-style:normal;font-size:16px;color:var(--body)}
+.ln{position:absolute;top:296px;width:260px;text-align:center}.ln b{display:block;font-size:26px;color:var(--ink)}.ln em{font-style:normal;font-size:18px;color:var(--mute)}
+.ln.weak b,.ln.weak em{color:var(--red);font-weight:700}
+.why{position:absolute;left:262px;top:404px;width:900px;display:flex;gap:14px;background:var(--red-bg);border:1px solid var(--red-line);border-radius:16px;padding:16px 22px;color:var(--red)}
+.why svg{flex:none;margin-top:2px}.why b{display:block;font-size:20px;color:var(--ink)}.why em{font-style:normal;font-size:17px;color:var(--body)}
 """,
 )
 

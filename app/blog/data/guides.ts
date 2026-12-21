@@ -4673,9 +4673,9 @@ const ucpReadinessGuide: BlogGuide = {
       caption: "Quoting must be a workflow, not a document. Illustrative example.",
     },
     {
-      src: `${UCP_READY_IMG}/the-weakest-link.webp`,
+      src: `${UCP_READY_IMG}/one-weak-link.webp`,
       name: "The chain is only as strong as its weakest link",
-      alt: "A chain of catalog via MCP, pricing via UCP, inventory, delivery via A2A and payment via AP2, where the inventory link is broken because it syncs every 24 hours",
+      alt: "A chain of catalog via MCP, pricing via UCP, inventory, delivery via A2A and payment via AP2, interlocked like a real chain, where the inventory link has snapped in two because it syncs every 24 hours",
       caption: "The protocol stack is deeper than it appears. Illustrative example.",
     },
     {
