@@ -1,7 +1,9 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Image from "next/image";
 import { useReducedMotion } from "framer-motion";
+import buyienceIcon from "@/app/icon.png";
 
 type Visual = "alternatives" | "solutions" | "india" | "pricing" | "default";
 
@@ -30,6 +32,19 @@ const INDIA_STEPS = [
   { id: "nego", label: "Negotiated quotes stay with sales" },
   { id: "rails", label: "Local payment rails connected" },
 ] as const;
+
+const COMPETITOR_LOGOS: Record<string, string> = {
+  cloudfy: "/images/alternatives/cloudfy.png",
+  zoho: "/images/alternatives/zoho.png",
+  zoey: "/images/alternatives/zoey.png",
+  storehippo: "/images/alternatives/storehippo.png",
+  sparklayer: "/images/alternatives/sparklayer.png",
+};
+
+function competitorLogo(name: string) {
+  const key = name.toLowerCase().replace(/[^a-z]/g, "");
+  return Object.entries(COMPETITOR_LOGOS).find(([k]) => key.startsWith(k))?.[1];
+}
 
 function competitorInitials(name: string) {
   const parts = name.split(/\s+/).filter(Boolean);
@@ -100,6 +115,7 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
       reduceMotion={reduceMotion}
       competitor={competitor}
       competitorMark={isHub ? "Now" : competitorInitials(competitor)}
+      competitorLogo={isHub ? undefined : competitorLogo(competitor)}
       showPair={visual === "alternatives" || visual === "default"}
       showSolutionsHeader={visual === "solutions"}
       showIndiaHeader={visual === "india"}
@@ -158,6 +174,7 @@ function StepConsole({
   reduceMotion,
   competitor,
   competitorMark,
+  competitorLogo,
   showPair,
   showSolutionsHeader,
   showIndiaHeader,
@@ -170,6 +187,7 @@ function StepConsole({
   reduceMotion: boolean;
   competitor: string;
   competitorMark: string;
+  competitorLogo?: string;
   showPair: boolean;
   showSolutionsHeader: boolean;
   showIndiaHeader: boolean;
@@ -204,7 +222,13 @@ function StepConsole({
           {showPair ? (
             <div className="guide-hero-connect" aria-hidden="true">
               <div className="guide-hero-connect-node">
-                <span className="guide-hero-connect-mark">{competitorMark}</span>
+                {competitorLogo ? (
+                  <span className="guide-hero-connect-mark guide-hero-connect-mark--logo">
+                    <Image src={competitorLogo} alt={competitor} width={28} height={28} className="h-7 w-7 rounded-md object-contain" />
+                  </span>
+                ) : (
+                  <span className="guide-hero-connect-mark">{competitorMark}</span>
+                )}
                 <span className="guide-hero-connect-name">{competitor}</span>
               </div>
               <div className="guide-hero-connect-rail">
@@ -212,7 +236,9 @@ function StepConsole({
                 <span className="guide-hero-connect-pulse" />
               </div>
               <div className="guide-hero-connect-node">
-                <span className="guide-hero-connect-mark guide-hero-connect-mark--nova">N</span>
+                <span className="guide-hero-connect-mark guide-hero-connect-mark--buyience">
+                  <Image src={buyienceIcon} alt="Buyience" width={28} height={28} className="h-7 w-7 object-contain" />
+                </span>
                 <span className="guide-hero-connect-name">Buyience</span>
               </div>
             </div>

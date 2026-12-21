@@ -4117,7 +4117,1211 @@ const manualMarginGuide: BlogGuide = {
   },
 };
 
+const Q2O = "how-distributors-can-automate-quote-to-order-processes-2026-playbook";
+const Q2O_IMG = `/blog/${Q2O}`;
+
+const quoteToOrderGuide: BlogGuide = {
+  seoTitle: "How Distributors Can Automate Quote-to-Order (2026 Playbook) | Buyience",
+  metaDescription:
+    "What manual quote-to-order work really costs distributors, why the chain of handoffs resists manual fixes, and what end-to-end automation from inbox to ERP looks like.",
+  dek: "Where the quote-to-order gap drains hours, margin and deals, why it's hard to fix by hand, and how to automate it from inbound request to booked order.",
+  updatedAt: "2026-12-21",
+  articleSection: "Order Management",
+  tags: ["Quote-to-order", "Order automation", "Distribution"],
+  keywords: [
+    "quote-to-order automation",
+    "quote to order process",
+    "manual order entry",
+    "order processing automation",
+    "straight-through processing",
+    "approval routing",
+    "AI quote generation",
+    "distributor order entry",
+    "ERP order entry",
+    "CSR productivity",
+  ],
+  audience: "Wholesale and industrial distributors, owners, sales and customer service leads",
+  wordCount: 2050,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${Q2O_IMG}/agreed-but-still-typing.webp`,
+      name: "The order is agreed. Someone is still typing it.",
+      alt: "An agreed 100-line purchase order from a plumbing customer being retyped by one person into an ERP sales order, 38 lines in after an hour and a half",
+    },
+    {
+      src: `${Q2O_IMG}/where-the-day-goes.webp`,
+      name: "Most of the working day goes on typing",
+      alt: "Two clock faces: an inside sales rep spending up to 80% of the day quoting and a customer service rep spending at least half the day on order entry and quoting, beside the work they were hired for",
+      caption: "Your salespeople aren't selling. Industry estimates as quoted in the article.",
+    },
+    {
+      src: `${Q2O_IMG}/the-receipt-for-one-order.webp`,
+      name: "The receipt nobody prints for a typed order",
+      alt: "A receipt for manually entering one 100-line PO: 60–90 minutes, $30–100 of labour, 1–2% of entries mistyped at about $75 per error, beside 1 in 20 POs matching first time and 39 in 100 invoices containing errors",
+      caption: "Every order carries a real cost. Industry estimates as quoted in the article.",
+    },
+    {
+      src: `${Q2O_IMG}/first-answer-wins.webp`,
+      name: "The contractor buys from whoever answers first",
+      alt: "A 150-line RFQ racing down two lanes: a competitor's quote reaching the contractor in minutes while your rep is still retyping line 41, and the contractor saying they already ordered elsewhere",
+      caption: "Speed decides who wins the deal. Illustrative example.",
+    },
+    {
+      src: `${Q2O_IMG}/you-cant-hire-your-way-out.webp`,
+      name: "Another CSR for every volume jump stops working",
+      alt: "Five years of rising order volume, each year needing another CSR desk while the stack of margin left per order shrinks, with 40+ minutes of loaded labour per extra order",
+      caption: "The math that used to work is broken. Illustrative example.",
+    },
+    {
+      src: `${Q2O_IMG}/seven-handoffs.webp`,
+      name: "Seven handoffs before an order is booked",
+      alt: "A winding road with seven stops from request to ERP: match part numbers, look up contract price, confirm stock, check configuration, chase approval and key into the ERP, with hazards for wrong parts, stalls and competitors",
+      caption: "Why the process is hard to fix by hand. Illustrative example.",
+    },
+    {
+      src: `${Q2O_IMG}/the-sorting-machine.webp`,
+      name: "Clean orders flow through. People see exceptions.",
+      alt: "Email, PDF, spreadsheet, portal and phone requests feeding a quote-to-order engine that captures, prices and routes them, sending clean orders straight to the ERP and only exceptions to a person",
+      caption: "End-to-end automation. Benchmarks as quoted in the article.",
+    },
+    {
+      src: `${Q2O_IMG}/one-line-from-request-to-delivery.webp`,
+      name: "One line from request to delivery",
+      alt: "A metro map of Buyience: AI Quote Engine with win probability and a margin floor, Digital Sales Room negotiation, order booked without re-keying, orders and inventory, a 24/7 storefront branch and automated follow-ups",
+      caption: "Buyience for distributors. Illustrative example.",
+    },
+    {
+      src: `${Q2O_IMG}/days-not-months.webp`,
+      name: "From signup to selling in days, not months",
+      alt: "Nine month pages of a traditional B2B software project with consultants beside one week with Buyience: sign up with a store ready in under 10 minutes, import products, then selling",
+      caption: "Handling the 'huge project' objection. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "real-cost", label: "The real cost" },
+    { id: "why-hard", label: "Why it's hard to fix" },
+    { id: "end-to-end", label: "End-to-end automation" },
+    { id: "buyience", label: "How Buyience does it" },
+    { id: "objection", label: "Is it a huge project?" },
+    { id: "bottom-line", label: "The bottom line" },
+  ],
+  sideCta: {
+    title: "Stop retyping agreed orders",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Automate quote-to-order end to end",
+    text: "Capture any format, price on your rules, route approvals and book clean orders with no one typing. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quote-to-order terms",
+    about: ["quote-to-order", "straight-through-processing"],
+    mentions: ["approval-routing", "order-entry", "exception-handling"],
+    terms: [
+      { id: "quote-to-order", name: "Quote-to-order", description: "Every step from a customer's price request to a booked order in the ERP." },
+      { id: "straight-through-processing", name: "Straight-through processing", description: "Orders that pass every rule and post to the ERP with no one typing or reviewing them." },
+      { id: "approval-routing", name: "Approval routing", description: "Sending discounts or margins past set thresholds to the right approver automatically, with a logged decision." },
+      { id: "order-entry", name: "Manual order entry", description: "Re-keying an order from an email, PDF or call into the ERP by hand." },
+      { id: "exception-handling", name: "Exception handling", description: "People reviewing only the orders a system flags, such as missing fields or price mismatches." },
+    ],
+  },
+  product: {
+    name: "Buyience",
+    url: "/ai-quote-engine",
+    description:
+      "AI Quote Engine, Digital Sales Room, B2B storefront, order and inventory management and smart automation on one platform, carrying a request from quote to booked order.",
+  },
+};
+
+const MFG2026 = "why-manufacturers-need-a-modern-b2b-ecommerce-platform-in-2026";
+const MFG2026_IMG = `/blog/${MFG2026}`;
+
+const manufacturers2026Guide: BlogGuide = {
+  seoTitle: "Why Manufacturers Need a Modern B2B Ecommerce Platform in 2026 | Buyience",
+  metaDescription:
+    "How B2B buying moved online, what manufacturer buyers now expect from a supplier's portal, why quoting by email loses deals, and what a modern B2B ecommerce platform does.",
+  dek: "Buyers now research, shortlist and order online. What they expect from manufacturers, where the old setup fails, and how to close the gap in weeks.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["B2B ecommerce", "Manufacturers", "Self-service"],
+  keywords: [
+    "B2B ecommerce for manufacturers",
+    "manufacturer ecommerce platform",
+    "B2B buyer expectations",
+    "self-service B2B ordering",
+    "customer-specific pricing",
+    "B2B storefront",
+    "AI quote engine",
+    "digital sales room",
+    "B2B ecommerce 2026",
+    "manufacturer digital sales",
+  ],
+  audience: "Small and mid-sized manufacturers, owners, sales and operations leads",
+  wordCount: 2200,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${MFG2026_IMG}/the-quiet-switch.webp`,
+      name: "Buyers don't complain. They switch.",
+      alt: "Buyers walking from a closed sales desk that says call us for pricing to a competitor's 24/7 portal showing their price, stock and a reorder button, with 44% of buyers willing to switch over a poor digital experience",
+    },
+    {
+      src: `${MFG2026_IMG}/digital-is-the-main-channel.webp`,
+      name: "Digital is now the biggest channel, not a side door",
+      alt: "Two jars showing digital channels rising from 45% to 56% of US B2B revenue, a staircase of US B2B ecommerce sales from $2.297 trillion in 2024 to over $3 trillion by 2028, and manufacturing taking about one in four B2B ecommerce dollars",
+      caption: "The market has already moved. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/four-in-five-arent-ready.webp`,
+      name: "Four in five sellers aren't ready. That's your head start.",
+      alt: "Five sellers on a starting line where only one is in position to sell online and the others are still on spreadsheets, phone orders, email quotes or waiting until next year, with 20% feeling prepared",
+      caption: "The opening most manufacturers miss. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/the-shortlist-before-the-call.webp`,
+      name: "Off the shortlist means out of the deal",
+      alt: "A buying journey 60% complete before the first call to a vendor, beside a buyer's clipboard shortlist of four suppliers with online prices and portals and a crossed-out supplier that only says call for a quote",
+      caption: "They've decided before they call. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/big-orders-without-a-call.webp`,
+      name: "A $50,000 order, placed without a phone call",
+      alt: "A self-service checkout for a $51,168 maintenance order with contract discount and Net 30 terms, a silent sales phone, and figures showing 97% of buyers would self-serve purchases over $50,000",
+      caption: "They want to buy big without talking to you. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/their-price-their-stock-their-terms.webp`,
+      name: "Their price, their stock, their terms, without asking",
+      alt: "A logged-in buyer's product page showing their contract and volume prices, 340 in stock at a named warehouse, Net 30 terms, one-click reorder, order history, invoices and delivery tracking",
+      caption: "What buyers expect when they log in. Illustrative example.",
+    },
+    {
+      src: `${MFG2026_IMG}/data-on-four-islands.webp`,
+      name: "Four systems and nobody has the full picture",
+      alt: "Customer history in email, pricing in spreadsheets, orders in accounting and inventory in another system shown as separate islands around a rep saying let me check and get back to you, beside 2–3 day quotes and pricing by feel",
+      caption: "Why the old setup fails. Illustrative example.",
+    },
+    {
+      src: `${MFG2026_IMG}/ai-builds-the-shortlist.webp`,
+      name: "The buyer asks an AI. Can it find your prices?",
+      alt: "An AI assistant comparing three suppliers that publish prices and stock while skipping one with no public pricing, beside 89% of buyers using generative AI for research, 95% considering AI in the purchase and 62% pushed to pick AI solutions",
+      caption: "AI is part of the buying decision. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/one-platform-around-the-factory.webp`,
+      name: "Quoting, selling and stock, wired into one platform",
+      alt: "A manufacturing business connected to Buyience Nova Core modules: AI Quote Engine, Digital Sales Room, B2B storefront, orders and inventory, and smart automation, with a store ready in under 10 minutes",
+      caption: "Buyience Nova Core for manufacturers. Turnaround as stated by Buyience in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/the-cost-of-waiting.webp`,
+      name: "Every quarter you wait, the gap gets more expensive",
+      alt: "An hourglass running down beside four costs of waiting: slower sales cycles, rising cost of sales, lost deals and customers who switch without saying why",
+      caption: "The cost of waiting. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "market", label: "The market has moved" },
+    { id: "buyers", label: "Why buyers changed" },
+    { id: "modern", label: "What modern means" },
+    { id: "ai", label: "AI in the buying decision" },
+    { id: "buyience", label: "How Buyience does it" },
+    { id: "implementation", label: "Implementation time" },
+    { id: "cost-of-waiting", label: "The cost of waiting" },
+  ],
+  sideCta: {
+    title: "Be the easiest supplier to buy from",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Give your buyers a modern way to order",
+    text: "Contract prices, live stock, AI-priced quotes and a 24/7 storefront on one platform. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B ecommerce terms",
+    about: ["b2b-ecommerce", "self-service-ordering"],
+    mentions: ["customer-specific-pricing", "buying-committee", "shortlist"],
+    terms: [
+      { id: "b2b-ecommerce", name: "B2B ecommerce", description: "Selling to business buyers through an online storefront or portal instead of only by phone, email or reps." },
+      { id: "self-service-ordering", name: "Self-service ordering", description: "Buyers finding products, seeing their prices and placing or repeating orders without contacting sales." },
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Each account's contract, tier and volume prices shown to that buyer when they log in." },
+      { id: "buying-committee", name: "Buying committee", description: "The group of people at a customer who research, approve and place a purchase." },
+      { id: "shortlist", name: "Vendor shortlist", description: "The few suppliers a buyer compares before contacting anyone, and usually buys from." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "An AI-powered B2B sales platform bringing quoting, negotiation, a self-service storefront, ordering and inventory into one place for small and mid-sized manufacturers.",
+  },
+};
+
+const AIQ_REAL = "ai-quote-generation-in-b2b-what-is-real-vs-marketing";
+const AIQ_REAL_IMG = `/blog/${AIQ_REAL}`;
+
+const aiQuoteRealityGuide: BlogGuide = {
+  seoTitle: "AI Quote Generation in B2B: What's Real vs Marketing | Buyience",
+  metaDescription:
+    "Which AI quoting capabilities are production-ready, why data quality matters more than the model, the three maturity levels, and what to ask vendors before you buy.",
+  dek: "Document parsing is real; price optimisation is mostly aspirational. Why the data layer decides whether AI quotes are right, and how to evaluate vendors.",
+  updatedAt: "2026-12-21",
+  articleSection: "AI Quoting",
+  tags: ["AI quoting", "Data quality", "Buying guide"],
+  keywords: [
+    "AI quote generation",
+    "AI quoting software",
+    "B2B quoting AI",
+    "AI CPQ",
+    "RFQ parsing",
+    "price optimisation",
+    "quoting data quality",
+    "AI quoting maturity",
+    "evaluate AI quoting software",
+    "commerce data layer",
+  ],
+  audience: "B2B sales, commercial operations and IT leaders evaluating AI quoting software",
+  wordCount: 2300,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${AIQ_REAL_IMG}/quote-on-a-cracked-foundation.webp`,
+      name: "Smart AI on messy data is confidently wrong",
+      alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on a cracked, sinking stone foundation whose four stones are a price sheet updated yesterday, an ERP sync not run yet, terms renegotiated in an email and hours-old stock",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/the-reality-ruler.webp`,
+      name: "Four claims, measured against what ships",
+      alt: "A ruler from mostly aspirational to production-ready with four AI quoting claims pinned on it: price optimisation near aspirational, configuration help and workflow routing in the middle, and document parsing near production-ready",
+      caption: "What AI actually does in quoting today. Illustrative positioning.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/rfq-to-structured-lines.webp`,
+      name: "A messy RFQ becomes clean quote lines in seconds",
+      alt: "An informal forwarded RFQ email with highlighted quantities, products, a need-by date and delivery site turned into a draft quote with matched SKUs and match confidence",
+      caption: "Document parsing is where AI is proven. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/four-pillars-of-a-quote.webp`,
+      name: "Every quote stands on four kinds of data",
+      alt: "A quote drawn as a temple roof on four pillars, product, pricing, inventory and terms, each sitting on a different system: PIM or ERP, spreadsheets and rep memory, a WMS synced hours ago, and CRM or an email thread",
+      caption: "The data problem nobody wants to talk about. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/quoting-from-a-stale-snapshot.webp`,
+      name: "The AI quoted at 10:15 from a picture taken at 2:00",
+      alt: "A timeline where terms change last week and the price sheet changes yesterday, but the 02:00 nightly sync still holds the old price and terms, so the 10:15 AI quote uses a stale snapshot that is wrong at fulfilment",
+      caption: "Why fast isn't the same as right. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/the-maturity-mountain.webp`,
+      name: "Sold the summit, stuck at base camp",
+      alt: "A mountain with three camps: Level 1 AI on fragmented data at base camp where most implementations are, Level 2 AI on integrated data limited by sync lag, and Level 3 AI native to the commerce data layer at the summit that marketing describes",
+      caption: "The three levels of AI quoting maturity. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/explain-this-price.webp`,
+      name: "Ask the vendor to explain one price, line by line",
+      alt: "Five evaluation questions beside a quote line whose decision path shows the list price source, contract tier, margin against floor, live stock and a rule to flag missing contract rates instead of falling back to list price",
+      caption: "What to evaluate when buying AI quoting. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/jigsaw-loose-or-snapped.webp`,
+      name: "Assemble from four systems, or resolve in one",
+      alt: "Four loose jigsaw pieces for product, pricing, stock and terms, each from a different system with a different timestamp, beside the same four pieces snapped together in Buyience Nova Core with everything live at 10:15",
+      caption: "Where this connects to platform architecture. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/is-your-data-ready.webp`,
+      name: "Is your data ready for AI quoting?",
+      alt: "A readiness gauge between fix data first and AI-ready, with five ready signals such as structured customer pricing and live stock on one side and five warning signs such as spreadsheet pricing and stock confirmed after quoting on the other",
+      caption: "The readiness assessment. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-ai-does", label: "What AI actually does" },
+    { id: "data-problem", label: "The data problem" },
+    { id: "maturity", label: "Three maturity levels" },
+    { id: "evaluate", label: "What to evaluate" },
+    { id: "architecture", label: "Platform architecture" },
+    { id: "readiness", label: "Readiness check" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote from live data, not snapshots",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "AI quoting that resolves against live data",
+    text: "Customer pricing, multi-warehouse stock, contract terms and approvals in one platform, with every quoted price traceable. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "AI quoting terms",
+    about: ["ai-quoting", "commerce-data-layer"],
+    mentions: ["document-parsing", "sync-latency", "fallback-behaviour"],
+    terms: [
+      { id: "ai-quoting", name: "AI quoting", description: "Using AI to parse requests, suggest configurations or prices and route quotes for approval." },
+      { id: "commerce-data-layer", name: "Commerce data layer", description: "One platform that owns pricing, inventory, customer terms and approval rules as live, structured data." },
+      { id: "document-parsing", name: "Document parsing", description: "Reading RFQs from emails, PDFs and spreadsheets into structured products, quantities and dates." },
+      { id: "sync-latency", name: "Sync latency", description: "The gap between a change in a source system and when a connected system sees it." },
+      { id: "fallback-behaviour", name: "Fallback behaviour", description: "What a quoting system does when data is missing: guess, flag for review or block the quote." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/ai-quote-engine",
+    description:
+      "The AI Quote Engine resolves quotes against native, real-time customer pricing, multi-warehouse inventory, contract terms and approval rules in a single transaction.",
+  },
+};
+
+const COMPOSABLE_DG = "composable-commerce-for-b2b-a-decision-guide";
+const COMPOSABLE_DG_IMG = `/blog/${COMPOSABLE_DG}`;
+
+const composableDecisionGuide: BlogGuide = {
+  seoTitle: "Composable Commerce for B2B: A Decision Guide (2026) | Buyience",
+  metaDescription:
+    "Why B2B composability has to reach the workflow layer, where composable stacks break down for quoting, pricing and approvals, and a framework for choosing one.",
+  dek: "Composing services is the easy part. In B2B, the quote still moves between them by hand unless the workflow itself is composed.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["Composable commerce", "MACH", "Decision guide"],
+  keywords: [
+    "composable commerce B2B",
+    "composable commerce decision guide",
+    "MACH architecture B2B",
+    "workflow composability",
+    "headless vs composable commerce",
+    "B2B commerce architecture",
+    "composable quoting",
+    "orchestration cost",
+    "composable commerce readiness",
+    "B2B approval workflows",
+  ],
+  audience: "B2B ecommerce, IT and commercial operations leaders choosing a composable commerce stack",
+  wordCount: 2450,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${COMPOSABLE_DG_IMG}/rep-walking-between-services.webp`,
+      name: "Modular services, a rep running between them",
+      alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, joined only by dotted lines to a road, where a sales rep walks from stop to stop carrying a quote that is still being assembled by hand",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/checkout-or-negotiation-table.webp`,
+      name: "B2C is a checkout. B2B is a negotiation.",
+      alt: "A straight B2C path of browse, cart and checkout beside a negotiation table where buyer and seller pass quote versions, configuration options, Net 45 terms, an approval and stock from two warehouses back and forth",
+      caption: "Why B2B composability is different. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/floors-without-stairs.webp`,
+      name: "Most stacks build the floors and skip the stairs",
+      alt: "A building cross-section with an infrastructure foundation, two floors of service rooms such as pricing, catalog, inventory and approvals, and dashed missing stairs on the side labelled workflows, with a rep stuck on one floor holding a quote",
+      caption: "Infrastructure, services and workflows. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/a-price-without-context.webp`,
+      name: "The pricing service doesn't know who's asking",
+      alt: "A vending machine labelled pricing service dispensing a list-price ticket while a rep asks about this customer, surrounded by sticky notes for the contract tier, stock in two warehouses, the margin floor and agreed payment terms",
+      caption: "Pricing that's composable but not contextual. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/approval-without-the-reasons.webp`,
+      name: "The approver gets the quote, not the reasons",
+      alt: "A phone approval request for a quote at 18% off with unanswered questions about the reason, stock, margin and customer history, beside a chat thread where finance and the rep take two days to gather that context",
+      caption: "Approvals that are composable but not connected. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/the-revision-loop.webp`,
+      name: "Checking stock after the quote sends it round again",
+      alt: "A loop from quote built to sent for approval, approved, stock checked, allocation changed and revise, with the quote on its third version in the middle and the order only reached after leaving the loop",
+      caption: "Inventory checked after the quote. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/connection-is-not-composition.webp`,
+      name: "Connection is not composition",
+      alt: "A switchboard where pricing, stock, terms, approvals, CRM and ERP are tangled together by cables, beside a musical score where pricing, stock, terms and approvals each play their note in the same beat",
+      caption: "Integration vs workflow composability. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/the-orchestration-iceberg.webp`,
+      name: "Licence savings float. Orchestration sits underneath.",
+      alt: "An iceberg with licence savings above the waterline and, below it, middleware between pricing and stock, sync jobs and retries, approval glue in email and Slack, rework when a pricing rule changes and months of build before a quote works",
+      caption: "Total cost of orchestration. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/deployed-separately-resolved-together.webp`,
+      name: "Deployed separately, resolved together",
+      alt: "Four meshing gears for pricing, stock, terms and approvals inside one Buyience Nova Core housing connected to a storefront and an ERP, producing a quote resolved in one transaction with customer price, stock, terms and margin",
+      caption: "Where this connects to platform architecture. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/blueprint-or-napkin.webp`,
+      name: "Compose from a blueprint, not a napkin",
+      alt: "A blueprint of a documented workflow from request to price, stock, approval and order with four ready signals, beside a napkin sketch of tangled lines with four not-ready signs such as steps that vary by rep",
+      caption: "The readiness assessment. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-different", label: "Why B2B is different" },
+    { id: "three-layers", label: "Three composability layers" },
+    { id: "breakdown", label: "Where it breaks down" },
+    { id: "framework", label: "Decision framework" },
+    { id: "architecture", label: "Platform architecture" },
+    { id: "readiness", label: "Readiness check" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Compose the workflow, not just the services",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "B2B workflows that resolve in one transaction",
+    text: "API-addressable pricing, multi-warehouse inventory, customer terms and approvals on one data layer, ready for any frontend or ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Composable commerce terms",
+    about: ["composable-commerce", "workflow-composability"],
+    mentions: ["mach", "orchestration", "co-resolution"],
+    terms: [
+      { id: "composable-commerce", name: "Composable commerce", description: "Building commerce from independent, API-connected services instead of one monolithic platform." },
+      { id: "workflow-composability", name: "Workflow composability", description: "Being able to configure the sequence, logic and data flow of a commercial workflow, not just the services it calls." },
+      { id: "mach", name: "MACH", description: "Microservices, API-first, cloud-native and headless: the principles behind composable commerce." },
+      { id: "orchestration", name: "Orchestration", description: "The work of making separately deployed services behave as one coherent business process." },
+      { id: "co-resolution", name: "Co-resolution", description: "Evaluating pricing, inventory, customer terms and approval rules together in one transaction." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/platform-overview",
+    description:
+      "Nova Core keeps pricing, real-time multi-warehouse inventory, customer-specific terms and workflow-based approvals on a unified data layer, with every service available through APIs.",
+  },
+};
+
+const UCP_READY = "the-universal-commerce-protocol-is-here.-most-b2b-platforms-aren-t-ready-for-it";
+const UCP_READY_IMG = `/blog/${UCP_READY}`;
+
+const ucpReadinessGuide: BlogGuide = {
+  seoTitle: "The Universal Commerce Protocol Is Here. Is Your B2B Platform Ready? | Buyience",
+  metaDescription:
+    "What Google and Shopify's Universal Commerce Protocol asks of a B2B backend: API pricing, real-time available-to-promise stock, quoting as a workflow and structured product data.",
+  dek: "UCP gives AI agents a shared way to discover, price, quote and order. Most B2B backends can't yet answer what those agents ask.",
+  updatedAt: "2026-12-21",
+  articleSection: "Agentic Commerce",
+  tags: ["Agentic commerce", "UCP", "Platform readiness"],
+  keywords: [
+    "Universal Commerce Protocol",
+    "UCP B2B",
+    "agentic commerce B2B",
+    "agent-ready commerce platform",
+    "AI procurement agents",
+    "MCP A2A AP2",
+    "available to promise inventory",
+    "API-first pricing",
+    "MACH architecture agentic commerce",
+    "B2B quoting workflow",
+  ],
+  audience: "B2B wholesalers, distributors and manufacturers assessing platform readiness for AI agent buying",
+  wordCount: 2650,
+  timeRequired: "PT13M",
+  images: [
+    {
+      src: `${UCP_READY_IMG}/the-verbs-and-the-sentences.webp`,
+      name: "UCP defines the verbs. You write the sentences.",
+      alt: "An AI agent with word magnets for the protocol verbs discover, price, quote and order, and below them the backend's words completing the sentence: quote 500 M8 hex bolts at tier B price from Pune by Friday on Net 45 within margin",
+    },
+    {
+      src: `${UCP_READY_IMG}/running-shoes-are-the-easy-case.webp`,
+      name: "Running shoes are the easy case",
+      alt: "A shopping assistant chat that buys running shoes in one step beside a procurement agent asking for 12,000 bolts across three warehouses with contract pricing, volume discount, Net 45 and an approval chain, answered by a rep promising to check with finance while the agent moves on",
+      caption: "The B2B readiness problem. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/built-for-humans-clicking-forms.webp`,
+      name: "Most B2B backends were built for people clicking forms",
+      alt: "An AI agent sending a structured price request at a request-a-quote web form with an I'm not a robot checkbox and a promise that a sales rep will email within two business days, with no endpoint to answer",
+      caption: "The readiness gap. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/one-query-four-systems.webp`,
+      name: "One agent query hits four systems at once",
+      alt: "A JSON agent request for customer, SKU, quantity, delivery address, date and specification, with coloured lines to pricing, inventory, the quote workflow and product data, each returning its answer",
+      caption: "What UCP requires from a B2B stack. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/agents-dont-read-pdfs.webp`,
+      name: "Agents don't read PDFs",
+      alt: "A PDF quotation attached to an email rejected by an AI agent, which instead reads a live quote object with id, version, line, terms, an auto-approve rule and states from requested to ordered",
+      caption: "Quoting must be a workflow, not a document. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/one-weak-link.webp`,
+      name: "The chain is only as strong as its weakest link",
+      alt: "A chain of catalog via MCP, pricing via UCP, inventory, delivery via A2A and payment via AP2, interlocked like a real chain, where the inventory link has snapped in two because it syncs every 24 hours",
+      caption: "The protocol stack is deeper than it appears. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/approvals-need-a-gate.webp`,
+      name: "Approvals need a gate, not an inbox",
+      alt: "A toll gate set at a margin of at least 18% that lets quotes with 19% and 22% margin through automatically while a quote at 12% is diverted to finance with the reasons attached, replacing approval by email",
+      caption: "Approvals with a programmatic interface. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/on-hand-isnt-available.webp`,
+      name: "On hand isn't available to promise",
+      alt: "A warehouse shelf of 480 units where 180 are reserved, 80 in transit and 40 damaged, leaving 180 available to promise",
+      caption: "Inventory that accounts for allocation. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/already-wired-for-agents.webp`,
+      name: "UCP asks for what good architecture already has",
+      alt: "A Buyience Nova Core power strip with sockets for customer pricing, multi-warehouse stock, quote workflow, structured catalog and approval rules, with agents plugged in via UCP and MCP",
+      caption: "Where Buyience fits. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/a-node-not-a-destination.webp`,
+      name: "Be a node on the network, not a destination",
+      alt: "A network of buyer, logistics and payment agents and suppliers connected to an agent-ready platform node, beside an isolated store with a humans-only sign that a person has to click through",
+      caption: "The window is open, but it won't stay open. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "readiness", label: "The B2B readiness problem" },
+    { id: "requirements", label: "What UCP requires" },
+    { id: "protocol-stack", label: "The protocol stack" },
+    { id: "fall-short", label: "Where platforms fall short" },
+    { id: "platform-decisions", label: "Platform decisions now" },
+    { id: "window", label: "The window" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Get your backend agent-ready",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A B2B backend agents can actually talk to",
+    text: "Real-time customer pricing, multi-warehouse availability, quoting as a workflow and API access to every capability. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Agentic commerce terms",
+    about: ["ucp", "agent-ready"],
+    mentions: ["mcp", "a2a", "ap2", "atp"],
+    terms: [
+      { id: "ucp", name: "Universal Commerce Protocol (UCP)", description: "An open standard from Google and Shopify for how AI agents discover merchants, negotiate, build carts and check out." },
+      { id: "agent-ready", name: "Agent-ready", description: "A commerce backend that answers AI agent queries with structured, real-time data and no manual steps for routine transactions." },
+      { id: "mcp", name: "Model Context Protocol (MCP)", description: "A protocol for connecting AI agents to external tools and data sources." },
+      { id: "a2a", name: "Agent2Agent (A2A)", description: "A protocol that lets AI agents coordinate with one another, for example a buyer's agent and a logistics agent." },
+      { id: "ap2", name: "Agent Payments Protocol (AP2)", description: "A protocol for securely authorising payments made by AI agents." },
+      { id: "atp", name: "Available to promise (ATP)", description: "Stock you can commit to an order after reservations, in-transit and held stock are taken out." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/platform-overview",
+    description:
+      "Nova Core is built on MACH principles, with real-time customer pricing, multi-warehouse inventory, AI-assisted quoting workflows and an API for every capability.",
+  },
+};
+
+const ERP_FAIL = "why-most-b2b-erp-integrations-fail";
+const ERP_FAIL_IMG = `/blog/${ERP_FAIL}`;
+
+const erpIntegrationsFailGuide: BlogGuide = {
+  seoTitle: "Why Most B2B ERP Integrations Fail (and How to Avoid It) | Buyience",
+  metaDescription:
+    "B2B ERP integrations fail on scope, not tools: ERP overloaded with real-time requests, split pricing ownership and point-to-point wiring. How to fix it with architecture first.",
+  dek: "Integration isn't the problem. Scope is. Give every system one job before you connect anything.",
+  updatedAt: "2026-12-21",
+  articleSection: "Integrations",
+  tags: ["ERP integration", "Architecture", "Workflows"],
+  keywords: [
+    "B2B ERP integration challenges",
+    "why ERP integrations fail",
+    "ERP ecommerce integration",
+    "ERP bottleneck",
+    "point-to-point integration",
+    "workflow layer",
+    "system ownership",
+    "B2B integration architecture",
+    "ERP real-time dependency",
+    "avoid ERP integration failure",
+  ],
+  audience: "B2B operations, IT and ecommerce leaders planning or fixing an ERP integration",
+  wordCount: 1050,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${ERP_FAIL_IMG}/connected-but-leaking.webp`,
+      name: "The connection works. The plumbing doesn't.",
+      alt: "A pipe from ecommerce to ERP with a perfect purple integration joint marked connected, while cracks upstream leak pricing in spreadsheets, approvals in email and no owner for the rules into a puddle and a bucket",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/everything-through-erp.webp`,
+      name: "When everything goes through ERP, ERP jams",
+      alt: "A funnel filled with storefront, CRM, pricing engine, reorders, quotes, stock checks, approvals, order sync and customer data requests all squeezing through one narrow ERP neck while everything else waits",
+      caption: "Why ERP integrations are so critical. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/a-price-with-three-owners.webp`,
+      name: "Pricing split three ways has no owner",
+      alt: "Three price tags for the same M8 hex bolt for Delta Fab: ERP says ₹1,240, ecommerce says ₹1,190 and the spreadsheet says ₹1,265",
+      caption: "No clear ownership of logic. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/every-click-waits-for-erp.webp`,
+      name: "Every click waits for ERP",
+      alt: "A storefront product page stuck loading the buyer's price and stock with a greyed-out add to cart button, waiting on an ERP server that answers 8 seconds later while also running month-end",
+      caption: "Real-time dependency on ERP. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/point-to-point-spaghetti.webp`,
+      name: "Every new system adds more wires to untangle",
+      alt: "A tangle of 16 coloured point-to-point connections between ERP, storefront, CRM, pricing, WMS, quoting, accounting, marketplace and reorders",
+      caption: "Fragile point-to-point integrations. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/one-job-per-system.webp`,
+      name: "Give every system one job",
+      alt: "A restaurant in three parts: a pantry for ERP holding inventory, orders and financial data, a chef for the workflow layer applying pricing, approvals and reordering rules, and front of house for ecommerce serving the buyer",
+      caption: "What successful ERP integrations do differently. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/a-tower-of-patches.webp`,
+      name: "Failed integrations pile up as patches",
+      alt: "A tower of workaround blocks such as custom sync script, manual price fix, retry job, email approval and hotfix, with one block being pulled out by someone asking to add one more tier, beside delays, operational load and technical debt",
+      caption: "The hidden cost of failed ERP integrations. Illustrative example.",
+    },
+    {
+      src: `${ERP_FAIL_IMG}/plan-before-pipes.webp`,
+      name: "Draw the plan before you lay the pipes",
+      alt: "A blueprint with ecommerce for experience, a workflow layer for logic and ERP for data and four planning steps, beside a person standing on a stack of pipes asking where pricing lives",
+      caption: "How to avoid ERP integration failure. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-critical", label: "Why ERP integrations matter" },
+    { id: "challenges", label: "Top challenges" },
+    { id: "why-fail", label: "Why they fail" },
+    { id: "what-works", label: "What works instead" },
+    { id: "hidden-cost", label: "The hidden cost" },
+    { id: "avoid", label: "How to avoid failure" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Keep ERP for data, not every click",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A workflow layer that works with your ERP",
+    text: "Customer pricing, quoting, approvals and reorders run in Buyience and sync with your ERP, so buyers never wait on it. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "ERP integration terms",
+    about: ["erp-integration", "workflow-layer"],
+    mentions: ["point-to-point", "system-ownership"],
+    terms: [
+      { id: "erp-integration", name: "ERP integration", description: "Connecting an ERP with ecommerce, CRM, pricing and other tools so data moves between them." },
+      { id: "workflow-layer", name: "Workflow layer", description: "A layer between ERP and ecommerce that runs pricing, approvals and reordering logic." },
+      { id: "point-to-point", name: "Point-to-point integration", description: "Each system wired directly to the others, which couples them tightly and makes change risky." },
+      { id: "system-ownership", name: "System ownership", description: "A clear decision about which system is the source of truth for each piece of data or logic." },
+    ],
+  },
+  product: {
+    name: "Buyience integrations",
+    url: "/integrations",
+    description:
+      "Buyience runs B2B pricing, quoting, approvals and reorders in its own workflow layer and syncs orders, stock and customers with your ERP.",
+  },
+};
+
+const HEADLESS_COST = "the-real-cost-of-headless-commerce-for-b2b-companies";
+const HEADLESS_COST_IMG = `/blog/${HEADLESS_COST}`;
+
+const headlessCostGuide: BlogGuide = {
+  seoTitle: "The Real Cost of Headless Commerce for B2B Companies | Buyience",
+  metaDescription:
+    "Headless commerce costs B2B teams far more than the build: integrations, custom pricing and approval logic, developer time, maintenance and latency. When it pays off and how to plan for it.",
+  dek: "Headless shifts complexity, it doesn't remove it. Here's what B2B teams end up paying for, and the layer that keeps the cost in check.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["Headless commerce", "Architecture", "Total cost"],
+  keywords: [
+    "headless commerce cost",
+    "headless commerce B2B",
+    "hidden costs of headless commerce",
+    "headless vs traditional commerce",
+    "is headless commerce worth it",
+    "workflow orchestration",
+    "composable commerce cost",
+    "B2B commerce architecture",
+    "headless ERP integration",
+    "developer dependency",
+  ],
+  audience: "B2B ecommerce, IT and operations leaders weighing or running a headless build",
+  wordCount: 1250,
+  timeRequired: "PT7M",
+  images: [
+    {
+      src: `${HEADLESS_COST_IMG}/the-body-without-the-engine.webp`,
+      name: "Headless buys you the body, not the engine",
+      alt: "A shiny car body labelled headless frontend on a workshop hoist with no engine, while tags for pricing logic, approvals, reordering and ERP sync lie on the floor and a person asks who builds the engine",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/the-first-tag-of-many.webp`,
+      name: "The build quote is the first price tag of many",
+      alt: "A large initial build price tag with a string of smaller tags behind it for ERP integration, workflow logic, maintenance, hosting and developer time, marked not on the proposal",
+      caption: "What headless commerce cost includes. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/buns-with-an-empty-middle.webp`,
+      name: "Headless without a workflow layer is a burger with no patty",
+      alt: "A burger whose top bun is the headless frontend and bottom bun the ERP, with an empty dashed space where the workflow layer should be and pricing, approvals and reordering spilling out into custom code, the ERP and extra services",
+      caption: "The missing workflow layer. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/a-pricing-tweak-waits-for-a-sprint.webp`,
+      name: "Even a pricing tweak waits for a sprint",
+      alt: "A sprint board where a ticket to change the tier B discount from 8% to 10% sits in development waiting for a developer, about three sprints for one number",
+      caption: "Hidden cost: developer dependency. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/more-services-more-hops.webp`,
+      name: "More services, more hops",
+      alt: "A price request hopping across stepping stones from storefront through API gateway, pricing service, ERP and inventory, adding 40, 180, 900 and 250 ms so the buyer waits about 1.4 seconds",
+      caption: "Hidden cost: performance tradeoffs. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/where-headless-fits.webp`,
+      name: "Headless fits some B2B teams, and hurts others",
+      alt: "A signpost with a green sign for when headless makes sense, such as strong development resources and well defined workflows, and a red sign for when it becomes a problem, such as fragmented pricing and an overloaded ERP",
+      caption: "When headless makes sense for B2B. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/full-burger-workflow-layer.webp`,
+      name: "Put the workflow layer back in the middle",
+      alt: "A complete burger with the headless frontend as the top bun for experience, a purple workflow layer patty for pricing, approvals and reordering logic, and the ERP as the bottom bun for data",
+      caption: "Headless plus workflow orchestration. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_COST_IMG}/five-questions-before-headless.webp`,
+      name: "Five questions to answer before going headless",
+      alt: "A corkboard with five sticky notes: where will pricing logic live, how will workflows be handled, how many integrations, what depends on developers and what happens when requirements change",
+      caption: "How to evaluate the true cost of headless. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-cost-includes", label: "What the cost includes" },
+    { id: "missing-layer", label: "The missing workflow layer" },
+    { id: "hidden-costs", label: "Hidden costs" },
+    { id: "cost-comparison", label: "Headless vs traditional" },
+    { id: "when-it-fits", label: "When headless fits" },
+    { id: "right-approach", label: "The right approach" },
+    { id: "evaluate", label: "How to evaluate the cost" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Give headless the logic it's missing",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "The workflow layer for headless B2B",
+    text: "Buyience runs customer pricing, quotes, approvals and reorders, and connects to your ERP and frontend, so rule changes don't wait for a sprint. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Headless commerce terms",
+    about: ["headless-commerce", "workflow-orchestration"],
+    mentions: ["composable-architecture", "technical-debt"],
+    terms: [
+      { id: "headless-commerce", name: "Headless commerce", description: "An architecture where the storefront frontend is separated from the commerce backend and talks to it through APIs." },
+      { id: "workflow-orchestration", name: "Workflow orchestration", description: "A dedicated layer that runs business logic such as pricing, approvals and reordering across systems." },
+      { id: "composable-architecture", name: "Composable architecture", description: "Building a commerce stack from separate best-of-breed services joined by APIs." },
+      { id: "technical-debt", name: "Technical debt", description: "The growing cost of workarounds and custom code that make every later change slower and riskier." },
+    ],
+  },
+  product: {
+    name: "Buyience platform",
+    url: "/platform-overview",
+    description:
+      "Buyience is a B2B commerce workflow layer for customer pricing, quoting, approvals and reorders that connects to your ERP and storefront.",
+  },
+};
+
+const ERP_VS_COMMERCE = "erp-first-vs-commerce-first-architecture-in-b2b-what-actually-works";
+const ERP_VS_COMMERCE_IMG = `/blog/${ERP_VS_COMMERCE}`;
+
+const erpVsCommerceGuide: BlogGuide = {
+  seoTitle: "ERP-First vs Commerce-First Architecture in B2B: What Works | Buyience",
+  metaDescription:
+    "ERP-first slows buyers down and commerce-first hardcodes logic. Why both fail in B2B and how a distributed architecture with a workflow layer gives each system one job.",
+  dek: "Both approaches fail the same way: one system is made to own work it wasn't built for. Give each system one job instead.",
+  updatedAt: "2026-12-21",
+  articleSection: "Integrations",
+  tags: ["ERP integration", "Architecture", "Workflows"],
+  keywords: [
+    "ERP-first architecture",
+    "commerce-first architecture",
+    "ERP ecommerce integration",
+    "B2B ecommerce architecture",
+    "distributed architecture",
+    "workflow layer",
+    "ERP bottleneck",
+    "workflow-centric architecture",
+    "B2B system ownership",
+    "ERP vs ecommerce",
+  ],
+  audience: "B2B IT, ecommerce and operations leaders choosing or fixing how ERP and ecommerce work together",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/tug-of-war-over-workflows.webp`,
+      name: "Both sides pull, and the workflows tear",
+      alt: "A tug-of-war between an ERP-first team and a commerce-first team pulling on a cracked crate of workflows holding pricing logic, quote approvals and reordering",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/one-tool-every-blade.webp`,
+      name: "One system can't be every tool",
+      alt: "A pocket knife labelled one system with every blade out: inventory, orders and financial records marked built for it, and pricing rules, storefront UI and approvals marked forced into it",
+      caption: "The real issue. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/one-window-drive-through.webp`,
+      name: "Every request queues at one ERP window",
+      alt: "A queue of cars labelled price check, stock lookup, quote, reorder and mobile app waiting at a single ERP drive-through window that takes 8 seconds per price while also running month-end close",
+      caption: "Why ERP-first breaks at scale. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/the-shop-that-runs-the-back-office.webp`,
+      name: "The storefront ends up running the back office",
+      alt: "A shop labelled commerce platform with a neat storefront and a back room where a person props up a leaning stack of boxes: pricing code, approval code, customer rules, a copy of ERP prices and product logic, with a note that ERP says tier B is 10% but the copy says 8%",
+      caption: "Why commerce-first also fails. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/parcels-with-no-door.webp`,
+      name: "So where do the workflows go?",
+      alt: "A stack of parcels for pricing logic, quote approvals, reordering and customer rules marked deliver to: ? between an ERP door noted not built for dynamic workflows and an ecommerce door noted shouldn't own operational logic",
+      caption: "Misplaced ownership of workflows. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/three-legs-hold-the-weight.webp`,
+      name: "Three legs hold the weight. One can't.",
+      alt: "A sturdy three-legged stool holding your B2B operations on legs for ERP (data), the workflow layer (pricing, approvals, reordering) and ecommerce (buyer experience), beside a one-legged stool that has tipped over",
+      caption: "What actually works: a distributed architecture. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/five-warning-lights.webp`,
+      name: "Five warning lights it's time to rethink",
+      alt: "A car dashboard with ERP load and developer hours dials in the red and five warning lights: ERP slows the storefront, logic lives in ecommerce, prices differ by system, integrations keep failing and scaling needs more developers",
+      caption: "When to rethink your architecture. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/orbit-the-workflows.webp`,
+      name: "Stop orbiting a system. Orbit the workflows.",
+      alt: "Two orreries: in the old system-centric model pricing, storefront, approvals and a mobile app orbit ERP; in the new workflow-centric model ERP, ecommerce, CRM and the sales team orbit workflows",
+      caption: "From system-centric to workflow-centric. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "real-issue", label: "The real issue" },
+    { id: "comparison", label: "At a glance" },
+    { id: "erp-first", label: "Why ERP-first breaks" },
+    { id: "commerce-first", label: "Why commerce-first fails" },
+    { id: "core-problem", label: "The core problem" },
+    { id: "what-works", label: "What actually works" },
+    { id: "rethink", label: "When to rethink" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Give each system one job",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "The workflow layer between ERP and ecommerce",
+    text: "Buyience runs customer pricing, quotes, approvals and reorders and syncs with your ERP, so neither system has to do the other's job. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B architecture terms",
+    about: ["erp-first", "commerce-first"],
+    mentions: ["distributed-architecture", "workflow-layer"],
+    terms: [
+      { id: "erp-first", name: "ERP-first architecture", description: "ERP holds pricing, inventory and business logic, and ecommerce acts as a thin frontend." },
+      { id: "commerce-first", name: "Commerce-first architecture", description: "The ecommerce platform drives the experience and takes on business logic, with ERP as backend support." },
+      { id: "distributed-architecture", name: "Distributed architecture", description: "Each system owns one area: ERP for data, ecommerce for the experience and a workflow layer for logic." },
+      { id: "workflow-layer", name: "Workflow layer", description: "A layer between ERP and ecommerce that runs pricing, approvals, reordering and business rules." },
+    ],
+  },
+  product: {
+    name: "Buyience integrations",
+    url: "/integrations",
+    description:
+      "Buyience runs B2B pricing, quoting, approvals and reorders in its own workflow layer and syncs orders, stock and customers with your ERP.",
+  },
+};
+
+const REORDER_BROKEN = "b2b-reordering-is-broken-and-why-that-matters";
+const REORDER_BROKEN_IMG = `/blog/${REORDER_BROKEN}`;
+
+const reorderBrokenGuide: BlogGuide = {
+  seoTitle: "B2B Reordering Is Broken (and Why That Matters) | Buyience",
+  metaDescription:
+    "Most B2B orders are repeat orders, yet buyers still search, rebuild carts and re-enter SKUs. What a real B2B reorder portal needs and what broken reordering quietly costs you.",
+  dek: "B2B buyers already know what they need. Reordering should be a straight line, not another round of browsing.",
+  updatedAt: "2026-12-21",
+  articleSection: "Order Management",
+  tags: ["Reordering", "Self-service", "Order management"],
+  keywords: [
+    "B2B reorder portal",
+    "B2B reordering",
+    "repeat orders B2B",
+    "one-click reorder",
+    "bulk ordering CSV",
+    "saved order templates",
+    "B2B order history",
+    "customer-specific pricing",
+    "B2B self-service ordering",
+    "reorder workflow",
+  ],
+  audience: "B2B distributors, wholesalers and manufacturers whose customers place repeat orders",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${REORDER_BROKEN_IMG}/the-regular-and-the-menu.webp`,
+      name: "Your regulars shouldn't have to read the menu again",
+      alt: "A regular customer at a counter asks for the usual, same as last month, while the server hands over a full 2,400-product catalogue and asks them to start by browsing",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/wandering-vs-straight.webp`,
+      name: "B2C wanders. B2B should go straight.",
+      alt: "On the left a winding B2C discovery path from browse to compare, add to cart and checkout; on the right a straight B2B line from last order to reorder in about 30 seconds",
+      caption: "B2B buying is not about discovery. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-same-order-every-month.webp`,
+      name: "The same order, rebuilt every month",
+      alt: "Four calendar pages for January to April, each with the same handwritten order of M8 hex bolts, nylon washers, cable ties, anchor bolts and hose clamps plus 37 more lines, each stamped typed again",
+      caption: "Why most B2B reordering fails. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-button-is-the-tip.webp`,
+      name: "The button is the tip. The system is underwater.",
+      alt: "An iceberg with an order again button on the visible tip and, underwater, order history, customer-specific pricing, saved templates, bulk upload, live stock and ERP sync in the background",
+      caption: "Reordering is a system, not a feature. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/buyers-order-less.webp`,
+      name: "Buyers don't complain. They just order less.",
+      alt: "Crates on a conveyor shrinking month by month from ₹4.2L in January to ₹1.6L in May, heading towards an open door marked competitor",
+      caption: "The hidden cost of broken reordering. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/two-receipts.webp`,
+      name: "Same order, two very different receipts",
+      alt: "A long receipt for a repeat order before, with searching SKUs, checking prices, emailing the rep and rekeying into ERP adding up to about 2 days, beside a short receipt after: open last order, adjust quantities, reorder, about 2 minutes",
+      caption: "What changes when reordering works. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-price-that-moved.webp`,
+      name: "One changed price and buyers check every line",
+      alt: "A reorder screen for PO 4417 where a magnifier highlights cable ties at ₹1,310 today against ₹1,180 last time, and the buyer wonders why and decides to check every line",
+      caption: "Reordering and pricing are connected. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/five-signs-on-a-clipboard.webp`,
+      name: "Five signs it's time for a reorder portal",
+      alt: "A clipboard checklist with five ticked signs: customers reorder the same products, sales keys in repeat orders by hand, buyers find ordering hard, orders have many SKUs and ERP slows order placement",
+      caption: "When you need a B2B reorder portal. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "core-use-case", label: "Why reordering is core" },
+    { id: "why-fail", label: "Why reordering fails" },
+    { id: "feature-not-system", label: "A feature, not a system" },
+    { id: "what-portal-does", label: "What a portal should do" },
+    { id: "where-break", label: "Where systems break" },
+    { id: "pricing", label: "Reordering and pricing" },
+    { id: "checklist", label: "Do you need one?" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Let repeat buyers reorder in a click",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A reorder portal your buyers will actually use",
+    text: "Buyience gives every B2B buyer their order history, one-click and bulk reorders at their own prices, synced with your ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B reordering terms",
+    about: ["reorder-portal", "repeat-order"],
+    mentions: ["order-template", "bulk-ordering"],
+    terms: [
+      { id: "reorder-portal", name: "B2B reorder portal", description: "A self-service system where business buyers repeat past purchases from order history or templates at their own prices." },
+      { id: "repeat-order", name: "Repeat order", description: "An order for products a customer has bought before, often on a regular cycle." },
+      { id: "order-template", name: "Order template", description: "A saved list of products and quantities a buyer can reorder in one step." },
+      { id: "bulk-ordering", name: "Bulk ordering", description: "Adding many SKUs at once, for example by uploading a CSV or pasting a SKU list." },
+    ],
+  },
+  product: {
+    name: "Buyience order management",
+    url: "/order-management",
+    description:
+      "Buyience gives B2B buyers a self-service portal with order history, one-click and bulk reorders and customer-specific pricing, synced with ERP.",
+  },
+};
+
+const CSP_SCALE = "how-b2b-teams-manage-customer-specific-pricing-at-scale";
+const CSP_SCALE_IMG = `/blog/${CSP_SCALE}`;
+
+const customerPricingScaleGuide: BlogGuide = {
+  seoTitle: "How B2B Teams Manage Customer-Specific Pricing at Scale | Buyience",
+  metaDescription:
+    "Customer-specific B2B pricing breaks when it lives in spreadsheets, sales overrides, plugins and ERP. How a central pricing engine keeps contract, tier and volume prices consistent everywhere.",
+  dek: "Pricing doesn't break because it's complex. It breaks because it lives in four places. Put every rule in one engine.",
+  updatedAt: "2026-12-21",
+  articleSection: "Pricing & Margin",
+  tags: ["Customer pricing", "Pricing engine", "Margin"],
+  keywords: [
+    "customer-specific pricing",
+    "B2B pricing software",
+    "contract pricing",
+    "B2B pricing engine",
+    "tiered pricing B2B",
+    "volume discounts",
+    "pricing rules",
+    "margin leakage",
+    "omnichannel pricing",
+    "price overrides",
+  ],
+  audience: "B2B distributors, wholesalers and manufacturers managing contract, tier and negotiated prices",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${CSP_SCALE_IMG}/one-buyer-four-prices.webp`,
+      name: "Ask four places, get four prices",
+      alt: "A buyer asks for the price of 500 M8 hex bolts and gets four answers: ₹1,240 from the ERP server, ₹1,265 from spreadsheet v7, ₹1,150 from the sales rep's last email and ₹1,190 from the storefront",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/four-versions-on-the-line.webp`,
+      name: "Same customer, same bolt, four versions",
+      alt: "Four price tags pegged on a washing line: ERP base price ₹1,240 set in January, rep override ₹1,150 agreed by email, storefront still showing ₹1,240 and a finance audit finding −₹90 per unit six weeks later",
+      caption: "Why customer-specific pricing gets out of control. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/the-price-machine.webp`,
+      name: "Pricing isn't a label. It's a calculation.",
+      alt: "Customer Delta Fab, volume 500 units, contract C-114 tier B and product M8 hex bolt drop into the hopper of a pricing engine whose gears print a ticket for ₹1,182",
+      caption: "Pricing is not a display problem. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/one-price-broadcast-everywhere.webp`,
+      name: "One price, sent to every channel",
+      alt: "A pricing engine broadcast tower sending the same ₹1,182 price to a storefront laptop, a sales quote, an API response and a mobile app",
+      caption: "What scalable B2B pricing requires. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/sticky-notes-to-rules.webp`,
+      name: "From sticky-note pricing to rules you can audit",
+      alt: "A fridge covered in sticky notes of pricing overrides such as Delta Fab −8% ask Ravi and never below ₹1,100, next to a clean list of pricing rules for Delta Fab with tier, quantity, contract and margin floor rules and a change history",
+      caption: "Before and after a pricing engine. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/price-list-to-live-board.webp`,
+      name: "From a printed price list to live prices per customer",
+      alt: "A dog-eared printed price list labelled 2024 v7 FINAL (2) beside a live split-flap board showing a different M8 hex bolt price for Delta Fab, Kiran Tools, Apex Infra and Nova Pumps",
+      caption: "From static pricing to dynamic systems. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "out-of-control", label: "Why pricing gets out of control" },
+    { id: "why-fail", label: "Why pricing systems fail" },
+    { id: "not-display", label: "Not a display problem" },
+    { id: "requirements", label: "What scalable pricing needs" },
+    { id: "what-software-solves", label: "What pricing software solves" },
+    { id: "checklist", label: "When you need it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "One price per customer, everywhere",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Customer-specific pricing without the spreadsheets",
+    text: "Buyience keeps contract prices, tiers, volume breaks and margin floors in one place and applies them on your storefront and in every quote. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B pricing terms",
+    about: ["customer-specific-pricing", "pricing-engine"],
+    mentions: ["contract-pricing", "margin-leakage"],
+    terms: [
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Prices that differ by customer, based on contracts, tiers, volumes or negotiated deals." },
+      { id: "pricing-engine", name: "Pricing engine", description: "A central system that evaluates pricing rules in real time and serves the result to every channel." },
+      { id: "contract-pricing", name: "Contract pricing", description: "Prices agreed with a specific customer for a set period or set of products." },
+      { id: "margin-leakage", name: "Margin leakage", description: "Profit lost through unapproved discounts, stale prices and manual pricing errors." },
+    ],
+  },
+  product: {
+    name: "Buyience pricing and margin control",
+    url: "/pricing-and-margin-control",
+    description:
+      "Buyience centralises customer-specific prices, tiers, contract pricing and margin floors and applies them across the B2B storefront and quotes.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [CSP_SCALE]: customerPricingScaleGuide,
+  [REORDER_BROKEN]: reorderBrokenGuide,
+  [ERP_VS_COMMERCE]: erpVsCommerceGuide,
+  [HEADLESS_COST]: headlessCostGuide,
+  [ERP_FAIL]: erpIntegrationsFailGuide,
+  [UCP_READY]: ucpReadinessGuide,
+  [COMPOSABLE_DG]: composableDecisionGuide,
+  [AIQ_REAL]: aiQuoteRealityGuide,
+  [MFG2026]: manufacturers2026Guide,
+  [Q2O]: quoteToOrderGuide,
   [MANUAL_MARGIN]: manualMarginGuide,
   [VOLDISC]: volumeDiscountGuide,
   [TURNAROUND]: turnaroundGuide,

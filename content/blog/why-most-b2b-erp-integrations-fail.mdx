@@ -1,202 +1,122 @@
-## Introduction: Integration Isn’t the Problem—Scope Is
-When a B2B ERP integration fails, the assumption is usually:
+<KeyTakeaways>
 
-- The ERP is too rigid
-- The ecommerce platform is limited
-- The integration tool wasn’t powerful enough
+- ERP integrations rarely fail because systems can't connect. They fail because integration is asked to fix broken workflows, unclear ownership and weak architecture.
+- ERP sits at the centre of inventory, orders, pricing and customer data, so when every system hits it in real time, it becomes the bottleneck.
+- Successful integrations give each system one job: ERP holds the data, a workflow layer runs pricing, approvals and reordering, and ecommerce owns the buyer experience.
+- Define system ownership and plan the architecture before you build a single connection.
 
-But in most cases, the real issue is simpler:
+</KeyTakeaways>
 
-**The integration was trying to solve the wrong problem.**
+<Answer question="Why do most B2B ERP integrations fail?">
 
-[ERP integrations](/integrations) don’t fail because systems can’t connect.
+Because the scope is wrong, not the tools. Teams ask "how do we connect everything?" instead of "what should each system do?". Pricing logic, approvals and reordering get pushed into ERP or split between ERP, the storefront and spreadsheets, and every customer action waits on ERP in real time. The fix is architecture first: keep ERP focused on data, put workflow logic in its own layer, and let ecommerce handle the experience.
 
-#### They fail because teams expect integration to fix:
+</Answer>
 
-- Broken workflows
-- Undefined ownership
-- Poor architecture
+When a B2B ERP integration fails, the usual suspects are the ERP being too rigid, the ecommerce platform being too limited, or the integration tool not being powerful enough. In most cases the real issue is simpler: **the integration was trying to solve the wrong problem.**
 
-## Why ERP Integrations Are So Critical in B2B
+[ERP integrations](/integrations) don't fail because systems can't connect. They fail because teams expect the integration to fix broken workflows, undefined ownership and poor architecture.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/why-most-b2b-erp-integrations-fail-erp-becomes-the-bottleneck.png" alt="ERP becoming a single point of dependency when ecommerce, pricing, CRM, inventory, and orders all connect to it" />
-</figure>
+<h2 id="why-critical">Why ERP integrations are so critical in B2B</h2>
 
-#### ERP sits at the center of:
+ERP sits at the centre of inventory, orders, pricing and customer data. So everything connects to it: [B2B ecommerce](/blog/what-is-b2b-ecommerce-a-complete-guide) platforms, CRM systems, pricing engines, quoting and reordering tools.
 
-- Inventory
-- Orders
-- Pricing
-- Customer data
+That creates a risk: **ERP becomes the bottleneck for everything.**
 
-#### So everything connects to it:
+<Figure n="1" />
 
-- [B2B ecommerce](/blog/what-is-b2b-ecommerce-a-complete-guide) platforms
-- CRM systems
-- Pricing engines
+<h2 id="challenges">Top B2B ERP integration challenges</h2>
 
-This creates a risk:
-
-**ERP becomes the bottleneck for everything.**
-
-## Top B2B ERP Integration Challenges
-The most common challenges include:
+The most common challenges are:
 
 1. Overloading ERP with real-time requests
-2. Lack of clear system ownership
+2. No clear system ownership
 3. Poorly defined workflows
 4. Data inconsistencies across systems
 5. Fragile point-to-point integrations
-6. High dependency on custom development
+6. Heavy dependency on custom development
 
-## The Core Problem: Integration Is Used to Fix Workflow Gaps
-#### Instead of asking:
+Underneath all six is the same mistake. Instead of asking "what should each system do?", teams ask "how do we connect everything?". Integration then becomes a workaround for pricing logic, approval flows and reordering that nobody designed properly.
 
-- “What should each system do?”
+<h2 id="why-fail">Why most ERP integrations fail</h2>
 
-#### Teams ask:
+### 1. ERP is treated as the central brain
 
-- “How do we connect everything?”
+All the logic gets pushed into ERP. Performance suffers and every change becomes slow, because ERP was built to record transactions, not to run customer-facing decisions.
 
-#### So integration becomes a workaround for:
+### 2. No clear ownership of logic
 
-- Pricing logic
-- Approval flows
-- Reordering systems
+Pricing and workflows end up split across ERP, the ecommerce platform and spreadsheets. Each one holds part of the truth, so the same customer can see three different prices depending on where they look.
 
-## Why Most ERP Integrations Fail
-### 1\. ERP Is Treated as the Central Brain
+<Figure n="2" />
 
-- All logic pushed into ERP
-- Performance suffers
-- Changes become slow
+### 3. Real-time dependency on ERP
 
-### 2\. No Clear Ownership of Logic
+Every action hits ERP: every price check, every stock lookup, every reorder. The result is slow systems and a poor buyer experience, especially when ERP is busy with its own work.
 
-Pricing and workflows are split across:
+<Figure n="3" />
 
-- ERP
-- Ecommerce
-- Spreadsheets
+### 4. Point-to-point integrations everywhere
 
-### 3\. Real-Time Dependency on ERP
+Each system connects directly to ERP, and often to several other systems too. The result is tight coupling: one change can break several connections, and every new tool makes the tangle harder to scale.
 
-Every action hits ERP.
+<Figure n="4" />
 
-Result:
+### 5. Undefined scope from day one
 
-- Slow systems
-- Poor UX
+There's no clarity on system roles or who owns each workflow. This is where failure starts, long before anyone writes integration code.
 
-### 4\. Point-to-Point Integrations Everywhere
+<InlineCta title="Keep ERP for data, not for every click" text="Buyience runs customer pricing, quoting, approvals and reorders in its own workflow layer and syncs with your ERP." label="Book a demo" href="/request-a-demo" />
 
-Each system connects directly to ERP.
+<h2 id="what-works">What successful ERP integrations do differently</h2>
 
-Result:
+**They define system roles clearly.** ERP owns the data. Ecommerce owns the experience. A workflow layer owns the logic.
 
-- Tight coupling
-- Hard to scale
+**They reduce ERP dependency.** ERP shouldn't handle real-time workflows or customer-facing logic. It should provide accurate core data to the systems that do.
 
-### 5\. Undefined Scope from Day One
+**They introduce a workflow layer.** Pricing, approvals and reordering live in a layer designed for fast, rule-based decisions, which reads from and writes back to ERP.
 
-No clarity on:
+<Figure n="5" />
 
-- System roles
-- Workflow ownership
+<h2 id="example">Failed vs successful integration</h2>
 
-This is where failure starts.
+In a **failed** integration, ERP handles everything, the ecommerce platform depends on ERP for every request, and the gaps are filled with heavy custom code.
 
-## What Successful ERP Integrations Do Differently
+In a **successful** integration, ERP provides core data, the workflow layer handles the logic, and ecommerce handles the experience. Each system can change without breaking the others.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/why-most-b2b-erp-integrations-fail-clear-role.png" alt="Clear system roles with ERP as data, workflow layer as logic, and ecommerce as customer experience" />
-</figure>
+<h2 id="hidden-cost">The hidden cost of failed ERP integrations</h2>
 
-### 1\. Define System Roles Clearly
+- **Delays:** longer timelines and higher project cost
+- **Operational load:** manual fixes and support overhead
+- **Technical debt:** fragile systems where every change is expensive
 
-- ERP → Data
-- Ecommerce → Experience
-- Workflow layer → Logic
+These costs show up where buyers feel them: inconsistent pricing, slow quotes and broken reordering.
 
-### 2\. Reduce ERP Dependency
+<Figure n="6" />
 
-ERP should not handle:
+<h2 id="avoid">How to avoid ERP integration failure</h2>
 
-- Real-time workflows
-- Customer-facing logic
+Before you start, settle four things:
 
-### 3\. Introduce a Workflow Layer
+- Define which system owns each piece of data and logic
+- Decide where pricing, approval and reorder workflows live
+- Reduce ERP's role in real-time and customer-facing work
+- Plan the architecture before you plan the integration
 
-Handles:
+If these are unclear, the integration will fail, however good the tools are.
 
-- Pricing
-- Approvals
-- Reordering
+<Figure n="7" />
 
-## Real Example: Failed vs Successful Integration
-### Failed
+<h2 id="architecture-first">The bigger shift: architecture first, integration second</h2>
 
-- ERP handles everything
-- Ecommerce depends on ERP
-- Heavy custom code
+The wrong approach starts with integration and works out the roles later. The right approach starts with architecture: system roles, workflow ownership and data flow. Once those are clear, the integration itself becomes the easy part.
 
-### Successful
+ERP integrations don't fail because of tools. They fail because scope is unclear, roles are undefined and workflows are ignored. **Fix the scope, and integration becomes easier.**
 
-- ERP provides core data
-- Workflow layer handles logic
-- Ecommerce handles experience
+If you want help mapping which system should own what before development begins, [book a demo](/request-a-demo).
 
-## The Hidden Cost of Failed ERP Integrations
-### 1\. Delays
+## FAQs: B2B ERP integration challenges
 
-- Longer timelines
-- Higher cost
-
-### 2\. Operational Load
-
-- Manual fixes
-- Support overhead
-
-### 3\. Technical Debt
-
-- Fragile systems
-- Expensive changes
-
-## Impact on Pricing, Quoting, and Reordering
-Failures show up as:
-
-- Inconsistent pricing
-- Slow quotes
-- Broken reordering
-
-## How to Avoid ERP Integration Failure
-Before starting:
-
-- Define system ownership
-- Identify where workflows live
-- Reduce ERP dependency
-- Plan architecture first
-
-If this is unclear, integration will fail.
-
-## The Bigger Shift: Architecture First, Integration Second
-
-- **Wrong approach:** Start with integration
-- **Right approach:** Start with architecture
-
-## Conclusion: Integration Failures Are Scope Failures
-ERP integrations don’t fail because of tools.
-
-They fail because:
-
-- Scope is unclear
-- Roles are undefined
-- Workflows are ignored
-
-**Fix the scope, and integration becomes easier.**
-
-## FAQs: B2B ERP Integration Challenges
 ### What are the biggest B2B ERP integration challenges?
 
 The most common challenges include:
@@ -267,16 +187,3 @@ Poor integration leads to:
 - Architecture = defining system roles
 
 Good architecture ensures successful integration.
-
-## Start with Scope, Not Integration
-Before investing in tools or development:
-
-#### Ask:
-
-- What problem are we solving?
-- Where should workflows live?
-- Which system owns what?
-
-If these aren’t clear, integration will fail.
-
-**We help B2B teams define architecture, map workflows, and design scalable integration strategies—before development begins.**

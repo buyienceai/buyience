@@ -6583,6 +6583,13 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   font-size: 15px;
 }
 
+.guide-marketing-page .guide-hero-connect-mark--logo,
+.guide-marketing-page .guide-hero-connect-mark--buyience {
+  background: #fff;
+  border-color: color-mix(in srgb, var(--violet, #6e2cf4) 24%, white);
+  box-shadow: 0 6px 16px -10px rgba(110, 44, 244, 0.35);
+}
+
 .guide-marketing-page .guide-hero-connect-name {
   font-size: 12px;
   font-weight: 700;
