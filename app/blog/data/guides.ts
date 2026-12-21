@@ -6086,7 +6086,108 @@ const composableB2bGuide: BlogGuide = {
   },
 };
 
+const WHAT_IS_MACH = "what-is-mach-architecture-a-complete-guide";
+const WHAT_IS_MACH_IMG = `/blog/${WHAT_IS_MACH}`;
+
+const whatIsMachGuide: BlogGuide = {
+  seoTitle: "What Is MACH Architecture? A Complete Guide for B2B Commerce | Buyience",
+  metaDescription:
+    "What MACH architecture is, what microservices, API-first, cloud-native and headless mean, how MACH works in B2B commerce, how it compares with monoliths and when to adopt it.",
+  dek: "MACH builds commerce from independent services, so B2B teams can change, add or scale one part without rebuilding the rest.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["MACH architecture", "Composable commerce", "B2B platforms"],
+  keywords: [
+    "what is MACH architecture",
+    "MACH architecture B2B",
+    "microservices API-first cloud-native headless",
+    "MACH vs monolithic",
+    "composable commerce",
+    "headless commerce",
+    "B2B commerce architecture",
+    "API-first commerce",
+    "cloud-native commerce",
+    "MACH alliance principles",
+  ],
+  audience: "CTOs, IT and digital commerce leaders at B2B companies evaluating their commerce architecture",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${WHAT_IS_MACH_IMG}/a-ship-of-containers.webp`,
+      name: "Commerce built like a container ship",
+      alt: "A container ship carrying separate containers for catalog, pricing, inventory, orders, customers, payments, search and tax while a drone lowers a new AI quoting container into a gap",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/four-keys-on-one-ring.webp`,
+      name: "Four keys, one ring",
+      alt: "Four keys on one key ring lettered M, A, C and H: microservices to change one part safely, API-first to connect any system, cloud-native to scale with demand and headless for any screen with the same logic",
+      caption: "What MACH stands for. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/the-commerce-switchboard.webp`,
+      name: "One price request, four services answer",
+      alt: "A storefront asking for 500 M8 hex bolts for Apex Infra connects by four cables to a switchboard of services, product data, inventory, customer rules and contract pricing, and gets back ₹1,090 a box, 620 in stock, net 60 terms",
+      caption: "How MACH works in B2B commerce. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/scale-the-busy-part.webp`,
+      name: "Monoliths scale it all. MACH scales the busy part.",
+      alt: "On one side three copies of one large robot labelled whole platform; on the other small robots for catalog, pricing and customers, with only the orders robot copied three times",
+      caption: "MACH vs monolithic architecture. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/outgrowing-the-shell.webp`,
+      name: "When the business outgrows the platform's shell",
+      alt: "A hermit crab too big for its cracked shell, with signs reading integrations take months, releases wait for big deploys, tech debt slows every change and new business models don't fit, next to a modular shell with room to grow",
+      caption: "When to consider MACH. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-mach", label: "What is MACH?" },
+    { id: "what-mach-stands-for", label: "What MACH stands for" },
+    { id: "how-mach-works", label: "How it works in B2B" },
+    { id: "mach-vs-monolithic", label: "MACH vs monolithic" },
+    { id: "benefits", label: "Key benefits" },
+    { id: "mach-and-composable", label: "MACH and composable" },
+    { id: "when-to-consider", label: "When to consider MACH" },
+    { id: "misconceptions", label: "Misconceptions" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B commerce built on MACH",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add MACH-based B2B commerce to your stack",
+    text: "Buyience runs pricing, quoting, inventory and orders as API-first services that connect to your ERP and channels. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "MACH architecture terms",
+    about: ["mach-architecture", "microservices"],
+    mentions: ["api-first", "cloud-native", "headless"],
+    terms: [
+      { id: "mach-architecture", name: "MACH architecture", description: "Commerce built on microservices, API-first design, cloud-native infrastructure and headless delivery." },
+      { id: "microservices", name: "Microservices", description: "Small independent services, each owning one capability with its own data and releases." },
+      { id: "api-first", name: "API-first", description: "Every function is designed to be used through a well-defined API from the start." },
+      { id: "cloud-native", name: "Cloud-native", description: "Software built for cloud environments, with automatic scaling and managed infrastructure." },
+      { id: "headless", name: "Headless", description: "Frontends kept separate from backend business logic and connected through APIs." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "API-first, cloud-native B2B commerce services for pricing, quoting, inventory and orders that connect to ERPs, CPQ tools and any frontend.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [WHAT_IS_MACH]: whatIsMachGuide,
   [COMPOSABLE_B2B]: composableB2bGuide,
   [WHAT_IS_B2B_EC]: whatIsB2bEcommerceGuide,
   [HEADLESS_ARCH]: headlessArchGuide,
