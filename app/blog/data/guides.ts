@@ -5530,7 +5530,125 @@ const manualQuotingGuide: BlogGuide = {
   },
 };
 
+const MACH_MODERN = "mach-architecture-for-modern-b2b-commerce";
+const MACH_MODERN_IMG = `/blog/${MACH_MODERN}`;
+
+const machModernGuide: BlogGuide = {
+  seoTitle: "How MACH Architecture Enables Modern B2B Commerce | Buyience",
+  metaDescription:
+    "Why monolithic platforms can't keep up with B2B pricing, ERP sync and new channels, what microservices, API-first, cloud-native and headless solve, and where Buyience fits.",
+  dek: "Modern B2B commerce outgrew the monolith. MACH lets pricing, integrations and channels change on their own.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["MACH architecture", "Headless commerce", "B2B platforms"],
+  keywords: [
+    "MACH architecture B2B",
+    "B2B commerce architecture",
+    "headless B2B commerce",
+    "microservices commerce",
+    "API-first commerce",
+    "composable commerce",
+    "monolithic ecommerce platform",
+    "ERP integration",
+    "contract pricing",
+    "multi-channel B2B",
+  ],
+  audience: "CTOs, digital commerce leaders and B2B operations teams deciding how to modernise their commerce platform",
+  wordCount: 1700,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MACH_MODERN_IMG}/the-cracking-monolith.webp`,
+      name: "B2B commerce has outgrown the monolith",
+      alt: "A tall stone monolith carved with storefront, pricing logic, orders, approvals, ERP integration and catalog, cracking where a developer drills in a mobile channel while a manager asks for contract pricing and the next release is Q3",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/a-shelf-of-four-tools.webp`,
+      name: "Four tools, each solving a real B2B problem",
+      alt: "A shelf holding a chest of separate drawers for pricing, orders, inventory and customers, a chalkboard of API calls, a balloon that can grow, and a tablet and phone showing the same price, labelled microservices, API-first, cloud-native and headless",
+      caption: "What MACH really means. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/a-translator-for-the-erp.webp`,
+      name: "Give the ERP its own translator",
+      alt: "An interpreter wearing headphones stands between the ERP, which speaks in codes like MATNR and NETPR, and commerce, which speaks in M8 hex bolt, Delta Fab and ₹1,182, labelled ERP adapter service, one job: translate both ways",
+      caption: "Complex ERP integration. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/one-projector-many-screens.webp`,
+      name: "One commerce layer, every screen your buyers use",
+      alt: "A projector labelled commerce layer beams the same ₹1,182 price onto four screens: self-service portal, sales quoting app, procurement system and distributor storefront",
+      caption: "Multi-channel buyer experiences. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/trapped-in-the-bottle.webp`,
+      name: "Customisations trap you on an old version",
+      alt: "A ship in a bottle labelled platform v4.2 whose sails read plugins, config tables and special cases, too big to come back out through the neck for an upgrade to v6",
+      caption: "Why monolithic platforms struggle. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/commerce-inside-their-system.webp`,
+      name: "Your catalog lives inside the buyer's system",
+      alt: "A buyer's purchasing portal with a new requisition where one supplier is a stale PDF, one needs an email, and your live catalog with prices and add to requisition buttons is embedded directly",
+      caption: "Headless as the B2B experience layer. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/the-conductor-layer.webp`,
+      name: "Buyience conducts. Specialist systems play their part.",
+      alt: "A conductor labelled Buyience on a podium leads four musicians labelled ERP, PIM, CMS and payments, each reading from their own music stand",
+      caption: "Where Buyience fits in a MACH stack. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/tanker-vs-speedboat.webp`,
+      name: "Monoliths turn like tankers, MACH like speedboats",
+      alt: "A long oil tanker labelled monolith makes a wide slow turn of about 6 months, while a small speedboat labelled MACH turns tightly in about 3 weeks",
+      caption: "Architecture as a competitive advantage. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "architecture-crisis", label: "The architecture crisis" },
+    { id: "what-mach-means", label: "What MACH means" },
+    { id: "solving-complexity", label: "Solving B2B complexity" },
+    { id: "why-monoliths-struggle", label: "Why monoliths struggle" },
+    { id: "headless-experience-layer", label: "Headless experience layer" },
+    { id: "where-buyience-fits", label: "Where Buyience fits" },
+    { id: "competitive-advantage", label: "Competitive advantage" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B commerce built for a MACH stack",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add a B2B commerce layer without replacing your stack",
+    text: "Buyience runs contract pricing, approvals, quotes and orders through APIs and connects to your ERP, PIM and channels. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "MACH architecture terms",
+    about: ["mach-architecture", "headless-commerce"],
+    mentions: ["microservices", "api-first", "monolithic-platform"],
+    terms: [
+      { id: "mach-architecture", name: "MACH architecture", description: "An approach built on microservices, API-first design, cloud-native infrastructure and headless delivery." },
+      { id: "headless-commerce", name: "Headless commerce", description: "Commerce logic kept separate from the screens buyers use, so any channel can run on it through APIs." },
+      { id: "microservices", name: "Microservices", description: "Small independent services, such as pricing or orders, that can be changed and scaled on their own." },
+      { id: "api-first", name: "API-first", description: "Designing every capability to be called through an API, not only through a user interface." },
+      { id: "monolithic-platform", name: "Monolithic platform", description: "A platform where storefront, business logic and integrations share one codebase and release together." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "API-first, headless B2B commerce layer for contract pricing, approvals, quotes and orders that connects to your ERP, PIM, CMS and payment systems.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MACH_MODERN]: machModernGuide,
   [MANUAL_QUOTING]: manualQuotingGuide,
   [MANUAL_APPROVALS]: manualApprovalsGuide,
   [CSP_SCALE]: customerPricingScaleGuide,
