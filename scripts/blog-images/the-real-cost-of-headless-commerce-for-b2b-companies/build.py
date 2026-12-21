@@ -126,13 +126,13 @@ def burger(cx, top, patty):
 
 b1, by = burger(430, 20, False)
 P(
-    "buns-but-no-filling",
+    "buns-with-an-empty-middle",
     "The core problem: a missing workflow layer",
     "Headless gives you the buns, not the filling",
     "Frontend on top, ERP underneath, and nothing in between to run B2B pricing, approvals and reordering.",
     f"""
 <svg class="abs" style="left:0;top:0" width="1424" height="520" viewBox="0 0 1424 520"><g transform="translate(-277.5 5) scale(1.75)">{b1}
-  <rect x="170" y="140" width="520" height="90" rx="22" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-dasharray="10 10"/></g>
+  <rect x="170" y="140" width="520" height="80" rx="22" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-dasharray="10 10"/></g>
 </svg>
 <div class="bl" style="left:20px;top:178px;width:910px">Headless frontend</div>
 <div class="bl" style="left:20px;top:422px;width:910px">ERP</div>
@@ -147,7 +147,7 @@ P(
 """,
     css="""
 .bl{position:absolute;text-align:center;font-size:34px;font-weight:800;color:#5b3a0e}
-.miss{position:absolute;left:20px;top:316px;width:910px;display:flex;gap:8px;justify-content:center;align-items:center;font-size:21px;font-weight:700;color:var(--red)}
+.miss{position:absolute;left:20px;top:306px;width:910px;display:flex;gap:8px;justify-content:center;align-items:center;font-size:21px;font-weight:700;color:var(--red)}
 .spill{position:absolute;left:980px;top:96px;width:444px;display:flex;flex-direction:column;gap:18px}
 .sp{display:grid;grid-template-columns:56px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;font-size:17px}.sp span{grid-row:span 2}
 .sp span{width:52px;height:52px;border-radius:50%;background:#fff;border:2px dashed #d6d2e6;display:flex;align-items:center;justify-content:center;color:var(--mute)}
