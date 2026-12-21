@@ -1,282 +1,168 @@
-## Introduction: Headless Promises Flexibility—But at What Cost?
-#### Headless commerce is often positioned as the solution to everything:
+<KeyTakeaways>
 
-- Flexibility
-- Scalability
-- Better frontend experiences
+- Headless commerce moves complexity around. It doesn't remove it.
+- The real cost covers integration, workflow building, developer time, maintenance and performance, not just the initial build.
+- Headless handles the frontend and the API layer well, but pricing, approvals and reordering still have to live somewhere.
+- Headless pays off when it sits on top of a dedicated workflow layer: ERP holds the data, commerce runs the experience and the workflow layer runs the logic.
 
-And technically, that’s true.
+</KeyTakeaways>
 
-#### But for B2B companies, the real question isn’t:
+<Answer question="What is the real cost of headless commerce for B2B companies?">
 
-“Is headless powerful?”
+Much more than the build quote. On top of initial development you pay for ERP and system integrations, custom pricing, approval and reordering logic, developers for every rule change, ongoing maintenance as APIs change, and extra latency from more services. Headless gives you flexibility, but you also take on the job of building the business logic that a B2B platform would normally provide. Without a workflow layer, that cost keeps growing.
 
-#### It’s:
+</Answer>
 
-“What does it actually cost to make it work?”
+Headless commerce is often sold as the answer to everything: flexibility, scalability and better frontend experiences. Technically, that's true.
 
-Because most B2B teams underestimate one thing:
+But for B2B companies the real question isn't "is headless powerful?". It's **"what does it actually cost to make it work?"**
 
-Headless shifts complexity—it doesn’t remove it.
+Most B2B teams underestimate one thing: headless shifts complexity, it doesn't remove it.
 
-## What “Headless Commerce Cost” Actually Includes
+<h2 id="what-cost-includes">What headless commerce cost actually includes</h2>
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/the-real-cost-of-headless-commerce-for-b2b-companies-price-tag-is-only-the-beginning.png" alt="Visible headless development cost versus hidden ERP, workflow, infrastructure, and maintenance costs" />
-</figure>
-
-**When evaluating headless commerce in B2B, costs include:**
+When you evaluate headless commerce for B2B, the costs include:
 
 - Initial development and setup
 - Integration with ERP and other systems
 - Ongoing maintenance and updates
-- Workflow implementation (pricing, approvals, reordering)
+- Workflow implementation for pricing, approvals and reordering
 - Infrastructure and hosting
 - Developer dependency
 
-Most comparisons only consider #1.
+Most comparisons only look at the first one. That's where the mistakes start.
 
-That’s where mistakes start.
+<Figure n="1" />
 
-## Why Headless Looks Cheaper Than It Really Is
-#### The Pitch
+<h2 id="why-looks-cheaper">Why headless looks cheaper than it is</h2>
 
-- “Decouple frontend and backend”
-- “Use best-of-breed tools”
-- “Scale independently”
+The pitch is simple: decouple the frontend from the backend, use best-of-breed tools and scale each part on its own.
 
-#### The Reality
+The reality is that headless gives you freedom **and** responsibility. You now need to build the integrations, the business logic and the workflow systems yourself, from scratch or by stitching tools together.
 
-**Headless gives you:**
+<h2 id="missing-layer">The core problem: a missing workflow layer</h2>
 
-- Freedom
+This is where most headless projects break.
 
-**But also:**
+Headless handles frontend flexibility, API-based architecture and modular systems well. What it doesn't handle is pricing logic, quote approvals, reordering workflows and customer-specific rules.
 
-- Responsibility
+So teams push that logic into custom code, into the ERP or across several services. The result is fragmented logic and growing technical debt.
 
-**You now need to build:**
+<Figure n="2" />
 
-- Integrations
-- Business logic
-- Workflow systems
+<h2 id="hidden-costs">Hidden costs of headless commerce in B2B</h2>
 
-From scratch—or stitch them together.
+### 1. Integration complexity
 
-## The Core Problem: Missing Workflow Layer
+Headless needs connections to ERP, pricing systems, inventory, CRM and middleware. Each integration costs time, adds a failure point and needs maintenance. (Here's [why so many ERP integrations fail](/blog/why-most-b2b-erp-integrations-fail).)
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/the-real-cost-of-headless-commerce-for-b2b-companies-headless-handles-architecture.png" alt="Headless architecture needing a workflow orchestration layer for pricing, approvals, and reordering" />
-</figure>
+### 2. Workflow implementation
 
-This is where most headless implementations break.
+B2B is not just "add to cart". You need pricing rules, approval flows and reordering. Without a workflow layer, every one of those becomes custom development.
 
-#### What Headless Handles Well
+### 3. Developer dependency
 
-- Frontend flexibility
-- API-based architecture
-- Modular systems
+Every change needs developers, testing and a deployment, even simple updates like a pricing rule or a customer-specific term.
 
-#### What It Does NOT Handle
+<Figure n="3" />
 
-- Pricing logic
-- Quote approvals
-- Reordering workflows
-- Customer-specific rules
+### 4. Long-term maintenance
 
-#### So what happens?
+Headless systems never "finish". They evolve, which means continuous updates, API changes and integration fixes.
 
-**Teams push these into:**
+### 5. Performance tradeoffs
 
-- Custom code
-- ERP
-- Multiple services
+More services means more hops and more latency. Without proper orchestration, response times slow down and the buyer experience becomes inconsistent.
 
-#### Result:
+<Figure n="4" />
 
-Fragmented logic and growing technical debt
+<h2 id="cost-comparison">Headless vs traditional commerce: the cost in short</h2>
 
-## Hidden Costs of Headless Commerce in B2B
-### 1\. Integration Complexity
+<TableWrap>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Traditional platform</th>
+        <th>Headless commerce</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Upfront cost</td>
+        <td>Lower</td>
+        <td>Higher</td>
+      </tr>
+      <tr>
+        <td>Ongoing cost</td>
+        <td>Lower</td>
+        <td>Higher</td>
+      </tr>
+      <tr>
+        <td>Flexibility</td>
+        <td>Limited</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Time to launch</td>
+        <td>Faster</td>
+        <td>Slower</td>
+      </tr>
+    </tbody>
+  </table>
+</TableWrap>
 
-**Headless requires connecting:**
+Headless commerce is not cheaper. It's more flexible, but only if you can manage the complexity that comes with it.
 
-- ERP
-- Pricing systems
-- Inventory
-- CRM
-- Middleware
+<h2 id="when-it-fits">When headless makes sense, and when it doesn't</h2>
 
-**Each integration:**
+Headless is the right choice when you need custom frontend experiences, you have strong development resources, you sell across many channels and your workflows are already well defined.
 
-- Costs time
-- Adds failure points
-- Requires maintenance
+It becomes a problem when workflows are unclear, pricing logic is fragmented, your ERP is already overloaded or you still rely on manual processes.
 
-### 2\. Workflow Implementation Cost
+<Figure n="5" />
 
-B2B is not just “add to cart.”
+### A real scenario: headless without a workflow layer
 
-**You need:**
+Pricing is handled in the ERP, approvals happen by email, reordering is built into the frontend and the rest of the logic is spread across systems. The outcome: high development cost, slow iteration and behaviour that differs from one channel to the next.
 
-- Pricing rules
-- Approval flows
-- Reordering systems
+<h2 id="right-approach">The right approach: headless plus workflow orchestration</h2>
 
-**Without a workflow layer:**
+Headless works when it's paired with a dedicated workflow layer that handles pricing, approvals, reordering and the rest of the business logic. Each system then has one clear role:
 
-- Everything becomes custom development
+- **ERP:** data
+- **Commerce:** experience
+- **Workflow layer:** logic
 
-### 3\. Developer Dependency
+<Figure n="6" />
 
-**Every change requires:**
+<InlineCta title="Add the workflow layer headless is missing" text="Buyience runs B2B pricing, quotes, approvals and reorders and connects to your ERP and frontend." label="Book a demo" href="/request-a-demo" />
 
-- Developers
-- Testing
-- Deployment
+<h2 id="evaluate">How to evaluate the true cost of headless</h2>
 
-**Even simple updates like:**
+Before you choose headless, answer five questions:
 
-- Pricing rules
-- Customer logic
+1. Where will pricing logic live?
+2. How will workflows be handled?
+3. How many integrations are needed?
+4. What depends on developers?
+5. What happens when requirements change?
 
-### 4\. Long-Term Maintenance
+If the answers aren't clear, your cost will rise over time.
 
-Headless systems don’t “finish.”
+<Figure n="7" />
 
-They evolve.
+<h2 id="orchestrated">The bigger shift: from composable to orchestrated</h2>
 
-**Which means:**
+Most teams focus on [composable architecture](/blog/mach-architecture-for-modern-b2b-commerce) and best-of-breed tools, and miss workflow orchestration. Composable without orchestration is complexity without control.
 
-- Continuous updates
-- API changes
-- Integration fixes
+<h2 id="conclusion">Headless isn't the problem, architecture is</h2>
 
-### 5\. Performance Tradeoffs
+Headless commerce can be powerful. Without the right structure it leads to higher costs, more complexity and slower operations. Headless without workflow orchestration creates technical debt.
 
-More services = more latency.
+If you already run headless, don't just ask "is our frontend flexible?". Ask where your business logic lives, how workflows are managed, how many systems are involved and how hard it is to make a change. If those answers are unclear, the hidden costs are already adding up. To see how a workflow layer fits your stack, [book a demo](/request-a-demo).
 
-**Without proper orchestration:**
-
-- Slower response times
-- Inconsistent user experience
-
-## Headless vs Traditional Commerce: Cost Comparison (Simplified)
-#### Traditional Platform
-
-- Lower upfront cost
-- Limited flexibility
-- Faster to launch
-
-#### Headless Commerce
-
-- Higher initial cost
-- Higher ongoing cost
-- More flexibility
-
-## Key Insight
-Headless commerce is not cheaper—it’s more flexible, but only if you can manage the complexity.
-
-## When Headless Actually Makes Sense for B2B
-**Headless is the right choice if:**
-
-- You need custom frontend experiences
-- You have strong development resources
-- You require multi-channel flexibility
-- Your workflows are already well-defined
-
-## When Headless Becomes a Problem
-**Headless creates issues if:**
-
-- Workflows are unclear
-- Pricing logic is fragmented
-- ERP is overloaded
-- You rely heavily on manual processes
-
-## Real Scenario: Headless Without Workflow Layer
-#### What Happens
-
-- Pricing handled in ERP
-- Approvals handled manually
-- Reordering handled in frontend
-- Logic spread across systems
-
-#### Result
-
-- High development cost
-- Slow iteration
-- Inconsistent behavior
-
-## The Right Approach: Headless + Workflow Orchestration
-**Headless works when combined with:**
-
-**Dedicated Workflow Layer**
-
-### Handles:
-
-- Pricing
-- Approvals
-- Reordering
-- Business logic
-
-### Clear System Roles
-
-- ERP → Data
-- Commerce → Experience
-- Workflow → Logic
-
-## How to Evaluate the True Cost of Headless
-#### Before choosing headless, ask:
-
-- Where will pricing logic live?
-- How will workflows be handled?
-- How many integrations are required?
-- What depends on developers?
-- What happens when requirements change?
-
-**If these answers aren’t clear:**
-
-Your cost will increase over time.
-
-## The Bigger Shift: From Composable to Orchestrated Systems
-
-- **Most teams focus on:** [Composable architecture](/blog/mach-architecture-for-modern-b2b-commerce) and best-of-breed tools
-- **But miss:** Workflow orchestration
-
-Composable without orchestration = complexity without control
-
-## Conclusion: Headless Is Not the Problem—Architecture Is
-Headless commerce can be powerful.
-
-**But without proper structure, it leads to:**
-
-- Higher costs
-- More complexity
-- Slower operations
-
-**The real takeaway:**
-
-Headless without workflow orchestration creates technical debt.
-
-## Evaluate Your Headless Architecture
-**If you’re considering—or already using—headless:**
-
-**Don’t just ask:**
-
-“Is our frontend flexible?”
-
-**Ask:**
-
-- Where does business logic live?
-- How are workflows managed?
-- How many systems are involved?
-- How hard is it to make changes?
-
-If the answers are unclear, your system is already accumulating hidden costs.
-
-We help B2B teams evaluate their headless architecture, identify workflow gaps, and design systems that scale without unnecessary complexity.
-
-## FAQs: Headless Commerce Cost in B2B
+## FAQs: headless commerce cost in B2B
 ### What is the real cost of headless commerce in B2B?
 
 The real cost of headless commerce in B2B includes:
