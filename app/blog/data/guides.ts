@@ -5647,7 +5647,112 @@ const machModernGuide: BlogGuide = {
   },
 };
 
+const AI_QUOTE_ENGINE = "ai-quote-engine-for-b2b-commerce";
+const AI_QUOTE_ENGINE_IMG = `/blog/${AI_QUOTE_ENGINE}`;
+
+const aiQuoteEngineGuide: BlogGuide = {
+  seoTitle: "Quote in B2B & AI Quote Engine: How It Works | Buyience",
+  metaDescription:
+    "Why B2B quotes stall at handoffs, where rule-based CPQ hits its limits and how an AI quote engine gives decision support on context, pricing and approvals.",
+  dek: "B2B quotes don't lack pricing rules. They lack decision support at the moment the quote is built.",
+  updatedAt: "2026-12-21",
+  articleSection: "AI Quoting",
+  tags: ["AI quoting", "CPQ", "Quoting"],
+  keywords: [
+    "AI quote engine",
+    "B2B quoting",
+    "AI quoting software",
+    "CPQ for B2B",
+    "rule-based CPQ",
+    "quote approvals",
+    "quote to order",
+    "pricing guidance",
+    "customer-specific pricing",
+    "B2B sales quoting",
+  ],
+  audience: "B2B sales, revenue operations and commercial leaders at growing companies with complex pricing and approvals",
+  wordCount: 950,
+  timeRequired: "PT5M",
+  images: [
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/juggling-every-quote.webp`,
+      name: "Every B2B quote is a juggling act",
+      alt: "A rep juggles four balls labelled customer expectations, margin targets, operational feasibility and approval workflows while a colleague asks if the margin is approved and a buyer asks for an update",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-relay-that-stalls.webp`,
+      name: "Every handoff waits, and the buyer doesn't",
+      alt: "A relay track where sales, finance and operations stand with hourglasses between them labelled waits on finance, waits on clarity and checks too late, while the buyer past the finish line has moved on",
+      caption: "Why quoting breaks down. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-rulebook-that-keeps-growing.webp`,
+      name: "Rule-based CPQ grows with every exception",
+      alt: "Three rulebooks on a shelf growing from 38 to 140 to 412 rules, covered in exception tabs, with sticky notes like ask finance above 500 units, labelled enforces rules but doesn't learn from outcomes",
+      caption: "The limits of rule-based quoting. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-co-driver-not-the-driver.webp`,
+      name: "AI reads the road. Your rep still drives.",
+      alt: "A car where the AI co-driver reads notes such as similar deals closed at 8–11% off and this discount drops below the margin floor, while the rep at the wheel chooses the price",
+      caption: "What an AI quote engine changes. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-quote-line.webp`,
+      name: "Five stops on every quote, with a loop back",
+      alt: "A transit line with five stations, context, configure, price, approve and learn, and a green learning loop carrying outcomes back to the start",
+      caption: "How the Buyience AI quote engine works. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-right-sized-lift.webp`,
+      name: "Too heavy, too manual, or the right size",
+      alt: "A huge crane labelled enterprise CPQ, a person straining to push a quote crate labelled spreadsheets and email, and a forklift labelled Buyience lifting the quote easily",
+      caption: "Why this matters for growing B2B teams. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-quoting-breaks", label: "Why quoting breaks" },
+    { id: "rule-based-limits", label: "Limits of rule-based CPQ" },
+    { id: "what-ai-changes", label: "What AI changes" },
+    { id: "how-it-works", label: "How it works" },
+    { id: "part-of-the-platform", label: "Part of the platform" },
+    { id: "growing-teams", label: "For growing teams" },
+    { id: "closing-thought", label: "Closing thought" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote with context, not guesswork",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Give every rep the context of your best deals",
+    text: "Buyience shows similar deals, margin impact and risk while quotes are built, and routes only unusual ones for approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "AI quoting terms",
+    about: ["ai-quote-engine", "decision-support"],
+    mentions: ["cpq", "learning-loop"],
+    terms: [
+      { id: "ai-quote-engine", name: "AI quote engine", description: "Software that uses past quotes and outcomes to give context and guidance while a new quote is built." },
+      { id: "decision-support", name: "Decision support", description: "Information shown at the moment of a decision, such as similar deals and margin impact, without making the decision." },
+      { id: "cpq", name: "CPQ", description: "Configure, price, quote: software that builds quotes from predefined product and pricing rules." },
+      { id: "learning-loop", name: "Learning loop", description: "Feeding accepted, revised and rejected quote outcomes back so future guidance improves." },
+    ],
+  },
+  product: {
+    name: "Buyience AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "AI-assisted B2B quoting with customer context, pricing guidance, margin visibility and approval routing, built into the Buyience commerce platform.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [AI_QUOTE_ENGINE]: aiQuoteEngineGuide,
   [MACH_MODERN]: machModernGuide,
   [MANUAL_QUOTING]: manualQuotingGuide,
   [MANUAL_APPROVALS]: manualApprovalsGuide,
