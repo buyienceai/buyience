@@ -4366,7 +4366,130 @@ const manufacturers2026Guide: BlogGuide = {
   },
 };
 
+const AIQ_REAL = "ai-quote-generation-in-b2b-what-is-real-vs-marketing";
+const AIQ_REAL_IMG = `/blog/${AIQ_REAL}`;
+
+const aiQuoteRealityGuide: BlogGuide = {
+  seoTitle: "AI Quote Generation in B2B: What's Real vs Marketing | Buyience",
+  metaDescription:
+    "Which AI quoting capabilities are production-ready, why data quality matters more than the model, the three maturity levels, and what to ask vendors before you buy.",
+  dek: "Document parsing is real; price optimisation is mostly aspirational. Why the data layer decides whether AI quotes are right, and how to evaluate vendors.",
+  updatedAt: "2026-12-21",
+  articleSection: "AI Quoting",
+  tags: ["AI quoting", "Data quality", "Buying guide"],
+  keywords: [
+    "AI quote generation",
+    "AI quoting software",
+    "B2B quoting AI",
+    "AI CPQ",
+    "RFQ parsing",
+    "price optimisation",
+    "quoting data quality",
+    "AI quoting maturity",
+    "evaluate AI quoting software",
+    "commerce data layer",
+  ],
+  audience: "B2B sales, commercial operations and IT leaders evaluating AI quoting software",
+  wordCount: 2300,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${AIQ_REAL_IMG}/confidently-wrong.webp`,
+      name: "Smart AI on messy data is confidently wrong",
+      alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on cracked blocks of stale price sheets, an unrun ERP sync, emailed terms and hours-old stock",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/the-reality-ruler.webp`,
+      name: "Four claims, measured against what ships",
+      alt: "A ruler from mostly aspirational to production-ready with four AI quoting claims pinned on it: price optimisation near aspirational, configuration help and workflow routing in the middle, and document parsing near production-ready",
+      caption: "What AI actually does in quoting today. Illustrative positioning.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/rfq-to-structured-lines.webp`,
+      name: "A messy RFQ becomes clean quote lines in seconds",
+      alt: "An informal forwarded RFQ email with highlighted quantities, products, a need-by date and delivery site turned into a draft quote with matched SKUs and match confidence",
+      caption: "Document parsing is where AI is proven. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/four-pillars-of-a-quote.webp`,
+      name: "Every quote stands on four kinds of data",
+      alt: "A quote drawn as a temple roof on four pillars, product, pricing, inventory and terms, each sitting on a different system: PIM or ERP, spreadsheets and rep memory, a WMS synced hours ago, and CRM or an email thread",
+      caption: "The data problem nobody wants to talk about. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/quoting-from-a-stale-snapshot.webp`,
+      name: "The AI quoted at 10:15 from a picture taken at 2:00",
+      alt: "A timeline where terms change last week and the price sheet changes yesterday, but the 02:00 nightly sync still holds the old price and terms, so the 10:15 AI quote uses a stale snapshot that is wrong at fulfilment",
+      caption: "Why fast isn't the same as right. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/the-maturity-mountain.webp`,
+      name: "Sold the summit, stuck at base camp",
+      alt: "A mountain with three camps: Level 1 AI on fragmented data at base camp where most implementations are, Level 2 AI on integrated data limited by sync lag, and Level 3 AI native to the commerce data layer at the summit that marketing describes",
+      caption: "The three levels of AI quoting maturity. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/explain-this-price.webp`,
+      name: "Ask the vendor to explain one price, line by line",
+      alt: "Five evaluation questions beside a quote line whose decision path shows the list price source, contract tier, margin against floor, live stock and a rule to flag missing contract rates instead of falling back to list price",
+      caption: "What to evaluate when buying AI quoting. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/assemble-or-resolve.webp`,
+      name: "Assemble from four systems, or resolve in one",
+      alt: "Scattered puzzle pieces for product, pricing, stock and terms with different timestamps beside Buyience Nova Core resolving product, customer pricing, multi-warehouse stock and contract terms in one live transaction",
+      caption: "Where this connects to platform architecture. Illustrative example.",
+    },
+    {
+      src: `${AIQ_REAL_IMG}/is-your-data-ready.webp`,
+      name: "Is your data ready for AI quoting?",
+      alt: "A readiness gauge between fix data first and AI-ready, with five ready signals such as structured customer pricing and live stock on one side and five warning signs such as spreadsheet pricing and stock confirmed after quoting on the other",
+      caption: "The readiness assessment. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-ai-does", label: "What AI actually does" },
+    { id: "data-problem", label: "The data problem" },
+    { id: "maturity", label: "Three maturity levels" },
+    { id: "evaluate", label: "What to evaluate" },
+    { id: "architecture", label: "Platform architecture" },
+    { id: "readiness", label: "Readiness check" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote from live data, not snapshots",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "AI quoting that resolves against live data",
+    text: "Customer pricing, multi-warehouse stock, contract terms and approvals in one platform, with every quoted price traceable. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "AI quoting terms",
+    about: ["ai-quoting", "commerce-data-layer"],
+    mentions: ["document-parsing", "sync-latency", "fallback-behaviour"],
+    terms: [
+      { id: "ai-quoting", name: "AI quoting", description: "Using AI to parse requests, suggest configurations or prices and route quotes for approval." },
+      { id: "commerce-data-layer", name: "Commerce data layer", description: "One platform that owns pricing, inventory, customer terms and approval rules as live, structured data." },
+      { id: "document-parsing", name: "Document parsing", description: "Reading RFQs from emails, PDFs and spreadsheets into structured products, quantities and dates." },
+      { id: "sync-latency", name: "Sync latency", description: "The gap between a change in a source system and when a connected system sees it." },
+      { id: "fallback-behaviour", name: "Fallback behaviour", description: "What a quoting system does when data is missing: guess, flag for review or block the quote." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/ai-quote-engine",
+    description:
+      "The AI Quote Engine resolves quotes against native, real-time customer pricing, multi-warehouse inventory, contract terms and approval rules in a single transaction.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [AIQ_REAL]: aiQuoteRealityGuide,
   [MFG2026]: manufacturers2026Guide,
   [Q2O]: quoteToOrderGuide,
   [MANUAL_MARGIN]: manualMarginGuide,
