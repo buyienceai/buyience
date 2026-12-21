@@ -6186,7 +6186,114 @@ const whatIsMachGuide: BlogGuide = {
   },
 };
 
+const WHAT_IS_BUYIENCE = "what-is-buyience-a-mordern-b2b-commerce-platform";
+const WHAT_IS_BUYIENCE_IMG = `/blog/${WHAT_IS_BUYIENCE}`;
+
+const whatIsBuyienceGuide: BlogGuide = {
+  seoTitle: "What Is Buyience? An API-Driven B2B Commerce Platform | Buyience",
+  metaDescription:
+    "What Buyience is, who it's for and how its modules for orders, inventory, pricing, payments, suppliers and storefronts work together on a MACH-based, API-first platform.",
+  dek: "One modular platform for how B2B products are sold, priced, fulfilled and replenished, without enterprise lock-in.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["Buyience", "B2B platforms", "MACH architecture"],
+  keywords: [
+    "what is Buyience",
+    "Buyience B2B commerce platform",
+    "API-driven B2B commerce",
+    "composable B2B platform",
+    "B2B order management",
+    "B2B inventory management",
+    "Nova Core",
+    "AI quote engine",
+    "MACH architecture platform",
+    "B2B platform for distributors",
+  ],
+  audience: "Owners and operations, sales and IT leaders at growing manufacturers, distributors, wholesalers and brands",
+  wordCount: 1550,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/one-hive-many-modules.webp`,
+      name: "One hive, many modules, one shared structure",
+      alt: "A honeycomb whose cells are Buyience modules such as AI quote engine, customer pricing, orders, inventory, storefront, payments, suppliers, analytics, integrations, customer portals, Nova Core and digital sales room around a central shared data model cell",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/islands-and-paper-planes.webp`,
+      name: "Data lives on islands. Paper planes carry it across.",
+      alt: "Separate islands labelled ERP, CRM, spreadsheets, email, storefront and portal, with paper planes carrying data between them",
+      caption: "Why B2B commerce infrastructure is failing. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/clip-on-what-you-need.webp`,
+      name: "Start with the core. Clip on what you need.",
+      alt: "A backpack with a core pocket for orders and inventory and clip-on pouches for customer portal and advanced pricing, with analytics and supplier workflows pouches waiting to be added",
+      caption: "The Buyience philosophy. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/one-level-everywhere.webp`,
+      name: "Stock changes once. Every screen shows it.",
+      alt: "Four connected glass vessels labelled customer portal, sales tool, warehouse and reports all show the same level of 620 in stock after an order shipped updates stock once",
+      caption: "One source of truth. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/the-margin-net.webp`,
+      name: "Nova Core advises. You decide. The floor holds.",
+      alt: "A rep on a trapeze holding a ₹1,140 price while a coach on a platform calls out win probability 72% and margin 21%, above a safety net labelled margin floor 18%",
+      caption: "Automation and intelligence with Nova Core. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/the-right-fit.webp`,
+      name: "Built for growing B2B merchants",
+      alt: "Three shoes: a small sneaker for very small catalogs, a sturdy work boot for growing B2B merchants marked Buyience fits here, and a shoe being made on a cobbler's last for fully bespoke builds",
+      caption: "Who Buyience is built for. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-infrastructure-fails", label: "Why infrastructure fails" },
+    { id: "what-is-buyience", label: "What is Buyience?" },
+    { id: "philosophy", label: "The philosophy" },
+    { id: "built-on-mach", label: "Built on MACH" },
+    { id: "one-source-of-truth", label: "One source of truth" },
+    { id: "core-modules", label: "Core modules" },
+    { id: "nova-core", label: "Nova Core" },
+    { id: "who-its-for", label: "Who it's for" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Try Buyience on your catalog",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "One platform for how B2B actually sells",
+    text: "Orders, inventory, customer pricing, quoting and payments on one data model, connected to your ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Buyience platform terms",
+    about: ["buyience", "operational-commerce-platform"],
+    mentions: ["nova-core", "shared-data-model", "margin-floor"],
+    terms: [
+      { id: "buyience", name: "Buyience", description: "An API-driven, MACH-based B2B commerce platform for growing manufacturers, distributors, wholesalers and brands." },
+      { id: "operational-commerce-platform", name: "Operational commerce platform", description: "A platform that connects how products are sold, priced, fulfilled, replenished and analysed." },
+      { id: "nova-core", name: "Nova Core", description: "Buyience's AI layer for win probability, margin guidance, line-item insights and the digital sales room." },
+      { id: "shared-data-model", name: "Shared data model", description: "One consistent set of inventory, customer, pricing and order data used by every module and channel." },
+      { id: "margin-floor", name: "Margin floor", description: "The lowest margin allowed on a line or quote, enforced with warnings and approvals." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [WHAT_IS_BUYIENCE]: whatIsBuyienceGuide,
   [WHAT_IS_MACH]: whatIsMachGuide,
   [COMPOSABLE_B2B]: composableB2bGuide,
   [WHAT_IS_B2B_EC]: whatIsB2bEcommerceGuide,
