@@ -4899,7 +4899,7 @@ const headlessCostGuide: BlogGuide = {
       caption: "What headless commerce cost includes. Illustrative example.",
     },
     {
-      src: `${HEADLESS_COST_IMG}/the-buns-without-the-filling.webp`,
+      src: `${HEADLESS_COST_IMG}/buns-but-no-filling.webp`,
       name: "Headless without a workflow layer is a burger with no patty",
       alt: "A burger whose top bun is the headless frontend and bottom bun the ERP, with an empty dashed space where the workflow layer should be and pricing, approvals and reordering spilling out into custom code, the ERP and extra services",
       caption: "The missing workflow layer. Illustrative example.",
@@ -4923,7 +4923,7 @@ const headlessCostGuide: BlogGuide = {
       caption: "When headless makes sense for B2B. Illustrative example.",
     },
     {
-      src: `${HEADLESS_COST_IMG}/the-burger-with-the-filling.webp`,
+      src: `${HEADLESS_COST_IMG}/full-burger-workflow-layer.webp`,
       name: "Put the workflow layer back in the middle",
       alt: "A complete burger with the headless frontend as the top bun for experience, a purple workflow layer patty for pricing, approvals and reordering logic, and the ERP as the bottom bun for data",
       caption: "Headless plus workflow orchestration. Illustrative example.",
