@@ -5311,7 +5311,124 @@ const customerPricingScaleGuide: BlogGuide = {
   },
 };
 
+const MANUAL_APPROVALS = "the-real-cost-of-manual-quote-approvals-in-b2b";
+const MANUAL_APPROVALS_IMG = `/blog/${MANUAL_APPROVALS}`;
+
+const manualApprovalsGuide: BlogGuide = {
+  seoTitle: "The Real Cost of Manual Quote Approvals in B2B | Buyience",
+  metaDescription:
+    "Manual quote approvals cost B2B teams momentum, margin, manager time and post-close corrections. Measure the drag and see how automated approval keeps control without the wait.",
+  dek: "Approval delays are a workflow problem, not a discipline problem. Guardrails beat gatekeepers.",
+  updatedAt: "2026-12-21",
+  articleSection: "Quoting",
+  tags: ["Quote approvals", "Discount control", "Sales operations"],
+  keywords: [
+    "quote approval software B2B",
+    "manual quote approvals",
+    "B2B quote approval automation",
+    "discount approval workflow",
+    "approval drag",
+    "margin guardrails",
+    "exception-based approval",
+    "B2B pricing approval",
+    "sales approval automation",
+    "quote approval cycle time",
+  ],
+  audience: "B2B sales leaders, revenue operations and pricing teams running quote and discount approvals",
+  wordCount: 1500,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MANUAL_APPROVALS_IMG}/buried-in-approvals.webp`,
+      name: "Approval delays are a workflow problem",
+      alt: "A manager at a desk beside a tall stack of 47 quotes waiting for approval, while a rep asks for approval of Delta Fab at 12% and a buyer asks for an update on their quote",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/the-approval-drag-index.webp`,
+      name: "Every deal drags three weights behind it",
+      alt: "A boat labelled deal ₹8.4L dragging a chain of three weights along the seabed: 2.9 days average wait for approval, 78% of quotes sent for review and 23% sent back at least once",
+      caption: "The Approval Drag Index. Example from a 42-rep distribution team.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/buyer-interest-cools.webp`,
+      name: "Buyer interest cools while the quote waits",
+      alt: "Four coffee cups cooling from day 0 when the buyer asks for a price, through waiting for approval and a resubmission, to day 3 when a competitor has already quoted",
+      caption: "Cost #1: momentum loss. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/padding-the-discount.webp`,
+      name: "Reps ask for more so they only ask once",
+      alt: "A measuring jug filled to a 14% discount the rep asked for, with the 8% the buyer actually needed marked lower, showing 6 points of margin given away to avoid a second approval round",
+      caption: "Cost #2: discount behaviour distortion. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/only-exceptions-get-caught.webp`,
+      name: "Managers should only see what the sieve catches",
+      alt: "Of 84 quotes poured into a sieve, 81 fall through to an auto-approved tray while three rocks stay behind: a −22% discount, 90-day terms and a custom clause, and the manager says only these three need me",
+      caption: "Cost #3: managerial bandwidth. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/errors-snowball-after-signature.webp`,
+      name: "Errors found after signature snowball",
+      alt: "Snowballs growing as they roll downhill: a wrong SKU set-up becomes a rebill, a credit memo, delayed revenue and lost buyer trust",
+      caption: "Cost #4: post-close revenue leakage. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/gatekeepers-vs-guardrails.webp`,
+      name: "Gatekeepers stop everything. Guardrails stop risk.",
+      alt: "Two roads to an order: on the policy-based road every quote queues at a barrier, while on the automated road with guardrails quotes flow freely and only one with a −22% discount pulls into a lay-by for manager review",
+      caption: "Policy-based vs automated approval. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/most-approvals-are-rubber-stamps.webp`,
+      name: "Most approval work is rubber-stamping",
+      alt: "Two trays of approval requests: a smaller pile of about 40% that needed real judgment and a taller pile of about 60% low-risk requests being rubber-stamped",
+      caption: "A simple self-diagnostic. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "drag-index", label: "The Approval Drag Index" },
+    { id: "momentum", label: "Cost #1: momentum" },
+    { id: "discounts", label: "Cost #2: discounting" },
+    { id: "bandwidth", label: "Cost #3: managers' time" },
+    { id: "leakage", label: "Cost #4: leakage" },
+    { id: "comparison", label: "Policy vs automated" },
+    { id: "diagnostic", label: "Self-diagnostic" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Approve compliant quotes instantly",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Guardrails instead of gatekeepers",
+    text: "Buyience checks every quote against margin floors and discount rules, approves what's compliant and routes only exceptions to a manager. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quote approval terms",
+    about: ["quote-approval-software", "approval-drag-index"],
+    mentions: ["margin-guardrails", "exception-based-approval"],
+    terms: [
+      { id: "quote-approval-software", name: "Quote approval software", description: "Software that checks quotes against pricing, discount and contract rules and routes only exceptions for approval." },
+      { id: "approval-drag-index", name: "Approval Drag Index", description: "Average approval time × share of quotes reviewed × resubmission rate, a measure of how much approvals slow sales." },
+      { id: "margin-guardrails", name: "Margin guardrails", description: "Minimum margins and discount limits a quote must stay within to be approved automatically." },
+      { id: "exception-based-approval", name: "Exception-based approval", description: "An approval model where only quotes that break the rules go to a person." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MANUAL_APPROVALS]: manualApprovalsGuide,
   [CSP_SCALE]: customerPricingScaleGuide,
   [REORDER_BROKEN]: reorderBrokenGuide,
   [ERP_VS_COMMERCE]: erpVsCommerceGuide,
