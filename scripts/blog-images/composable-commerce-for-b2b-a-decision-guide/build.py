@@ -96,11 +96,11 @@ P(
 )
 
 # ---------------------------------------------------------------- 1 checkout vs negotiation table
-papers = [("Quote v1", 610, 120, -8), ("v2 · −4%", 760, 92, 5), ("Config: 3 options", 930, 128, -4),
-          ("Terms: Net 45", 650, 300, 6), ("Approval needed", 830, 320, -5), ("Stock: 2 warehouses", 1010, 290, 4)]
+papers = [("Quote v1", 600, 160, -8), ("v2 · −4%", 760, 140, 5), ("Config: 3 options", 930, 170, -4),
+          ("Terms: Net 45", 650, 320, 6), ("Approval needed", 830, 340, -5), ("Stock: 2 warehouses", 1010, 310, 4)]
 ph = "".join(f'<div class="pp" style="left:{x}px;top:{y}px;transform:rotate({r}deg)">{t}</div>' for t, x, y, r in papers)
 P(
-    "checkout-vs-negotiation",
+    "checkout-or-negotiation-table",
     "Why B2B composability is different",
     "B2C is a checkout. B2B is a negotiation.",
     "Decoupling the storefront helps the first. The second needs the workflow itself to be composable.",
@@ -115,17 +115,17 @@ P(
   <p>One path, one price, done.</p>
 </div>
 <svg class="abs" style="left:520px;top:0" width="904" height="520" viewBox="0 0 904 520">
-  <ellipse cx="452" cy="250" rx="400" ry="170" fill="#efe9dc" stroke="#d9cfb8" stroke-width="3"/>
-  <ellipse cx="452" cy="250" rx="370" ry="148" fill="#f6f1e6"/>
-  {person(452, 70, "#e8833a", s=.55)}
-  {person(452, 500, "#6d5df6", s=.55)}
-  <path d="M300 200 C 380 170, 520 170, 600 200" fill="none" stroke="#b39bf7" stroke-width="3" stroke-dasharray="6 8" marker-end="url(#ah)"/>
-  <path d="M600 300 C 520 330, 380 330, 300 300" fill="none" stroke="#e8833a" stroke-width="3" stroke-dasharray="6 8" marker-end="url(#ah2)"/>
+  <ellipse cx="452" cy="272" rx="400" ry="150" fill="#efe9dc" stroke="#d9cfb8" stroke-width="3"/>
+  <ellipse cx="452" cy="272" rx="370" ry="128" fill="#f6f1e6"/>
+  {person(452, 112, "#e8833a", s=.55)}
+  {person(452, 518, "#6d5df6", s=.55)}
+  <path d="M300 236 C 380 210, 520 210, 600 236" fill="none" stroke="#b39bf7" stroke-width="3" stroke-dasharray="6 8" marker-end="url(#ah)"/>
+  <path d="M600 308 C 520 334, 380 334, 300 308" fill="none" stroke="#e8833a" stroke-width="3" stroke-dasharray="6 8" marker-end="url(#ah2)"/>
   <defs><marker markerUnits="userSpaceOnUse" id="ah" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto"><path d="M0 0L18 9L0 18z" fill="#b39bf7"/></marker>
   <marker markerUnits="userSpaceOnUse" id="ah2" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto"><path d="M0 0L18 9L0 18z" fill="#e8833a"/></marker></defs>
 </svg>
-<div class="who" style="left:1010px;top:6px;color:#c4631c">{icon("building-2", 18)} Buyer: procurement + engineering</div>
-<div class="who" style="left:1010px;top:470px;color:var(--p700)">{icon("user", 18)} Seller: rep + finance</div>
+<div class="who" style="left:1010px;top:50px;color:#c4631c">{icon("building-2", 18)} Buyer: procurement + engineering</div>
+<div class="who" style="left:1010px;top:480px;color:var(--p700)">{icon("user", 18)} Seller: rep + finance</div>
 {ph}
 """,
     css="""

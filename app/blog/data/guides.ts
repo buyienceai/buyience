@@ -4521,7 +4521,7 @@ const composableDecisionGuide: BlogGuide = {
       alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, joined only by dotted lines to a road, where a sales rep walks from stop to stop carrying a quote that is still being assembled by hand",
     },
     {
-      src: `${COMPOSABLE_DG_IMG}/checkout-vs-negotiation.webp`,
+      src: `${COMPOSABLE_DG_IMG}/checkout-or-negotiation-table.webp`,
       name: "B2C is a checkout. B2B is a negotiation.",
       alt: "A straight B2C path of browse, cart and checkout beside a negotiation table where buyer and seller pass quote versions, configuration options, Net 45 terms, an approval and stock from two warehouses back and forth",
       caption: "Why B2B composability is different. Illustrative example.",
