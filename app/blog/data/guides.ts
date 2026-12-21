@@ -5974,7 +5974,120 @@ const whatIsB2bEcommerceGuide: BlogGuide = {
   },
 };
 
+const COMPOSABLE_B2B = "composable-commerce-for-b2b-businesses";
+const COMPOSABLE_B2B_IMG = `/blog/${COMPOSABLE_B2B}`;
+
+const composableB2bGuide: BlogGuide = {
+  seoTitle: "Composable Commerce: What It Really Means for Modern B2B Businesses | Buyience",
+  metaDescription:
+    "What composable commerce means in operational terms for B2B: how it differs from customisation and headless, why it emerged, its benefits and when it's the right choice.",
+  dek: "Composable commerce isn't a buzzword. It's how B2B teams change one capability without rebuilding everything.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["Composable commerce", "MACH architecture", "B2B platforms"],
+  keywords: [
+    "composable commerce B2B",
+    "what is composable commerce",
+    "composable vs monolithic",
+    "composable vs headless",
+    "MACH architecture",
+    "B2B commerce architecture",
+    "vendor lock-in",
+    "technical debt ecommerce",
+    "modular commerce",
+    "B2B layer for Shopify",
+  ],
+  audience: "B2B commerce, IT and operations leaders at mid-market manufacturers and distributors weighing composable commerce",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${COMPOSABLE_B2B_IMG}/swap-a-carriage-keep-the-train.webp`,
+      name: "Swap a carriage. Keep the train running.",
+      alt: "A train labelled your store pulls carriages for catalog, quotes, contract pricing and orders, while a crane lifts away the old pricing carriage that the new contract pricing carriage replaced",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/pull-one-thread.webp`,
+      name: "Customising a monolith: pull one thread, it all moves",
+      alt: "A purple sweater sewn with patches labelled custom quote plugin, approval workaround and freight rule #12, unravelling at the sleeve as someone changing the pricing logic pulls a thread",
+      caption: "Composable isn't customisation. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/waiting-at-the-vendors-gate.webp`,
+      name: "Locked to one vendor's roadmap",
+      alt: "Two people wait at a padlocked gate with a sign reading vendor roadmap: contract pricing maybe next year, next to a note saying the upgrade is postponed again with 40 customisations to retest",
+      caption: "Why composable commerce emerged. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/calm-on-top-paddling-below.webp`,
+      name: "Calm on the surface, paddling hard below",
+      alt: "A duck glides calmly above the water labelled buyer portal while its feet paddle hard underwater among customer-specific pricing, quotes and approvals, account hierarchies and stock visibility by warehouse",
+      caption: "Why composable commerce is different in B2B. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/beds-that-grow-at-their-own-pace.webp`,
+      name: "Each capability grows at its own pace",
+      alt: "Three garden beds: pricing with new seedlings being watered and replanted every month, a product catalog of large stable bushes, and orders with plants pruned each quarter",
+      caption: "Operational benefits for B2B teams. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/a-b2b-trailer.webp`,
+      name: "Hitch a B2B trailer. Keep the bike you ride.",
+      alt: "A motorbike labelled your platform, Shopify, BigCommerce or WooCommerce, tows a trailer labelled Buyience B2B layer carrying crates for quotes, customer pricing, CPQ and sales rooms",
+      caption: "How Buyience approaches composable commerce. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/a-trail-not-a-leap.webp`,
+      name: "Composable is a trail, not a leap",
+      alt: "A hiker starts up a mountain trail with three stops: start where friction is highest, make that workflow modular, and evolve as you grow",
+      caption: "When composable commerce is the right choice. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-composable", label: "What is composable commerce?" },
+    { id: "why-it-emerged", label: "Why it emerged" },
+    { id: "b2b-is-different", label: "Why B2B is different" },
+    { id: "misconceptions", label: "Misconceptions" },
+    { id: "mach-principles", label: "MACH principles" },
+    { id: "operational-benefits", label: "Operational benefits" },
+    { id: "how-buyience-approaches-it", label: "How Buyience approaches it" },
+    { id: "when-its-right", label: "When it's right" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Composable B2B without replatforming",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add the B2B layer your platform is missing",
+    text: "Buyience adds quotes, customer pricing, CPQ and sales rooms to Shopify, BigCommerce or WooCommerce through APIs. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Composable commerce terms",
+    about: ["composable-commerce", "best-fit-assembly"],
+    mentions: ["customisation", "vendor-lock-in", "mach"],
+    terms: [
+      { id: "composable-commerce", name: "Composable commerce", description: "Commerce assembled from independent components connected through APIs, each changeable on its own." },
+      { id: "best-fit-assembly", name: "Best-fit assembly", description: "Choosing each capability to match operational needs instead of taking one vendor's full suite." },
+      { id: "customisation", name: "Customisation", description: "Changing a monolithic platform from the inside, which often adds technical debt and upgrade risk." },
+      { id: "vendor-lock-in", name: "Vendor lock-in", description: "Dependence on one vendor's platform and roadmap because replacing it means replacing everything." },
+      { id: "mach", name: "MACH", description: "Microservices, API-first, cloud-native and headless: the principles commonly behind composable commerce." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "Modular, API-first B2B layer that adds quote-to-order, customer-specific pricing, CPQ and digital sales rooms to existing ecommerce platforms.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [COMPOSABLE_B2B]: composableB2bGuide,
   [WHAT_IS_B2B_EC]: whatIsB2bEcommerceGuide,
   [HEADLESS_ARCH]: headlessArchGuide,
   [AI_QUOTE_ENGINE]: aiQuoteEngineGuide,
