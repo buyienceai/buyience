@@ -4238,7 +4238,136 @@ const quoteToOrderGuide: BlogGuide = {
   },
 };
 
+const MFG2026 = "why-manufacturers-need-a-modern-b2b-ecommerce-platform-in-2026";
+const MFG2026_IMG = `/blog/${MFG2026}`;
+
+const manufacturers2026Guide: BlogGuide = {
+  seoTitle: "Why Manufacturers Need a Modern B2B Ecommerce Platform in 2026 | Buyience",
+  metaDescription:
+    "How B2B buying moved online, what manufacturer buyers now expect from a supplier's portal, why quoting by email loses deals, and what a modern B2B ecommerce platform does.",
+  dek: "Buyers now research, shortlist and order online. What they expect from manufacturers, where the old setup fails, and how to close the gap in weeks.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["B2B ecommerce", "Manufacturers", "Self-service"],
+  keywords: [
+    "B2B ecommerce for manufacturers",
+    "manufacturer ecommerce platform",
+    "B2B buyer expectations",
+    "self-service B2B ordering",
+    "customer-specific pricing",
+    "B2B storefront",
+    "AI quote engine",
+    "digital sales room",
+    "B2B ecommerce 2026",
+    "manufacturer digital sales",
+  ],
+  audience: "Small and mid-sized manufacturers, owners, sales and operations leads",
+  wordCount: 2200,
+  timeRequired: "PT11M",
+  images: [
+    {
+      src: `${MFG2026_IMG}/the-quiet-switch.webp`,
+      name: "Buyers don't complain. They switch.",
+      alt: "Buyers walking from a closed sales desk that says call us for pricing to a competitor's 24/7 portal showing their price, stock and a reorder button, with 44% of buyers willing to switch over a poor digital experience",
+    },
+    {
+      src: `${MFG2026_IMG}/digital-is-the-main-channel.webp`,
+      name: "Digital is now the biggest channel, not a side door",
+      alt: "Two jars showing digital channels rising from 45% to 56% of US B2B revenue, a staircase of US B2B ecommerce sales from $2.297 trillion in 2024 to over $3 trillion by 2028, and manufacturing taking about one in four B2B ecommerce dollars",
+      caption: "The market has already moved. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/four-in-five-arent-ready.webp`,
+      name: "Four in five sellers aren't ready. That's your head start.",
+      alt: "Five sellers on a starting line where only one is in position to sell online and the others are still on spreadsheets, phone orders, email quotes or waiting until next year, with 20% feeling prepared",
+      caption: "The opening most manufacturers miss. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/the-shortlist-before-the-call.webp`,
+      name: "Off the shortlist means out of the deal",
+      alt: "A buying journey 60% complete before the first call to a vendor, beside a buyer's clipboard shortlist of four suppliers with online prices and portals and a crossed-out supplier that only says call for a quote",
+      caption: "They've decided before they call. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/big-orders-without-a-call.webp`,
+      name: "A $50,000 order, placed without a phone call",
+      alt: "A self-service checkout for a $51,168 maintenance order with contract discount and Net 30 terms, a silent sales phone, and figures showing 97% of buyers would self-serve purchases over $50,000",
+      caption: "They want to buy big without talking to you. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/their-price-their-stock-their-terms.webp`,
+      name: "Their price, their stock, their terms, without asking",
+      alt: "A logged-in buyer's product page showing their contract and volume prices, 340 in stock at a named warehouse, Net 30 terms, one-click reorder, order history, invoices and delivery tracking",
+      caption: "What buyers expect when they log in. Illustrative example.",
+    },
+    {
+      src: `${MFG2026_IMG}/data-on-four-islands.webp`,
+      name: "Four systems and nobody has the full picture",
+      alt: "Customer history in email, pricing in spreadsheets, orders in accounting and inventory in another system shown as separate islands around a rep saying let me check and get back to you, beside 2–3 day quotes and pricing by feel",
+      caption: "Why the old setup fails. Illustrative example.",
+    },
+    {
+      src: `${MFG2026_IMG}/ai-builds-the-shortlist.webp`,
+      name: "The buyer asks an AI. Can it find your prices?",
+      alt: "An AI assistant comparing three suppliers that publish prices and stock while skipping one with no public pricing, beside 89% of buyers using generative AI for research, 95% considering AI in the purchase and 62% pushed to pick AI solutions",
+      caption: "AI is part of the buying decision. Research figures as quoted in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/one-platform-around-the-factory.webp`,
+      name: "Quoting, selling and stock, wired into one platform",
+      alt: "A manufacturing business connected to Buyience Nova Core modules: AI Quote Engine, Digital Sales Room, B2B storefront, orders and inventory, and smart automation, with a store ready in under 10 minutes",
+      caption: "Buyience Nova Core for manufacturers. Turnaround as stated by Buyience in the article.",
+    },
+    {
+      src: `${MFG2026_IMG}/the-cost-of-waiting.webp`,
+      name: "Every quarter you wait, the gap gets more expensive",
+      alt: "An hourglass running down beside four costs of waiting: slower sales cycles, rising cost of sales, lost deals and customers who switch without saying why",
+      caption: "The cost of waiting. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "market", label: "The market has moved" },
+    { id: "buyers", label: "Why buyers changed" },
+    { id: "modern", label: "What modern means" },
+    { id: "ai", label: "AI in the buying decision" },
+    { id: "buyience", label: "How Buyience does it" },
+    { id: "implementation", label: "Implementation time" },
+    { id: "cost-of-waiting", label: "The cost of waiting" },
+  ],
+  sideCta: {
+    title: "Be the easiest supplier to buy from",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Give your buyers a modern way to order",
+    text: "Contract prices, live stock, AI-priced quotes and a 24/7 storefront on one platform. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B ecommerce terms",
+    about: ["b2b-ecommerce", "self-service-ordering"],
+    mentions: ["customer-specific-pricing", "buying-committee", "shortlist"],
+    terms: [
+      { id: "b2b-ecommerce", name: "B2B ecommerce", description: "Selling to business buyers through an online storefront or portal instead of only by phone, email or reps." },
+      { id: "self-service-ordering", name: "Self-service ordering", description: "Buyers finding products, seeing their prices and placing or repeating orders without contacting sales." },
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Each account's contract, tier and volume prices shown to that buyer when they log in." },
+      { id: "buying-committee", name: "Buying committee", description: "The group of people at a customer who research, approve and place a purchase." },
+      { id: "shortlist", name: "Vendor shortlist", description: "The few suppliers a buyer compares before contacting anyone, and usually buys from." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/nova-core",
+    description:
+      "An AI-powered B2B sales platform bringing quoting, negotiation, a self-service storefront, ordering and inventory into one place for small and mid-sized manufacturers.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MFG2026]: manufacturers2026Guide,
   [Q2O]: quoteToOrderGuide,
   [MANUAL_MARGIN]: manualMarginGuide,
   [VOLDISC]: volumeDiscountGuide,
