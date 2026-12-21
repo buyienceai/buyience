@@ -4616,7 +4616,137 @@ const composableDecisionGuide: BlogGuide = {
   },
 };
 
+const UCP_READY = "the-universal-commerce-protocol-is-here.-most-b2b-platforms-aren-t-ready-for-it";
+const UCP_READY_IMG = `/blog/${UCP_READY}`;
+
+const ucpReadinessGuide: BlogGuide = {
+  seoTitle: "The Universal Commerce Protocol Is Here. Is Your B2B Platform Ready? | Buyience",
+  metaDescription:
+    "What Google and Shopify's Universal Commerce Protocol asks of a B2B backend: API pricing, real-time available-to-promise stock, quoting as a workflow and structured product data.",
+  dek: "UCP gives AI agents a shared way to discover, price, quote and order. Most B2B backends can't yet answer what those agents ask.",
+  updatedAt: "2026-12-21",
+  articleSection: "Agentic Commerce",
+  tags: ["Agentic commerce", "UCP", "Platform readiness"],
+  keywords: [
+    "Universal Commerce Protocol",
+    "UCP B2B",
+    "agentic commerce B2B",
+    "agent-ready commerce platform",
+    "AI procurement agents",
+    "MCP A2A AP2",
+    "available to promise inventory",
+    "API-first pricing",
+    "MACH architecture agentic commerce",
+    "B2B quoting workflow",
+  ],
+  audience: "B2B wholesalers, distributors and manufacturers assessing platform readiness for AI agent buying",
+  wordCount: 2650,
+  timeRequired: "PT13M",
+  images: [
+    {
+      src: `${UCP_READY_IMG}/the-verbs-and-the-sentences.webp`,
+      name: "UCP defines the verbs. You write the sentences.",
+      alt: "An AI agent with word magnets for the protocol verbs discover, price, quote and order, and below them the backend's words completing the sentence: quote 500 M8 hex bolts at tier B price from Pune by Friday on Net 45 within margin",
+    },
+    {
+      src: `${UCP_READY_IMG}/running-shoes-are-the-easy-case.webp`,
+      name: "Running shoes are the easy case",
+      alt: "A shopping assistant chat that buys running shoes in one step beside a procurement agent asking for 12,000 bolts across three warehouses with contract pricing, volume discount, Net 45 and an approval chain, answered by a rep promising to check with finance while the agent moves on",
+      caption: "The B2B readiness problem. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/built-for-humans-clicking-forms.webp`,
+      name: "Most B2B backends were built for people clicking forms",
+      alt: "An AI agent sending a structured price request at a request-a-quote web form with an I'm not a robot checkbox and a promise that a sales rep will email within two business days, with no endpoint to answer",
+      caption: "The readiness gap. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/one-query-four-systems.webp`,
+      name: "One agent query hits four systems at once",
+      alt: "A JSON agent request for customer, SKU, quantity, delivery address, date and specification, with coloured lines to pricing, inventory, the quote workflow and product data, each returning its answer",
+      caption: "What UCP requires from a B2B stack. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/agents-dont-read-pdfs.webp`,
+      name: "Agents don't read PDFs",
+      alt: "A PDF quotation attached to an email rejected by an AI agent, which instead reads a live quote object with id, version, line, terms, an auto-approve rule and states from requested to ordered",
+      caption: "Quoting must be a workflow, not a document. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/the-weakest-link.webp`,
+      name: "The chain is only as strong as its weakest link",
+      alt: "A chain of catalog via MCP, pricing via UCP, inventory, delivery via A2A and payment via AP2, where the inventory link is broken because it syncs every 24 hours",
+      caption: "The protocol stack is deeper than it appears. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/approvals-need-a-gate.webp`,
+      name: "Approvals need a gate, not an inbox",
+      alt: "A toll gate set at a margin of at least 18% that lets quotes with 19% and 22% margin through automatically while a quote at 12% is diverted to finance with the reasons attached, replacing approval by email",
+      caption: "Approvals with a programmatic interface. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/on-hand-isnt-available.webp`,
+      name: "On hand isn't available to promise",
+      alt: "A warehouse shelf of 480 units where 180 are reserved, 80 in transit and 40 damaged, leaving 180 available to promise",
+      caption: "Inventory that accounts for allocation. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/already-wired-for-agents.webp`,
+      name: "UCP asks for what good architecture already has",
+      alt: "A Buyience Nova Core power strip with sockets for customer pricing, multi-warehouse stock, quote workflow, structured catalog and approval rules, with agents plugged in via UCP and MCP",
+      caption: "Where Buyience fits. Illustrative example.",
+    },
+    {
+      src: `${UCP_READY_IMG}/a-node-not-a-destination.webp`,
+      name: "Be a node on the network, not a destination",
+      alt: "A network of buyer, logistics and payment agents and suppliers connected to an agent-ready platform node, beside an isolated store with a humans-only sign that a person has to click through",
+      caption: "The window is open, but it won't stay open. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "readiness", label: "The B2B readiness problem" },
+    { id: "requirements", label: "What UCP requires" },
+    { id: "protocol-stack", label: "The protocol stack" },
+    { id: "fall-short", label: "Where platforms fall short" },
+    { id: "platform-decisions", label: "Platform decisions now" },
+    { id: "window", label: "The window" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Get your backend agent-ready",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A B2B backend agents can actually talk to",
+    text: "Real-time customer pricing, multi-warehouse availability, quoting as a workflow and API access to every capability. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Agentic commerce terms",
+    about: ["ucp", "agent-ready"],
+    mentions: ["mcp", "a2a", "ap2", "atp"],
+    terms: [
+      { id: "ucp", name: "Universal Commerce Protocol (UCP)", description: "An open standard from Google and Shopify for how AI agents discover merchants, negotiate, build carts and check out." },
+      { id: "agent-ready", name: "Agent-ready", description: "A commerce backend that answers AI agent queries with structured, real-time data and no manual steps for routine transactions." },
+      { id: "mcp", name: "Model Context Protocol (MCP)", description: "A protocol for connecting AI agents to external tools and data sources." },
+      { id: "a2a", name: "Agent2Agent (A2A)", description: "A protocol that lets AI agents coordinate with one another, for example a buyer's agent and a logistics agent." },
+      { id: "ap2", name: "Agent Payments Protocol (AP2)", description: "A protocol for securely authorising payments made by AI agents." },
+      { id: "atp", name: "Available to promise (ATP)", description: "Stock you can commit to an order after reservations, in-transit and held stock are taken out." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/platform-overview",
+    description:
+      "Nova Core is built on MACH principles, with real-time customer pricing, multi-warehouse inventory, AI-assisted quoting workflows and an API for every capability.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [UCP_READY]: ucpReadinessGuide,
   [COMPOSABLE_DG]: composableDecisionGuide,
   [AIQ_REAL]: aiQuoteRealityGuide,
   [MFG2026]: manufacturers2026Guide,

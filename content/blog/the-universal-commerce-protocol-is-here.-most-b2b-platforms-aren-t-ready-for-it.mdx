@@ -1,3 +1,18 @@
+<KeyTakeaways>
+
+- The Universal Commerce Protocol (UCP), co-developed by Google and Shopify, is an open standard for how AI agents discover merchants, negotiate, build carts and check out.
+- Consumer shopping is the easy case. B2B agents ask for customer-specific prices, stock across warehouses, terms and approvals in one query.
+- To be agent-ready, a B2B backend needs API-addressable pricing, real-time available-to-promise inventory, quoting as a workflow and structured product data.
+- The protocol chain (MCP, UCP, A2A, AP2) is only as strong as its weakest system. A nightly stock sync or a manual approval breaks the transaction.
+
+</KeyTakeaways>
+
+<Answer question="Are B2B platforms ready for the Universal Commerce Protocol?">
+
+Most aren't. UCP assumes a merchant's backend can answer agents with structured, real-time data: the right price for this customer, stock that can actually be promised, terms, and an approval decision, with no one checking by hand. Many B2B platforms keep pricing in ERPs or spreadsheets, sync inventory overnight and approve quotes by email. Those platforms can't take part in agent-driven buying, however modern their storefront looks.
+
+</Answer>
+
 The Universal Commerce Protocol isn't a press release. It's an architectural shift.
 
 Co-developed by Google and Shopify, endorsed by more than 20 retailers and platforms — including Etsy, Wayfair, Target, and Walmart — UCP is an open standard that defines how AI agents discover merchants, negotiate terms, build carts, and complete transactions. It launched at NRF 2026 in January, and as of mid-2026, it's already powering native shopping experiences in Google Search AI Mode and the Gemini app.
@@ -8,15 +23,13 @@ For B2C retailers with standard catalogs and fixed pricing, UCP adoption is rela
 
 For B2B operators — wholesalers, distributors, manufacturers running complex pricing, negotiated contracts, multi-warehouse inventory, and approval workflows — the picture is fundamentally different. And far more consequential.
 
-## The B2B Readiness Problem No One Is Talking About
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/the-universal-commerce-protocol-is-here.-most-b2b-platforms-aren-t-ready-for-it-protocol-define.png" alt="UCP commerce verbs for discover, price, quote, and order executing against a B2B backend" />
-</figure>
+<h2 id="readiness">The B2B readiness problem no one is talking about</h2>
 
 Most coverage of UCP and agentic commerce focuses on consumer scenarios: a shopper asks an AI assistant to find running shoes, the agent compares options across merchants, and checkout happens inside the chat. That's compelling. It's also the easy case.
 
 [B2B commerce](/blog/what-is-b2b-ecommerce-a-complete-guide) doesn't work that way. And the gap between what the protocol enables and what most B2B backends can actually deliver is where the real strategic risk lives.
+
+<Figure n="1" />
 
 Consulting firm Kearney has already projected that distributors could see meaningful margin erosion as pricing transparency increases in agent-driven marketplaces. McKinsey describes the trajectory toward Level 5 agentic commerce — where personal agents negotiate directly with merchant agents, transactions are settled through shared protocols, and procurement runs continuously in the background. Deloitte reports that fewer than one in four B2B suppliers currently use agentic AI technologies, even as investment plans accelerate.
 
@@ -28,60 +41,71 @@ This is where the readiness gap emerges. UCP assumes merchants can expose struct
 
 Most B2B platforms were not built for this. They were built for humans clicking through forms.
 
-## What UCP Actually Requires From a B2B Commerce Stack
+<Figure n="2" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/the-universal-commerce-protocol-is-here.-most-b2b-platforms-aren-t-ready-for-it-agent-ready-b2b-commerce-require.png" alt="Agent-ready B2B commerce requiring API pricing, real-time inventory, workflow quoting, and structured product data" />
-</figure>
+<h2 id="requirements">What UCP actually requires from a B2B commerce stack</h2>
 
 Understanding UCP's operational demands requires looking beyond the protocol spec and into what it implies for the systems underneath it.
 
-## Pricing must be API-addressable, not spreadsheet-dependent
+<Figure n="3" />
+
+### Pricing must be API-addressable, not spreadsheet-dependent
 In an agent-driven model, pricing can't live in a sales rep's head, a negotiation email thread, or a static price list that gets updated quarterly. When an AI agent queries your system for a quote, it needs to receive customer-specific pricing — including contract rates, volume tiers, promotional adjustments, and margin rules — in a structured, machine-readable response. Instantly.
 
 This isn't about having an API endpoint that returns a number. It's about having pricing logic that can evaluate customer context, order composition, historical patterns, and business rules in real time, and return a defensible price without human involvement for standard scenarios.
 
 If your pricing engine requires a rep to "check with finance" before responding to a volume inquiry, you are not UCP-ready. You're not even close.
 
-## Inventory must be real-time, multi-location, and queryable
+### Inventory must be real-time, multi-location, and queryable
 UCP agents don't just ask "do you have this product?" They ask "do you have 500 units of this product available for delivery to this address from the nearest warehouse by this date, and what does that cost?"
 
 That query hits inventory availability, warehouse allocation logic, fulfillment routing, and freight calculation simultaneously. If your inventory system updates nightly via batch sync from an ERP, the agent gets stale data. If your warehouses operate as independent silos with no unified availability view, the agent gets incomplete data. Either way, the agent moves on to the next merchant.
 
 Real-time, multi-warehouse inventory visibility isn't a nice-to-have in the agentic model. It's the minimum threshold for participation.
 
-## Quoting must be a workflow, not a document
+### Quoting must be a workflow, not a document
 This is the point most B2B operators underestimate. UCP doesn't care about your PDF quote template. Agents don't read PDFs. They interact with structured data through defined capabilities.
 
 In an agent-driven transaction, quoting becomes a programmatic workflow: the agent requests a quote, the system evaluates pricing rules, applies customer-specific terms, checks inventory constraints, calculates margins, and returns a structured response — all within the protocol's interaction model. Revisions, counter-offers, and approvals happen through the same channel, not through email threads and Slack messages.
 
 Platforms that treat quoting as "generate a document and email it" will find themselves invisible to agent-driven procurement. The quote has to be a living, interactive object with state, rules, and machine-readable terms — not a static PDF attached to an email.
 
-## Product data must be structured for machine consumption
+<Figure n="4" />
+
+### Product data must be structured for machine consumption
 Agent-driven discovery works on structured attributes, not marketing copy. When a procurement agent searches for products, it's filtering on specifications, compatibility, certifications, and application context — not reading your product descriptions looking for keywords.
 
 This means your product catalog needs rich, structured metadata: technical specifications in standardized formats, compatibility matrices, substitution logic, and enough contextual information for an agent to evaluate fit without human interpretation.
 
 If your product data lives in unstructured descriptions that were written for SEO rather than machine interpretation, agents won't find you. They'll find the merchant whose catalog an agent can actually parse.
 
-## The Protocol Stack Is Deeper Than It Appears
+<h2 id="protocol-stack">The protocol stack is deeper than it appears</h2>
 UCP doesn't operate in isolation. It's designed to compose with the Agent Payments Protocol (AP2) for secure payment authorization, Agent2Agent (A2A) for multi-agent coordination, and the Model Context Protocol (MCP) for connecting agents to external tools and data sources.
 
 For B2B operators, this composability has specific implications. A procurement agent might use MCP to access your product catalog, UCP to negotiate pricing and build a cart, A2A to coordinate with a logistics agent for delivery optimization, and AP2 to authorize payment against a purchase order with credit terms.
 
 Each layer requires your backend to respond with structured, trustworthy data. The chain is only as strong as the weakest integration point. If your pricing is API-ready but your inventory syncs on a 24-hour delay, the transaction breaks. If your product data is machine-readable but your quoting workflow requires a manual approval for every order over $5,000, the agent escalates to a human — and your competitor's system processes the order automatically.
 
+<Figure n="5" />
+
+<InlineCta title="Pricing, stock and approvals that answer in real time" text="Customer-specific pricing, multi-warehouse availability and rule-based approvals, every capability available through APIs." label="Book a demo" href="/request-a-demo" />
+
 This is why the agentic commerce discussion is fundamentally an infrastructure discussion for B2B. Consumer-facing merchants are optimizing for product visibility and checkout speed. B2B merchants need to optimize for transactional depth: the ability to handle complex, multi-variable queries that touch pricing, inventory, configuration, credit, and fulfillment in a single interaction. The merchants who can respond to that full query programmatically win the transaction. Everyone else gets filtered out before a human ever sees the opportunity.
 
-## Where B2B Platforms Typically Fall Short
+<h2 id="fall-short">Where B2B platforms typically fall short</h2>
 The gap between UCP's requirements and most B2B platforms' capabilities tends to concentrate in a few areas.
 
 - **Monolithic architectures that can't expose granular capabilities** — UCP's model assumes merchants can declare specific capabilities — checkout, product discovery, identity linking, fulfillment — and agents can invoke them independently. Monolithic platforms that bundle everything into a single application layer can't selectively expose capabilities without significant re-architecture.
 - **Pricing logic locked inside ERPs** — Many B2B operators run pricing through their ERP, which was designed for internal operations, not real-time external queries. When pricing rules live in ERP logic that requires synchronous database queries and multi-step calculations, response times measured in seconds become response times measured in minutes. Agents won't wait.
 - **Manual approval workflows with no programmatic interface** — Approval chains that require a human to click "approve" in an email or internal tool are incompatible with agent-driven transaction flows. Approvals need rule-based automation with clear thresholds: auto-approve within margin bounds, escalate outside them. The approval logic needs to be as programmable as the pricing logic.
+
+<Figure n="6" />
+
 - **Inventory systems that don't account for allocation** — Showing aggregate stock across warehouses isn't the same as showing available-to-promise inventory that accounts for existing reservations, in-transit stock, and fulfillment constraints. Agents need ATP data, not raw stock counts.
 
-## What This Means for Operators Making Platform Decisions Now
+<Figure n="7" />
+
+<h2 id="platform-decisions">What this means for operators making platform decisions now</h2>
 If you're evaluating B2B commerce platforms in 2026, agent readiness should be part of the assessment — even if your buyers aren't using AI procurement agents today. The infrastructure decisions you make now will determine whether your business is discoverable, quotable, and transactable in an agent-driven marketplace 18 to 24 months from now.
 
 The platforms that will thrive in an agentic commerce environment share specific architectural characteristics:
@@ -102,11 +126,9 @@ Buyience's [Nova Core](/platform-overview) was built on these principles — not
 
 The protocol formalizes what good B2B commerce architecture already requires. Platforms that were built for real-time, structured, machine-readable commerce don't need to retrofit for agent readiness. They're already there.
 
-## The Window Is Open, but It Won't Stay Open
+<Figure n="8" />
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/the-universal-commerce-protocol-is-here.-most-b2b-platforms-aren-t-ready-for-it-should-be-a-node.png" alt="B2B platform as an agent-ready commerce node instead of a human-only destination" />
-</figure>
+<h2 id="window">The window is open, but it won't stay open</h2>
 
 UCP is evolving rapidly. Multi-item cart support, identity linking for loyalty programs, and post-purchase support for tracking and returns are already on the roadmap. As the protocol matures and procurement teams adopt AI agents for routine purchasing, the merchants whose backends can respond programmatically will capture the transactions. The merchants who can't will become invisible — not because their products are inferior, but because their infrastructure can't participate in the conversation.
 
@@ -119,9 +141,12 @@ The competitive advantage in agent-driven commerce isn't about who adopts UCP fi
 
 For B2B operators, the question isn't whether agent-driven commerce is relevant to your business. It's whether your platform is capable of being a node on the network, or whether it's still a destination that requires humans to navigate it manually.
 
+<Figure n="9" />
+
 The difference between those two positions isn't a feature toggle. It's an architectural decision that either enables or prevents participation in protocol-driven commerce. And by the time most operators realize they need to make that decision, the early movers will already be capturing the transactions that agents route automatically to backends that can respond.
 
 ## Frequently Asked Questions
+
 ### What is the Universal Commerce Protocol (UCP)?
 
 UCP is an open standard co-developed by Google and Shopify that defines how AI agents discover merchants, negotiate terms, build carts, and complete transactions. It launched at NRF 2026 with endorsement from more than 20 global partners — including Etsy, Wayfair, Target, Walmart, Visa, Mastercard, and Stripe. The protocol uses a layered architecture built on REST and JSON-RPC transports and composes with the Agent Payments Protocol (AP2), Agent2Agent (A2A), and Model Context Protocol (MCP) to cover the full transaction lifecycle. It's open-source under Apache License 2.0 and actively evolving on GitHub.
@@ -154,4 +179,4 @@ Quoting is one of the highest-stakes capabilities in B2B agent commerce because 
 
 Nova Core was built on MACH architecture with API-first design, real-time pricing and inventory, AI-assisted quoting workflows, and modular capabilities — the same architectural characteristics that UCP demands from merchant backends. While UCP-specific protocol integration is an evolving landscape for all platforms, Nova Core's foundation means the structural prerequisites are already in place: customer-specific pricing that evaluates programmatically, multi-warehouse inventory with real-time availability, quoting that operates as a workflow rather than a document, and an API layer where every capability is independently addressable. The platform doesn't require re-architecture to support protocol-driven agent interactions.
 
-Assess your agent readiness. Download our B2B Commerce Agent-Readiness Checklist — a structured framework for evaluating whether your pricing, inventory, quoting, and product data infrastructure can support protocol-driven commerce. No sales pitch. Just the operational criteria that determine whether your backend can participate in the next generation of B2B transactions.
+Want to check how agent-ready your pricing, inventory, quoting and product data are? [Book a demo](/request-a-demo) and we'll walk through it with your own catalog.
