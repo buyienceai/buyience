@@ -4488,7 +4488,136 @@ const aiQuoteRealityGuide: BlogGuide = {
   },
 };
 
+const COMPOSABLE_DG = "composable-commerce-for-b2b-a-decision-guide";
+const COMPOSABLE_DG_IMG = `/blog/${COMPOSABLE_DG}`;
+
+const composableDecisionGuide: BlogGuide = {
+  seoTitle: "Composable Commerce for B2B: A Decision Guide (2026) | Buyience",
+  metaDescription:
+    "Why B2B composability has to reach the workflow layer, where composable stacks break down for quoting, pricing and approvals, and a framework for choosing one.",
+  dek: "Composing services is the easy part. In B2B, the quote still moves between them by hand unless the workflow itself is composed.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["Composable commerce", "MACH", "Decision guide"],
+  keywords: [
+    "composable commerce B2B",
+    "composable commerce decision guide",
+    "MACH architecture B2B",
+    "workflow composability",
+    "headless vs composable commerce",
+    "B2B commerce architecture",
+    "composable quoting",
+    "orchestration cost",
+    "composable commerce readiness",
+    "B2B approval workflows",
+  ],
+  audience: "B2B ecommerce, IT and commercial operations leaders choosing a composable commerce stack",
+  wordCount: 2450,
+  timeRequired: "PT12M",
+  images: [
+    {
+      src: `${COMPOSABLE_DG_IMG}/modular-services-manual-workflow.webp`,
+      name: "Modular services, a rep running between them",
+      alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, and a sales rep walking a dotted path between them carrying a quote that is still being assembled by hand",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/checkout-vs-negotiation.webp`,
+      name: "B2C is a checkout. B2B is a negotiation.",
+      alt: "A straight B2C path of browse, cart and checkout beside a negotiation table where buyer and seller pass quote versions, configuration options, Net 45 terms, an approval and stock from two warehouses back and forth",
+      caption: "Why B2B composability is different. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/floors-without-stairs.webp`,
+      name: "Most stacks build the floors and skip the stairs",
+      alt: "A building cross-section with an infrastructure foundation, two floors of service rooms such as pricing, catalog, inventory and approvals, and dashed missing stairs on the side labelled workflows, with a rep stuck on one floor holding a quote",
+      caption: "Infrastructure, services and workflows. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/a-price-without-context.webp`,
+      name: "The pricing service doesn't know who's asking",
+      alt: "A vending machine labelled pricing service dispensing a list-price ticket while a rep asks about this customer, surrounded by sticky notes for the contract tier, stock in two warehouses, the margin floor and agreed payment terms",
+      caption: "Pricing that's composable but not contextual. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/approval-without-the-reasons.webp`,
+      name: "The approver gets the quote, not the reasons",
+      alt: "A phone approval request for a quote at 18% off with unanswered questions about the reason, stock, margin and customer history, beside a chat thread where finance and the rep take two days to gather that context",
+      caption: "Approvals that are composable but not connected. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/the-revision-loop.webp`,
+      name: "Checking stock after the quote sends it round again",
+      alt: "A loop from quote built to sent for approval, approved, stock checked, allocation changed and revise, with the quote on its third version in the middle and the order only reached after leaving the loop",
+      caption: "Inventory checked after the quote. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/connection-is-not-composition.webp`,
+      name: "Connection is not composition",
+      alt: "A switchboard where pricing, stock, terms, approvals, CRM and ERP are tangled together by cables, beside a musical score where pricing, stock, terms and approvals each play their note in the same beat",
+      caption: "Integration vs workflow composability. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/the-orchestration-iceberg.webp`,
+      name: "Licence savings float. Orchestration sits underneath.",
+      alt: "An iceberg with licence savings above the waterline and, below it, middleware between pricing and stock, sync jobs and retries, approval glue in email and Slack, rework when a pricing rule changes and months of build before a quote works",
+      caption: "Total cost of orchestration. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/deployed-separately-resolved-together.webp`,
+      name: "Deployed separately, resolved together",
+      alt: "Four meshing gears for pricing, stock, terms and approvals inside one Buyience Nova Core housing connected to a storefront and an ERP, producing a quote resolved in one transaction with customer price, stock, terms and margin",
+      caption: "Where this connects to platform architecture. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_DG_IMG}/blueprint-or-napkin.webp`,
+      name: "Compose from a blueprint, not a napkin",
+      alt: "A blueprint of a documented workflow from request to price, stock, approval and order with four ready signals, beside a napkin sketch of tangled lines with four not-ready signs such as steps that vary by rep",
+      caption: "The readiness assessment. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-different", label: "Why B2B is different" },
+    { id: "three-layers", label: "Three composability layers" },
+    { id: "breakdown", label: "Where it breaks down" },
+    { id: "framework", label: "Decision framework" },
+    { id: "architecture", label: "Platform architecture" },
+    { id: "readiness", label: "Readiness check" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Compose the workflow, not just the services",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "B2B workflows that resolve in one transaction",
+    text: "API-addressable pricing, multi-warehouse inventory, customer terms and approvals on one data layer, ready for any frontend or ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Composable commerce terms",
+    about: ["composable-commerce", "workflow-composability"],
+    mentions: ["mach", "orchestration", "co-resolution"],
+    terms: [
+      { id: "composable-commerce", name: "Composable commerce", description: "Building commerce from independent, API-connected services instead of one monolithic platform." },
+      { id: "workflow-composability", name: "Workflow composability", description: "Being able to configure the sequence, logic and data flow of a commercial workflow, not just the services it calls." },
+      { id: "mach", name: "MACH", description: "Microservices, API-first, cloud-native and headless: the principles behind composable commerce." },
+      { id: "orchestration", name: "Orchestration", description: "The work of making separately deployed services behave as one coherent business process." },
+      { id: "co-resolution", name: "Co-resolution", description: "Evaluating pricing, inventory, customer terms and approval rules together in one transaction." },
+    ],
+  },
+  product: {
+    name: "Buyience Nova Core",
+    url: "/platform-overview",
+    description:
+      "Nova Core keeps pricing, real-time multi-warehouse inventory, customer-specific terms and workflow-based approvals on a unified data layer, with every service available through APIs.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [COMPOSABLE_DG]: composableDecisionGuide,
   [AIQ_REAL]: aiQuoteRealityGuide,
   [MFG2026]: manufacturers2026Guide,
   [Q2O]: quoteToOrderGuide,
