@@ -5092,7 +5092,124 @@ const erpVsCommerceGuide: BlogGuide = {
   },
 };
 
+const REORDER_BROKEN = "b2b-reordering-is-broken-and-why-that-matters";
+const REORDER_BROKEN_IMG = `/blog/${REORDER_BROKEN}`;
+
+const reorderBrokenGuide: BlogGuide = {
+  seoTitle: "B2B Reordering Is Broken (and Why That Matters) | Buyience",
+  metaDescription:
+    "Most B2B orders are repeat orders, yet buyers still search, rebuild carts and re-enter SKUs. What a real B2B reorder portal needs and what broken reordering quietly costs you.",
+  dek: "B2B buyers already know what they need. Reordering should be a straight line, not another round of browsing.",
+  updatedAt: "2026-12-21",
+  articleSection: "Order Management",
+  tags: ["Reordering", "Self-service", "Order management"],
+  keywords: [
+    "B2B reorder portal",
+    "B2B reordering",
+    "repeat orders B2B",
+    "one-click reorder",
+    "bulk ordering CSV",
+    "saved order templates",
+    "B2B order history",
+    "customer-specific pricing",
+    "B2B self-service ordering",
+    "reorder workflow",
+  ],
+  audience: "B2B distributors, wholesalers and manufacturers whose customers place repeat orders",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${REORDER_BROKEN_IMG}/the-regular-and-the-menu.webp`,
+      name: "Your regulars shouldn't have to read the menu again",
+      alt: "A regular customer at a counter asks for the usual, same as last month, while the server hands over a full 2,400-product catalogue and asks them to start by browsing",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/wandering-vs-straight.webp`,
+      name: "B2C wanders. B2B should go straight.",
+      alt: "On the left a winding B2C discovery path from browse to compare, add to cart and checkout; on the right a straight B2B line from last order to reorder in about 30 seconds",
+      caption: "B2B buying is not about discovery. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-same-order-every-month.webp`,
+      name: "The same order, rebuilt every month",
+      alt: "Four calendar pages for January to April, each with the same handwritten order of M8 hex bolts, nylon washers, cable ties, anchor bolts and hose clamps plus 37 more lines, each stamped typed again",
+      caption: "Why most B2B reordering fails. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-button-is-the-tip.webp`,
+      name: "The button is the tip. The system is underwater.",
+      alt: "An iceberg with an order again button on the visible tip and, underwater, order history, customer-specific pricing, saved templates, bulk upload, live stock and ERP sync in the background",
+      caption: "Reordering is a system, not a feature. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/buyers-order-less.webp`,
+      name: "Buyers don't complain. They just order less.",
+      alt: "Crates on a conveyor shrinking month by month from ₹4.2L in January to ₹1.6L in May, heading towards an open door marked competitor",
+      caption: "The hidden cost of broken reordering. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/two-receipts.webp`,
+      name: "Same order, two very different receipts",
+      alt: "A long receipt for a repeat order before, with searching SKUs, checking prices, emailing the rep and rekeying into ERP adding up to about 2 days, beside a short receipt after: open last order, adjust quantities, reorder, about 2 minutes",
+      caption: "What changes when reordering works. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/the-price-that-moved.webp`,
+      name: "One changed price and buyers check every line",
+      alt: "A reorder screen for PO 4417 where a magnifier highlights cable ties at ₹1,310 today against ₹1,180 last time, and the buyer wonders why and decides to check every line",
+      caption: "Reordering and pricing are connected. Illustrative example.",
+    },
+    {
+      src: `${REORDER_BROKEN_IMG}/five-signs-on-a-clipboard.webp`,
+      name: "Five signs it's time for a reorder portal",
+      alt: "A clipboard checklist with five ticked signs: customers reorder the same products, sales keys in repeat orders by hand, buyers find ordering hard, orders have many SKUs and ERP slows order placement",
+      caption: "When you need a B2B reorder portal. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "core-use-case", label: "Why reordering is core" },
+    { id: "why-fail", label: "Why reordering fails" },
+    { id: "feature-not-system", label: "A feature, not a system" },
+    { id: "what-portal-does", label: "What a portal should do" },
+    { id: "where-break", label: "Where systems break" },
+    { id: "pricing", label: "Reordering and pricing" },
+    { id: "checklist", label: "Do you need one?" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Let repeat buyers reorder in a click",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "A reorder portal your buyers will actually use",
+    text: "Buyience gives every B2B buyer their order history, one-click and bulk reorders at their own prices, synced with your ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B reordering terms",
+    about: ["reorder-portal", "repeat-order"],
+    mentions: ["order-template", "bulk-ordering"],
+    terms: [
+      { id: "reorder-portal", name: "B2B reorder portal", description: "A self-service system where business buyers repeat past purchases from order history or templates at their own prices." },
+      { id: "repeat-order", name: "Repeat order", description: "An order for products a customer has bought before, often on a regular cycle." },
+      { id: "order-template", name: "Order template", description: "A saved list of products and quantities a buyer can reorder in one step." },
+      { id: "bulk-ordering", name: "Bulk ordering", description: "Adding many SKUs at once, for example by uploading a CSV or pasting a SKU list." },
+    ],
+  },
+  product: {
+    name: "Buyience order management",
+    url: "/order-management",
+    description:
+      "Buyience gives B2B buyers a self-service portal with order history, one-click and bulk reorders and customer-specific pricing, synced with ERP.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [REORDER_BROKEN]: reorderBrokenGuide,
   [ERP_VS_COMMERCE]: erpVsCommerceGuide,
   [HEADLESS_COST]: headlessCostGuide,
   [ERP_FAIL]: erpIntegrationsFailGuide,
