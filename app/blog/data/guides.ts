@@ -4394,7 +4394,7 @@ const aiQuoteRealityGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${AIQ_REAL_IMG}/confidently-wrong.webp`,
+      src: `${AIQ_REAL_IMG}/smart-ai-on-messy-data.webp`,
       name: "Smart AI on messy data is confidently wrong",
       alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on cracked blocks of stale price sheets, an unrun ERP sync, emailed terms and hours-old stock",
     },

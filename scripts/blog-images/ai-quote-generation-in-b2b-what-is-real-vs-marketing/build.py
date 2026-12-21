@@ -28,17 +28,21 @@ def P(name, eyebrow, title, sub, stage, foot="Illustrative example", css=""):
 
 
 # ---------------------------------------------------------------- 0 hero: shiny quote on cracked foundation
-blocks = [("file-spreadsheet", "Price sheet", "updated yesterday", 0, "-3"), ("database", "ERP sync", "nightly, not run yet", 1, "2"),
-          ("mail", "Terms", "renegotiated in an email", 2, "-2"), ("warehouse", "Stock", "hours old", 3, "3")]
+blocks = [("file-spreadsheet", "Price sheet", "updated yesterday", 0, "M200 0 L190 40 L204 76 L194 118 L202 150"),
+          ("database", "ERP sync", "nightly, not run yet", 10, "M196 0 L206 44 L192 82 L202 118"),
+          ("mail", "Terms", "renegotiated in an email", 4, "M204 0 L194 34 L206 70 L196 108 L204 150"),
+          ("warehouse", "Stock", "hours old", 14, "M198 0 L208 40 L194 74")]
 bl = "".join(
-    f'<div class="blk" style="left:{i * 236}px;transform:rotate({r}deg)"><span>{icon(a, 22)}</span><b>{t}</b><em>{c}</em></div>'
-    for a, t, c, i, r in blocks)
+    f'<div class="blk" style="transform:translateY({dy}px)"><svg class="ck" width="230" height="150" viewBox="0 0 230 150"><path d="{ck}" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    f'<span>{icon(a, 22)}</span><b>{t}</b><em>{c}</em></div>'
+    for a, t, c, dy, ck in blocks)
 P(
-    "confidently-wrong",
+    "smart-ai-on-messy-data",
     "AI quote generation in B2B",
     "Smart AI on messy data is confidently wrong",
     "The intelligence layer is the easy part. What it stands on decides whether the quote is right.",
     f"""
+<div class="col">
 <div class="q">
   <div class="qh"><div><div class="lbl" style="color:var(--p700)">{icon("sparkles", 15)} AI-generated quote</div><b>Q-7781 · Delta Fabrication</b></div><div class="spd mono">ready in 4 s</div></div>
   <div class="ql"><span>Hydraulic hose assembly × 120</span><b class="mono">₹1,180</b><i class="x">{icon("triangle-alert", 16)} old price</i></div>
@@ -46,22 +50,23 @@ P(
   <div class="ql"><span>Payment terms</span><b class="mono">Net 60</b><i class="x">{icon("triangle-alert", 16)} now Net 30</i></div>
   <div class="conf"><span>Confidence</span><div class="cb"><i></i></div><b class="mono">96%</b></div>
 </div>
-<div class="found">
-  {bl}
-  <svg class="abs" style="left:0;top:-8px" width="944" height="140" viewBox="0 0 944 140"><path d="M228 0 L 238 40 L 226 70 L 240 120" fill="none" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/><path d="M466 0 L 474 50 L 462 90 L 476 130" fill="none" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/><path d="M702 0 L 712 36 L 698 80" fill="none" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/></svg>
+<div class="found">{bl}</div>
+<div class="gnd"></div>
 </div>
 <div class="lab">{icon("layers", 18)} the data layer underneath</div>
 """,
     css="""
-.q{position:absolute;left:240px;top:40px;width:944px;background:#fff;border:2px solid var(--p300);border-radius:22px;padding:20px 26px;box-shadow:0 24px 50px rgba(109,93,246,.16)}
+.col{position:absolute;left:240px;top:20px;width:944px;display:flex;flex-direction:column}
+.q{position:relative;z-index:2;background:#fff;border:2px solid var(--p300);border-radius:22px;padding:20px 26px;box-shadow:0 24px 50px rgba(109,93,246,.16)}
 .qh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}.qh .lbl{display:flex;gap:8px;align-items:center}.qh b{font-size:22px;color:var(--ink)}
 .spd{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line);padding:5px 12px;border-radius:8px;font-size:15px}
 .ql{display:grid;grid-template-columns:1fr 120px 200px;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #f0eef8;font-size:18px;color:var(--ink)}
 .ql b{text-align:right}.x{font-style:normal;display:flex;gap:6px;align-items:center;justify-content:flex-end;color:var(--red);font-size:15px;font-weight:700}
 .conf{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:15px;color:var(--mute)}.cb{flex:1;height:10px;border-radius:5px;background:#eef0f5}.cb i{display:block;width:96%;height:100%;border-radius:5px;background:var(--grad)}.conf b{color:var(--ink)}
-.found{position:absolute;left:240px;top:302px;width:944px;height:150px}
-.blk{position:absolute;top:0;width:220px;height:130px;background:#ece9f6;border:2px solid #d6d2e6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px}
-.blk span{color:#6b6890}.blk b{color:var(--ink);font-size:18px}.blk em{font-style:normal;font-size:15px;color:var(--red)}
+.found{display:flex;gap:8px;padding:0 0 0 0;margin-top:-2px}
+.blk{position:relative;flex:1;height:150px;background:#ece9f6;border:2px solid #d6d2e6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.gnd{height:10px;margin-top:20px;border-radius:5px;background:repeating-linear-gradient(135deg,#d6d2e6 0 10px,#ece9f6 10px 20px)}
+.ck{position:absolute;left:0;top:0}.blk span{color:#6b6890;position:relative}.blk b,.blk em{position:relative}.blk b{color:var(--ink);font-size:18px}.blk em{font-style:normal;font-size:15px;color:var(--red);max-width:160px;line-height:1.35}
 .lab{position:absolute;left:0;top:350px;width:220px;display:flex;gap:8px;align-items:center;font-size:16px;color:var(--mute);font-weight:600}
 """,
 )
