@@ -4394,9 +4394,9 @@ const aiQuoteRealityGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${AIQ_REAL_IMG}/smart-ai-on-messy-data.webp`,
+      src: `${AIQ_REAL_IMG}/quote-on-a-cracked-foundation.webp`,
       name: "Smart AI on messy data is confidently wrong",
-      alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on cracked blocks of stale price sheets, an unrun ERP sync, emailed terms and hours-old stock",
+      alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on a cracked, sinking stone foundation whose four stones are a price sheet updated yesterday, an ERP sync not run yet, terms renegotiated in an email and hours-old stock",
     },
     {
       src: `${AIQ_REAL_IMG}/the-reality-ruler.webp`,
@@ -4435,7 +4435,7 @@ const aiQuoteRealityGuide: BlogGuide = {
       caption: "What to evaluate when buying AI quoting. Illustrative example.",
     },
     {
-      src: `${AIQ_REAL_IMG}/loose-pieces-or-one-puzzle.webp`,
+      src: `${AIQ_REAL_IMG}/jigsaw-loose-or-snapped.webp`,
       name: "Assemble from four systems, or resolve in one",
       alt: "Four loose jigsaw pieces for product, pricing, stock and terms, each from a different system with a different timestamp, beside the same four pieces snapped together in Buyience Nova Core with everything live at 10:15",
       caption: "Where this connects to platform architecture. Illustrative example.",

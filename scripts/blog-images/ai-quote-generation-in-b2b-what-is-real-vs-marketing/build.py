@@ -27,17 +27,35 @@ def P(name, eyebrow, title, sub, stage, foot="Illustrative example", css=""):
     page(D, name, eyebrow, title, sub, stage, foot, BASE + css)
 
 
-# ---------------------------------------------------------------- 0 hero: shiny quote on cracked foundation
-blocks = [("file-spreadsheet", "Price sheet", "updated yesterday", 0, "M200 0 L190 40 L204 76 L194 118 L202 150"),
-          ("database", "ERP sync", "nightly, not run yet", 10, "M196 0 L206 44 L192 82 L202 118"),
-          ("mail", "Terms", "renegotiated in an email", 4, "M204 0 L194 34 L206 70 L196 108 L204 150"),
-          ("warehouse", "Stock", "hours old", 14, "M198 0 L208 40 L194 74")]
-bl = "".join(
-    f'<div class="blk" style="transform:translateY({dy}px)"><svg class="ck" width="230" height="150" viewBox="0 0 230 150"><path d="{ck}" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-    f'<span>{icon(a, 22)}</span><b>{t}</b><em>{c}</em></div>'
-    for a, t, c, dy, ck in blocks)
+# ---------------------------------------------------------------- 0 hero: polished quote on one cracked stone foundation
+SLW, SLH = 980, 120
+stones = [  # polygon points (x, y) in slab coords; each stone sinks a little more
+    [(0, 0), (238, 0), (226, 60), (244, SLH), (0, SLH)],
+    [(238, 6), (492, 6), (478, 64), (500, SLH + 6), (244, SLH + 6), (226, 60)],
+    [(492, 14), (742, 14), (756, 70), (738, SLH + 14), (500, SLH + 14), (478, 64)],
+    [(742, 26), (SLW, 34), (SLW, SLH + 34), (738, SLH + 26), (756, 72)],
+]
+fills = ["#e9e5f6", "#e4dff3", "#ddd7ef", "#d6cfea"]
+ico = [("file-spreadsheet", 165), ("database", 425), ("mail", 680), ("warehouse", 910)]
+st = "".join(f'<polygon points="{" ".join(f"{x},{y}" for x, y in poly)}" fill="{f}" stroke="#c9c2e0" stroke-width="2"/>'
+             for poly, f in zip(stones, fills))
+crack = ('<path d="M60 0 L82 30 L70 52 L104 78 L96 120" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linejoin="round"/>'
+         '<path d="M330 6 L318 40 L352 66 L338 96 L360 126" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linejoin="round"/>'
+         '<path d="M352 66 L388 74" fill="none" stroke="#e5484d" stroke-width="2.5"/>'
+         '<path d="M600 14 L622 44 L604 82 L632 134" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linejoin="round"/>'
+         '<path d="M860 30 L846 70 L878 102 L866 154" fill="none" stroke="#e5484d" stroke-width="3.5" stroke-linejoin="round"/>'
+         '<path d="M846 70 L812 84" fill="none" stroke="#e5484d" stroke-width="2.5"/>')
+icons = "".join(f'<g transform="translate({x - 18} {40 + k * 7})" color="#8f86b8">{icon(n, 36, "#8f86b8", 1.6).replace("<svg", "<svg x=\"0\" y=\"0\"")}</g>'
+                for k, (n, x) in enumerate(ico))
+slab = (f'<svg class="slab" width="{SLW}" height="{SLH + 44}" viewBox="0 0 {SLW} {SLH + 44}">{st}{crack}{icons}'
+        f'<rect x="-20" y="{SLH + 18}" width="{SLW + 40}" height="26" fill="#e6e1f3"/>'
+        f'<path d="M-20 {SLH + 18} H {SLW + 20}" stroke="#b9b0d6" stroke-width="3"/>'
+        + "".join(f'<path d="M{x} {SLH + 42} l14 -18" stroke="#cbc3e2" stroke-width="2"/>' for x in range(-10, SLW + 20, 22))
+        + '</svg>')
+tags = [("Price sheet", "updated yesterday"), ("ERP sync", "nightly, not run yet"), ("Terms", "renegotiated in an email"), ("Stock", "hours old")]
+tg = "".join(f'<div class="tg"><i></i><b>{t}</b><em>{c}</em></div>' for t, c in tags)
 P(
-    "smart-ai-on-messy-data",
+    "quote-on-a-cracked-foundation",
     "AI quote generation in B2B",
     "Smart AI on messy data is confidently wrong",
     "The intelligence layer is the easy part. What it stands on decides whether the quote is right.",
@@ -50,24 +68,23 @@ P(
   <div class="ql"><span>Payment terms</span><b class="mono">Net 60</b><i class="x">{icon("triangle-alert", 16)} now Net 30</i></div>
   <div class="conf"><span>Confidence</span><div class="cb"><i></i></div><b class="mono">96%</b></div>
 </div>
-<div class="found">{bl}</div>
-<div class="gnd"></div>
+{slab}
+<div class="tgs">{tg}</div>
 </div>
-<div class="lab">{icon("layers", 18)} the data layer underneath</div>
 """,
     css="""
-.col{position:absolute;left:240px;top:20px;width:944px;display:flex;flex-direction:column}
-.q{position:relative;z-index:2;background:#fff;border:2px solid var(--p300);border-radius:22px;padding:20px 26px;box-shadow:0 24px 50px rgba(109,93,246,.16)}
+.col{position:absolute;left:222px;top:-6px;width:980px;display:flex;flex-direction:column}
+.q{position:relative;z-index:2;margin:0 40px;background:#fff;border:2px solid var(--p300);border-radius:22px;padding:20px 26px;box-shadow:0 24px 50px rgba(109,93,246,.16)}
 .qh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}.qh .lbl{display:flex;gap:8px;align-items:center}.qh b{font-size:22px;color:var(--ink)}
 .spd{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line);padding:5px 12px;border-radius:8px;font-size:15px}
 .ql{display:grid;grid-template-columns:1fr 120px 200px;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #f0eef8;font-size:18px;color:var(--ink)}
 .ql b{text-align:right}.x{font-style:normal;display:flex;gap:6px;align-items:center;justify-content:flex-end;color:var(--red);font-size:15px;font-weight:700}
 .conf{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:15px;color:var(--mute)}.cb{flex:1;height:10px;border-radius:5px;background:#eef0f5}.cb i{display:block;width:96%;height:100%;border-radius:5px;background:var(--grad)}.conf b{color:var(--ink)}
-.found{display:flex;gap:8px;padding:0 0 0 0;margin-top:-2px}
-.blk{position:relative;flex:1;height:150px;background:#ece9f6;border:2px solid #d6d2e6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px}
-.gnd{height:10px;margin-top:20px;border-radius:5px;background:repeating-linear-gradient(135deg,#d6d2e6 0 10px,#ece9f6 10px 20px)}
-.ck{position:absolute;left:0;top:0}.blk span{color:#6b6890;position:relative}.blk b,.blk em{position:relative}.blk b{color:var(--ink);font-size:18px}.blk em{font-style:normal;font-size:15px;color:var(--red);max-width:160px;line-height:1.35}
-.lab{position:absolute;left:0;top:350px;width:220px;display:flex;gap:8px;align-items:center;font-size:16px;color:var(--mute);font-weight:600}
+.slab{display:block;margin-top:-2px;overflow:visible}
+.tgs{display:flex;margin-top:4px}
+.tg{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding-top:14px}
+.tg i{position:absolute;top:0;left:50%;width:2px;height:12px;background:#c9c2e0}
+.tg b{font-size:17px;color:var(--ink)}.tg em{font-style:normal;font-size:15px;color:var(--red);font-weight:600}
 """,
 )
 
@@ -287,21 +304,24 @@ PS = 170  # piece body size
 KR = 24   # knob radius
 
 
-def piece_svg(fill, out=(), hole=(), bg="#f9f8fe", stroke="#ffffff"):
-    """A jigsaw piece: square body, knobs on `out` sides, sockets on `hole` sides."""
+def piece_svg(fill, out=(), hole=()):
+    """A real jigsaw outline: knobs on `out` sides, sockets cut into `hole` sides."""
     pad = KR * 2
     w = PS + pad * 2
-    c = pad + PS / 2
-    pos = {"r": (pad + PS, c), "l": (pad, c), "t": (c, pad), "b": (c, pad + PS)}
-    off = {"r": (KR * .55, 0), "l": (-KR * .55, 0), "t": (0, -KR * .55), "b": (0, KR * .55)}
-    g = f'<rect x="{pad}" y="{pad}" width="{PS}" height="{PS}" rx="14" fill="{fill}"/>'
-    for side in out:
-        x, y = pos[side]; dx, dy = off[side]
-        g += f'<circle cx="{x + dx}" cy="{y + dy}" r="{KR}" fill="{fill}"/>'
-    for side in hole:
-        x, y = pos[side]; dx, dy = off[side]
-        g += f'<circle cx="{x - dx}" cy="{y - dy}" r="{KR}" fill="{bg}"/>'
-    return f'<svg class="pz" width="{w}" height="{w}" viewBox="0 0 {w} {w}">{g}</svg>'
+    x0, y0, x1, y1 = pad, pad, pad + PS, pad + PS
+    half = KR * 0.835  # half-chord where the knob circle meets the edge
+    def edge(side, ax, ay, bx, by):
+        if side not in out and side not in hole:
+            return f" L{bx} {by}"
+        mx, my = (ax + bx) / 2, (ay + by) / 2
+        ux, uy = ((bx - ax) / PS, (by - ay) / PS)
+        p1 = (mx - ux * half, my - uy * half)
+        p2 = (mx + ux * half, my + uy * half)
+        sweep = 1 if side in out else 0
+        return f" L{p1[0]:.1f} {p1[1]:.1f} A{KR} {KR} 0 1 {sweep} {p2[0]:.1f} {p2[1]:.1f} L{bx} {by}"
+    d = f"M{x0} {y0}" + edge("t", x0, y0, x1, y0) + edge("r", x1, y0, x1, y1) + edge("b", x1, y1, x0, y1) + edge("l", x0, y1, x0, y0) + " Z"
+    return (f'<svg class="pz" width="{w}" height="{w}" viewBox="0 0 {w} {w}">'
+            f'<path d="{d}" fill="{fill}" stroke="{fill}" stroke-width="8" stroke-linejoin="round"/></svg>')
 
 
 PIECES = {"product": ("#ddd5fc", "package", "Product", "PIM"), "pricing": ("#fde2e3", "badge-percent", "Pricing", "price sheet"),
@@ -325,7 +345,7 @@ snapped = (piece("terms", G, G, 0, "", "")
            + piece("pricing", G, 0, 0, "b", "")
            + piece("product", 0, 0, 0, "rb", ""))
 P(
-    "loose-pieces-or-one-puzzle",
+    "jigsaw-loose-or-snapped",
     "Where this connects to platform architecture",
     "Assemble from four systems, or resolve in one",
     "When the platform owns pricing, stock, terms and approvals, the AI reads live data in a single transaction.",
@@ -339,9 +359,9 @@ P(
     css="""
 .pc{position:absolute;width:266px;height:266px}
 .pz{position:absolute;left:0;top:0;filter:drop-shadow(0 10px 16px rgba(27,19,64,.10))}
-.pt{position:absolute;left:48px;top:48px;width:170px;height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center}
+.pt{position:absolute;left:48px;top:48px;width:170px;height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding-top:30px;text-align:center}
 .pt span{color:var(--ink);opacity:.75}.pt b{font-size:22px;color:var(--ink)}.pt em{font-style:normal;font-size:15px;color:var(--body)}
-.clk{margin-top:8px;display:flex;gap:5px;align-items:center;font-family:var(--mono);font-size:13px;background:#fff;border-radius:999px;padding:3px 10px;color:var(--mute)}
+.clk{margin-top:6px;display:flex;gap:5px;align-items:center;font-family:var(--mono);font-size:13px;background:#fff;border-radius:999px;padding:3px 10px;color:var(--mute)}
 .clk.bad{color:var(--red)}
 .loose{position:absolute;left:0;top:-14px;width:620px;height:500px}
 .snap{position:absolute;left:900px;top:-40px;width:440px;height:440px}
