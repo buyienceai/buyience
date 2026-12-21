@@ -1474,3 +1474,2213 @@ https://react.dev/link/hydration-mismatch
                           ...
                   ...
  
+✓ Compiled in 49.2s
+✓ Finished filesystem cache database compaction in 25.3s
+ GET /alternatives/sparklayer-alternative 200 in 56s (next.js: 40s, generate-params: 3.4s, application-code: 12.1s)
+ GET /api/geo-currency?t=1797577180695 200 in 504ms (next.js: 410ms, application-code: 94ms)
+ GET /integrations 200 in 4.0s (next.js: 206ms, application-code: 3.8s)
+ GET /integrations/sparklayer-alternative 404 in 21.8s (next.js: 2.1s, generate-params: 19.4s, application-code: 292ms)
+ GET /integrations/sparklayer-alternative 404 in 21.8s (next.js: 2.1s, generate-params: 19.4s, application-code: 297ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/integrati..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <meta>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <RedirectBoundary>
+                      <RedirectErrorBoundary router={{...}}>
+                        <InnerLayoutRouter url="/integrati..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                          <SegmentViewNode type="page" pagePath="__next_bui...">
+                            <SegmentTrieNode>
+                            <NotFound>
+                              <HTTPAccessErrorFallback>
+                                <title>
+                                <div
+                                  style={{fontFamily:"system-ui,...",height:"100vh",textAlign:"center",display:"flex",flexDirection:"co...", ...}}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+-                                   bis_skin_checked="1"
+                                  >
+                                    <style>
+                                    <h1>
+                                    <div
+                                      style={{display:"inline-block"}}
+-                                     bis_skin_checked="1"
+                                    >
+                          ...
+                        ...
+                  ...
+ 
+ GET /api/geo-currency?t=1797577206260 200 in 72ms (next.js: 36ms, application-code: 37ms)
+ GET /integrations/sparklayer-alternative 404 in 341ms (next.js: 232ms, generate-params: 10ms, application-code: 98ms)
+ GET /integrations/sparklayer-alternative 404 in 341ms (next.js: 232ms, generate-params: 10ms, application-code: 98ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/integrati..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <meta>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <RedirectBoundary>
+                      <RedirectErrorBoundary router={{...}}>
+                        <InnerLayoutRouter url="/integrati..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                          <SegmentViewNode type="page" pagePath="__next_bui...">
+                            <SegmentTrieNode>
+                            <NotFound>
+                              <HTTPAccessErrorFallback>
+                                <title>
+                                <div
+                                  style={{fontFamily:"system-ui,...",height:"100vh",textAlign:"center",display:"flex",flexDirection:"co...", ...}}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+-                                   bis_skin_checked="1"
+                                  >
+                                    <style>
+                                    <h1>
+                                    <div
+                                      style={{display:"inline-block"}}
+-                                     bis_skin_checked="1"
+                                    >
+                          ...
+                        ...
+                  ...
+ 
+ GET /api/geo-currency?t=1797577220601 200 in 134ms (next.js: 73ms, application-code: 61ms)
+ GET /api/geo-currency?t=1797577220726 200 in 53ms (next.js: 23ms, application-code: 30ms)
+ GET / 200 in 571ms (next.js: 105ms, application-code: 466ms)
+ GET /alternatives/sparklayer-alternative 200 in 605ms (next.js: 83ms, generate-params: 27ms, application-code: 494ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/alternati..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                      <RedirectBoundary>
+                        <RedirectErrorBoundary router={{...}}>
+                          <InnerLayoutRouter url="/alternati..." tree={[...]} params={{slug:"spar..."}} ...>
+                            <SegmentViewNode type="page" pagePath="alternativ...">
+                              <SegmentTrieNode>
+                              <AlternativePage>
+                                <GuideMarketingShell>
+                                  <MarketingLayout>
+                                    <div
+                                      className="flex min-h-svh flex-col bg-white"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <AnnouncementBar>
+                                        <div
+                                          className="announcement-bar relative w-full overflow-hidden select-none"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="relative z-10 mx-auto flex max-w-[var(--w-max,1200px)] flex-row..."
+-                                           bis_skin_checked="1"
+                                          >
+                                      <Navbar>
+                                        <AnimatePresence>
+                                        <header className="sticky top..." onMouseLeave={function scheduleClose} ...>
+                                          <Container className="h-full">
+                                            <div
+                                              className="mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 h-full"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex h-full items-center gap-6 lg:gap-4 xl:gap-10"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <LinkComponent>
+                                                <nav>
+                                                <div
+                                                  className="ml-auto hidden shrink-0 items-center gap-2 lg:flex"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="ml-auto flex lg:hidden"
+-                                                 bis_skin_checked="1"
+                                                >
+                                          ...
+                                        ...
+                                      <main className="min-w-0 fl...">
+                                        <GuideMarketingHero page={{section:"a...", ...}} visual="alternatives">
+                                          <header className="guide-mark...">
+                                            <div
+                                              className="pointer-events-none absolute inset-0 bg-hero-glows"
+                                              aria-hidden="true"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="guide-marketing-hero-inner relative z-10 mx-auto grid w-full ..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="guide-marketing-hero-copy flex min-h-0 flex-col justify-cen..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="guide-marketing-hero-copy-main"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="guide-marketing-hero-copy-foot"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="cta-row"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                              <GuideHeroDemo visual="alternatives" shortName="SparkLayer...">
+                                                <StepConsole title="Switch fro..." steps={[...]} reduceMotion={false} ...>
+                                                  <div
+                                                    className="guide-hero-demo relative flex min-h-0 w-full flex-col i..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="aiq-console w-full"
+                                                      aria-label="Switch from SparkLayer"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="aiq-head"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      <div
+                                                        className="aiq-body guide-hero-demo-body"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="guide-hero-connect"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-rail"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-progress"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-demo-progress-bar"
+                                                            style={{width:"0%"}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-status"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <ol>
+                                                        <div
+                                                          className="guide-hero-demo-result"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                        <GuideSections>
+                                          <GuideChecks eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <GuideChecks eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                              <section style={undefined}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <NarrowProseSection eyebrow="Compare" heading={"Ordering..."} purple={true}>
+                                            <section id={undefined} className="bg-(--surf...">
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="reveal in mx-auto max-w-(--w-text) text-left"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <EyebrowPill>
+                                                    <h2>
+                                                    <div
+                                                      className={"text-[18.5px] leading-[1.75] text-(--ink-soft) [&_p..."}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className={"guide-prose space-y-5 [&_a]:text-(--violet-deep) ..."}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <MDXRemote>
+                                                          <MDXContent>
+                                                            <div
+                                                              className="blog-table-wrap"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                          <CapabilitiesChipGridSection id="guide-4" eyebrow="Difference" ...>
+                                            <section id="guide-4" className={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <div
+                                                  className="cap-grid"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                          <GuideChecks eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <FaqSection eyebrow="FAQ" title="Questions,..." purple={false} items={[...]}>
+                                            <section id="faq" className={undefined} style={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="faq-list faq-card-list reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                        <GuideRelatedCards eyebrow="Alternatives" title="Other plat..." ...>
+                                          <section className="bg-(--surf...">
+                                            <div
+                                              className="container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <motion.div initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} ...>
+                                                <div
+                                                  className="center-head reveal in"
+                                                  style={{opacity:0,transform:"translateY..."}}
+                                                  ref={function useMotionRef.useCallback}
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="guide-related-grid"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                        <FinalCTA title={[...]} description="Bring thre..." ...>
+                                          <section className="final-card..." id={undefined} style={undefined}>
+                                            <div
+                                              className="final-card-container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="final-card"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="final-card-copy"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <SectionCapsule>
+                                                  <h2>
+                                                  <p>
+                                                  <div
+                                                    className="final-card-actions"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                      <Footer>
+                                        <footer className="border-t b...">
+                                          <Container>
+                                            <div
+                                              className={"mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 "}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="mb-14 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex flex-col items-start gap-3.5 lg:max-w-[220px]"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <LinkComponent>
+                                                  <p>
+                                                  <div
+                                                    className="mt-1.5 flex items-center gap-3"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <a
+                                                    href={"https://www.producthunt.com/products/buyience-nova-core?em..."}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="mt-3 inline-block"
+-                                                   bis_size={"{\"x\":107,\"y\":7172,\"w\":195,\"h\":42,\"abs_x\":107..."}
+                                                  >
+                                                    <img
+                                                      alt="Buyience - B2B Commerce Platform with AI Quoting | Product ..."
+                                                      width={250}
+                                                      height={54}
+                                                      src={"https://api.producthunt.com/widgets/embed-image/v1/featur..."}
+-                                                     bis_size={"{\"x\":107,\"y\":7172,\"w\":195,\"h\":42,\"abs_x\":1..."}
+-                                                     bis_id="bn_bc43sqsfmes8lb2tjr2frg"
+                                                    >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="flex flex-col items-start justify-between gap-3 border-t bo..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Copyright © 2026 Buyience All rights reserved.
+                                                <div
+                                                  className="flex flex-wrap items-center gap-x-2 gap-y-1"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="md:ml-auto lg:ml-0"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Company No: 14871419. Registered in England and Wales.
+                            ...
+                          ...
+                  ...
+ 
+ GET /api/geo-currency?t=1797577261625 200 in 86ms (next.js: 31ms, application-code: 55ms)
+ GET /alternatives/sparklayer-alternative 200 in 753ms (next.js: 111ms, generate-params: 18ms, application-code: 624ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/alternati..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                      <RedirectBoundary>
+                        <RedirectErrorBoundary router={{...}}>
+                          <InnerLayoutRouter url="/alternati..." tree={[...]} params={{slug:"spar..."}} ...>
+                            <SegmentViewNode type="page" pagePath="alternativ...">
+                              <SegmentTrieNode>
+                              <AlternativePage>
+                                <GuideMarketingShell>
+                                  <MarketingLayout>
+                                    <div
+                                      className="flex min-h-svh flex-col bg-white"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <AnnouncementBar>
+                                        <div
+                                          className="announcement-bar relative w-full overflow-hidden select-none"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="relative z-10 mx-auto flex max-w-[var(--w-max,1200px)] flex-row..."
+-                                           bis_skin_checked="1"
+                                          >
+                                      <Navbar>
+                                        <AnimatePresence>
+                                        <header className="sticky top..." onMouseLeave={function scheduleClose} ...>
+                                          <Container className="h-full">
+                                            <div
+                                              className="mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 h-full"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex h-full items-center gap-6 lg:gap-4 xl:gap-10"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <LinkComponent>
+                                                <nav>
+                                                <div
+                                                  className="ml-auto hidden shrink-0 items-center gap-2 lg:flex"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="ml-auto flex lg:hidden"
+-                                                 bis_skin_checked="1"
+                                                >
+                                          ...
+                                        ...
+                                      <main className="min-w-0 fl...">
+                                        <GuideMarketingHero page={{section:"a...", ...}} visual="alternatives">
+                                          <header className="guide-mark...">
+                                            <div
+                                              className="pointer-events-none absolute inset-0 bg-hero-glows"
+                                              aria-hidden="true"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="guide-marketing-hero-inner relative z-10 mx-auto grid w-full ..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="guide-marketing-hero-copy flex min-h-0 flex-col justify-cen..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="guide-marketing-hero-copy-main"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="guide-marketing-hero-copy-foot"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="cta-row"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                              <GuideHeroDemo visual="alternatives" shortName="SparkLayer...">
+                                                <StepConsole title="Switch fro..." steps={[...]} reduceMotion={false} ...>
+                                                  <div
+                                                    className="guide-hero-demo relative flex min-h-0 w-full flex-col i..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="aiq-console w-full"
+                                                      aria-label="Switch from SparkLayer"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="aiq-head"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      <div
+                                                        className="aiq-body guide-hero-demo-body"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="guide-hero-connect"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-rail"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-progress"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-demo-progress-bar"
+                                                            style={{width:"0%"}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-status"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <ol>
+                                                        <div
+                                                          className="guide-hero-demo-result"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                        <GuideSections>
+                                          <GuideChecks eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <GuideChecks eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                              <section style={undefined}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <NarrowProseSection eyebrow="Compare" heading={"Ordering..."} purple={true}>
+                                            <section id={undefined} className="bg-(--surf...">
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="reveal in mx-auto max-w-(--w-text) text-left"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <EyebrowPill>
+                                                    <h2>
+                                                    <div
+                                                      className={"text-[18.5px] leading-[1.75] text-(--ink-soft) [&_p..."}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className={"guide-prose space-y-5 [&_a]:text-(--violet-deep) ..."}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <MDXRemote>
+                                                          <MDXContent>
+                                                            <div
+                                                              className="blog-table-wrap"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                          <CapabilitiesChipGridSection id="guide-4" eyebrow="Difference" ...>
+                                            <section id="guide-4" className={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <div
+                                                  className="cap-grid"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                          <GuideChecks eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <FaqSection eyebrow="FAQ" title="Questions,..." purple={false} items={[...]}>
+                                            <section id="faq" className={undefined} style={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="faq-list faq-card-list reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                        <GuideRelatedCards eyebrow="Alternatives" title="Other plat..." ...>
+                                          <section className="bg-(--surf...">
+                                            <div
+                                              className="container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <motion.div initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} ...>
+                                                <div
+                                                  className="center-head reveal in"
+                                                  style={{opacity:0,transform:"translateY..."}}
+                                                  ref={function useMotionRef.useCallback}
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="guide-related-grid"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                        <FinalCTA title={[...]} description="Bring thre..." ...>
+                                          <section className="final-card..." id={undefined} style={undefined}>
+                                            <div
+                                              className="final-card-container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="final-card"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="final-card-copy"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <SectionCapsule>
+                                                  <h2>
+                                                  <p>
+                                                  <div
+                                                    className="final-card-actions"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                      <Footer>
+                                        <footer className="border-t b...">
+                                          <Container>
+                                            <div
+                                              className={"mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 "}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="mb-14 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex flex-col items-start gap-3.5 lg:max-w-[220px]"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <LinkComponent>
+                                                  <p>
+                                                  <div
+                                                    className="mt-1.5 flex items-center gap-3"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <a
+                                                    href={"https://www.producthunt.com/products/buyience-nova-core?em..."}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="mt-3 inline-block"
+-                                                   bis_size={"{\"x\":107,\"y\":7172,\"w\":195,\"h\":42,\"abs_x\":107..."}
+                                                  >
+                                                    <img
+                                                      alt="Buyience - B2B Commerce Platform with AI Quoting | Product ..."
+                                                      width={250}
+                                                      height={54}
+                                                      src={"https://api.producthunt.com/widgets/embed-image/v1/featur..."}
+-                                                     bis_size={"{\"x\":107,\"y\":7172,\"w\":195,\"h\":42,\"abs_x\":1..."}
+-                                                     bis_id="bn_swn2z702gkcliqe10vpxeo"
+                                                    >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="flex flex-col items-start justify-between gap-3 border-t bo..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Copyright © 2026 Buyience All rights reserved.
+                                                <div
+                                                  className="flex flex-wrap items-center gap-x-2 gap-y-1"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="md:ml-auto lg:ml-0"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Company No: 14871419. Registered in England and Wales.
+                            ...
+                          ...
+                  ...
+ 
+ GET /api/geo-currency?t=1797577307442 200 in 57ms (next.js: 20ms, application-code: 37ms)
+ GET /alternatives/sparklayer-alternative 200 in 582ms (next.js: 47ms, generate-params: 33ms, application-code: 502ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/alternati..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:{...}, ...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  ...
+                    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                      <RedirectBoundary>
+                        <RedirectErrorBoundary router={{...}}>
+                          <InnerLayoutRouter url="/alternati..." tree={[...]} params={{slug:"spar..."}} ...>
+                            <SegmentViewNode type="page" pagePath="alternativ...">
+                              <SegmentTrieNode>
+                              <AlternativePage>
+                                <GuideMarketingShell>
+                                  <MarketingLayout>
+                                    <div
+                                      className="flex min-h-svh flex-col bg-white"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <AnnouncementBar>
+                                        <div
+                                          className="announcement-bar relative w-full overflow-hidden select-none"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <div
+                                            className="relative z-10 mx-auto flex max-w-[var(--w-max,1200px)] flex-row..."
+-                                           bis_skin_checked="1"
+                                          >
+                                      <Navbar>
+                                        <AnimatePresence>
+                                        <header className="sticky top..." onMouseLeave={function scheduleClose} ...>
+                                          <Container className="h-full">
+                                            <div
+                                              className="mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 h-full"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="flex h-full items-center gap-6 lg:gap-4 xl:gap-10"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <LinkComponent>
+                                                <nav>
+                                                <div
+                                                  className="ml-auto hidden shrink-0 items-center gap-2 lg:flex"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="ml-auto flex lg:hidden"
+-                                                 bis_skin_checked="1"
+                                                >
+                                          ...
+                                        ...
+                                      <main className="min-w-0 fl...">
+                                        <GuideMarketingHero page={{section:"a...", ...}} visual="alternatives">
+                                          <header className="guide-mark...">
+                                            <div
+                                              className="pointer-events-none absolute inset-0 bg-hero-glows"
+                                              aria-hidden="true"
+-                                             bis_skin_checked="1"
+                                            >
+                                            <div
+                                              className="guide-marketing-hero-inner relative z-10 mx-auto grid w-full ..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="guide-marketing-hero-copy flex min-h-0 flex-col justify-cen..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="guide-marketing-hero-copy-main"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="guide-marketing-hero-copy-foot"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="cta-row"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                              <GuideHeroDemo visual="alternatives" shortName="SparkLayer...">
+                                                <StepConsole title="Switch fro..." steps={[...]} reduceMotion={false} ...>
+                                                  <div
+                                                    className="guide-hero-demo relative flex min-h-0 w-full flex-col i..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <div
+                                                      className="aiq-console w-full"
+                                                      aria-label="Switch from SparkLayer"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="aiq-head"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      <div
+                                                        className="aiq-body guide-hero-demo-body"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <div
+                                                          className="guide-hero-connect"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-rail"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          <div
+                                                            className="guide-hero-connect-node"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-progress"
+                                                          aria-hidden="true"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="guide-hero-demo-progress-bar"
+                                                            style={{width:"0%"}}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                        <div
+                                                          className="guide-hero-demo-status"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                        <ol>
+                                                        <div
+                                                          className="guide-hero-demo-result"
+-                                                         bis_skin_checked="1"
+                                                        >
+                                        <GuideSections>
+                                          <GuideChecks eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Fit check" heading={"Stay wit..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <GuideChecks eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trigger" heading={"Signs an..."} body={<div>} ...>
+                                              <section style={undefined}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <NarrowProseSection eyebrow="Compare" heading={"Ordering..."} purple={true}>
+                                            <section id={undefined} className="bg-(--surf...">
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="reveal in mx-auto max-w-(--w-text) text-left"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <EyebrowPill>
+                                                    <h2>
+                                                    <div
+                                                      className={"text-[18.5px] leading-[1.75] text-(--ink-soft) [&_p..."}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className={"guide-prose space-y-5 [&_a]:text-(--violet-deep) ..."}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <MDXRemote>
+                                                          <MDXContent>
+                                                            <div
+                                                              className="blog-table-wrap"
+-                                                             bis_skin_checked="1"
+                                                            >
+                                          <CapabilitiesChipGridSection id="guide-4" eyebrow="Difference" ...>
+                                            <section id="guide-4" className={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <div
+                                                  className="cap-grid"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                    <div
+                                                      className="cap-card"
+                                                      style={{opacity:0,transform:"translateY..."}}
+                                                      ref={function useMotionRef.useCallback}
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <div
+                                                        className="cap-icon"
+                                                        aria-hidden="true"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                      ...
+                                          <GuideChecks eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                            <SplitCopyCards eyebrow="Trade-offs" heading={"What you..."} body={<div>} ...>
+                                              <section style={{...}}>
+                                                <div
+                                                  className="container"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <div
+                                                    className="grid grid-cols-1 items-center gap-10 min-[921px]:grid-c..."
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                      <div
+                                                        className="text-left"
+                                                        style={{opacity:0,transform:"translateY..."}}
+                                                        ref={function useMotionRef.useCallback}
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                        <p>
+                                                        <h2>
+                                                        <div
+                                                          className={"text-[15.5px] leading-[1.6] text-(--muted) sm:t..."}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className={"guide-prose space-y-5 [&_a]:text-(--violet-de..."}
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                    <div
+                                                      className="grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <motion.div custom={0} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={1} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={2} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                                      <motion.div custom={3} initial="hidden" whileInView="visible" ...>
+                                                        <div
+                                                          className="rounded-[var(--radius-card)] border border-(--bor..."
+                                                          style={{opacity:0,transform:"translateY..."}}
+                                                          ref={function useMotionRef.useCallback}
+-                                                         bis_skin_checked="1"
+                                                        >
+                                                          <div
+                                                            className="mb-4 flex size-10 items-center justify-center r..."
+                                                            aria-hidden="true"
+-                                                           bis_skin_checked="1"
+                                                          >
+                                                          ...
+                                          <FaqSection eyebrow="FAQ" title="Questions,..." purple={false} items={[...]}>
+                                            <section id="faq" className={undefined} style={undefined}>
+                                              <div
+                                                className="container"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="center-head reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    className="faq-list faq-card-list reveal in"
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <details>
+                                                      <summary>
+                                                      <div
+                                                        className="faq-a"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                        <GuideRelatedCards eyebrow="Alternatives" title="Other plat..." ...>
+                                          <section className="bg-(--surf...">
+                                            <div
+                                              className="container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <motion.div initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} ...>
+                                                <div
+                                                  className="center-head reveal in"
+                                                  style={{opacity:0,transform:"translateY..."}}
+                                                  ref={function useMotionRef.useCallback}
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="guide-related-grid"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                <motion.div initial={{opacity:0,y:12}} whileInView={{opacity:1,y:0}} ...>
+                                                  <div
+                                                    style={{opacity:0,transform:"translateY..."}}
+                                                    ref={function useMotionRef.useCallback}
+-                                                   bis_skin_checked="1"
+                                                  >
+                                        <FinalCTA title={[...]} description="Bring thre..." ...>
+                                          <section className="final-card..." id={undefined} style={undefined}>
+                                            <div
+                                              className="final-card-container"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="final-card"
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="final-card-copy"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <SectionCapsule>
+                                                  <h2>
+                                                  <p>
+                                                  <div
+                                                    className="final-card-actions"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  ...
+                                      <Footer>
+                                        <footer className="border-t b...">
+                                          <Container>
+                                            <div
+                                              className={"mx-auto w-full max-w-[var(--w-max,1200px)] px-5 sm:px-8 "}
+-                                             bis_skin_checked="1"
+                                            >
+                                              <div
+                                                className="mb-14 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+                                                  className="flex flex-col items-start gap-3.5 lg:max-w-[220px]"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                  <LinkComponent>
+                                                  <p>
+                                                  <div
+                                                    className="mt-1.5 flex items-center gap-3"
+-                                                   bis_skin_checked="1"
+                                                  >
+                                                  <a
+                                                    href={"https://www.producthunt.com/products/buyience-nova-core?em..."}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="mt-3 inline-block"
+-                                                   bis_size={"{\"x\":324,\"y\":7119,\"w\":219,\"h\":47,\"abs_x\":324..."}
+                                                  >
+                                                    <img
+                                                      alt="Buyience - B2B Commerce Platform with AI Quoting | Product ..."
+                                                      width={250}
+                                                      height={54}
+                                                      src={"https://api.producthunt.com/widgets/embed-image/v1/featur..."}
+-                                                     bis_size={"{\"x\":324,\"y\":7119,\"w\":219,\"h\":47,\"abs_x\":3..."}
+-                                                     bis_id="bn_woyaec6gl3qigpn8aj55f6"
+                                                    >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="flex flex-col items-start"
+-                                                 bis_skin_checked="1"
+                                                >
+                                              <div
+                                                className="flex flex-col items-start justify-between gap-3 border-t bo..."
+-                                               bis_skin_checked="1"
+                                              >
+                                                <div
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Copyright © 2026 Buyience All rights reserved.
+                                                <div
+                                                  className="flex flex-wrap items-center gap-x-2 gap-y-1"
+-                                                 bis_skin_checked="1"
+                                                >
+                                                <div
+                                                  className="md:ml-auto lg:ml-0"
+-                                                 bis_skin_checked="1"
+                                                >
++                                                 Company No: 14871419. Registered in England and Wales.
+                            ...
+                          ...
+                  ...
+ 
+ GET /api/geo-currency?t=1797577330090 200 in 77ms (next.js: 29ms, application-code: 47ms)
+ GET / 200 in 4.1s (next.js: 2.3s, application-code: 1799ms)
+ GET /contact-us 404 in 618ms (next.js: 531ms, application-code: 87ms)
+ GET /api/geo-currency?t=1797590274689 200 in 95ms (next.js: 32ms, application-code: 64ms)
+○ Compiling /contact ...
+ GET /contact 200 in 19.8s (next.js: 19.1s, application-code: 659ms)
+ GET /api/geo-currency?t=1797590300584 200 in 37ms (next.js: 12ms, application-code: 25ms)
