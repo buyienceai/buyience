@@ -4976,7 +4976,124 @@ const headlessCostGuide: BlogGuide = {
   },
 };
 
+const ERP_VS_COMMERCE = "erp-first-vs-commerce-first-architecture-in-b2b-what-actually-works";
+const ERP_VS_COMMERCE_IMG = `/blog/${ERP_VS_COMMERCE}`;
+
+const erpVsCommerceGuide: BlogGuide = {
+  seoTitle: "ERP-First vs Commerce-First Architecture in B2B: What Works | Buyience",
+  metaDescription:
+    "ERP-first slows buyers down and commerce-first hardcodes logic. Why both fail in B2B and how a distributed architecture with a workflow layer gives each system one job.",
+  dek: "Both approaches fail the same way: one system is made to own work it wasn't built for. Give each system one job instead.",
+  updatedAt: "2026-12-21",
+  articleSection: "Integrations",
+  tags: ["ERP integration", "Architecture", "Workflows"],
+  keywords: [
+    "ERP-first architecture",
+    "commerce-first architecture",
+    "ERP ecommerce integration",
+    "B2B ecommerce architecture",
+    "distributed architecture",
+    "workflow layer",
+    "ERP bottleneck",
+    "workflow-centric architecture",
+    "B2B system ownership",
+    "ERP vs ecommerce",
+  ],
+  audience: "B2B IT, ecommerce and operations leaders choosing or fixing how ERP and ecommerce work together",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/tug-of-war-over-workflows.webp`,
+      name: "Both sides pull, and the workflows tear",
+      alt: "A tug-of-war between an ERP-first team and a commerce-first team pulling on a cracked crate of workflows holding pricing logic, quote approvals and reordering",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/one-tool-every-blade.webp`,
+      name: "One system can't be every tool",
+      alt: "A pocket knife labelled one system with every blade out: inventory, orders and financial records marked built for it, and pricing rules, storefront UI and approvals marked forced into it",
+      caption: "The real issue. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/one-window-drive-through.webp`,
+      name: "Every request queues at one ERP window",
+      alt: "A queue of cars labelled price check, stock lookup, quote, reorder and mobile app waiting at a single ERP drive-through window that takes 8 seconds per price while also running month-end close",
+      caption: "Why ERP-first breaks at scale. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/the-shop-that-runs-the-back-office.webp`,
+      name: "The storefront ends up running the back office",
+      alt: "A shop labelled commerce platform with a neat storefront and a back room where a person props up a leaning stack of boxes: pricing code, approval code, customer rules, a copy of ERP prices and product logic, with a note that ERP says tier B is 10% but the copy says 8%",
+      caption: "Why commerce-first also fails. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/parcels-with-no-door.webp`,
+      name: "So where do the workflows go?",
+      alt: "A stack of parcels for pricing logic, quote approvals, reordering and customer rules marked deliver to: ? between an ERP door noted not built for dynamic workflows and an ecommerce door noted shouldn't own operational logic",
+      caption: "Misplaced ownership of workflows. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/three-legs-hold-the-weight.webp`,
+      name: "Three legs hold the weight. One can't.",
+      alt: "A sturdy three-legged stool holding your B2B operations on legs for ERP (data), the workflow layer (pricing, approvals, reordering) and ecommerce (buyer experience), beside a one-legged stool that has tipped over",
+      caption: "What actually works: a distributed architecture. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/five-warning-lights.webp`,
+      name: "Five warning lights it's time to rethink",
+      alt: "A car dashboard with ERP load and developer hours dials in the red and five warning lights: ERP slows the storefront, logic lives in ecommerce, prices differ by system, integrations keep failing and scaling needs more developers",
+      caption: "When to rethink your architecture. Illustrative example.",
+    },
+    {
+      src: `${ERP_VS_COMMERCE_IMG}/orbit-the-workflows.webp`,
+      name: "Stop orbiting a system. Orbit the workflows.",
+      alt: "Two orreries: in the old system-centric model pricing, storefront, approvals and a mobile app orbit ERP; in the new workflow-centric model ERP, ecommerce, CRM and the sales team orbit workflows",
+      caption: "From system-centric to workflow-centric. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "real-issue", label: "The real issue" },
+    { id: "comparison", label: "At a glance" },
+    { id: "erp-first", label: "Why ERP-first breaks" },
+    { id: "commerce-first", label: "Why commerce-first fails" },
+    { id: "core-problem", label: "The core problem" },
+    { id: "what-works", label: "What actually works" },
+    { id: "rethink", label: "When to rethink" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Give each system one job",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "The workflow layer between ERP and ecommerce",
+    text: "Buyience runs customer pricing, quotes, approvals and reorders and syncs with your ERP, so neither system has to do the other's job. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B architecture terms",
+    about: ["erp-first", "commerce-first"],
+    mentions: ["distributed-architecture", "workflow-layer"],
+    terms: [
+      { id: "erp-first", name: "ERP-first architecture", description: "ERP holds pricing, inventory and business logic, and ecommerce acts as a thin frontend." },
+      { id: "commerce-first", name: "Commerce-first architecture", description: "The ecommerce platform drives the experience and takes on business logic, with ERP as backend support." },
+      { id: "distributed-architecture", name: "Distributed architecture", description: "Each system owns one area: ERP for data, ecommerce for the experience and a workflow layer for logic." },
+      { id: "workflow-layer", name: "Workflow layer", description: "A layer between ERP and ecommerce that runs pricing, approvals, reordering and business rules." },
+    ],
+  },
+  product: {
+    name: "Buyience integrations",
+    url: "/integrations",
+    description:
+      "Buyience runs B2B pricing, quoting, approvals and reorders in its own workflow layer and syncs orders, stock and customers with your ERP.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [ERP_VS_COMMERCE]: erpVsCommerceGuide,
   [HEADLESS_COST]: headlessCostGuide,
   [ERP_FAIL]: erpIntegrationsFailGuide,
   [UCP_READY]: ucpReadinessGuide,

@@ -1,203 +1,157 @@
-## Introduction: The Wrong Debate B2B Teams Keep Having
-Most B2B companies frame architecture decisions like this:
+<KeyTakeaways>
 
-- Should ERP control everything?
-- Or should ecommerce lead the experience?
+- ERP-first and commerce-first architectures both fail for the same reason: one system is asked to own work it wasn't built for.
+- ERP-first slows the buyer experience and overloads ERP. Commerce-first hardcodes business logic and duplicates data.
+- What works is a distributed architecture: ERP owns data, ecommerce owns the experience and a workflow layer owns pricing, approvals and reordering.
+- Workflows, not systems, should drive the architecture.
 
-This is the wrong question.
+</KeyTakeaways>
 
-Because both approaches fail—just in different ways.
+<Answer question="Which is better for B2B: ERP-first or commerce-first architecture?">
 
-## The real issue is trying to make one system do everything.
+Neither, on its own. ERP-first makes every price check and page load wait on ERP, and limits flexibility. Commerce-first moves pricing, approvals and customer rules into the storefront, where they get hardcoded and drift from ERP data. What works is a distributed architecture where ERP manages master data and financials, the ecommerce platform handles the buyer experience and order capture, and a dedicated workflow layer runs pricing, approvals, reordering and other business logic.
 
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/erp-first-vs-commerce-first-architecture-in-b2b-what-actually-works-own-everything.png" alt="ERP and commerce both overloaded when one system tries to own pricing, approvals, and business logic" />
-</figure>
+</Answer>
 
-ERP systems weren’t built for customer-facing workflows.
+Most B2B companies frame the architecture decision as a choice: should ERP control everything, or should ecommerce lead the experience?
 
-Ecommerce platforms weren’t built for operational complexity.
+That's the wrong question, because both approaches fail, just in different ways.
 
-Yet most architectures force one of them to take over.
+<h2 id="real-issue">The real issue: one system doing everything</h2>
 
-## ERP-First vs Commerce-First (Quick Comparison)
-#### ERP-First Architecture
+ERP systems weren't built for customer-facing workflows. Ecommerce platforms weren't built for operational complexity. Yet most architectures force one of them to take over.
 
-- ERP is the source of truth
-- Ecommerce acts as a thin frontend
-- Pricing, inventory, and logic live in ERP
+<Figure n="1" />
 
-#### Commerce-First Architecture
+<h2 id="comparison">ERP-first vs commerce-first at a glance</h2>
 
-- Ecommerce platform drives experience
-- ERP acts as backend support
-- Business logic moves into commerce layer
+<TableWrap>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>ERP-first</th>
+        <th>Commerce-first</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Source of truth</td>
+        <td>ERP</td>
+        <td>Ecommerce platform</td>
+      </tr>
+      <tr>
+        <td>Role of ecommerce</td>
+        <td>Thin frontend</td>
+        <td>Drives the experience</td>
+      </tr>
+      <tr>
+        <td>Role of ERP</td>
+        <td>Runs pricing, inventory and logic</td>
+        <td>Backend support</td>
+      </tr>
+      <tr>
+        <td>Where business logic lives</td>
+        <td>Inside ERP</td>
+        <td>Inside the commerce layer</td>
+      </tr>
+      <tr>
+        <td>How it breaks</td>
+        <td>Slow, rigid, overloaded ERP</td>
+        <td>Hardcoded logic and duplicated data</td>
+      </tr>
+    </tbody>
+  </table>
+</TableWrap>
 
-## The Reality
-**Both ERP-first and commerce-first architectures fail when they try to own workflows outside their core purpose.**
+Both architectures fail when they try to own workflows outside their core purpose.
 
-## Why ERP-First Architecture Breaks at Scale
-### Why companies choose it:
+<h2 id="erp-first">Why ERP-first architecture breaks at scale</h2>
 
-- ERP already manages pricing, inventory, orders
-- Centralized control feels safer
+Companies choose ERP-first because ERP already manages pricing, inventory and orders, and central control feels safer. It breaks in three places:
 
-### Where it fails:
+### 1. Slow customer experience
 
-#### 1\. Slow Customer Experience
+Every action depends on ERP response time, so pages load slowly, prices arrive late and the buyer experience suffers.
 
-Every action depends on ERP response time.
+<Figure n="2" />
 
-**Result:**
+### 2. Limited flexibility
 
-- Slow page loads
-- Delayed pricing
-- Poor UX
+ERP isn't designed for complex pricing rules, customer-specific experiences or fast UI changes.
 
-#### 2\. Limited Flexibility
+### 3. Integration overload
 
-**ERP systems are not designed for:**
+Ecommerce, CRM and mobile apps all connect to ERP. The system becomes fragile and expensive to maintain. (More on [why ERP integrations fail](/blog/why-most-b2b-erp-integrations-fail).)
 
-- Complex pricing rules
-- Customer-specific experiences
-- Fast UI iterations
+<h2 id="commerce-first">Why commerce-first architecture also fails</h2>
 
-#### 3\. Integration Overload
+Companies choose commerce-first for better frontend control and faster UX improvements. It breaks in its own three places:
 
-**Everything connects to ERP:**
+### 1. Business logic gets hardcoded
 
-- Ecommerce
-- CRM
-- Mobile apps
+Pricing, approvals and workflows move into the ecommerce platform. The result is custom code everywhere, which is hard to maintain.
 
-**Result:**
+### 2. Data duplication
 
-- Fragile system
-- High maintenance
+The commerce platform starts storing its own pricing, customer rules and product logic. Now ERP and commerce disagree.
 
-## Why Commerce-First Architecture Also Fails
-### Why companies choose it:
+<Figure n="3" />
 
-- Better frontend control
-- Faster UX improvements
+### 3. Scaling becomes expensive
 
-### Where it fails:
+Every change needs developers, testing and a deployment. (See [the real cost of headless commerce](/blog/the-real-cost-of-headless-commerce-for-b2b-companies) for how that adds up.)
 
-#### 1\. Business Logic Gets Hardcoded
+<h2 id="core-problem">The core problem: misplaced ownership of workflows</h2>
 
-Pricing, approvals, workflows move into ecommerce.
+Workflows are pricing logic, quote approvals, reordering and customer-specific rules. ERP can't handle them dynamically, and ecommerce shouldn't own operational logic. So where do they go?
 
-**Result:**
+<Figure n="4" />
 
-- Custom code everywhere
-- Difficult to maintain
+<h2 id="what-works">What actually works: a distributed architecture</h2>
 
-#### 2\. Data Duplication
+A scalable B2B architecture spreads responsibilities across systems instead of centralising them in one platform.
 
-Commerce starts storing:
+<TableWrap>
+  <table>
+    <thead>
+      <tr>
+        <th>System</th>
+        <th>Owns</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>ERP</td>
+        <td>Master data (products, inventory, orders) and financial records</td>
+      </tr>
+      <tr>
+        <td>Ecommerce platform</td>
+        <td>Customer experience and order capture</td>
+      </tr>
+      <tr>
+        <td>Workflow layer</td>
+        <td>Pricing rules, approval flows, reordering logic and business processes</td>
+      </tr>
+    </tbody>
+  </table>
+</TableWrap>
 
-- Pricing
-- Customer rules
-- Product logic
+This works for three reasons:
 
-Now ERP and commerce disagree.
+1. **Each system does what it's good at.** ERP handles data integrity, ecommerce handles the experience and the workflow layer handles logic.
+2. **No single system becomes a bottleneck.** Dependencies between systems shrink.
+3. **You can change faster.** Pricing logic, workflows and processes can be updated without touching core systems.
 
-#### 3\. Scaling Becomes Expensive
+<Figure n="5" />
 
-**Every change requires:**
+### A real example
 
-- Developers
-- Testing
-- Deployment
+In an ERP-first setup, pricing is calculated in ERP and ecommerce requests it in real time, so performance is slow and flexibility limited. In a distributed setup, a dedicated logic layer handles pricing, ERP provides the base data and ecommerce displays the result. The experience is faster, the rules are easier to change and the system scales.
 
-## The Core Problem: Misplaced Ownership of Workflows
-This is where most architectures break.
+<InlineCta title="Add the workflow layer between ERP and ecommerce" text="Buyience runs B2B pricing, quotes, approvals and reorders and syncs with your ERP." label="Book a demo" href="/request-a-demo" />
 
-#### Workflows Include:
-
-- Pricing logic
-- Quote approvals
-- Reordering
-- Customer-specific rules
-
-And here’s the issue:
-
-- ERP can’t handle dynamic workflows
-- Ecommerce shouldn’t own operational logic
-
-**So where do these workflows go?**
-
-## What Actually Works: Distributed Architecture
-
-<figure className="blog-inline-figure">
-  <img src="/blog/covers/erp-first-vs-commerce-first-architecture-in-b2b-what-actually-works-stop-designing-around-workflows.png" alt="Workflow-centric architecture connecting ERP data to commerce experience through price, approve, and order logic" />
-</figure>
-
-A scalable B2B architecture distributes responsibilities across systems instead of centralizing them in one platform.
-
-### Correct Role of Each System
-
-#### ERP
-
-- Master data (products, inventory, orders)
-- Financial records
-
-#### Ecommerce Platform
-
-- Customer experience
-- Order capture
-
-#### Workflow / Logic Layer
-
-- Pricing rules
-- Approval flows
-- Reordering logic
-- Business processes
-
-### Why This Model Works
-
-#### 1\. Each System Does What It’s Good At
-
-- ERP handles data integrity
-- Ecommerce handles UX
-- Workflow layer handles logic
-
-#### 2\. Reduced System Dependency
-
-No single system becomes a bottleneck.
-
-#### 3\. Faster Iteration
-
-You can:
-
-- Update pricing logic
-- Change workflows
-- Improve processes
-
-Without touching core systems.
-
-## Real Example: ERP-First vs Distributed Approach
-#### ERP-First Setup
-
-- Pricing calculated in ERP
-- Ecommerce requests pricing in real-time
-- Slow performance
-- Limited flexibility
-
-#### Distributed Setup
-
-- Pricing handled by dedicated logic layer
-- ERP provides base data
-- Ecommerce displays results
-
-#### Result:
-
-- Faster experience
-- More flexibility
-- Better scalability
-
-## Where Most Integration Projects Go Wrong
-#### Common Mistakes
+<h2 id="mistakes">Where most integration projects go wrong</h2>
 
 1. Treating ERP as the central brain
 2. Overloading ecommerce with business logic
@@ -205,66 +159,33 @@ Without touching core systems.
 4. Building point-to-point integrations
 5. Not planning for scale
 
-## The Hidden Cost of Choosing the Wrong Architecture
-#### 1\. Slower Sales Cycles
+The wrong architecture has a cost: slower sales cycles from delayed pricing and manual approvals, higher operating costs from manual work and support tickets, and technical debt from hardcoded logic and fragile integrations.
 
-- Delayed pricing
-- Manual approvals
+It also shows up in day-to-day selling. When workflows are broken, reordering becomes manual, pricing becomes inconsistent and quotes slow down.
 
-#### 2\. Higher Operational Costs
+<h2 id="rethink">When to rethink your architecture</h2>
 
-- More manual work
-- More support tickets
+You probably have a problem if:
 
-#### 3\. Technical Debt
-
-- Hardcoded logic
-- Fragile integrations
-- Expensive changes
-
-## How Reordering and Quoting Fit Into This
-Architecture directly impacts:
-
-- Reordering speed
-- Pricing consistency
-- Quote generation
-
-If workflows are broken:
-
-- Reordering becomes manual
-- Pricing becomes inconsistent
-- Quotes slow down
-
-## When Do You Need to Rethink Your Architecture?
-You likely have a problem if:
-
-- ERP is slowing down frontend performance
-- Ecommerce contains business logic
-- Pricing is inconsistent across systems
+- ERP is slowing down storefront performance
+- Your ecommerce platform contains business logic
+- Prices differ across systems
 - Integration projects keep failing
-- Scaling requires more developers
+- Scaling means hiring more developers
 
-## The Bigger Shift: From System-Centric to Workflow-Centric
+<Figure n="6" />
 
-- **Old model:** ERP-centric or commerce-centric
-- **New model:** Workflow-centric
+<h2 id="bigger-shift">The bigger shift: from system-centric to workflow-centric</h2>
 
-**Workflows should drive architecture—not systems.**
+The old model was ERP-centric or commerce-centric. The new model is workflow-centric: workflows drive the architecture, not systems.
 
-## Conclusion: No Single System Should Own Everything
-Trying to make ERP or ecommerce do everything leads to:
+<Figure n="7" />
 
-- Bottlenecks
-- Complexity
-- Technical debt
+<h2 id="conclusion">No single system should own everything</h2>
 
-The better approach is simple:
+Making ERP or ecommerce do everything leads to bottlenecks, complexity and technical debt. The better approach is simple: spread the responsibilities and add a dedicated workflow layer. That's how modern B2B systems scale. To see how that would look in your stack, [book a demo](/request-a-demo).
 
-**Distribute responsibilities and introduce a dedicated workflow layer.**
-
-That’s how modern B2B systems scale.
-
-## FAQs: ERP vs Commerce Architecture in B2B
+## FAQs: ERP vs commerce architecture in B2B
 ### What is ERP ecommerce integration in B2B?
 
 [ERP ecommerce integration](/integrations) in B2B is the process of connecting your ERP system with your ecommerce platform to synchronize:
