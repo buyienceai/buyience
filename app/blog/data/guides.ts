@@ -5208,7 +5208,111 @@ const reorderBrokenGuide: BlogGuide = {
   },
 };
 
+const CSP_SCALE = "how-b2b-teams-manage-customer-specific-pricing-at-scale";
+const CSP_SCALE_IMG = `/blog/${CSP_SCALE}`;
+
+const customerPricingScaleGuide: BlogGuide = {
+  seoTitle: "How B2B Teams Manage Customer-Specific Pricing at Scale | Buyience",
+  metaDescription:
+    "Customer-specific B2B pricing breaks when it lives in spreadsheets, sales overrides, plugins and ERP. How a central pricing engine keeps contract, tier and volume prices consistent everywhere.",
+  dek: "Pricing doesn't break because it's complex. It breaks because it lives in four places. Put every rule in one engine.",
+  updatedAt: "2026-12-21",
+  articleSection: "Pricing & Margin",
+  tags: ["Customer pricing", "Pricing engine", "Margin"],
+  keywords: [
+    "customer-specific pricing",
+    "B2B pricing software",
+    "contract pricing",
+    "B2B pricing engine",
+    "tiered pricing B2B",
+    "volume discounts",
+    "pricing rules",
+    "margin leakage",
+    "omnichannel pricing",
+    "price overrides",
+  ],
+  audience: "B2B distributors, wholesalers and manufacturers managing contract, tier and negotiated prices",
+  wordCount: 1150,
+  timeRequired: "PT6M",
+  images: [
+    {
+      src: `${CSP_SCALE_IMG}/one-buyer-four-prices.webp`,
+      name: "Ask four places, get four prices",
+      alt: "A buyer asks for the price of 500 M8 hex bolts and gets four answers: ₹1,240 from the ERP server, ₹1,265 from spreadsheet v7, ₹1,150 from the sales rep's last email and ₹1,190 from the storefront",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/four-versions-on-the-line.webp`,
+      name: "Same customer, same bolt, four versions",
+      alt: "Four price tags pegged on a washing line: ERP base price ₹1,240 set in January, rep override ₹1,150 agreed by email, storefront still showing ₹1,240 and a finance audit finding −₹90 per unit six weeks later",
+      caption: "Why customer-specific pricing gets out of control. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/the-price-machine.webp`,
+      name: "Pricing isn't a label. It's a calculation.",
+      alt: "Customer Delta Fab, volume 500 units, contract C-114 tier B and product M8 hex bolt drop into the hopper of a pricing engine whose gears print a ticket for ₹1,182",
+      caption: "Pricing is not a display problem. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/one-price-broadcast-everywhere.webp`,
+      name: "One price, sent to every channel",
+      alt: "A pricing engine broadcast tower sending the same ₹1,182 price to a storefront laptop, a sales quote, an API response and a mobile app",
+      caption: "What scalable B2B pricing requires. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/sticky-notes-to-rules.webp`,
+      name: "From sticky-note pricing to rules you can audit",
+      alt: "A fridge covered in sticky notes of pricing overrides such as Delta Fab −8% ask Ravi and never below ₹1,100, next to a clean list of pricing rules for Delta Fab with tier, quantity, contract and margin floor rules and a change history",
+      caption: "Before and after a pricing engine. Illustrative example.",
+    },
+    {
+      src: `${CSP_SCALE_IMG}/price-list-to-live-board.webp`,
+      name: "From a printed price list to live prices per customer",
+      alt: "A dog-eared printed price list labelled 2024 v7 FINAL (2) beside a live split-flap board showing a different M8 hex bolt price for Delta Fab, Kiran Tools, Apex Infra and Nova Pumps",
+      caption: "From static pricing to dynamic systems. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "out-of-control", label: "Why pricing gets out of control" },
+    { id: "why-fail", label: "Why pricing systems fail" },
+    { id: "not-display", label: "Not a display problem" },
+    { id: "requirements", label: "What scalable pricing needs" },
+    { id: "what-software-solves", label: "What pricing software solves" },
+    { id: "checklist", label: "When you need it" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "One price per customer, everywhere",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Customer-specific pricing without the spreadsheets",
+    text: "Buyience keeps contract prices, tiers, volume breaks and margin floors in one place and applies them on your storefront and in every quote. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B pricing terms",
+    about: ["customer-specific-pricing", "pricing-engine"],
+    mentions: ["contract-pricing", "margin-leakage"],
+    terms: [
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Prices that differ by customer, based on contracts, tiers, volumes or negotiated deals." },
+      { id: "pricing-engine", name: "Pricing engine", description: "A central system that evaluates pricing rules in real time and serves the result to every channel." },
+      { id: "contract-pricing", name: "Contract pricing", description: "Prices agreed with a specific customer for a set period or set of products." },
+      { id: "margin-leakage", name: "Margin leakage", description: "Profit lost through unapproved discounts, stale prices and manual pricing errors." },
+    ],
+  },
+  product: {
+    name: "Buyience pricing and margin control",
+    url: "/pricing-and-margin-control",
+    description:
+      "Buyience centralises customer-specific prices, tiers, contract pricing and margin floors and applies them across the B2B storefront and quotes.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [CSP_SCALE]: customerPricingScaleGuide,
   [REORDER_BROKEN]: reorderBrokenGuide,
   [ERP_VS_COMMERCE]: erpVsCommerceGuide,
   [HEADLESS_COST]: headlessCostGuide,
