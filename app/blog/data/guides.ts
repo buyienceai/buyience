@@ -5862,7 +5862,120 @@ const headlessArchGuide: BlogGuide = {
   },
 };
 
+const WHAT_IS_B2B_EC = "what-is-b2b-ecommerce-a-complete-guide";
+const WHAT_IS_B2B_EC_IMG = `/blog/${WHAT_IS_B2B_EC}`;
+
+const whatIsB2bEcommerceGuide: BlogGuide = {
+  seoTitle: "B2B E-commerce: What It Is, Why It Matters and How Platforms Support It | Buyience",
+  metaDescription:
+    "What B2B ecommerce is, how it differs from B2C, how it evolved, the core platform components, the advantages for mid-market businesses and when you're ready for it.",
+  dek: "B2B ecommerce isn't a storefront with a cart. It's infrastructure for negotiated prices, quotes, approvals and long relationships.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B",
+  tags: ["B2B ecommerce", "B2B platforms", "Customer pricing"],
+  keywords: [
+    "what is B2B ecommerce",
+    "B2B ecommerce platform",
+    "B2B vs B2C ecommerce",
+    "B2B ecommerce features",
+    "customer-specific pricing",
+    "quote to order",
+    "B2B self-service",
+    "B2B approval workflows",
+    "mid-market B2B",
+    "B2B ecommerce guide",
+  ],
+  audience: "Owners, sales and operations leaders at manufacturers, distributors and wholesalers evaluating B2B ecommerce",
+  wordCount: 2000,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/b2b-doesnt-fit-in-a-cart.webp`,
+      name: "B2B buying doesn't fit in a shopping cart",
+      alt: "A person pushes a small shopping cart next to a full pallet of boxes tagged contract price, needs approval, net 60 terms and ships in 3 lots",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/vending-machine-vs-relationship.webp`,
+      name: "B2C is a vending machine. B2B is a relationship.",
+      alt: "On one side a shopper at a vending machine where everything costs ₹40; on the other a sales rep, buyer and approver at a table agreeing a contract rate, net 60 terms, three deliveries and monthly reorders since 2021",
+      caption: "What makes B2B ecommerce different. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/layers-of-b2b-selling.webp`,
+      name: "Each layer fixed what the last one couldn't",
+      alt: "Rock strata showing B2B selling over time: paper order books at the bottom, then online catalogs with call for price, then clunky ERP B2B modules, and modern B2B platforms on top with a person planting a flag labelled today",
+      caption: "How B2B ecommerce has evolved. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/six-gears-of-b2b-commerce.webp`,
+      name: "Six parts that have to turn together",
+      alt: "Six interlocking gears labelled product catalog, customer-specific pricing, quote to order, orders and invoicing, self-service and sales help, and roles and approvals",
+      caption: "Core components of a B2B ecommerce platform. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/buyer-and-rep-on-one-quote.webp`,
+      name: "Buyer and rep work on the same quote",
+      alt: "A buyer and a sales rep stand on either side of one large screen showing quote Q-1042 for Apex Infra, with two live cursors: the buyer adding items and the rep suggesting a bulk tier",
+      caption: "Self-service and sales-assisted buying. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/same-price-every-time.webp`,
+      name: "Same customer, same item, same price every time",
+      alt: "Three reps working prices out by hand hold up three different prices for the same Apex order, ₹1,140, ₹1,210 and ₹1,182, while three reps using a pricing engine all hold up ₹1,182",
+      caption: "Advantages of B2B ecommerce. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/one-product-many-prices.webp`,
+      name: "One product, six right prices",
+      alt: "A box of M8 hex bolts hangs from a mobile surrounded by six price tags: list price ₹1,250, Apex contract ₹1,140, 500+ boxes ₹1,090, distributor tier ₹980, promo till 31 March ₹1,120 and North region ₹1,205",
+      caption: "Why B2B ecommerce is harder than it looks. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-b2b-ecommerce", label: "What is B2B ecommerce?" },
+    { id: "how-it-evolved", label: "How it evolved" },
+    { id: "core-components", label: "Core components" },
+    { id: "advantages", label: "Advantages" },
+    { id: "why-its-harder", label: "Why it's harder" },
+    { id: "how-buyience-approaches-it", label: "How Buyience approaches it" },
+    { id: "are-you-ready", label: "Are you ready?" },
+    { id: "future", label: "The future" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B ecommerce on the platform you already use",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add real B2B buying to your store",
+    text: "Buyience adds customer pricing, quotes, approvals and sales-assisted ordering on top of your existing platform and ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B ecommerce terms",
+    about: ["b2b-ecommerce", "customer-specific-pricing"],
+    mentions: ["quote-to-order", "sales-assisted-buying", "approval-workflow"],
+    terms: [
+      { id: "b2b-ecommerce", name: "B2B ecommerce", description: "Digital infrastructure for business-to-business buying, from discovery to ordering, fulfilment and payment." },
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Prices that differ by customer based on contracts, volume tiers, segments or individual agreements." },
+      { id: "quote-to-order", name: "Quote to order", description: "The workflow that turns a buyer's request into a quote, an accepted quote and an order." },
+      { id: "sales-assisted-buying", name: "Sales-assisted buying", description: "Buying where a sales rep helps the customer choose, configure or price an order." },
+      { id: "approval-workflow", name: "Approval workflow", description: "Routing a purchase or quote to the people who must approve it before it goes ahead." },
+    ],
+  },
+  product: {
+    name: "Buyience platform",
+    url: "/platform-overview",
+    description:
+      "B2B commerce layer that adds customer-specific pricing, quote-to-order, CPQ, approvals and sales-assisted buying to existing ecommerce platforms and ERPs.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [WHAT_IS_B2B_EC]: whatIsB2bEcommerceGuide,
   [HEADLESS_ARCH]: headlessArchGuide,
   [AI_QUOTE_ENGINE]: aiQuoteEngineGuide,
   [MACH_MODERN]: machModernGuide,
