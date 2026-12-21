@@ -5427,7 +5427,111 @@ const manualApprovalsGuide: BlogGuide = {
   },
 };
 
+const MANUAL_QUOTING = "why-manual-b2b-quoting-is-costing-you-deals";
+const MANUAL_QUOTING_IMG = `/blog/${MANUAL_QUOTING}`;
+
+const manualQuotingGuide: BlogGuide = {
+  seoTitle: "Why Manual B2B Quoting Is Costing You Deals | Buyience",
+  metaDescription:
+    "Manual B2B quoting loses deals after “Create quote”: price checks, approvals and ERP checks. Why faster templates don't help and the four workflow layers that do.",
+  dek: "Manual quoting isn't slow to create quotes. It's slow to decide them, and that's where deals leak.",
+  updatedAt: "2026-12-21",
+  articleSection: "Quoting",
+  tags: ["Quoting", "Approvals", "Sales operations"],
+  keywords: [
+    "manual B2B quoting",
+    "B2B quoting software",
+    "quote workflow",
+    "deal leakage",
+    "quote approvals",
+    "customer-specific pricing",
+    "CPQ for B2B",
+    "time to quote",
+    "discount creep",
+    "quote to order",
+  ],
+  audience: "B2B sales, revenue operations and commercial leaders whose quotes involve custom prices, terms or approvals",
+  wordCount: 1350,
+  timeRequired: "PT7M",
+  images: [
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-gap-after-create-quote.webp`,
+      name: "Deals fall through the gap after “Create quote”",
+      alt: "A rope bridge between a rep holding a finished quote and a buyer asking for one, with the middle planks missing over a chasm labelled price check, approval, ERP check and revision",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/logged-as-competitive-loss.webp`,
+      name: "Logged as a competitive loss. Really a quoting failure.",
+      alt: "An open case file: the CRM page shows Delta Fab ₹6.2L closed lost with reason competitive loss and a LOST stamp, while handwritten notes show the quote waited on a travelling approver until a competitor quoted in 48 hours",
+      caption: "The hidden cost: deal leakage. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/build-time-vs-wait-time.webp`,
+      name: "A faster quote screen saves the shortest part",
+      alt: "A tape measure where building the quote takes 20 minutes, a tiny first segment, followed by price check, a two-day approval, ERP check and a revision, about 3 days in total",
+      caption: "Why teams misdiagnose the problem. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-quote-is-the-fruit.webp`,
+      name: "The quote is the fruit. The decisions are the roots.",
+      alt: "A tree with a quote PDF hanging from it above ground, and roots underground labelled which price applies, what can this rep approve, who signs off exceptions and do the terms match ERP",
+      caption: "Quoting is a process, not a document. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-rules-walk-out-the-door.webp`,
+      name: "When the rep leaves, the pricing rules leave too",
+      alt: "A rep carries a box of sticky notes such as Apex old 6% discount and ask Ravi above 10% towards the exit, while the CRM screen on the empty desk shows no pricing rules or approvals recorded",
+      caption: "Where manual quoting breaks. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/four-layers-under-a-quote.webp`,
+      name: "A quote that works sits on four layers",
+      alt: "A four-tier cake with a quote on top: data access, decision logic, approval routing and audit trail, each described alongside",
+      caption: "Quoting is a workflow problem. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "hidden-cost", label: "The hidden cost" },
+    { id: "misdiagnosis", label: "The misdiagnosis" },
+    { id: "where-it-breaks", label: "Where it breaks" },
+    { id: "workflow-problem", label: "A workflow problem" },
+    { id: "what-software-solves", label: "What software should solve" },
+    { id: "signs", label: "The signs" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop losing deals after “Create quote”",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Quotes decided by rules, not inboxes",
+    text: "Buyience builds quotes from live customer prices, applies your discount rules and routes only exceptions for approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B quoting terms",
+    about: ["manual-quoting", "quote-workflow"],
+    mentions: ["deal-leakage", "discount-creep"],
+    terms: [
+      { id: "manual-quoting", name: "Manual quoting", description: "Building and approving quotes with spreadsheets, email approvals, PDFs and people looking up prices." },
+      { id: "quote-workflow", name: "Quote workflow", description: "The chain of decisions behind a quote: price, authority, approvals and ERP terms." },
+      { id: "deal-leakage", name: "Deal leakage", description: "Deals lost while a quote waits on internal steps, often logged as competitive losses." },
+      { id: "discount-creep", name: "Discount creep", description: "Discounts that grow over time because they're the quickest way to get a stuck deal moving." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [MANUAL_QUOTING]: manualQuotingGuide,
   [MANUAL_APPROVALS]: manualApprovalsGuide,
   [CSP_SCALE]: customerPricingScaleGuide,
   [REORDER_BROKEN]: reorderBrokenGuide,
