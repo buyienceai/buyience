@@ -1,6 +1,6 @@
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { parseBlogFaq } from "@/app/blog/lib/parseBlogFaq";
-import { renderFaqAnswer } from "@/app/blog/lib/renderFaqAnswer";
+import { formatInline, renderFaqAnswer } from "@/app/blog/lib/renderFaqAnswer";
 import CapabilitiesChipGridSection from "./CapabilitiesChipGridSection";
 import NarrowProseSection from "./NarrowProseSection";
 import FaqSection from "./FaqSection";
@@ -8,7 +8,14 @@ import GuideChecks from "./GuideChecks";
 
 // Opt-in guide format: H2 starts a section, H3 starts a plain-text card.
 // The first line of each H2 carries the eyebrow before the vertical bar.
-export default function GuideSections({ source }: { source: string }) {
+export default function GuideSections({
+  source,
+  nofollowExternal = false,
+}: {
+  source: string;
+  /** Competitor pages: cite external sources without passing link equity. */
+  nofollowExternal?: boolean;
+}) {
   const { body, faqItems, faqTitle } = parseBlogFaq(source);
   const sections = body.trim().split(/^## /m).slice(1);
   return (
@@ -19,7 +26,12 @@ export default function GuideSections({ source }: { source: string }) {
         const [copy, ...entries] = lines.join("\n").split(/^### /m);
         const cards = entries.map(entry => {
           const [title, ...text] = entry.trim().split("\n");
-          return { title, description: text.join(" ").trim() };
+          const description = (
+            <span className="[&_a]:text-(--violet-deep) [&_a]:underline">
+              {formatInline(text.join(" ").trim(), title)}
+            </span>
+          );
+          return { title, description };
         });
         const purple = index % 2 === 0;
         const heading = title ?? label;
@@ -29,6 +41,13 @@ export default function GuideSections({ source }: { source: string }) {
             <MDXRemote
               source={copy.trim()}
               components={{
+                a: ({ href, ...props }) => (
+                  <a
+                    {...props}
+                    href={href}
+                    rel={nofollowExternal && /^https?:/.test(href ?? "") ? "nofollow" : undefined}
+                  />
+                ),
                 table: (props) => (
                   <div className="blog-table-wrap">
                     <table {...props} />

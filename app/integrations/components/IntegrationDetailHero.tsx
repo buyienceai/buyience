@@ -59,12 +59,12 @@ export default function IntegrationDetailHero({ page, item }: Props) {
 
             <h1 className="integration-detail-hero-title mt-0 font-extrabold tracking-normal">
               {(() => {
-                const short = page.shortName;
-                const rest =
-                  short && page.h1.toLowerCase().startsWith(short.toLowerCase())
-                    ? page.h1.slice(short.length).trim()
-                    : "";
+                // Pages with an abbreviated short name (GA4, GTM) use the full product name in the H1.
+                const short = [page.shortName, item?.name].find(
+                  (n) => n && page.h1.toLowerCase().startsWith(n.toLowerCase()),
+                );
                 if (!short) return page.h1;
+                const rest = page.h1.slice(short.length).trim();
                 return (
                   <>
                     <span className="grad-text">{short}</span>

@@ -33,10 +33,10 @@ export default function IntegrationsPage() {
         title={
           <>
             Your stack, connected{" "}
-            <span className="final-card-accent">in an afternoon.</span>
+            <span className="final-card-accent">and verified.</span>
           </>
         }
-        description="Payments, commerce, marketing, shipping, analytics — plus an API for everything else."
+        description="Connect one service at a time and check the first result before you invite the team."
         primaryAction={{
           label: "Start free trial",
           href: "https://app.buyience.com/register",

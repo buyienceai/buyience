@@ -412,7 +412,7 @@ const storehippoGuide: BlogGuide = {
   metaDescription:
     "Buyience vs StoreHippo: marketplace and app breadth versus quoting, negotiation and margin floors. Features, published pricing and when each fits.",
   dek: "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience goes deep on the quote: drafting, negotiation, discount approvals and a margin floor. Here is how they compare, and when each is the better choice.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Comparisons",
   tags: ["Comparison", "StoreHippo", "B2B quoting"],
   keywords: [
@@ -457,7 +457,7 @@ const storehippoGuide: BlogGuide = {
     {
       src: `${STOREHIPPO_IMG}/accounting-handoff.webp`,
       name: "How confirmed orders reach Tally or Busy",
-      alt: "StoreHippo connects ERP and CRM systems but doesn't name Tally on the pages checked; Buyience passes confirmed orders on, with a direct Tally sync in development",
+      alt: "StoreHippo connects ERP and CRM systems but doesn't name Tally on the pages checked; Buyience sends invoices and payments one way to Tally Prime",
       caption: "Ask each vendor to show a confirmed order reaching your books, and on which plan.",
     },
     {
@@ -551,7 +551,7 @@ const zohoGuide: BlogGuide = {
   metaDescription:
     "Buyience vs Zoho Commerce: catalogue B2B with Zoho Books versus quote-led selling with negotiation, discount approvals and margin floors. Pricing and fit.",
   dek: "Zoho Commerce suits catalogue B2B orders with your books in Zoho. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and a margin floor. Here is how they compare.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Comparisons",
   tags: ["Comparison", "Zoho Commerce", "B2B quoting"],
   keywords: [
@@ -597,7 +597,7 @@ const zohoGuide: BlogGuide = {
     {
       src: `${ZOHO_IMG}/accounting-connections.webp`,
       name: "Accounting connections",
-      alt: "Zoho Commerce syncs two ways with Zoho Books; Buyience has no Zoho Books integration and its Tally sync is in development",
+      alt: "Zoho Commerce syncs two ways with Zoho Books; Buyience has no Zoho Books integration and syncs one way to Tally Prime",
       caption: "If your books are in Zoho Books, Zoho's native sync is a real advantage.",
     },
     {
@@ -690,7 +690,7 @@ const accountingGuide: BlogGuide = {
   metaDescription:
     "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering come first. Who owns what, and how the handoff should work.",
   dek: "Tally and Busy record a sale correctly once it has happened. Pricing, quoting, negotiation and buyer ordering happen before the invoice. Here is who should own what, and how to hand the order over cleanly.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Sales Operations",
   tags: ["Tally", "Accounting software", "B2B sales software"],
   keywords: [
@@ -5311,7 +5311,997 @@ const customerPricingScaleGuide: BlogGuide = {
   },
 };
 
+const MANUAL_APPROVALS = "the-real-cost-of-manual-quote-approvals-in-b2b";
+const MANUAL_APPROVALS_IMG = `/blog/${MANUAL_APPROVALS}`;
+
+const manualApprovalsGuide: BlogGuide = {
+  seoTitle: "The Real Cost of Manual Quote Approvals in B2B | Buyience",
+  metaDescription:
+    "Manual quote approvals cost B2B teams momentum, margin, manager time and post-close corrections. Measure the drag and see how automated approval keeps control without the wait.",
+  dek: "Approval delays are a workflow problem, not a discipline problem. Guardrails beat gatekeepers.",
+  updatedAt: "2026-12-21",
+  articleSection: "Quoting",
+  tags: ["Quote approvals", "Discount control", "Sales operations"],
+  keywords: [
+    "quote approval software B2B",
+    "manual quote approvals",
+    "B2B quote approval automation",
+    "discount approval workflow",
+    "approval drag",
+    "margin guardrails",
+    "exception-based approval",
+    "B2B pricing approval",
+    "sales approval automation",
+    "quote approval cycle time",
+  ],
+  audience: "B2B sales leaders, revenue operations and pricing teams running quote and discount approvals",
+  wordCount: 1500,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MANUAL_APPROVALS_IMG}/buried-in-approvals.webp`,
+      name: "Approval delays are a workflow problem",
+      alt: "A manager at a desk beside a tall stack of 47 quotes waiting for approval, while a rep asks for approval of Delta Fab at 12% and a buyer asks for an update on their quote",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/the-approval-drag-index.webp`,
+      name: "Every deal drags three weights behind it",
+      alt: "A boat labelled deal ₹8.4L dragging a chain of three weights along the seabed: 2.9 days average wait for approval, 78% of quotes sent for review and 23% sent back at least once",
+      caption: "The Approval Drag Index. Example from a 42-rep distribution team.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/buyer-interest-cools.webp`,
+      name: "Buyer interest cools while the quote waits",
+      alt: "Four coffee cups cooling from day 0 when the buyer asks for a price, through waiting for approval and a resubmission, to day 3 when a competitor has already quoted",
+      caption: "Cost #1: momentum loss. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/padding-the-discount.webp`,
+      name: "Reps ask for more so they only ask once",
+      alt: "A measuring jug filled to a 14% discount the rep asked for, with the 8% the buyer actually needed marked lower, showing 6 points of margin given away to avoid a second approval round",
+      caption: "Cost #2: discount behaviour distortion. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/only-exceptions-get-caught.webp`,
+      name: "Managers should only see what the sieve catches",
+      alt: "Of 84 quotes poured into a sieve, 81 fall through to an auto-approved tray while three rocks stay behind: a −22% discount, 90-day terms and a custom clause, and the manager says only these three need me",
+      caption: "Cost #3: managerial bandwidth. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/errors-snowball-after-signature.webp`,
+      name: "Errors found after signature snowball",
+      alt: "Snowballs growing as they roll downhill: a wrong SKU set-up becomes a rebill, a credit memo, delayed revenue and lost buyer trust",
+      caption: "Cost #4: post-close revenue leakage. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/gatekeepers-vs-guardrails.webp`,
+      name: "Gatekeepers stop everything. Guardrails stop risk.",
+      alt: "Two roads to an order: on the policy-based road every quote queues at a barrier, while on the automated road with guardrails quotes flow freely and only one with a −22% discount pulls into a lay-by for manager review",
+      caption: "Policy-based vs automated approval. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_APPROVALS_IMG}/most-approvals-are-rubber-stamps.webp`,
+      name: "Most approval work is rubber-stamping",
+      alt: "Two trays of approval requests: a smaller pile of about 40% that needed real judgment and a taller pile of about 60% low-risk requests being rubber-stamped",
+      caption: "A simple self-diagnostic. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "drag-index", label: "The Approval Drag Index" },
+    { id: "momentum", label: "Cost #1: momentum" },
+    { id: "discounts", label: "Cost #2: discounting" },
+    { id: "bandwidth", label: "Cost #3: managers' time" },
+    { id: "leakage", label: "Cost #4: leakage" },
+    { id: "comparison", label: "Policy vs automated" },
+    { id: "diagnostic", label: "Self-diagnostic" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Approve compliant quotes instantly",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Guardrails instead of gatekeepers",
+    text: "Buyience checks every quote against margin floors and discount rules, approves what's compliant and routes only exceptions to a manager. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Quote approval terms",
+    about: ["quote-approval-software", "approval-drag-index"],
+    mentions: ["margin-guardrails", "exception-based-approval"],
+    terms: [
+      { id: "quote-approval-software", name: "Quote approval software", description: "Software that checks quotes against pricing, discount and contract rules and routes only exceptions for approval." },
+      { id: "approval-drag-index", name: "Approval Drag Index", description: "Average approval time × share of quotes reviewed × resubmission rate, a measure of how much approvals slow sales." },
+      { id: "margin-guardrails", name: "Margin guardrails", description: "Minimum margins and discount limits a quote must stay within to be approved automatically." },
+      { id: "exception-based-approval", name: "Exception-based approval", description: "An approval model where only quotes that break the rules go to a person." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
+const MANUAL_QUOTING = "why-manual-b2b-quoting-is-costing-you-deals";
+const MANUAL_QUOTING_IMG = `/blog/${MANUAL_QUOTING}`;
+
+const manualQuotingGuide: BlogGuide = {
+  seoTitle: "Why Manual B2B Quoting Is Costing You Deals | Buyience",
+  metaDescription:
+    "Manual B2B quoting loses deals after “Create quote”: price checks, approvals and ERP checks. Why faster templates don't help and the four workflow layers that do.",
+  dek: "Manual quoting isn't slow to create quotes. It's slow to decide them, and that's where deals leak.",
+  updatedAt: "2026-12-21",
+  articleSection: "Quoting",
+  tags: ["Quoting", "Approvals", "Sales operations"],
+  keywords: [
+    "manual B2B quoting",
+    "B2B quoting software",
+    "quote workflow",
+    "deal leakage",
+    "quote approvals",
+    "customer-specific pricing",
+    "CPQ for B2B",
+    "time to quote",
+    "discount creep",
+    "quote to order",
+  ],
+  audience: "B2B sales, revenue operations and commercial leaders whose quotes involve custom prices, terms or approvals",
+  wordCount: 1350,
+  timeRequired: "PT7M",
+  images: [
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-gap-after-create-quote.webp`,
+      name: "Deals fall through the gap after “Create quote”",
+      alt: "A rope bridge between a rep holding a finished quote and a buyer asking for one, with the middle planks missing over a chasm labelled price check, approval, ERP check and revision",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/logged-as-competitive-loss.webp`,
+      name: "Logged as a competitive loss. Really a quoting failure.",
+      alt: "An open case file: the CRM page shows Delta Fab ₹6.2L closed lost with reason competitive loss and a LOST stamp, while handwritten notes show the quote waited on a travelling approver until a competitor quoted in 48 hours",
+      caption: "The hidden cost: deal leakage. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/build-time-vs-wait-time.webp`,
+      name: "A faster quote screen saves the shortest part",
+      alt: "A tape measure where building the quote takes 20 minutes, a tiny first segment, followed by price check, a two-day approval, ERP check and a revision, about 3 days in total",
+      caption: "Why teams misdiagnose the problem. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-quote-is-the-fruit.webp`,
+      name: "The quote is the fruit. The decisions are the roots.",
+      alt: "A tree with a quote PDF hanging from it above ground, and roots underground labelled which price applies, what can this rep approve, who signs off exceptions and do the terms match ERP",
+      caption: "Quoting is a process, not a document. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/the-rules-walk-out-the-door.webp`,
+      name: "When the rep leaves, the pricing rules leave too",
+      alt: "A rep carries a box of sticky notes such as Apex old 6% discount and ask Ravi above 10% towards the exit, while the CRM screen on the empty desk shows no pricing rules or approvals recorded",
+      caption: "Where manual quoting breaks. Illustrative example.",
+    },
+    {
+      src: `${MANUAL_QUOTING_IMG}/four-layers-under-a-quote.webp`,
+      name: "A quote that works sits on four layers",
+      alt: "A four-tier cake with a quote on top: data access, decision logic, approval routing and audit trail, each described alongside",
+      caption: "Quoting is a workflow problem. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "hidden-cost", label: "The hidden cost" },
+    { id: "misdiagnosis", label: "The misdiagnosis" },
+    { id: "where-it-breaks", label: "Where it breaks" },
+    { id: "workflow-problem", label: "A workflow problem" },
+    { id: "what-software-solves", label: "What software should solve" },
+    { id: "signs", label: "The signs" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Stop losing deals after “Create quote”",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Quotes decided by rules, not inboxes",
+    text: "Buyience builds quotes from live customer prices, applies your discount rules and routes only exceptions for approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B quoting terms",
+    about: ["manual-quoting", "quote-workflow"],
+    mentions: ["deal-leakage", "discount-creep"],
+    terms: [
+      { id: "manual-quoting", name: "Manual quoting", description: "Building and approving quotes with spreadsheets, email approvals, PDFs and people looking up prices." },
+      { id: "quote-workflow", name: "Quote workflow", description: "The chain of decisions behind a quote: price, authority, approvals and ERP terms." },
+      { id: "deal-leakage", name: "Deal leakage", description: "Deals lost while a quote waits on internal steps, often logged as competitive losses." },
+      { id: "discount-creep", name: "Discount creep", description: "Discounts that grow over time because they're the quickest way to get a stuck deal moving." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
+const MACH_MODERN = "mach-architecture-for-modern-b2b-commerce";
+const MACH_MODERN_IMG = `/blog/${MACH_MODERN}`;
+
+const machModernGuide: BlogGuide = {
+  seoTitle: "How MACH Architecture Enables Modern B2B Commerce | Buyience",
+  metaDescription:
+    "Why monolithic platforms can't keep up with B2B pricing, ERP sync and new channels, what microservices, API-first, cloud-native and headless solve, and where Buyience fits.",
+  dek: "Modern B2B commerce outgrew the monolith. MACH lets pricing, integrations and channels change on their own.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["MACH architecture", "Headless commerce", "B2B platforms"],
+  keywords: [
+    "MACH architecture B2B",
+    "B2B commerce architecture",
+    "headless B2B commerce",
+    "microservices commerce",
+    "API-first commerce",
+    "composable commerce",
+    "monolithic ecommerce platform",
+    "ERP integration",
+    "contract pricing",
+    "multi-channel B2B",
+  ],
+  audience: "CTOs, digital commerce leaders and B2B operations teams deciding how to modernise their commerce platform",
+  wordCount: 1700,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${MACH_MODERN_IMG}/the-cracking-monolith.webp`,
+      name: "B2B commerce has outgrown the monolith",
+      alt: "A tall stone monolith carved with storefront, pricing logic, orders, approvals, ERP integration and catalog, cracking where a developer drills in a mobile channel while a manager asks for contract pricing and the next release is Q3",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/a-shelf-of-four-tools.webp`,
+      name: "Four tools, each solving a real B2B problem",
+      alt: "A shelf holding a chest of separate drawers for pricing, orders, inventory and customers, a chalkboard of API calls, a balloon that can grow, and a tablet and phone showing the same price, labelled microservices, API-first, cloud-native and headless",
+      caption: "What MACH really means. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/a-translator-for-the-erp.webp`,
+      name: "Give the ERP its own translator",
+      alt: "An interpreter wearing headphones stands between the ERP, which speaks in codes like MATNR and NETPR, and commerce, which speaks in M8 hex bolt, Delta Fab and ₹1,182, labelled ERP adapter service, one job: translate both ways",
+      caption: "Complex ERP integration. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/one-projector-many-screens.webp`,
+      name: "One commerce layer, every screen your buyers use",
+      alt: "A projector labelled commerce layer beams the same ₹1,182 price onto four screens: self-service portal, sales quoting app, procurement system and distributor storefront",
+      caption: "Multi-channel buyer experiences. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/trapped-in-the-bottle.webp`,
+      name: "Customisations trap you on an old version",
+      alt: "A ship in a bottle labelled platform v4.2 whose sails read plugins, config tables and special cases, too big to come back out through the neck for an upgrade to v6",
+      caption: "Why monolithic platforms struggle. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/commerce-inside-their-system.webp`,
+      name: "Your catalog lives inside the buyer's system",
+      alt: "A buyer's purchasing portal with a new requisition where one supplier is a stale PDF, one needs an email, and your live catalog with prices and add to requisition buttons is embedded directly",
+      caption: "Headless as the B2B experience layer. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/the-conductor-layer.webp`,
+      name: "Buyience conducts. Specialist systems play their part.",
+      alt: "A conductor labelled Buyience on a podium leads four musicians labelled ERP, PIM, CMS and payments, each reading from their own music stand",
+      caption: "Where Buyience fits in a MACH stack. Illustrative example.",
+    },
+    {
+      src: `${MACH_MODERN_IMG}/tanker-vs-speedboat.webp`,
+      name: "Monoliths turn like tankers, MACH like speedboats",
+      alt: "A long oil tanker labelled monolith makes a wide slow turn of about 6 months, while a small speedboat labelled MACH turns tightly in about 3 weeks",
+      caption: "Architecture as a competitive advantage. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "architecture-crisis", label: "The architecture crisis" },
+    { id: "what-mach-means", label: "What MACH means" },
+    { id: "solving-complexity", label: "Solving B2B complexity" },
+    { id: "why-monoliths-struggle", label: "Why monoliths struggle" },
+    { id: "headless-experience-layer", label: "Headless experience layer" },
+    { id: "where-buyience-fits", label: "Where Buyience fits" },
+    { id: "competitive-advantage", label: "Competitive advantage" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B commerce built for a MACH stack",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add a B2B commerce layer without replacing your stack",
+    text: "Buyience runs contract pricing, approvals, quotes and orders through APIs and connects to your ERP, PIM and channels. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "MACH architecture terms",
+    about: ["mach-architecture", "headless-commerce"],
+    mentions: ["microservices", "api-first", "monolithic-platform"],
+    terms: [
+      { id: "mach-architecture", name: "MACH architecture", description: "An approach built on microservices, API-first design, cloud-native infrastructure and headless delivery." },
+      { id: "headless-commerce", name: "Headless commerce", description: "Commerce logic kept separate from the screens buyers use, so any channel can run on it through APIs." },
+      { id: "microservices", name: "Microservices", description: "Small independent services, such as pricing or orders, that can be changed and scaled on their own." },
+      { id: "api-first", name: "API-first", description: "Designing every capability to be called through an API, not only through a user interface." },
+      { id: "monolithic-platform", name: "Monolithic platform", description: "A platform where storefront, business logic and integrations share one codebase and release together." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "API-first, headless B2B commerce layer for contract pricing, approvals, quotes and orders that connects to your ERP, PIM, CMS and payment systems.",
+  },
+};
+
+const AI_QUOTE_ENGINE = "ai-quote-engine-for-b2b-commerce";
+const AI_QUOTE_ENGINE_IMG = `/blog/${AI_QUOTE_ENGINE}`;
+
+const aiQuoteEngineGuide: BlogGuide = {
+  seoTitle: "Quote in B2B & AI Quote Engine: How It Works | Buyience",
+  metaDescription:
+    "Why B2B quotes stall at handoffs, where rule-based CPQ hits its limits and how an AI quote engine gives decision support on context, pricing and approvals.",
+  dek: "B2B quotes don't lack pricing rules. They lack decision support at the moment the quote is built.",
+  updatedAt: "2026-12-21",
+  articleSection: "AI Quoting",
+  tags: ["AI quoting", "CPQ", "Quoting"],
+  keywords: [
+    "AI quote engine",
+    "B2B quoting",
+    "AI quoting software",
+    "CPQ for B2B",
+    "rule-based CPQ",
+    "quote approvals",
+    "quote to order",
+    "pricing guidance",
+    "customer-specific pricing",
+    "B2B sales quoting",
+  ],
+  audience: "B2B sales, revenue operations and commercial leaders at growing companies with complex pricing and approvals",
+  wordCount: 950,
+  timeRequired: "PT5M",
+  images: [
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/juggling-every-quote.webp`,
+      name: "Every B2B quote is a juggling act",
+      alt: "A rep juggles four balls labelled customer expectations, margin targets, operational feasibility and approval workflows while a colleague asks if the margin is approved and a buyer asks for an update",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-relay-that-stalls.webp`,
+      name: "Every handoff waits, and the buyer doesn't",
+      alt: "A relay track where sales, finance and operations stand with hourglasses between them labelled waits on finance, waits on clarity and checks too late, while the buyer past the finish line has moved on",
+      caption: "Why quoting breaks down. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-rulebook-that-keeps-growing.webp`,
+      name: "Rule-based CPQ grows with every exception",
+      alt: "Three rulebooks on a shelf growing from 38 to 140 to 412 rules, covered in exception tabs, with sticky notes like ask finance above 500 units, labelled enforces rules but doesn't learn from outcomes",
+      caption: "The limits of rule-based quoting. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-co-driver-not-the-driver.webp`,
+      name: "AI reads the road. Your rep still drives.",
+      alt: "A car where the AI co-driver reads notes such as similar deals closed at 8–11% off and this discount drops below the margin floor, while the rep at the wheel chooses the price",
+      caption: "What an AI quote engine changes. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-quote-line.webp`,
+      name: "Five stops on every quote, with a loop back",
+      alt: "A transit line with five stations, context, configure, price, approve and learn, and a green learning loop carrying outcomes back to the start",
+      caption: "How the Buyience AI quote engine works. Illustrative example.",
+    },
+    {
+      src: `${AI_QUOTE_ENGINE_IMG}/the-right-sized-lift.webp`,
+      name: "Too heavy, too manual, or the right size",
+      alt: "A huge crane labelled enterprise CPQ, a person straining to push a quote crate labelled spreadsheets and email, and a forklift labelled Buyience lifting the quote easily",
+      caption: "Why this matters for growing B2B teams. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-quoting-breaks", label: "Why quoting breaks" },
+    { id: "rule-based-limits", label: "Limits of rule-based CPQ" },
+    { id: "what-ai-changes", label: "What AI changes" },
+    { id: "how-it-works", label: "How it works" },
+    { id: "part-of-the-platform", label: "Part of the platform" },
+    { id: "growing-teams", label: "For growing teams" },
+    { id: "closing-thought", label: "Closing thought" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Quote with context, not guesswork",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Give every rep the context of your best deals",
+    text: "Buyience shows similar deals, margin impact and risk while quotes are built, and routes only unusual ones for approval. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "AI quoting terms",
+    about: ["ai-quote-engine", "decision-support"],
+    mentions: ["cpq", "learning-loop"],
+    terms: [
+      { id: "ai-quote-engine", name: "AI quote engine", description: "Software that uses past quotes and outcomes to give context and guidance while a new quote is built." },
+      { id: "decision-support", name: "Decision support", description: "Information shown at the moment of a decision, such as similar deals and margin impact, without making the decision." },
+      { id: "cpq", name: "CPQ", description: "Configure, price, quote: software that builds quotes from predefined product and pricing rules." },
+      { id: "learning-loop", name: "Learning loop", description: "Feeding accepted, revised and rejected quote outcomes back so future guidance improves." },
+    ],
+  },
+  product: {
+    name: "Buyience AI Quote Engine",
+    url: "/ai-quote-engine",
+    description:
+      "AI-assisted B2B quoting with customer context, pricing guidance, margin visibility and approval routing, built into the Buyience commerce platform.",
+  },
+};
+
+const HEADLESS_ARCH = "b2b-commerce-and-headless-architecture";
+const HEADLESS_ARCH_IMG = `/blog/${HEADLESS_ARCH}`;
+
+const headlessArchGuide: BlogGuide = {
+  seoTitle: "B2B Commerce and Headless Architecture: What It Solves | Buyience",
+  metaDescription:
+    "What headless architecture solves for B2B commerce, what it doesn't, how it differs from composable and monolithic, and when a B2B business actually needs it.",
+  dek: "Headless changes how buyers reach your commerce, not what it can do. In B2B, the hard part is the backend.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["Headless commerce", "Composable commerce", "B2B platforms"],
+  keywords: [
+    "headless B2B commerce",
+    "headless architecture",
+    "headless vs composable",
+    "monolithic commerce",
+    "composable commerce",
+    "B2B buyer portal",
+    "B2B commerce architecture",
+    "API-first commerce",
+    "B2B sales tools",
+    "when to go headless",
+  ],
+  audience: "B2B commerce, IT and operations leaders deciding whether headless architecture is worth it",
+  wordCount: 1900,
+  timeRequired: "PT9M",
+  images: [
+    {
+      src: `${HEADLESS_ARCH_IMG}/one-motor-many-attachments.webp`,
+      name: "Headless swaps the attachment, not the motor",
+      alt: "A stand mixer whose motor is labelled backend: pricing, quotes, orders, approvals, with a whisk labelled buyer portal fitted and a dough hook and beater labelled sales tool and partner portal hanging on a rail of frontends you can swap",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/repainting-meant-rewiring.webp`,
+      name: "In a monolith, repainting meant rewiring",
+      alt: "A painter on a ladder repaints a house front while a cutaway shows tangled wires behind the wall, and an electrician says a new paint colour means rewiring pricing and orders first, six weeks",
+      caption: "Why headless emerged. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/a-new-front-on-the-same-back-room.webp`,
+      name: "A new storefront doesn't fix what's behind it",
+      alt: "A shiny buyer portal facade propped up by wooden struts, while behind it a person works at a desk with price_list_FINAL_v7.xlsx, a pile of approvals and notes saying check the spreadsheet and email Ravi",
+      caption: "Why headless alone doesn't solve B2B. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/one-backend-many-frontends.webp`,
+      name: "One backend powering every interface you need",
+      alt: "One backend socket feeds a power strip that runs a laptop buyer portal, a tablet sales tool, a phone partner portal and a monitor regional site",
+      caption: "Where headless adds value in B2B. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/monolith-headless-composable.webp`,
+      name: "Three ways to build the same commerce system",
+      alt: "Three figurines on plinths: a monolithic one cast in one grey piece, a headless one whose coloured head floats above a grey body joined by an API line, and a composable one built from separate coloured blocks",
+      caption: "Headless vs composable vs monolithic. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/off-the-rack-or-tailor-made.webp`,
+      name: "Off the rack fits most. Tailor-made when it pays.",
+      alt: "A rail of ready-made shirts listing when a standard storefront is enough, and a tailor at a dress form listing when to go headless: several buyer segments, custom tools, regions on one backend and developers to run it",
+      caption: "When a B2B business needs headless. Illustrative example.",
+    },
+    {
+      src: `${HEADLESS_ARCH_IMG}/table-stakes-and-the-winning-hand.webp`,
+      name: "Headless becomes table stakes. Workflows win.",
+      alt: "A card table where a chip stack labelled API-first and headless is the ante everyone pays, and the winning hand is four cards: customer pricing, quote workflow, approvals and ERP integration",
+      caption: "The future of headless in B2B. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-headless", label: "What is headless?" },
+    { id: "why-headless-emerged", label: "Why headless emerged" },
+    { id: "headless-alone", label: "Why headless alone isn't enough" },
+    { id: "where-headless-helps", label: "Where headless helps" },
+    { id: "headless-vs-composable", label: "Headless vs composable" },
+    { id: "how-buyience-thinks", label: "How Buyience thinks about it" },
+    { id: "when-you-need-headless", label: "When you need headless" },
+    { id: "future-of-headless", label: "The future" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B workflows first, any frontend on top",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Fix the backend that every frontend depends on",
+    text: "Buyience handles customer pricing, quotes, approvals and orders, and exposes them through APIs for any portal or tool. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Commerce architecture terms",
+    about: ["headless-architecture", "composable-commerce"],
+    mentions: ["monolithic-architecture", "api"],
+    terms: [
+      { id: "headless-architecture", name: "Headless architecture", description: "A setup where the frontend is separate from the backend and talks to it through APIs." },
+      { id: "composable-commerce", name: "Composable commerce", description: "Commerce built from independent, swappable components such as pricing, catalog, orders and payments." },
+      { id: "monolithic-architecture", name: "Monolithic architecture", description: "Frontend, business logic and data built and deployed as one application." },
+      { id: "api", name: "API", description: "A defined interface that lets one system request data or actions from another." },
+    ],
+  },
+  product: {
+    name: "Buyience platform",
+    url: "/platform-overview",
+    description:
+      "Workflow-first B2B commerce layer for customer pricing, quoting, CPQ, approvals and orders, with APIs for custom buyer portals, sales tools and partner interfaces.",
+  },
+};
+
+const WHAT_IS_B2B_EC = "what-is-b2b-ecommerce-a-complete-guide";
+const WHAT_IS_B2B_EC_IMG = `/blog/${WHAT_IS_B2B_EC}`;
+
+const whatIsB2bEcommerceGuide: BlogGuide = {
+  seoTitle: "B2B E-commerce: What It Is, Why It Matters and How Platforms Support It | Buyience",
+  metaDescription:
+    "What B2B ecommerce is, how it differs from B2C, how it evolved, the core platform components, the advantages for mid-market businesses and when you're ready for it.",
+  dek: "B2B ecommerce isn't a storefront with a cart. It's infrastructure for negotiated prices, quotes, approvals and long relationships.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B",
+  tags: ["B2B ecommerce", "B2B platforms", "Customer pricing"],
+  keywords: [
+    "what is B2B ecommerce",
+    "B2B ecommerce platform",
+    "B2B vs B2C ecommerce",
+    "B2B ecommerce features",
+    "customer-specific pricing",
+    "quote to order",
+    "B2B self-service",
+    "B2B approval workflows",
+    "mid-market B2B",
+    "B2B ecommerce guide",
+  ],
+  audience: "Owners, sales and operations leaders at manufacturers, distributors and wholesalers evaluating B2B ecommerce",
+  wordCount: 2000,
+  timeRequired: "PT10M",
+  images: [
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/b2b-doesnt-fit-in-a-cart.webp`,
+      name: "B2B buying doesn't fit in a shopping cart",
+      alt: "A person pushes a small shopping cart next to a full pallet of boxes tagged contract price, needs approval, net 60 terms and ships in 3 lots",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/vending-machine-vs-relationship.webp`,
+      name: "B2C is a vending machine. B2B is a relationship.",
+      alt: "On one side a shopper at a vending machine where everything costs ₹40; on the other a sales rep, buyer and approver at a table agreeing a contract rate, net 60 terms, three deliveries and monthly reorders since 2021",
+      caption: "What makes B2B ecommerce different. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/layers-of-b2b-selling.webp`,
+      name: "Each layer fixed what the last one couldn't",
+      alt: "Rock strata showing B2B selling over time: paper order books at the bottom, then online catalogs with call for price, then clunky ERP B2B modules, and modern B2B platforms on top with a person planting a flag labelled today",
+      caption: "How B2B ecommerce has evolved. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/six-gears-of-b2b-commerce.webp`,
+      name: "Six parts that have to turn together",
+      alt: "Six interlocking gears labelled product catalog, customer-specific pricing, quote to order, orders and invoicing, self-service and sales help, and roles and approvals",
+      caption: "Core components of a B2B ecommerce platform. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/buyer-and-rep-on-one-quote.webp`,
+      name: "Buyer and rep work on the same quote",
+      alt: "A buyer and a sales rep stand on either side of one large screen showing quote Q-1042 for Apex Infra, with two live cursors: the buyer adding items and the rep suggesting a bulk tier",
+      caption: "Self-service and sales-assisted buying. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/same-price-every-time.webp`,
+      name: "Same customer, same item, same price every time",
+      alt: "Three reps working prices out by hand hold up three different prices for the same Apex order, ₹1,140, ₹1,210 and ₹1,182, while three reps using a pricing engine all hold up ₹1,182",
+      caption: "Advantages of B2B ecommerce. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_B2B_EC_IMG}/one-product-many-prices.webp`,
+      name: "One product, six right prices",
+      alt: "A box of M8 hex bolts hangs from a mobile surrounded by six price tags: list price ₹1,250, Apex contract ₹1,140, 500+ boxes ₹1,090, distributor tier ₹980, promo till 31 March ₹1,120 and North region ₹1,205",
+      caption: "Why B2B ecommerce is harder than it looks. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-b2b-ecommerce", label: "What is B2B ecommerce?" },
+    { id: "how-it-evolved", label: "How it evolved" },
+    { id: "core-components", label: "Core components" },
+    { id: "advantages", label: "Advantages" },
+    { id: "why-its-harder", label: "Why it's harder" },
+    { id: "how-buyience-approaches-it", label: "How Buyience approaches it" },
+    { id: "are-you-ready", label: "Are you ready?" },
+    { id: "future", label: "The future" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B ecommerce on the platform you already use",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add real B2B buying to your store",
+    text: "Buyience adds customer pricing, quotes, approvals and sales-assisted ordering on top of your existing platform and ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "B2B ecommerce terms",
+    about: ["b2b-ecommerce", "customer-specific-pricing"],
+    mentions: ["quote-to-order", "sales-assisted-buying", "approval-workflow"],
+    terms: [
+      { id: "b2b-ecommerce", name: "B2B ecommerce", description: "Digital infrastructure for business-to-business buying, from discovery to ordering, fulfilment and payment." },
+      { id: "customer-specific-pricing", name: "Customer-specific pricing", description: "Prices that differ by customer based on contracts, volume tiers, segments or individual agreements." },
+      { id: "quote-to-order", name: "Quote to order", description: "The workflow that turns a buyer's request into a quote, an accepted quote and an order." },
+      { id: "sales-assisted-buying", name: "Sales-assisted buying", description: "Buying where a sales rep helps the customer choose, configure or price an order." },
+      { id: "approval-workflow", name: "Approval workflow", description: "Routing a purchase or quote to the people who must approve it before it goes ahead." },
+    ],
+  },
+  product: {
+    name: "Buyience platform",
+    url: "/platform-overview",
+    description:
+      "B2B commerce layer that adds customer-specific pricing, quote-to-order, CPQ, approvals and sales-assisted buying to existing ecommerce platforms and ERPs.",
+  },
+};
+
+const COMPOSABLE_B2B = "composable-commerce-for-b2b-businesses";
+const COMPOSABLE_B2B_IMG = `/blog/${COMPOSABLE_B2B}`;
+
+const composableB2bGuide: BlogGuide = {
+  seoTitle: "Composable Commerce: What It Really Means for Modern B2B Businesses | Buyience",
+  metaDescription:
+    "What composable commerce means in operational terms for B2B: how it differs from customisation and headless, why it emerged, its benefits and when it's the right choice.",
+  dek: "Composable commerce isn't a buzzword. It's how B2B teams change one capability without rebuilding everything.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["Composable commerce", "MACH architecture", "B2B platforms"],
+  keywords: [
+    "composable commerce B2B",
+    "what is composable commerce",
+    "composable vs monolithic",
+    "composable vs headless",
+    "MACH architecture",
+    "B2B commerce architecture",
+    "vendor lock-in",
+    "technical debt ecommerce",
+    "modular commerce",
+    "B2B layer for Shopify",
+  ],
+  audience: "B2B commerce, IT and operations leaders at mid-market manufacturers and distributors weighing composable commerce",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${COMPOSABLE_B2B_IMG}/swap-a-carriage-keep-the-train.webp`,
+      name: "Swap a carriage. Keep the train running.",
+      alt: "A train labelled your store pulls carriages for catalog, quotes, contract pricing and orders, while a crane lifts away the old pricing carriage that the new contract pricing carriage replaced",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/pull-one-thread.webp`,
+      name: "Customising a monolith: pull one thread, it all moves",
+      alt: "A purple sweater sewn with patches labelled custom quote plugin, approval workaround and freight rule #12, unravelling at the sleeve as someone changing the pricing logic pulls a thread",
+      caption: "Composable isn't customisation. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/waiting-at-the-vendors-gate.webp`,
+      name: "Locked to one vendor's roadmap",
+      alt: "Two people wait at a padlocked gate with a sign reading vendor roadmap: contract pricing maybe next year, next to a note saying the upgrade is postponed again with 40 customisations to retest",
+      caption: "Why composable commerce emerged. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/calm-on-top-paddling-below.webp`,
+      name: "Calm on the surface, paddling hard below",
+      alt: "A duck glides calmly above the water labelled buyer portal while its feet paddle hard underwater among customer-specific pricing, quotes and approvals, account hierarchies and stock visibility by warehouse",
+      caption: "Why composable commerce is different in B2B. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/beds-that-grow-at-their-own-pace.webp`,
+      name: "Each capability grows at its own pace",
+      alt: "Three garden beds: pricing with new seedlings being watered and replanted every month, a product catalog of large stable bushes, and orders with plants pruned each quarter",
+      caption: "Operational benefits for B2B teams. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/a-b2b-trailer.webp`,
+      name: "Hitch a B2B trailer. Keep the bike you ride.",
+      alt: "A motorbike labelled your platform, Shopify, BigCommerce or WooCommerce, tows a trailer labelled Buyience B2B layer carrying crates for quotes, customer pricing, CPQ and sales rooms",
+      caption: "How Buyience approaches composable commerce. Illustrative example.",
+    },
+    {
+      src: `${COMPOSABLE_B2B_IMG}/a-trail-not-a-leap.webp`,
+      name: "Composable is a trail, not a leap",
+      alt: "A hiker starts up a mountain trail with three stops: start where friction is highest, make that workflow modular, and evolve as you grow",
+      caption: "When composable commerce is the right choice. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-composable", label: "What is composable commerce?" },
+    { id: "why-it-emerged", label: "Why it emerged" },
+    { id: "b2b-is-different", label: "Why B2B is different" },
+    { id: "misconceptions", label: "Misconceptions" },
+    { id: "mach-principles", label: "MACH principles" },
+    { id: "operational-benefits", label: "Operational benefits" },
+    { id: "how-buyience-approaches-it", label: "How Buyience approaches it" },
+    { id: "when-its-right", label: "When it's right" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Composable B2B without replatforming",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add the B2B layer your platform is missing",
+    text: "Buyience adds quotes, customer pricing, CPQ and sales rooms to Shopify, BigCommerce or WooCommerce through APIs. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Composable commerce terms",
+    about: ["composable-commerce", "best-fit-assembly"],
+    mentions: ["customisation", "vendor-lock-in", "mach"],
+    terms: [
+      { id: "composable-commerce", name: "Composable commerce", description: "Commerce assembled from independent components connected through APIs, each changeable on its own." },
+      { id: "best-fit-assembly", name: "Best-fit assembly", description: "Choosing each capability to match operational needs instead of taking one vendor's full suite." },
+      { id: "customisation", name: "Customisation", description: "Changing a monolithic platform from the inside, which often adds technical debt and upgrade risk." },
+      { id: "vendor-lock-in", name: "Vendor lock-in", description: "Dependence on one vendor's platform and roadmap because replacing it means replacing everything." },
+      { id: "mach", name: "MACH", description: "Microservices, API-first, cloud-native and headless: the principles commonly behind composable commerce." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "Modular, API-first B2B layer that adds quote-to-order, customer-specific pricing, CPQ and digital sales rooms to existing ecommerce platforms.",
+  },
+};
+
+const WHAT_IS_MACH = "what-is-mach-architecture-a-complete-guide";
+const WHAT_IS_MACH_IMG = `/blog/${WHAT_IS_MACH}`;
+
+const whatIsMachGuide: BlogGuide = {
+  seoTitle: "What Is MACH Architecture? A Complete Guide for B2B Commerce | Buyience",
+  metaDescription:
+    "What MACH architecture is, what microservices, API-first, cloud-native and headless mean, how MACH works in B2B commerce, how it compares with monoliths and when to adopt it.",
+  dek: "MACH builds commerce from independent services, so B2B teams can change, add or scale one part without rebuilding the rest.",
+  updatedAt: "2026-12-21",
+  articleSection: "Technology",
+  tags: ["MACH architecture", "Composable commerce", "B2B platforms"],
+  keywords: [
+    "what is MACH architecture",
+    "MACH architecture B2B",
+    "microservices API-first cloud-native headless",
+    "MACH vs monolithic",
+    "composable commerce",
+    "headless commerce",
+    "B2B commerce architecture",
+    "API-first commerce",
+    "cloud-native commerce",
+    "MACH alliance principles",
+  ],
+  audience: "CTOs, IT and digital commerce leaders at B2B companies evaluating their commerce architecture",
+  wordCount: 1600,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${WHAT_IS_MACH_IMG}/a-ship-of-containers.webp`,
+      name: "Commerce built like a container ship",
+      alt: "A container ship carrying separate containers for catalog, pricing, inventory, orders, customers, payments, search and tax while a drone lowers a new AI quoting container into a gap",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/four-keys-on-one-ring.webp`,
+      name: "Four keys, one ring",
+      alt: "Four keys on one key ring lettered M, A, C and H: microservices to change one part safely, API-first to connect any system, cloud-native to scale with demand and headless for any screen with the same logic",
+      caption: "What MACH stands for. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/the-commerce-switchboard.webp`,
+      name: "One price request, four services answer",
+      alt: "A storefront asking for 500 M8 hex bolts for Apex Infra connects by four cables to a switchboard of services, product data, inventory, customer rules and contract pricing, and gets back ₹1,090 a box, 620 in stock, net 60 terms",
+      caption: "How MACH works in B2B commerce. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/scale-the-busy-part.webp`,
+      name: "Monoliths scale it all. MACH scales the busy part.",
+      alt: "On one side three copies of one large robot labelled whole platform; on the other small robots for catalog, pricing and customers, with only the orders robot copied three times",
+      caption: "MACH vs monolithic architecture. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_MACH_IMG}/outgrowing-the-shell.webp`,
+      name: "When the business outgrows the platform's shell",
+      alt: "A hermit crab too big for its cracked shell, with signs reading integrations take months, releases wait for big deploys, tech debt slows every change and new business models don't fit, next to a modular shell with room to grow",
+      caption: "When to consider MACH. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "what-is-mach", label: "What is MACH?" },
+    { id: "what-mach-stands-for", label: "What MACH stands for" },
+    { id: "how-mach-works", label: "How it works in B2B" },
+    { id: "mach-vs-monolithic", label: "MACH vs monolithic" },
+    { id: "benefits", label: "Key benefits" },
+    { id: "mach-and-composable", label: "MACH and composable" },
+    { id: "when-to-consider", label: "When to consider MACH" },
+    { id: "misconceptions", label: "Misconceptions" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "B2B commerce built on MACH",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "Add MACH-based B2B commerce to your stack",
+    text: "Buyience runs pricing, quoting, inventory and orders as API-first services that connect to your ERP and channels. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "MACH architecture terms",
+    about: ["mach-architecture", "microservices"],
+    mentions: ["api-first", "cloud-native", "headless"],
+    terms: [
+      { id: "mach-architecture", name: "MACH architecture", description: "Commerce built on microservices, API-first design, cloud-native infrastructure and headless delivery." },
+      { id: "microservices", name: "Microservices", description: "Small independent services, each owning one capability with its own data and releases." },
+      { id: "api-first", name: "API-first", description: "Every function is designed to be used through a well-defined API from the start." },
+      { id: "cloud-native", name: "Cloud-native", description: "Software built for cloud environments, with automatic scaling and managed infrastructure." },
+      { id: "headless", name: "Headless", description: "Frontends kept separate from backend business logic and connected through APIs." },
+    ],
+  },
+  product: {
+    name: "Buyience MACH architecture",
+    url: "/mach-architecture",
+    description:
+      "API-first, cloud-native B2B commerce services for pricing, quoting, inventory and orders that connect to ERPs, CPQ tools and any frontend.",
+  },
+};
+
+const WHAT_IS_BUYIENCE = "what-is-buyience-a-mordern-b2b-commerce-platform";
+const WHAT_IS_BUYIENCE_IMG = `/blog/${WHAT_IS_BUYIENCE}`;
+
+const whatIsBuyienceGuide: BlogGuide = {
+  seoTitle: "What Is Buyience? An API-Driven B2B Commerce Platform | Buyience",
+  metaDescription:
+    "What Buyience is, who it's for and how its modules for orders, inventory, pricing, payments, suppliers and storefronts work together on a MACH-based, API-first platform.",
+  dek: "One modular platform for how B2B products are sold, priced, fulfilled and replenished, without enterprise lock-in.",
+  updatedAt: "2026-12-21",
+  articleSection: "B2B Platforms",
+  tags: ["Buyience", "B2B platforms", "MACH architecture"],
+  keywords: [
+    "what is Buyience",
+    "Buyience B2B commerce platform",
+    "API-driven B2B commerce",
+    "composable B2B platform",
+    "B2B order management",
+    "B2B inventory management",
+    "Nova Core",
+    "AI quote engine",
+    "MACH architecture platform",
+    "B2B platform for distributors",
+  ],
+  audience: "Owners and operations, sales and IT leaders at growing manufacturers, distributors, wholesalers and brands",
+  wordCount: 1550,
+  timeRequired: "PT8M",
+  images: [
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/one-hive-many-modules.webp`,
+      name: "One hive, many modules, one shared structure",
+      alt: "A honeycomb whose cells are Buyience modules such as AI quote engine, customer pricing, orders, inventory, storefront, payments, suppliers, analytics, integrations, customer portals, Nova Core and digital sales room around a central shared data model cell",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/islands-and-paper-planes.webp`,
+      name: "Data lives on islands. Paper planes carry it across.",
+      alt: "Separate islands labelled ERP, CRM, spreadsheets, email, storefront and portal, with paper planes carrying data between them",
+      caption: "Why B2B commerce infrastructure is failing. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/clip-on-what-you-need.webp`,
+      name: "Start with the core. Clip on what you need.",
+      alt: "A backpack with a core pocket for orders and inventory and clip-on pouches for customer portal and advanced pricing, with analytics and supplier workflows pouches waiting to be added",
+      caption: "The Buyience philosophy. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/one-level-in-every-tube.webp`,
+      name: "Stock changes once. Every screen shows it.",
+      alt: "Four connected glass vessels labelled customer portal, sales tool, warehouse and reports all show the same level of 620 in stock after an order shipped updates stock once",
+      caption: "One source of truth. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/the-margin-net.webp`,
+      name: "Nova Core advises. You decide. The floor holds.",
+      alt: "A rep on a trapeze holding a ₹1,140 price while a coach on a platform calls out win probability 72% and margin 21%, above a safety net labelled margin floor 18%",
+      caption: "Automation and intelligence with Nova Core. Illustrative example.",
+    },
+    {
+      src: `${WHAT_IS_BUYIENCE_IMG}/the-right-fit.webp`,
+      name: "Built for growing B2B merchants",
+      alt: "Three shoes: a small sneaker for very small catalogs, a sturdy work boot for growing B2B merchants marked Buyience fits here, and a shoe being made on a cobbler's last for fully bespoke builds",
+      caption: "Who Buyience is built for. Illustrative example.",
+    },
+  ],
+  toc: [
+    { id: "why-infrastructure-fails", label: "Why infrastructure fails" },
+    { id: "what-is-buyience", label: "What is Buyience?" },
+    { id: "philosophy", label: "The philosophy" },
+    { id: "built-on-mach", label: "Built on MACH" },
+    { id: "one-source-of-truth", label: "One source of truth" },
+    { id: "core-modules", label: "Core modules" },
+    { id: "nova-core", label: "Nova Core" },
+    { id: "who-its-for", label: "Who it's for" },
+    { id: "faq", label: "FAQ" },
+  ],
+  sideCta: {
+    title: "Try Buyience on your catalog",
+    text: "14-day free trial. No credit card required.",
+    label: "Start free trial",
+    href: "https://app.buyience.com/register",
+  },
+  cta: {
+    title: "One platform for how B2B actually sells",
+    text: "Orders, inventory, customer pricing, quoting and payments on one data model, connected to your ERP. 14-day free trial, no card required.",
+    primary: { label: "Start free trial", href: "https://app.buyience.com/register" },
+    secondary: { label: "Book a demo", href: "/request-a-demo" },
+  },
+  glossary: {
+    name: "Buyience platform terms",
+    about: ["buyience", "operational-commerce-platform"],
+    mentions: ["nova-core", "shared-data-model", "margin-floor"],
+    terms: [
+      { id: "buyience", name: "Buyience", description: "An API-driven, MACH-based B2B commerce platform for growing manufacturers, distributors, wholesalers and brands." },
+      { id: "operational-commerce-platform", name: "Operational commerce platform", description: "A platform that connects how products are sold, priced, fulfilled, replenished and analysed." },
+      { id: "nova-core", name: "Nova Core", description: "Buyience's AI layer for win probability, margin guidance, line-item insights and the digital sales room." },
+      { id: "shared-data-model", name: "Shared data model", description: "One consistent set of inventory, customer, pricing and order data used by every module and channel." },
+      { id: "margin-floor", name: "Margin floor", description: "The lowest margin allowed on a line or quote, enforced with warnings and approvals." },
+    ],
+  },
+  product: {
+    name: "Nova Core",
+    url: "/nova-core",
+    description:
+      "B2B quoting and commerce platform with AI-assisted quote drafting, a Digital Sales Room, discount approvals, margin floor enforcement and multi-warehouse stock.",
+  },
+};
+
 export const blogGuides: Record<string, BlogGuide> = {
+  [WHAT_IS_BUYIENCE]: whatIsBuyienceGuide,
+  [WHAT_IS_MACH]: whatIsMachGuide,
+  [COMPOSABLE_B2B]: composableB2bGuide,
+  [WHAT_IS_B2B_EC]: whatIsB2bEcommerceGuide,
+  [HEADLESS_ARCH]: headlessArchGuide,
+  [AI_QUOTE_ENGINE]: aiQuoteEngineGuide,
+  [MACH_MODERN]: machModernGuide,
+  [MANUAL_QUOTING]: manualQuotingGuide,
+  [MANUAL_APPROVALS]: manualApprovalsGuide,
   [CSP_SCALE]: customerPricingScaleGuide,
   [REORDER_BROKEN]: reorderBrokenGuide,
   [ERP_VS_COMMERCE]: erpVsCommerceGuide,

@@ -233,18 +233,18 @@ P(
     f"""
 <svg class="wires" width="1424" height="520" viewBox="0 0 1424 520">
   <path d="M430 82 L 994 82" stroke="#12a27e" stroke-width="6" fill="none"/>
-  <path d="M430 452 L 994 452" stroke="#c27803" stroke-width="5" fill="none" stroke-dasharray="14 10"/>
+  <path d="M430 452 L 994 452" stroke="#12a27e" stroke-width="6" fill="none"/>
   <path d="M430 440 L 994 98" stroke="#e5484d" stroke-width="3" fill="none" stroke-dasharray="4 9" opacity=".8"/>
 </svg>
 <div class="src s1"><div class="ic n">{icon("store", 24)}</div><div><div class="h">Zoho Commerce</div><div class="m">Orders, items, customers</div></div><span class="plug"></span></div>
-<div class="src s2"><div class="ic s">{icon("arrow-down-right", 24)}</div><div><div class="h">Buyience</div><div class="m">Confirmed orders from quotes</div></div><span class="plug p"></span></div>
+<div class="src s2"><div class="ic s">{icon("arrow-down-right", 24)}</div><div><div class="h">Buyience</div><div class="m">Invoices, payments, write-offs</div></div><span class="plug p"></span></div>
 <div class="dst d1"><span class="sock"></span><div class="ic n">{icon("book-open", 24)}</div><div><div class="h">Zoho Books</div><div class="m">GST invoicing and filing</div></div></div>
-<div class="dst d2"><span class="sock"></span><div class="ic n">{icon("book-open-text", 24)}</div><div><div class="h">Tally or Busy</div><div class="m">Where many distributors keep books</div></div></div>
+<div class="dst d2"><span class="sock"></span><div class="ic n">{icon("book-open-text", 24)}</div><div><div class="h">Tally Prime</div><div class="m">Invoices and receipts in your books</div></div></div>
 <div class="lab l1"><span class="chip g">{icon("refresh-cw", 16)} Native, two-way sync</span></div>
 <div class="lab l2"><span class="chip r">{icon("x", 16)} No Zoho Books integration</span></div>
-<div class="lab l3"><span class="chip a">{icon("hourglass", 16)} Tally sync in development, not live</span></div>
+<div class="lab l3"><span class="chip g">{icon("arrow-right", 16)} One-way sync</span></div>
 """,
-    foot="From Zoho’s documentation and Buyience’s roadmap",
+    foot="From Zoho’s documentation and Buyience’s Tally Prime sync",
     css=SHARED + """
 .wires{position:absolute;inset:0}
 .src,.dst{position:absolute;width:430px;display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 22px rgba(27,19,64,.06)}
@@ -263,14 +263,14 @@ zl = [
     ("shopping-cart", "Catalogue orders at agreed prices"),
     ("store", "B2C and B2B stores, separate domains"),
     ("wallet", "Budget is the deciding factor"),
-    ("plug", "Automated accounting today, not Tally"),
+    ("plug", "Automated accounting outside Tally"),
 ]
 bl = [
     ("file-text", "Revenue starts as a negotiated quote"),
     ("shield-check", "Discount approvals and a margin floor"),
     ("warehouse", "Stock held at order, across warehouses"),
     ("tags", "Customer pricing across many accounts"),
-    ("book-open-text", "Books in Tally or Busy (sync not live yet)"),
+    ("book-open-text", "Books in Tally Prime, one-way sync"),
 ]
 P(
     "when-to-choose",

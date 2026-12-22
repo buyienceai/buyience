@@ -15,7 +15,7 @@ export default async function B2bEcommercePlatformIndiaPage() {
 
   const related = [
     ...getContentPages("alternatives")
-      .filter((p) => p.slug === "storehippo-alternative" || p.slug === "zoho-alternative")
+      .filter((p) => p.slug === "storehippo-alternative" || p.slug === "zoho-commerce-alternative")
       .map((p) => ({
         href: contentPagePath(p),
         title: p.shortName,
