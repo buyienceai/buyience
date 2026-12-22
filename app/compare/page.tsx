@@ -21,10 +21,10 @@ const HUB = {
   publishedAt: "2026-10-05",
   updatedAt: "2026-12-22",
   cover: {
-    src: "/blog/covers/best-b2b-commerce-platforms-for-smb-distributors-hero.png",
-    alt: "Find a B2B commerce platform that fits catalogue, quoting, and ERP operations",
-    width: 1672,
-    height: 941,
+    src: "/blog/compare-b2b-platforms/six-kinds-of-platform.webp",
+    alt: "A street with six kinds of building for six kinds of B2B platform: store add-on, built for small and mid-sized B2B, ERP-first, stock and order systems, enterprise composable and India-market platforms",
+    width: 1600,
+    height: 900,
   },
 };
 
