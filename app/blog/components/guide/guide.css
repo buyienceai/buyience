@@ -134,7 +134,7 @@ html:has(.bg-guide) {
 .bg-keys li { margin-bottom: 8px; font-size: 17px; }
 
 .bg-answer { font-size: 19px; color: var(--g-ink); background: #fff; border: 1px solid var(--g-line); border-radius: 16px; padding: 22px 26px; margin: 0 0 32px; }
-.bg-answer strong { display: block; margin-bottom: 6px; }
+.bg-answer > strong { display: block; margin-bottom: 6px; }
 .bg-answer p { margin: 0; }
 .bg-answer p + p { margin-top: 12px; }
 
