@@ -265,21 +265,21 @@ P(
     f"""
 <svg class="wires" width="1424" height="520" viewBox="0 0 1424 520">
   <path d="M400 110 C 640 110, 760 230, 1000 240" stroke="#9aa3ba" stroke-width="4" fill="none" stroke-dasharray="12 9"/>
-  <path d="M400 410 C 640 410, 760 290, 1000 280" stroke="#a07cf5" stroke-width="4" fill="none" stroke-dasharray="12 9"/>
+  <path d="M400 410 C 640 410, 760 290, 1000 280" stroke="#12a27e" stroke-width="5" fill="none"/>
 </svg>
 <div class="src s1"><div class="tag n">{icon("layout-grid", 18)} StoreHippo</div><div class="h">ERP, CRM and legacy systems can be connected</div><div class="m">Custom integrations listed on the Platinum plan</div></div>
-<div class="src s2"><div class="tag p">{icon("arrow-down-right", 18)} Buyience</div><div class="h">Handles the sales work before the invoice</div><div class="m">Passes confirmed orders on; not accounting software</div></div>
+<div class="src s2"><div class="tag p">{icon("arrow-down-right", 18)} Buyience</div><div class="h">Handles the sales work, not the books</div><div class="m">Sends invoices, payments and write-offs to Tally</div></div>
 <div class="st t1"><span class="chip a">{icon("circle-help", 16)} Tally not named on the pages we checked</span></div>
-<div class="st t2"><span class="chip a">{icon("hourglass", 16)} Direct Tally sync in development, not live</span></div>
+<div class="st t2"><span class="chip g">{icon("arrow-right", 16)} One-way sync to Tally Prime</span></div>
 <div class="card books">
   <div class="ic n bk">{icon("book-open", 30)}</div>
   <div class="h">Your accounting</div>
   <div class="m">Tally or Busy</div>
-  <div class="rows"><div class="lr"><span>Sales order SO-1041</span><b>posted</b></div><div class="lr"><span>Sales order SO-1042</span><b>posted</b></div><div class="lr q"><span>Sales order SO-1043</span><b>?</b></div></div>
+  <div class="rows"><div class="lr"><span>Invoice INV-1041</span><b>posted</b></div><div class="lr"><span>Invoice INV-1042</span><b>posted</b></div><div class="lr q"><span>Invoice INV-1043</span><b>?</b></div></div>
   <div class="ask">{icon("message-circle-question", 18)} Ask: which plan, and what happens if it fails?</div>
 </div>
 """,
-    foot="From StoreHippo’s published pages and Buyience’s roadmap",
+    foot="From StoreHippo’s published pages and Buyience’s Tally Prime sync. Invoice numbers are illustrative.",
     css=SHARED + """
 .wires{position:absolute;inset:0}
 .src{position:absolute;left:0;width:400px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 22px rgba(27,19,64,.05)}

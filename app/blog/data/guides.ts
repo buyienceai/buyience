@@ -412,7 +412,7 @@ const storehippoGuide: BlogGuide = {
   metaDescription:
     "Buyience vs StoreHippo: marketplace and app breadth versus quoting, negotiation and margin floors. Features, published pricing and when each fits.",
   dek: "StoreHippo covers marketplaces, sub-stores and mobile apps. Buyience goes deep on the quote: drafting, negotiation, discount approvals and a margin floor. Here is how they compare, and when each is the better choice.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Comparisons",
   tags: ["Comparison", "StoreHippo", "B2B quoting"],
   keywords: [
@@ -457,7 +457,7 @@ const storehippoGuide: BlogGuide = {
     {
       src: `${STOREHIPPO_IMG}/accounting-handoff.webp`,
       name: "How confirmed orders reach Tally or Busy",
-      alt: "StoreHippo connects ERP and CRM systems but doesn't name Tally on the pages checked; Buyience passes confirmed orders on, with a direct Tally sync in development",
+      alt: "StoreHippo connects ERP and CRM systems but doesn't name Tally on the pages checked; Buyience sends invoices and payments one way to Tally Prime",
       caption: "Ask each vendor to show a confirmed order reaching your books, and on which plan.",
     },
     {
@@ -551,7 +551,7 @@ const zohoGuide: BlogGuide = {
   metaDescription:
     "Buyience vs Zoho Commerce: catalogue B2B with Zoho Books versus quote-led selling with negotiation, discount approvals and margin floors. Pricing and fit.",
   dek: "Zoho Commerce suits catalogue B2B orders with your books in Zoho. Buyience is built for distributors whose revenue starts as a quote: account pricing, negotiation, discount approvals and a margin floor. Here is how they compare.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Comparisons",
   tags: ["Comparison", "Zoho Commerce", "B2B quoting"],
   keywords: [
@@ -597,7 +597,7 @@ const zohoGuide: BlogGuide = {
     {
       src: `${ZOHO_IMG}/accounting-connections.webp`,
       name: "Accounting connections",
-      alt: "Zoho Commerce syncs two ways with Zoho Books; Buyience has no Zoho Books integration and its Tally sync is in development",
+      alt: "Zoho Commerce syncs two ways with Zoho Books; Buyience has no Zoho Books integration and syncs one way to Tally Prime",
       caption: "If your books are in Zoho Books, Zoho's native sync is a real advantage.",
     },
     {
@@ -690,7 +690,7 @@ const accountingGuide: BlogGuide = {
   metaDescription:
     "Tally and Busy record a sale after it happens. Pricing, quoting, negotiation and buyer ordering come first. Who owns what, and how the handoff should work.",
   dek: "Tally and Busy record a sale correctly once it has happened. Pricing, quoting, negotiation and buyer ordering happen before the invoice. Here is who should own what, and how to hand the order over cleanly.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Sales Operations",
   tags: ["Tally", "Accounting software", "B2B sales software"],
   keywords: [

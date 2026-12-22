@@ -139,7 +139,7 @@ export const contentPages: ContentPage[] = [
     label: "India",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   },
   {
     section: "pricing",
