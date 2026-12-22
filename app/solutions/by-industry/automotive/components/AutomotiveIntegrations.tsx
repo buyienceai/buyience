@@ -4,6 +4,8 @@ import React from "react";
 import { motion } from "framer-motion";
 import StackLogoMarquee from "@/app/components/StackLogoMarquee";
 import EyebrowPill from "@/components/EyebrowPill";
+import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function AutomotiveIntegrations({ purple = false }: { purple?: boolean }) {
   return (
@@ -31,7 +33,9 @@ export default function AutomotiveIntegrations({ purple = false }: { purple?: bo
         </div>
         <StackLogoMarquee />
         <p className="mt-6 text-center text-[15px] text-(--muted)">
-          <a href="/integrations">See integrations →</a>
+          <Link href="/integrations">
+            <ArrowLabel>See integrations</ArrowLabel>
+          </Link>
         </p>
       </motion.div>
     </section>

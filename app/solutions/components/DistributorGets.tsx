@@ -3,7 +3,6 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-  ArrowRight,
   Calculator,
   Handshake,
   Package,
@@ -12,6 +11,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import EyebrowPill from "@/components/EyebrowPill";
+import ArrowLabel from "@/components/ArrowLabel";
 
 type Capability = {
   title: string;
@@ -108,10 +108,9 @@ export default function DistributorGets({ purple = false }: { purple?: boolean }
                 <p className="m-0 flex-1 text-[14px] leading-relaxed text-(--muted)">{item.body}</p>
                 <a
                   href={item.href}
-                  className="mt-4 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-(--violet-deep) no-underline hover:underline"
+                  className="mt-4 self-start text-[13.5px] font-semibold text-(--violet-deep) no-underline"
                 >
-                  {item.linkLabel}
-                  <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
+                  <ArrowLabel>{item.linkLabel}</ArrowLabel>
                 </a>
               </motion.article>
             );

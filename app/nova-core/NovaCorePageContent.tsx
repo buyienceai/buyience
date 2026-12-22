@@ -22,6 +22,7 @@ import WhatChangesCardsSection from "@/components/WhatChangesCardsSection";
 import FaqSection from "@/components/FaqSection";
 import { MiniUi, MiniRow } from "@/components/MiniUi";
 import NovaCoreHero from "./components/NovaCoreHero";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const MODULES = [
   {
@@ -30,7 +31,7 @@ const MODULES = [
       "Drafts a complete quote from a buyer's request — priced against your rates and floors, with a win score attached.",
     icon: <Sparkles className="size-5" strokeWidth={2.25} />,
     href: "/ai-quote-engine",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
   {
     title: "CPQ Configurator",
@@ -38,7 +39,7 @@ const MODULES = [
       "Configurable products resolve to valid option combinations and a real bill of materials, so the price is derived rather than guessed.",
     icon: <SlidersHorizontal className="size-5" strokeWidth={2.25} />,
     href: "/cpq-configurator",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
   {
     title: "Digital Sales Room",
@@ -46,7 +47,7 @@ const MODULES = [
       "Negotiation moves into a shared room instead of an email thread — counters, versions, and live margin in one place.",
     icon: <MessagesSquare className="size-5" strokeWidth={2.25} />,
     href: "/digital-sales-room",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
   {
     title: "Order Management",
@@ -54,7 +55,7 @@ const MODULES = [
       "An accepted quote becomes an order without re-entry, then carries its own payment terms and fulfilment state.",
     icon: <ClipboardList className="size-5" strokeWidth={2.25} />,
     href: "/order-management",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
   {
     title: "Inventory Management",
@@ -62,7 +63,7 @@ const MODULES = [
       "Stock across warehouses, safety-stock thresholds, and transfers — the same availability the quote engine reads.",
     icon: <Warehouse className="size-5" strokeWidth={2.25} />,
     href: "/inventory-management",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
   {
     title: "Supplier Management",
@@ -70,7 +71,7 @@ const MODULES = [
       "Purchase orders, approval workflows, and supplier records sit next to the demand that created them.",
     icon: <Truck className="size-5" strokeWidth={2.25} />,
     href: "/supplier-management",
-    linkLabel: "Explore →",
+    linkLabel: "Explore",
   },
 ];
 
@@ -218,7 +219,7 @@ export default function NovaCorePageContent() {
                 </p>
                 <p>
                   <a className="cap-link" href="/pricing-and-margin-control">
-                    See how pricing and margin control works →
+                    <ArrowLabel>See how pricing and margin control works</ArrowLabel>
                   </a>
                 </p>
               </>
@@ -249,7 +250,7 @@ export default function NovaCorePageContent() {
                 </p>
                 <p>
                   <a className="cap-link" href="/mach-architecture">
-                    Read about the MACH architecture →
+                    <ArrowLabel>Read about the MACH architecture</ArrowLabel>
                   </a>
                 </p>
               </>

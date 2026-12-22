@@ -8473,6 +8473,60 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   }
 }
 
+/* Standalone text links (ArrowLabel): words plus a small version of the navbar arrow circle */
+.arrow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.arrow-label-dot {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #6e2cf4;
+  color: #fff;
+  transition: background 0.15s ease, transform 0.18s ease;
+}
+
+:is(a, button):hover .arrow-label-dot {
+  background: #5b21d8;
+  transform: translateX(2px);
+}
+
+:is(a, button):hover .arrow-label-down .arrow-label-dot {
+  transform: translateY(2px);
+}
+
+/* Trial button inside an article, with its note beside it */
+.blog-page .blog-trial-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 28px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.blog-page .blog-prose .blog-trial-cta a.nav-cta-solid,
+.blog-page .blog-prose .blog-trial-cta a.nav-cta-solid:hover {
+  color: #fff;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrow-label-dot {
+    transition: none;
+  }
+}
+
 /* Related-link cards (ContentLinkCards): the arrow is the navbar trial button's circle */
 .blog-page a.content-link-card {
   display: flex;
@@ -11383,14 +11437,6 @@ a.content-link-card:hover .content-link-card-arrow {
   font-weight: 600;
   color: var(--violet-deep);
   margin-top: 14px;
-}
-
-.platform-page .life-card .go svg {
-  transition: transform .18s ease;
-}
-
-.platform-page a.life-card:hover .go svg {
-  transform: translateX(3px);
 }
 
 /* how it works */

@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function LearnMoreSection() {
   const cards = [
@@ -10,21 +11,21 @@ export default function LearnMoreSection() {
       title: "Nova Core",
       description:
         "The API-first B2B commerce platform behind Buyience — built on MACH architecture (Microservices, API-first, Cloud-native, Headless) with the AI Quote Engine at its core.",
-      linkText: "Platform overview →",
+      linkText: "Platform overview",
       linkHref: "/nova-core",
     },
     {
       title: "Solutions",
       description:
         "The complete B2B commerce suite — from AI quoting and Digital Sales Rooms to inventory and order management — mapped to your capability needs and your industry.",
-      linkText: "Explore solutions →",
+      linkText: "Explore solutions",
       linkHref: "/solutions",
     },
     {
       title: "Integrations",
       description:
         "Connect WordPress, WooCommerce, and Shopify with your payment, email, and shipping stack — with 80+ API endpoints and 38 webhook events when you want to go deeper.",
-      linkText: "See integrations →",
+      linkText: "See integrations",
       linkHref: "/integrations",
     },
   ];
@@ -72,7 +73,7 @@ export default function LearnMoreSection() {
               <h3>{card.title}</h3>
               <p>{card.description}</p>
               <Link href={card.linkHref} className="go">
-                {card.linkText}
+                <ArrowLabel>{card.linkText}</ArrowLabel>
               </Link>
             </motion.div>
           ))}

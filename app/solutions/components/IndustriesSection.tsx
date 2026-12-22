@@ -2,8 +2,9 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Factory, Gift, Wrench, Car, Package, Cable, FlaskConical, type LucideIcon } from "lucide-react";
+import { Factory, Gift, Wrench, Car, Package, Cable, FlaskConical, type LucideIcon } from "lucide-react";
 import EyebrowPill from "@/components/EyebrowPill";
+import ArrowLabel from "@/components/ArrowLabel";
 
 type Industry = {
   label: string;
@@ -116,14 +117,8 @@ export default function IndustriesSection({ purple = false }: { purple?: boolean
                 <p className="m-0 flex-1 text-[14px] leading-relaxed text-(--muted)">
                   {industry.description}
                 </p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-(--violet-deep)">
-                  Open solution
-                  <ArrowRight
-                    size={14}
-                    strokeWidth={2.25}
-                    className="transition-transform duration-180 group-hover:translate-x-[3px]"
-                    aria-hidden="true"
-                  />
+                <span className="mt-4 text-[13.5px] font-semibold text-(--violet-deep)">
+                  <ArrowLabel>Open solution</ArrowLabel>
                 </span>
               </motion.a>
             );

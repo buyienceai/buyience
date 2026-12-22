@@ -4,8 +4,8 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowRight } from "lucide-react";
 import { integrationsData, integrationHref, type Integration } from "../data/integrations";
+import ArrowLabel from "@/components/ArrowLabel";
 
 function IntegrationCard({ item }: { item: Integration }) {
   const href = integrationHref(item);
@@ -29,9 +29,8 @@ function IntegrationCard({ item }: { item: Integration }) {
         {item.status === "live" ? "LIVE" : "COMING SOON"}
       </span>
       {href ? (
-        <span className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-(--violet-deep)">
-          View integration
-          <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
+        <span className="mt-3 text-[13px] font-semibold text-(--violet-deep)">
+          <ArrowLabel>View integration</ArrowLabel>
         </span>
       ) : null}
     </>
@@ -141,7 +140,7 @@ export default function IntegrationsDirectory() {
               <br />
               Requests shape what ships next.
               <a href="/contact" className="text-violet-600 mt-1.5 block font-bold hover:underline">
-                Request an integration →
+                <ArrowLabel>Request an integration</ArrowLabel>
               </a>
             </div>
           </aside>
@@ -202,7 +201,7 @@ export default function IntegrationsDirectory() {
                 </p>
                 <span className="mono-line">REST API · Webhooks</span>
                 <a href="#how-it-works" className="hover:underline">
-                  See how connections work →
+                  <ArrowLabel>See how connections work</ArrowLabel>
                 </a>
               </motion.div>
 
@@ -218,7 +217,7 @@ export default function IntegrationsDirectory() {
                   — this directory grows in the order you ask for it.
                 </p>
                 <a href="/contact" className="font-bold text-violet-600 hover:underline">
-                  Request an integration →
+                  <ArrowLabel>Request an integration</ArrowLabel>
                 </a>
               </motion.div>
             </div>

@@ -4,9 +4,9 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
 import { contentPagePath, type ContentPage } from "@/lib/content-pages/registry";
 import { integrationsData } from "../data/integrations";
+import ArrowLabel from "@/components/ArrowLabel";
 
 type Props = {
   pages: ContentPage[];
@@ -68,9 +68,8 @@ export default function IntegrationRelatedSection({ pages, categoryLabel, purple
                     </div>
                   </div>
                   {page.cardBlurb ? <p>{page.cardBlurb}</p> : null}
-                  <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-[13px] font-semibold text-(--violet-deep)">
-                    View integration
-                    <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
+                  <span className="mt-auto pt-3 text-[13px] font-semibold text-(--violet-deep)">
+                    <ArrowLabel>View integration</ArrowLabel>
                   </span>
                 </Link>
               </motion.div>

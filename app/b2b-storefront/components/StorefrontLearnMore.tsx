@@ -3,27 +3,28 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const cards = [
   {
     title: "Nova Core",
     description:
       "API-first B2B commerce platform powered by the AI Quote Engine. Built on MACH architecture (Microservices, API-first, Cloud-native, Headless) for unlimited scalability and flexibility.",
-    linkText: "Platform overview →",
+    linkText: "Platform overview",
     linkHref: "/platform-overview",
   },
   {
     title: "Solutions",
     description:
       "Complete B2B commerce suite — from AI Quote Engine to inventory management. Everything you need to sell to business customers, all in one platform.",
-    linkText: "Explore solutions →",
+    linkText: "Explore solutions",
     linkHref: "/solutions",
   },
   {
     title: "Integrations",
     description:
       "Connect WordPress, WooCommerce, Shopify & BigCommerce (coming soon) and 50+ other tools — keep your stack in one place.",
-    linkText: "See integrations →",
+    linkText: "See integrations",
     linkHref: "/integrations",
   },
 ];
@@ -69,7 +70,7 @@ export default function StorefrontLearnMore({ purple = false }: { purple?: boole
               <h3>{card.title}</h3>
               <p>{card.description}</p>
               <Link href={card.linkHref} className="go">
-                {card.linkText}
+                <ArrowLabel>{card.linkText}</ArrowLabel>
               </Link>
             </motion.div>
           ))}

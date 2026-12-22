@@ -1,3 +1,4 @@
+import { cloneElement, isValidElement, type ReactNode } from "react";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { parseBlogFaq } from "@/app/blog/lib/parseBlogFaq";
 import { formatInline, renderFaqAnswer } from "@/app/blog/lib/renderFaqAnswer";
@@ -5,6 +6,7 @@ import CapabilitiesChipGridSection from "./CapabilitiesChipGridSection";
 import NarrowProseSection from "./NarrowProseSection";
 import FaqSection from "./FaqSection";
 import GuideChecks from "./GuideChecks";
+import ArrowLabel from "@/components/ArrowLabel";
 
 // Opt-in guide format: H2 starts a section, H3 starts a plain-text card.
 // The first line of each H2 carries the eyebrow before the vertical bar.
@@ -48,6 +50,13 @@ export default function GuideSections({
                     rel={nofollowExternal && /^https?:/.test(href ?? "") ? "nofollow" : undefined}
                   />
                 ),
+                // A paragraph that is only a link gets the arrow; links inside sentences stay plain.
+                p: ({ children }) =>
+                  isValidElement<{ href?: string; children?: ReactNode }>(children) && children.props.href ? (
+                    <p>{cloneElement(children, undefined, <ArrowLabel>{children.props.children}</ArrowLabel>)}</p>
+                  ) : (
+                    <p>{children}</p>
+                  ),
                 table: (props) => (
                   <div className="blog-table-wrap">
                     <table {...props} />

@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function PlatformTargetAudience() {
   const personas = [
@@ -60,7 +61,7 @@ export default function PlatformTargetAudience() {
               >
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
-                <span className="go">See how →</span>
+                <span className="go"><ArrowLabel>See how</ArrowLabel></span>
               </motion.div>
             </Link>
           ))}

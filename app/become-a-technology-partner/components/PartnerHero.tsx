@@ -6,6 +6,7 @@ import Link from "next/link";
 import SectionCapsule from "@/components/SectionCapsule";
 import ThankYouDialog from "@/components/ThankYouDialog";
 import { submitLead } from "@/lib/leads/submit";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function PartnerHero() {
   const [first, setFirst] = useState("");
@@ -167,8 +168,8 @@ export default function PartnerHero() {
       description: (
         <>
           Your product, categorised and searchable, in front of every customer evaluating their stack.{" "}
-          <Link href="/integrations" className="underline font-semibold text-violet-700">
-            See the directory →
+          <Link href="/integrations" className="mt-2 block font-semibold text-violet-700">
+            <ArrowLabel>See the directory</ArrowLabel>
           </Link>
         </>
       ),
