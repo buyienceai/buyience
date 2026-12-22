@@ -214,7 +214,7 @@ export const contentPages: ContentPage[] = [
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
   {
     section: "compare",
@@ -229,7 +229,7 @@ export const contentPages: ContentPage[] = [
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
   // Moved from /blog with a 301 (see next.config.ts).
   {
@@ -308,7 +308,7 @@ export const contentPages: ContentPage[] = [
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
   },
   {
     section: "solutions",
@@ -324,7 +324,7 @@ export const contentPages: ContentPage[] = [
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
   },
   {
     section: "solutions",
@@ -340,7 +340,7 @@ export const contentPages: ContentPage[] = [
     label: "Solutions",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
 
   // ── /integrations children (live integrations only — no Tally/Busy/soon) ──
