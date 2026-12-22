@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+.wb.xl{background:#e9f3ec;color:#2f6b45}
+
+.sheet{position:absolute;left:28px;top:60px;bottom:0;width:720px;z-index:3}
+.cp{position:absolute;width:720px;height:60px;border-radius:16px;background:#f3f4f7;border:1px solid #dde1ea;display:flex;justify-content:space-between;align-items:flex-start;padding:8px 18px;font-size:13px;color:var(--mute)}
+.cp b{color:#4b5470}.c3{left:0;top:0;z-index:1;opacity:.8}.c2{left:14px;top:28px;z-index:2;background:#f7f8fa}
+.tm{margin-left:auto !important;display:flex;gap:6px;align-items:center;font-weight:700;color:var(--amber)}
+.st{display:grid;grid-template-columns:36px 1fr 150px 64px;gap:10px;align-items:center;height:68px;padding:0 20px;border-bottom:1px solid #f0eff7;font-size:17px;color:var(--ink)}
+.st b{text-align:right;color:var(--ink);font-size:17px}.st small{text-align:right;color:var(--faint);font-size:14px}
+.sn{width:28px;height:28px;border-radius:8px;background:#eef0f5;color:#4b5470;display:flex;align-items:center;justify-content:center;font-size:14px}
+.st.w b{color:var(--amber);font-size:15px}.st.w small{color:var(--amber);font-weight:700}
+.st.x{background:#fafbfd}
+.miss{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600;color:var(--red);background:var(--red-bg);border:1px solid var(--red-line);border-radius:12px;padding:10px 14px}
+.costs{position:absolute;right:0;top:0;bottom:0;width:620px;display:flex;flex-direction:column;justify-content:space-between}
+.cr{height:92px;display:flex;gap:16px;align-items:center;padding:0 22px}
+.cr b{display:block;font-size:19px;color:var(--ink)}.cr small{font-size:15px;color:var(--mute)}
+.cr.hot{border:2px solid var(--red-line);background:#fffafa}
+</style></head>
+<body class="slide"><div class="eyebrow">The actual cost of the spreadsheet approach</div><div class="title">Twenty minutes, one quote, five risks</div><div class="sub">Every configured quote is built by hand from an options matrix, and the costs compound.</div>
+<div class="stage">
+<div class="cp c3"><span class="mono">matrix_v5 copy.xlsx</span><b class="mono">stainless +$118</b></div>
+<div class="cp c2"><span class="mono">matrix_v6 (rep laptop).xlsx</span><b class="mono">stainless +$129</b></div>
+<div class="win sheet">
+  <div class="wb xl"><i></i><i></i><i></i><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="3" x2="21" y1="15" y2="15"/><line x1="9" x2="9" y1="9" y2="21"/><line x1="15" x2="15" y1="9" y2="21"/></svg></span><span>pump_options_matrix_v7_FINAL.xlsx</span><span class="tm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg> 20:00</span></div>
+  <div class="st "><span class="sn mono">1</span><span>Look up base price</span><b class="mono">$420</b><small class="mono">3 min</small></div><div class="st "><span class="sn mono">2</span><span>Add stainless premium</span><b class="mono">+$145</b><small class="mono">3 min</small></div><div class="st w"><span class="sn mono">3</span><span>Check vortex fits 7.5 kW</span><b class="mono">ask engineering</b><small class="mono">9 min</small></div><div class="st "><span class="sn mono">4</span><span>Add 65 mm port</span><b class="mono">+$13.00</b><small class="mono">2 min</small></div><div class="st x"><span class="sn mono">5</span><span>Motor, seal, total, retype</span><b class="mono">$784</b><small class="mono">3 min</small></div>
+  <div class="miss"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Missed: stainless + seal B adds $18.00. Quote goes out at $784, not $802.</div>
+</div>
+<div class="costs">
+  <div class="card cr"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg></div><div><b>Slow</b><small>20 min a quote, longer for the best-margin products</small></div></div><div class="card cr"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></div><div><b>Pricing drifts</b><small>Three saved copies, three stainless premiums</small></div></div><div class="card cr hot"><div class="ic rd"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h.01"/><path d="M16 16h.01"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 16h.01"/></svg></div><div><b>Invalid builds reach the factory</b><small>Found in planning, after the customer agreed</small></div></div><div class="card cr"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div><div><b>Knowledge sits with one person</b><small>Complex quotes wait when they're away</small></div></div><div class="card cr"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg></div><div><b>Lead times guessed</b><small>Promised dates come from memory</small></div></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

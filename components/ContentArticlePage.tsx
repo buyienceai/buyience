@@ -191,7 +191,11 @@ export default function ContentArticlePage({ page, path, crumbs, back, source, b
             ) : null}
           </header>
           {beforeBody}
-          {source && !guide ? <BlogArticleContent source={source} /> : null}
+          {source && !guide ? (
+            <div className={page.cover ? undefined : "mt-8"}>
+              <BlogArticleContent source={source} />
+            </div>
+          ) : null}
           {!guide && afterBody}
         </div>
       </article>

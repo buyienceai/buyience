@@ -40,7 +40,7 @@ const CHEMICAL_STEPS = [
 ] as const;
 
 const INDIA_STEPS = [
-  { id: "inr", label: "INR pricing on every quote" },
+  { id: "inr", label: "Agreed dealer rate on every quote" },
   { id: "dealer", label: "Dealer reorders at agreed rates" },
   { id: "nego", label: "Negotiated quotes stay with sales" },
   { id: "rails", label: "Local payment rails connected" },
@@ -89,14 +89,14 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
             </div>
             {/* Same figures as the table in content/pricing/b2b-ecommerce-platform-cost-comparison.mdx.
                 Bars share one scale. Keep both in sync. */}
-            <CostRow label="Setup" left="₹60,000" right="₹12,000" leftW="50%" rightW="10%" />
-            <CostRow label="Year 1 sub" left="₹84,000" right="₹1,08,000" leftW="70%" rightW="90%" />
+            <CostRow label="Setup" left="$3,000" right="$600" leftW="50%" rightW="10%" />
+            <CostRow label="Year 1 sub" left="$4,200" right="$5,400" leftW="70%" rightW="90%" />
             <div className="guide-hero-cost-total">
               <span className="guide-hero-cost-total-label">Year 1 total</span>
               <span className="guide-hero-cost-total-pair">
-                <span>₹1,44,000</span>
+                <span>$7,200</span>
                 <span className="guide-hero-cost-total-vs">vs</span>
-                <span className="guide-hero-cost-total-buy">₹1,20,000</span>
+                <span className="guide-hero-cost-total-buy">$6,000</span>
               </span>
             </div>
             <div className="guide-hero-demo-result">
@@ -147,7 +147,7 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
         visual === "solutions"
           ? industry.pending
           : visual === "india"
-            ? "Walk INR pricing before you invite dealers"
+            ? "Walk dealer pricing before you invite dealers"
             : "Walk the checks before you migrate"
       }
     />
@@ -271,7 +271,7 @@ function StepConsole({
                 <span>{industry.pack}</span>
               </div>
               <div className="guide-hero-industry-chip is-accent">
-                <span className="guide-hero-industry-code">₹</span>
+                <span className="guide-hero-industry-code">$</span>
                 <span>{industry.money}</span>
               </div>
             </div>
@@ -280,8 +280,8 @@ function StepConsole({
           {showIndiaHeader ? (
             <div className="guide-hero-connect guide-hero-connect--india" aria-hidden="true">
               <div className="guide-hero-connect-node">
-                <span className="guide-hero-connect-mark">₹</span>
-                <span className="guide-hero-connect-name">INR rates</span>
+                <span className="guide-hero-connect-mark">%</span>
+                <span className="guide-hero-connect-name">Dealer rates</span>
               </div>
               <div className="guide-hero-connect-rail">
                 <span className="guide-hero-connect-rail-track" />

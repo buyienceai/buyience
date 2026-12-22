@@ -110,9 +110,9 @@ P(
 </div>
 <div class="card acct">
   <div class="ah"><div class="tag n">{icon("history", 16)} Contractor A · last 12 months</div><span class="m">price paid per unit</span></div>
-  <svg width="640" height="300" viewBox="0 0 640 300">
+  <svg width="640" height="300" viewBox="0 0 640 300" style="overflow:visible">
     <line x1="30" y1="{hy(47):.0f}" x2="630" y2="{hy(47):.0f}" stroke="#eeeaf8"/><line x1="30" y1="{hy(46):.0f}" x2="630" y2="{hy(46):.0f}" stroke="#eeeaf8"/><line x1="30" y1="{hy(45):.0f}" x2="630" y2="{hy(45):.0f}" stroke="#eeeaf8"/>
-    <text x="0" y="{hy(47)+5:.0f}" font-size="13" fill="#9a97b5" font-family="Inter">47</text><text x="0" y="{hy(46)+5:.0f}" font-size="13" fill="#9a97b5" font-family="Inter">46</text><text x="0" y="{hy(45)+5:.0f}" font-size="13" fill="#9a97b5" font-family="Inter">45</text>
+    <text x="-2" y="{hy(47)+5:.0f}" font-size="12" fill="#9a97b5" font-family="Inter">4.70</text><text x="-2" y="{hy(46)+5:.0f}" font-size="12" fill="#9a97b5" font-family="Inter">4.60</text><text x="-2" y="{hy(45)+5:.0f}" font-size="12" fill="#9a97b5" font-family="Inter">4.50</text>
     <polyline points="{pts}" fill="none" stroke="#6d5df6" stroke-width="4" stroke-linejoin="round"/>
     {"".join(f'<circle cx="{hx(i)}" cy="{hy(v):.1f}" r="5" fill="#fff" stroke="#6d5df6" stroke-width="3"/>' for i, v in enumerate(hist))}
   </svg>

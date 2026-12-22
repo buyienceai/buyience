@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+
+.log{position:absolute;left:0;top:0;bottom:0;width:760px;padding:22px 26px;display:flex;flex-direction:column;gap:12px;border:2px solid var(--p200)}
+.lh{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.lh b{display:block;font-size:22px;color:var(--ink)}.lh span{font-size:15px;color:var(--mute)}.lh .chip{margin-left:auto;font-size:14px}
+.fr{flex:1;display:grid;grid-template-columns:170px 1fr;align-items:center;border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.fr>span{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.fr b{font-size:19px;color:var(--ink);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.fr b.mono{font-size:24px;color:var(--p700)}.fr s{font-size:17px;color:var(--faint)}
+.fr em{font-style:normal;font-size:16px;background:var(--p50);border:1px solid var(--p200);color:var(--p700);border-radius:999px;padding:4px 12px}
+.who i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--p700);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.uses{position:absolute;left:790px;right:0;top:0;bottom:0;display:flex;flex-direction:column;gap:14px}
+.u{flex:1;display:flex;gap:16px;align-items:center;padding:14px 20px;position:relative}
+.u b{display:block;font-size:19px;color:var(--ink)}.u small{font-size:15px;color:var(--mute)}
+.u svg{flex:none;width:150px}
+</style></head>
+<body class="slide"><div class="eyebrow">Capture what happened</div><div class="title">Buyers keep records. Sellers should too.</div><div class="sub">The price, what it bought, who approved it and why, saved as the deal closes.</div>
+<div class="stage">
+<div class="card log">
+  <div class="lh"><div class="ic p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div><div><b>Negotiation record</b><span>Contractor A · 2,000 × M10 bolts · 3 rounds</span></div><span class="chip g"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> saved</span></div>
+  <div class="fr"><span>Price agreed</span><b class="mono">$4.46 <s>$4.80</s></b></div>
+  <div class="fr"><span>Traded for</span><b><em>Net 30 instead of Net 60</em><em>12,000 units / year</em></b></div>
+  <div class="fr"><span>Approved by</span><b class="who"><i>SM</i>Sales manager · exception −1.2%</b></div>
+  <div class="fr"><span>Reason</span><b>Rival quote checked: same spec, terms and freight</b></div>
+</div>
+<div class="uses">
+  <div class="card u"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg></div><div><b>Next quarter’s question</b><small>“Why did our price move?” answered from the record</small></div></div>
+  <div class="card u"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></svg></div><div><b>Ratchet check</b><small>Is this account pulling you down order by order?</small></div>
+    <svg width="280" height="70" viewBox="0 0 280 70"><polyline points="14,17 76,38 138,54 200,72 262,85" fill="none" stroke="#c27803" stroke-width="4"/><circle cx="14" cy="17" r="6" fill="#c27803"/><circle cx="76" cy="38" r="6" fill="#c27803"/><circle cx="138" cy="54" r="6" fill="#c27803"/><circle cx="200" cy="72" r="6" fill="#c27803"/><circle cx="262" cy="85" r="6" fill="#c27803"/></svg></div>
+  <div class="card u"><div class="ic g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div><div><b>Clean handover</b><small>A new rep sees the shape of the relationship, not a cold start</small></div></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

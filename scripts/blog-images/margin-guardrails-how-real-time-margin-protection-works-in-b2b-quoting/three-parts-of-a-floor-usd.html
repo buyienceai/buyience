@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.ruler{position:absolute;inset:0}
+.ruler text{font:500 15px Inter;fill:#6b6890}.ruler .lab{font:700 17px Inter;fill:#6d5df6}
+.pin{position:absolute;top:4px;width:236px;display:flex;flex-direction:column;gap:2px}
+.pin b{font-size:30px;color:var(--ink)}.pin small{font-size:14px;color:var(--mute)}
+.pin.cost{top:0;align-items:flex-end;text-align:right;width:200px}
+.pin.prop{top:0;align-items:flex-end;text-align:right}.pin.prop b{color:var(--red)}
+.pin.floor b{color:var(--p700)}
+.parts{position:absolute;left:0;right:0;bottom:0;height:180px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pt{display:flex;gap:16px;align-items:flex-start;padding:26px 24px}
+.pt b{display:block;font-size:22px;color:var(--ink);margin-bottom:6px}.pt small{font-size:17px;line-height:1.4;color:var(--mute)}
+.pt.hot{border:2px solid #f3dc9b}
+</style></head>
+<body class="slide"><div class="eyebrow">What a margin floor actually is</div><div class="title">Three decisions inside one number</div><div class="sub">A cost basis, a threshold and an enforcement behaviour. The protection lives in those choices.</div>
+<div class="stage">
+<svg class="ruler" width="1424" height="520" viewBox="0 0 1424 520">
+  <rect x="0" y="176" width="356" height="20" fill="#eef0f5"/>
+  <rect x="356" y="176" width="628" height="20" fill="#fbe3e4"/>
+  <rect x="984" y="176" width="440" height="20" fill="#dff5ec"/>
+  <line x1="0" y1="196" x2="1424" y2="196" stroke="#9aa0b8" stroke-width="2"/>
+  <line x1="89" y1="196" x2="89" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="178" y1="196" x2="178" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="178" y="236" text-anchor="middle">$38</text><line x1="267" y1="196" x2="267" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="356" y1="196" x2="356" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="356" y="236" text-anchor="middle">$40</text><line x1="445" y1="196" x2="445" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="534" y1="196" x2="534" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="534" y="236" text-anchor="middle">$42</text><line x1="623" y1="196" x2="623" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="712" y1="196" x2="712" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="712" y="236" text-anchor="middle">$44</text><line x1="801" y1="196" x2="801" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="890" y1="196" x2="890" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="890" y="236" text-anchor="middle">$46</text><line x1="979" y1="196" x2="979" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="1068" y1="196" x2="1068" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="1068" y="236" text-anchor="middle">$48</text><line x1="1157" y1="196" x2="1157" y2="204" stroke="#b9bdd0" stroke-width="2"/><line x1="1246" y1="196" x2="1246" y2="212" stroke="#b9bdd0" stroke-width="2"/><text x="1246" y="236" text-anchor="middle">$50</text><line x1="1335" y1="196" x2="1335" y2="204" stroke="#b9bdd0" stroke-width="2"/>
+  <line x1="356" y1="120" x2="356" y2="196" stroke="#4b5470" stroke-width="4"/>
+  <line x1="984" y1="120" x2="984" y2="196" stroke="#6d5df6" stroke-width="4"/>
+  <path d="M846 150 l-14 -22 h28 z" fill="#e5484d"/>
+  <line x1="846" y1="150" x2="846" y2="196" stroke="#e5484d" stroke-width="4" stroke-dasharray="6 5"/>
+  <path d="M356 262 V276 H984 V262" stroke="#6d5df6" stroke-width="3" fill="none"/>
+    <text x="670.0" y="302" text-anchor="middle" class="lab">+15% minimum margin</text>
+</svg>
+<div class="pin cost" style="left:142px"><span class="tag n"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg> Cost basis</span><b class="mono">$40.00</b><small>landed, replacement</small></div>
+<div class="pin floor" style="left:998px"><span class="tag p"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg> Floor price</span><b class="mono">$47.06</b><small>$40.00 ÷ (1 − 15%)</small></div>
+<div class="pin prop" style="left:596px"><span class="tag rd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg> Rep proposes</span><b class="mono">$45.50</b><small>12.1% margin</small></div>
+<div class="parts">
+  <div class="card pt"><div class="ic n"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><div><b>1 · Cost basis</b><small>Which cost, including freight and duty, refreshed how often</small></div></div>
+  <div class="card pt"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div><div><b>2 · Threshold</b><small>Minimum % or $ contribution, by category or customer tier</small></div></div>
+  <div class="card pt hot"><div class="ic a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></div><div><b>3 · Behaviour at breach</b><small>Warn, block, or route $45.50 to a manager for approval</small></div></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

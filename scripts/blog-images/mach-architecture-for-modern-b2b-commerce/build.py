@@ -121,7 +121,7 @@ P(
         + '<path d="M674 258 a 38 38 0 0 1 76 0" fill="none" stroke="#3b3466" stroke-width="7"/><rect x="668" y="250" width="14" height="28" rx="5" fill="#3b3466"/><rect x="742" y="250" width="14" height="28" rx="5" fill="#3b3466"/>'
         + '<path d="M370 120 H540 M540 120 l-14 -10 M540 120 l-14 10 M370 150 H540 M370 150 l14 -10 M370 150 l14 10" stroke="#8f89b0" stroke-width="3" fill="none"/>'
         + '<path d="M1054 120 H884 M884 120 l14 -10 M884 120 l14 10 M1054 150 H884 M1054 150 l-14 -10 M1054 150 l-14 10" stroke="#8f89b0" stroke-width="3" fill="none"/>')
-    + '<div class="bubble cd" style="left:100px;top:40px"><span>ERP says</span>MATNR 000123<br>KUNNR 4471<br>NETPR 1182.00</div>'
+    + '<div class="bubble cd" style="left:100px;top:40px"><span>ERP says</span>MATNR 000123<br>KUNNR 4471<br>NETPR 11.82</div>'
     + '<div class="bubble cd" style="left:1070px;top:40px"><span>Commerce says</span>M8 hex bolt<br>Delta Fab<br>₹1,182</div>'
     + '<div class="tr"><b>ERP adapter service</b>one job: translate both ways</div>',
     css=BUB + """

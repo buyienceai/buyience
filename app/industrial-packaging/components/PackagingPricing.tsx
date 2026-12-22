@@ -93,7 +93,7 @@ export default function PackagingPricing() {
           transition={{ duration: 0.5 }}
           className="pricing-links reveal in"
         >
-          Full details, Enterprise, and GBP / EUR / INR pricing → <a href="/pricing">see pricing</a>
+          Full details and Enterprise → <a href="/pricing">see pricing</a>
         </motion.p>
       </div>
     </section>

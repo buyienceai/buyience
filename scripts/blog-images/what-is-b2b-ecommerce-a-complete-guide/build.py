@@ -91,7 +91,7 @@ P(
     svg(f'<line x1="40" y1="{F}" x2="1384" y2="{F}" stroke="#d9d4ec" stroke-width="4"/>' + vend + person(520, F, shirt=PURPLE, s=1.4, flip=True, arms="forward")
         + '<line x1="700" y1="60" x2="700" y2="500" stroke="#d9d4ec" stroke-width="3" stroke-dasharray="8 8"/>'
         + table + person(930, F, shirt=BLUE, s=1.4) + person(1090, F - 10, shirt=ORANGE, s=1.3) + person(1250, F, shirt="#8f89b0", s=1.4, flip=True))
-    + "".join(f'<div class="pr" style="left:{160 + c * 56}px;top:{148 + r * 70}px">₹40</div>' for r in range(4) for c in range(3))
+    + "".join(f'<div class="pr" style="left:{160 + c * 56}px;top:{148 + r * 70}px">₹200</div>' for r in range(4) for c in range(3))
     + '<div class="lb" style="left:460px;top:120px"><b>B2C</b>one price<br>buy in seconds<br>may never return</div>'
     + '<div class="bubble" style="left:860px;top:40px;width:460px;font-size:17px">Apex contract rate · net 60 · 3 deliveries · approved by finance · reorders every month since 2021</div>'
     + "".join(f'<div class="rl" style="left:{x}px">{t}</div>' for x, t in ((930, "Sales rep"), (1090, "Buyer"), (1250, "Approver")))

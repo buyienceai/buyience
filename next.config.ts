@@ -32,8 +32,15 @@ const nextConfig: NextConfig = {
       { source: "/categories/:slug", destination: "/blog", permanent: true },
       // Comparisons moved out of /blog into the /compare section (one URL per page, 301 not canonical)
       { source: "/blog/best-b2b-commerce-platforms-for-smb-distributors", destination: "/compare", permanent: true },
-      { source: "/blog/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", destination: "/compare/buyience-vs-shopify-plus", permanent: true },
-      { source: "/blog/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", destination: "/compare/buyience-vs-bigcommerce", permanent: true },
+      { source: "/blog/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", destination: "/compare/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", permanent: true },
+      { source: "/blog/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", destination: "/compare/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", permanent: true },
+      // Compare slugs now match the page title; short URLs keep working.
+      { source: "/compare/buyience-vs-sparklayer", destination: "/compare/buyience-vs-sparklayer-b2b-layer-or-standalone-b2b-platform", permanent: true },
+      { source: "/compare/buyience-vs-zoey", destination: "/compare/buyience-vs-zoey-for-b2b-distributors-pricing-field-sales-and-quoting-compared", permanent: true },
+      { source: "/compare/buyience-vs-turis", destination: "/compare/buyience-vs-turis-wholesale-ordering-or-industrial-quoting", permanent: true },
+      { source: "/compare/buyience-vs-cloudfy", destination: "/compare/buyience-vs-cloudfy-which-b2b-ecommerce-platform-fits-your-company-size", permanent: true },
+      { source: "/compare/buyience-vs-shopify-plus", destination: "/compare/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors", permanent: true },
+      { source: "/compare/buyience-vs-bigcommerce", destination: "/compare/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison", permanent: true },
       { source: "/alternatives/zoho-alternative", destination: "/alternatives/zoho-commerce-alternative", statusCode: 301 },
       { source: "/mro-solutions", destination: "/solutions/fasteners-and-mro", statusCode: 301 },
       { source: "/corporate-gifting", destination: "/solutions/corporate-gifting", statusCode: 301 },

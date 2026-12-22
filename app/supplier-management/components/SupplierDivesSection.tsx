@@ -128,7 +128,7 @@ export default function SupplierDivesSection({ purple = false }: { purple?: bool
               <MiniRow tag="METHOD">Road freight · 5-day transit</MiniRow>
               <MiniRow tag="ZONE">UK mainland + EU · postal-code rules</MiniRow>
               <MiniRow tone="warn" tag="RULES">
-                Min order £500 · chilled transport required
+                Min order $500 · chilled transport required
               </MiniRow>
               <MiniRow tone="active" tag="COVER">
                 Domestic · international · cross-border

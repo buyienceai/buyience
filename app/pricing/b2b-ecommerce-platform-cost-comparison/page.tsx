@@ -37,7 +37,7 @@ export default async function PlatformCostComparisonPage() {
         title: (
           <>
             Check Buyience plans{" "}
-            <span className="final-card-accent">in INR or USD.</span>
+            <span className="final-card-accent">in US dollars.</span>
           </>
         ),
         description: "Founding and standard pricing are published on the pricing page — no per-order fee.",

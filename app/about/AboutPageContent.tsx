@@ -105,7 +105,7 @@ const DIFFERENTIATOR_FEATURES = [
   },
   {
     title: "SMB-friendly pricing",
-    description: "Enterprise features without enterprise budgets, from £99/month.",
+    description: "Enterprise features without enterprise budgets, from $99/month.",
     icon: (
       <svg {...iconProps}>
         <line x1="12" y1="1" x2="12" y2="23" />

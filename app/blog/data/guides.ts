@@ -86,7 +86,7 @@ const orderEntryGuide: BlogGuide = {
   metaDescription:
     "Typing is one step of eight. Work out what manual order entry really costs: six cost buckets, a one-week tracking model, and what to automate first.",
   dek: "Typing is only one of eight steps. Here is where the rest of the time goes, the six places the cost lands, and a one-week model to work out your own number.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "Order Management",
   tags: ["Order entry", "Wholesale distribution", "Order automation"],
   keywords: [
@@ -111,7 +111,7 @@ const orderEntryGuide: BlogGuide = {
       alt: "Eight steps to process one emailed purchase order, from reading and interpreting it to fixing what went wrong, with keying the order as only step six",
     },
     {
-      src: `${ORDER_ENTRY_IMG}/why-it-stays-hidden.webp`,
+      src: `${ORDER_ENTRY_IMG}/why-it-stays-hidden-usd.webp`,
       name: "Why the cost of manual order entry stays hidden",
       alt: "Three reasons the cost stays hidden: it is spread across people, it looks like normal work, and the worst costs are indirect",
       caption: "The cost is spread across people and coded as something else, so it rarely appears as order entry.",
@@ -129,7 +129,7 @@ const orderEntryGuide: BlogGuide = {
       caption: "If three or more of these are true, run the one-week tracking this month.",
     },
     {
-      src: `${ORDER_ENTRY_IMG}/one-week-model.webp`,
+      src: `${ORDER_ENTRY_IMG}/one-week-model-usd.webp`,
       name: "One-week model for the cost of manual order entry",
       alt: "Illustration: 150 manual orders at 12 minutes plus 8 corrections at 45 minutes is 36 hours a week, close to one full-time person",
       caption: "An illustration, not a benchmark: 36 hours a week before freight, credit notes or lost selling time.",
@@ -449,9 +449,9 @@ const storehippoGuide: BlogGuide = {
       caption: "The counter, the approval and the margin check happen on the same quote. The figures are illustrative.",
     },
     {
-      src: `${STOREHIPPO_IMG}/pricing.webp`,
+      src: `${STOREHIPPO_IMG}/pricing-usd.webp`,
       name: "Monthly cost by order value",
-      alt: "Line chart of monthly cost: StoreHippo Enterprise rises from ₹30,000 with a 0.5% per-order fee, Buyience stays flat at ₹14,999 standard or ₹5,999 founder price",
+      alt: "Line chart of monthly cost: StoreHippo Enterprise rises from $499 with a 0.5% per-order fee, Buyience stays flat at $249 standard or $99 founder price",
       caption: "Published prices, excluding taxes, with StoreHippo's fee applied to order value. StoreHippo's price also covers features Buyience doesn't offer.",
     },
     {
@@ -589,9 +589,9 @@ const zohoGuide: BlogGuide = {
       caption: "In Zoho, as documented, the next round happens by email or phone. The figures are illustrative.",
     },
     {
-      src: `${ZOHO_IMG}/pricing.webp`,
+      src: `${ZOHO_IMG}/pricing-usd.webp`,
       name: "Monthly price comparison",
-      alt: "Bar chart: Zoho Commerce Premium at ₹3,499 a month billed annually plus Zoho Books priced separately, Buyience founder price ₹5,999 and standard price ₹14,999",
+      alt: "Bar chart: Zoho Commerce Premium at $79 a month billed annually plus Zoho Books priced separately, Buyience founder price $99 and standard price $249",
       caption: "Zoho's Premium price is from an Indian pricing guide dated July 2026. Check Zoho's current figure before you compare.",
     },
     {
@@ -715,7 +715,7 @@ const accountingGuide: BlogGuide = {
       alt: "Sales software covers price, quote, negotiation, approval, held stock and buyer orders up to the confirmed order; Tally or Busy then records the invoice, GST, ledger, stock and receivable",
     },
     {
-      src: `${ACCOUNTING_IMG}/price-decided-elsewhere.webp`,
+      src: `${ACCOUNTING_IMG}/price-decided-elsewhere-usd.webp`,
       name: "The price is decided somewhere else, then typed in",
       alt: "A WhatsApp thread, a rep's Excel sheet and a rep's memory each feed a price that is typed again into the accounting software's sales order, with no agreement check or discount approval",
       caption: "“We quote in Tally” usually means the price was decided elsewhere and retyped.",
@@ -727,13 +727,13 @@ const accountingGuide: BlogGuide = {
       caption: "Both products can hold a quote or an order. What they are built around is the voucher.",
     },
     {
-      src: `${ACCOUNTING_IMG}/sales-work-before-the-invoice.webp`,
+      src: `${ACCOUNTING_IMG}/sales-work-before-the-invoice-usd.webp`,
       name: "Six jobs before the invoice",
       alt: "Six sales jobs before an invoice: deciding the price, getting the quote out, protecting margin, committing stock, letting buyers order and following up",
       caption: "Every one of these happens before an invoice exists.",
     },
     {
-      src: `${ACCOUNTING_IMG}/who-owns-what.webp`,
+      src: `${ACCOUNTING_IMG}/who-owns-what-usd.webp`,
       name: "Which system owns what",
       alt: "Sales software owns price agreements, quotes, discount approvals, promised stock and buyer ordering; accounting owns invoices, GST, ledgers and collections; payment terms are agreed in sales and tracked in accounting",
       caption: "When the same data has two owners, such as a price in Tally and in a rep's sheet, errors follow.",
@@ -745,7 +745,7 @@ const accountingGuide: BlogGuide = {
       caption: "The problems you want to fix happen before the invoice.",
     },
     {
-      src: `${ACCOUNTING_IMG}/clean-handoff.webp`,
+      src: `${ACCOUNTING_IMG}/clean-handoff-usd.webp`,
       name: "A clean handoff",
       alt: "A confirmed order flows one way from sales software to an invoice in accounting with matching customer and item codes, raised once, and a sync failure flagged the same day",
       caption: "One direction, one invoice, matching codes and visible failures.",
@@ -826,7 +826,7 @@ const storefrontGuide: BlogGuide = {
   metaDescription:
     "A B2B storefront wins on accuracy: the buyer's own price, real stock, their payment terms, fast reordering and a route to a person. Plus a five-row audit.",
   dek: "B2B buyers judge a storefront on whether they can trust it enough to order without calling you. Here are the five questions it has to answer, and how to audit yours in an afternoon.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Storefront",
   tags: ["B2B storefront", "Self-service ordering", "Buyer portal"],
   keywords: [
@@ -846,20 +846,20 @@ const storefrontGuide: BlogGuide = {
   timeRequired: "PT11M",
   images: [
     {
-      src: `${STOREFRONT_IMG}/five-buyer-questions.webp`,
+      src: `${STOREFRONT_IMG}/five-buyer-questions-usd.webp`,
       name: "Five questions every B2B buyer asks",
       alt: "A signed-in product page showing the buyer's own price, available stock, Net 30 terms, a reorder button and an ask-for-a-quote button, pinned to five buyer questions",
     },
     {
-      src: `${STOREFRONT_IMG}/buyers-want-it-to-agree.webp`,
+      src: `${STOREFRONT_IMG}/buyers-want-it-to-agree-usd.webp`,
       name: "What B2B buyer surveys found",
       alt: "Gartner findings: 61% of B2B buyers preferred a rep-free experience in June 2025 and 67% in March 2026; 69% saw a website disagree with sellers; rep-free buyers had 23% higher purchase regret",
       caption: "Gartner surveys of B2B buyers across industries, not distributors specifically.",
     },
     {
-      src: `${STOREFRONT_IMG}/same-product-three-prices.webp`,
+      src: `${STOREFRONT_IMG}/same-product-three-prices-usd.webp`,
       name: "Same product, three accounts, three prices",
-      alt: "Three signed-in buyers see the same bolt at ₹40, ₹38 and ₹36 from their own agreements, each with a 500+ volume break, all from one set of price rules",
+      alt: "Three signed-in buyers see the same bolt at $0.40, $0.38 and $0.36 from their own agreements, each with a 500+ volume break, all from one set of price rules",
       caption: "Log in as three accounts and check each price against what a rep would quote today.",
     },
     {
@@ -869,9 +869,9 @@ const storefrontGuide: BlogGuide = {
       caption: "Stock already promised to another order is not available stock.",
     },
     {
-      src: `${STOREFRONT_IMG}/checkout-on-their-terms.webp`,
+      src: `${STOREFRONT_IMG}/checkout-on-their-terms-usd.webp`,
       name: "Checkout on the buyer's terms",
-      alt: "A checkout with On account · Net 30 selected, INR currency, a PO reference and a credit limit meter, beside the PO, approval chain and spend limits larger accounts may need",
+      alt: "A checkout with On account · Net 30 selected, USD currency, a PO reference and a credit limit meter, beside the PO, approval chain and spend limits larger accounts may need",
       caption: "Ask your largest accounts what their purchasing team requires before assuming a simple checkout will do.",
     },
     {
@@ -881,7 +881,7 @@ const storefrontGuide: BlogGuide = {
       caption: "Reordering should be the shortest path on the site, not buried under the catalogue.",
     },
     {
-      src: `${STOREFRONT_IMG}/handoff-to-a-person.webp`,
+      src: `${STOREFRONT_IMG}/handoff-to-a-person-usd.webp`,
       name: "Self-service, with a handoff to a person",
       alt: "Routine orders check out alone; orders that need judgment become a quote request with items attached, which a rep picks up with context and agrees in a Digital Sales Room",
       caption: "Self-service for routine orders, an easy handoff to a person for everything else.",
@@ -964,7 +964,7 @@ const supplierGuide: BlogGuide = {
   metaDescription:
     "Supplier management produces the cost data every price depends on. Automate supplier records, POs, receiving and cost-to-pricing before lead times and reorder points.",
   dek: "Supplier management is usually automated last because no customer sees it. It is upstream of every price you set. Here is the order that works, what each step needs, and what to leave manual.",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-22",
   articleSection: "Operations",
   tags: ["Supplier management", "Purchasing", "Inventory"],
   keywords: [
@@ -984,9 +984,9 @@ const supplierGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${SUPPLIER_IMG}/upstream-of-every-price.webp`,
+      src: `${SUPPLIER_IMG}/upstream-of-every-price-usd.webp`,
       name: "Upstream of every price",
-      alt: "A supplier invoice at ₹38.20 is typed into the cost field as ₹36.20, the margin floor is computed on it, and a quote shows a healthy 18.5% margin while the real margin is 14.0%",
+      alt: "A supplier invoice at $3.82 is typed into the cost field as $3.62, the margin floor is computed on it, and a quote shows a healthy 18.5% margin while the real margin is 14.0%",
     },
     {
       src: `${SUPPLIER_IMG}/dependency-order.webp`,
@@ -995,21 +995,21 @@ const supplierGuide: BlogGuide = {
       caption: "Each step produces the data the next one needs.",
     },
     {
-      src: `${SUPPLIER_IMG}/one-supplier-record.webp`,
+      src: `${SUPPLIER_IMG}/one-supplier-record-usd.webp`,
       name: "One supplier record",
       alt: "Supplier data scattered across an accounting system, an inbox, a spreadsheet and one person's memory merges into a single record with price, minimum order, quoted lead time, terms and an owner",
       caption: "Every later step reads from this record. Illustrative example.",
     },
     {
-      src: `${SUPPLIER_IMG}/three-way-match.webp`,
+      src: `${SUPPLIER_IMG}/three-way-match-usd.webp`,
       name: "Three-way match",
-      alt: "A purchase order for 5,000 at ₹36.90, goods received of 4,800 and an invoice for 5,000 at ₹38.20; the short delivery and price change are flagged, stock updates to 4,800 and the invoice is held",
+      alt: "A purchase order for 5,000 at $3.69, goods received of 4,800 and an invoice for 5,000 at $3.82; the short delivery and price change are flagged, stock updates to 4,800 and the invoice is held",
       caption: "Discrepancies get flagged instead of absorbed. Illustrative example.",
     },
     {
-      src: `${SUPPLIER_IMG}/cost-into-the-floor.webp`,
+      src: `${SUPPLIER_IMG}/cost-into-the-floor-usd.webp`,
       name: "Cost into the margin floor",
-      alt: "Connected: a PO received at ₹38.20 updates landed cost and a ₹43.90 floor that blocks a ₹43.00 quote. Stale: a 74-day-old ₹36.90 cost gives a ₹42.40 floor that approves it at an 11.2% real margin",
+      alt: "Connected: a PO received at $3.82 updates landed cost and a $4.39 floor that blocks a $4.30 quote. Stale: a 74-day-old $3.69 cost gives a $4.24 floor that approves it at an 11.2% real margin",
       caption: "Connect receiving to cost, and cost to the floor. Illustrative example.",
     },
     {
@@ -1111,7 +1111,7 @@ const seasonalGuide: BlogGuide = {
   metaDescription:
     "Plan corporate gifting inventory for the peak, not the average: measure last peak, schedule back through supplier lead times, pre-commit blanks, plan capacity and check the forecast early.",
   dek: "Corporate gifting volume lands in a few weeks a year, so averages mislead. How to measure your peak, commit stock before the orders exist, plan capacity and fix systems in the off-season.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "Inventory planning", "Seasonality"],
   keywords: [
@@ -1142,9 +1142,9 @@ const seasonalGuide: BlogGuide = {
       caption: "Peak-week capacity is the real constraint. Illustrative example.",
     },
     {
-      src: `${SEASONAL_IMG}/know-your-peak.webp`,
+      src: `${SEASONAL_IMG}/know-your-peak-usd.webp`,
       name: "Measure the peak from last year's data",
-      alt: "Four peak measures: 58% of annual units in the top 8 weeks, 53% of orders placed within three weeks of the arrive-by date, 38 orders worth ₹14.2 L declined, late or rushed at a loss, and 6 of 140 SKUs carrying 58% of peak units",
+      alt: "Four peak measures: 58% of annual units in the top 8 weeks, 53% of orders placed within three weeks of the arrive-by date, 38 orders worth $14.2K declined, late or rushed at a loss, and 6 of 140 SKUs carrying 58% of peak units",
       caption: "Four numbers from your own history. Illustrative example.",
     },
     {
@@ -1247,7 +1247,7 @@ const giftQuoteGuide: BlogGuide = {
   metaDescription:
     "Quote custom-branded gifts as a configuration: separate setup from per-unit costs, write decoration and variant-split rules once, quote the date, and check margin on the full cost.",
   dek: "A custom gift quote is a configuration, not a price lookup. How to turn setup fees, decoration, variant splits, lead time and margin into rules so every quote prices itself.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "CPQ", "Quoting"],
   keywords: [
@@ -1267,32 +1267,32 @@ const giftQuoteGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${GIFT_QUOTE_IMG}/one-sentence-eight-variables.webp`,
+      src: `${GIFT_QUOTE_IMG}/one-sentence-eight-variables-usd.webp`,
       name: "One sentence, eight variables that interact",
-      alt: "Three branded bottles in blue, white and black connected to eight variables: base product, decoration method, imprint colours, locations, setup fees, variant split, packaging and turnaround, resolving a request for 400 bottles into a configured quote of ₹1,23,333 at ₹308 a unit",
+      alt: "Three branded bottles in blue, white and black connected to eight variables: base product, decoration method, imprint colours, locations, setup fees, variant split, packaging and turnaround, resolving a request for 400 bottles into a configured quote of $1,233.33 at $3.08 a unit",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/relationships-live-in-a-head.webp`,
+      src: `${GIFT_QUOTE_IMG}/relationships-live-in-a-head-usd.webp`,
       name: "The numbers fit in cells. The rules don't.",
       alt: "A bottle quote spreadsheet with rows for three bottle colours, screen print and gift box, beside the rules it can't hold: setup scales with colours times locations, per-colour cost depends on the method, breaks on total or per variant, and minimums per variant",
       caption: "The relationships live with whoever builds the quote. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/fixed-vs-per-unit.webp`,
+      src: `${GIFT_QUOTE_IMG}/fixed-vs-per-unit-usd.webp`,
       name: "Setup is paid once. Spread it, don't blend it.",
-      alt: "Per-unit cost of a bottle at 50, 100, 200, 400 and 600 units, falling from ₹267 to ₹212 as ₹3,000 of setup is spread from ₹60 to ₹5 a unit, beside a quote kept as a fixed setup component and a ₹207 per-unit component",
+      alt: "Per-unit cost of a bottle at 50, 100, 200, 400 and 600 units, falling from $2.67 to $2.12 as $30.00 of setup is spread from $0.60 to $0.05 a unit, beside a quote kept as a fixed setup component and a $2.07 per-unit component",
       caption: "Keep fixed and per-unit costs as separate components. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/decoration-rule-set.webp`,
+      src: `${GIFT_QUOTE_IMG}/decoration-rule-set-usd.webp`,
       name: "Pick the options. The rules resolve the cost.",
-      alt: "A rep selects screen print, 2 colours, 1 location and three bottle colours; screen print rules fire for setup per colour per location, a repeat setup for white bottles, a run cost per colour per unit and a minimum order check, giving ₹10,800 of decoration for 400",
+      alt: "A rep selects screen print, 2 colours, 1 location and three bottle colours; screen print rules fire for setup per colour per location, a repeat setup for white bottles, a run cost per colour per unit and a minimum order check, giving $108 of decoration for 400",
       caption: "Define each decoration method once. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/variant-split-rules.webp`,
+      src: `${GIFT_QUOTE_IMG}/variant-split-rules-usd.webp`,
       name: "400 bottles, three colours: which break applies?",
-      alt: "400 bottles split 150 blue, 150 white and 100 black, with three rule questions: the break on the total gives ₹160 a bottle while per variant gives ₹172 and ₹4,800 more, a 100-per-colour minimum that black just meets, and a contrast ink on white that repeats ₹3,000 of setup",
+      alt: "400 bottles split 150 blue, 150 white and 100 black, with three rule questions: the break on the total gives $1.60 a bottle while per variant gives $1.72 and $48.00 more, a 100-per-colour minimum that black just meets, and a contrast ink on white that repeats $30.00 of setup",
       caption: "Answer split questions once, as rules. Illustrative example.",
     },
     {
@@ -1302,21 +1302,21 @@ const giftQuoteGuide: BlogGuide = {
       caption: "Quote turnaround against stock you can promise. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/revisions-are-one-input.webp`,
+      src: `${GIFT_QUOTE_IMG}/revisions-are-one-input-usd.webp`,
       name: "Change one input. Everything that depends on it moves.",
-      alt: "Changing the quantity from 400 to 600 bottles moves the bottle break from ₹160 to ₹152, setup per unit from ₹15 to ₹10, the print run, gift boxes and total cost to ₹1,25,400, and the unit price at 28% margin from ₹308 to ₹290",
+      alt: "Changing the quantity from 400 to 600 bottles moves the bottle break from $1.60 to $1.52, setup per unit from $0.15 to $0.10, the print run, gift boxes and total cost to $1,254, and the unit price at 28% margin from $3.08 to $2.90",
       caption: "A revision is one edit, not a rebuild. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/margin-below-the-floor.webp`,
+      src: `${GIFT_QUOTE_IMG}/margin-below-the-floor-usd.webp`,
       name: "Three small favours, one quote below the floor",
-      alt: "A margin waterfall from 28.0% quoted to 24.3% with setup absorbed, 22.2% with ₹8 off per unit and 18.7% with a free box upgrade, below a 20% floor, so the quote is routed to the sales manager for approval before it is sent",
+      alt: "A margin waterfall from 28.0% quoted to 24.3% with setup absorbed, 22.2% with $0.08 off per unit and 18.7% with a free box upgrade, below a 20% floor, so the quote is routed to the sales manager for approval before it is sent",
       caption: "Check the floor on the fully configured cost. Illustrative example.",
     },
     {
-      src: `${GIFT_QUOTE_IMG}/nova-core-configured-gift-quote.webp`,
+      src: `${GIFT_QUOTE_IMG}/nova-core-configured-gift-quote-usd.webp`,
       name: "Configured once, produced as quoted",
-      alt: "A Nova Core CPQ quote for 400 bottles with bottle, print run, setup and gift box lines totalling ₹1,23,333 at 28.0% margin above a 20% floor, carried to a production order with the same 150 blue, 150 white and 100 black split, 2-colour logo, contrast ink on white and gift box",
+      alt: "A Nova Core CPQ quote for 400 bottles with bottle, print run, setup and gift box lines totalling $1,233.33 at 28.0% margin above a 20% floor, carried to a production order with the same 150 blue, 150 white and 100 black split, 2-colour logo, contrast ink on white and gift box",
       caption: "How Nova Core handles custom gift quoting. Illustrative example.",
     },
   ],
@@ -1384,7 +1384,7 @@ const giftRfpGuide: BlogGuide = {
   metaDescription:
     "How to win and run corporate gifting RFPs: qualify before you respond, build answers from components, price the programme, reprice scenarios fast and hand over cleanly.",
   dek: "Gifting RFPs are won on qualification, speed and structure, and lost in the gap after the award. How to bid less, price programmes properly and get from award to first order cleanly.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "RFPs", "Programme pricing"],
   keywords: [
@@ -1421,15 +1421,15 @@ const giftRfpGuide: BlogGuide = {
       caption: "Keep the library current; tailor where the client scores. Illustrative example.",
     },
     {
-      src: `${GIFT_RFP_IMG}/price-the-programme.webp`,
+      src: `${GIFT_RFP_IMG}/price-the-programme-usd.webp`,
       name: "A forecast isn't a commitment. Price like it.",
-      alt: "A forecast of 5,000 units arriving as 2,000: one ₹480 rate drops margin from 14.6% to 5.2% and gross profit to ₹50,000, while volume bands price 2,000 units at ₹530 for 14.2% margin and ₹1,50,000, beside programme costs, a rate card and a 5% review trigger",
+      alt: "A forecast of 5,000 units arriving as 2,000: one $4.80 rate drops margin from 14.6% to 5.2% and gross profit to $500, while volume bands price 2,000 units at $5.30 for 14.2% margin and $1,500, beside programme costs, a rate card and a 5% review trigger",
       caption: "Volume bands, separate programme costs, a rate card and a review trigger. Illustrative example.",
     },
     {
-      src: `${GIFT_RFP_IMG}/reprice-the-same-day.webp`,
+      src: `${GIFT_RFP_IMG}/reprice-the-same-day-usd.webp`,
       name: "Shortlisted. Now reprice it by tonight.",
-      alt: "An evaluator asks on Monday for 3,000 units with a bamboo bottle in two colours; the change reprices to ₹512 from a ₹500 band, minus ₹18 and plus ₹30, in 40 minutes, while a bidder rebuilding a spreadsheet returns on Thursday after the Wednesday shortlist call",
+      alt: "An evaluator asks on Monday for 3,000 units with a bamboo bottle in two colours; the change reprices to $5.12 from a $5.00 band, minus $0.18 and plus $0.30, in 40 minutes, while a bidder rebuilding a spreadsheet returns on Thursday after the Wednesday shortlist call",
       caption: "A revised scenario is a configuration change. Illustrative example.",
     },
     {
@@ -1439,15 +1439,15 @@ const giftRfpGuide: BlogGuide = {
       caption: "Kick off before the first order is in production. Illustrative example.",
     },
     {
-      src: `${GIFT_RFP_IMG}/ordering-mechanism.webp`,
+      src: `${GIFT_RFP_IMG}/ordering-mechanism-usd.webp`,
       name: "Let the client order without asking for a quote",
-      alt: "Office managers ordering up to ₹50,000, an HR lead up to ₹2,00,000 and larger orders routed to finance, connected to a programme portal showing programme prices where a 120-unit order of ₹61,440 is routed to the HR lead, beside quarterly spend reporting by office",
+      alt: "Office managers ordering up to $500, an HR lead up to $2,000 and larger orders routed to finance, connected to a programme portal showing programme prices where a 120-unit order of $614.40 is routed to the HR lead, beside quarterly spend reporting by office",
       caption: "Set orderers, limits and pricing before volume arrives. Illustrative example.",
     },
     {
-      src: `${GIFT_RFP_IMG}/nova-core-gifting-programme.webp`,
+      src: `${GIFT_RFP_IMG}/nova-core-gifting-programme-usd.webp`,
       name: "One programme, priced by rules end to end",
-      alt: "Nova Core programme rules with three volume bands, a per-colour print charge, a rush surcharge and a review trigger, feeding CPQ scenario repricing from ₹480 to ₹512 during evaluation and the same programme price in the client portal after award",
+      alt: "Nova Core programme rules with three volume bands, a per-colour print charge, a rush surcharge and a review trigger, feeding CPQ scenario repricing from $4.80 to $5.12 during evaluation and the same programme price in the client portal after award",
       caption: "How Nova Core supports gifting programmes. Illustrative example.",
     },
   ],
@@ -1513,7 +1513,7 @@ const dsrGuide: BlogGuide = {
   metaDescription:
     "What a digital sales room is, how it works in B2B distribution, the features that matter, how it differs from a shared folder or proposal tool, and how to roll one out.",
   dek: "A digital sales room is one shared space where seller and buyer review a quote, negotiate and agree. Here is how it works, which features matter in distribution, and how to roll one out.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "Product information",
   tags: ["Digital sales room", "B2B negotiation", "Quoting"],
   keywords: [
@@ -1533,36 +1533,36 @@ const dsrGuide: BlogGuide = {
   timeRequired: "PT11M",
   images: [
     {
-      src: `${DSR_IMG}/one-room-not-an-inbox.webp`,
+      src: `${DSR_IMG}/one-room-not-an-inbox-usd.webp`,
       name: "The deal lives in one room, not an inbox",
-      alt: "Email threads, two PDF revisions, a phone call, a text and a spec sheet funnelling into one deal room where seller and buyer both see the current version: 600 M12 hex bolts at ₹3.90, freight absorbed and Net 45",
+      alt: "Email threads, two PDF revisions, a phone call, a text and a spec sheet funnelling into one deal room where seller and buyer both see the current version: 600 M12 hex bolts at $3.90, freight absorbed and Net 45",
     },
     {
-      src: `${DSR_IMG}/the-scattered-deal.webp`,
+      src: `${DSR_IMG}/the-scattered-deal-usd.webp`,
       name: "Four ways an emailed deal goes wrong",
       alt: "An inbox thread for one quote linked to four failures: version confusion between rev 2 and rev 4, a freight concession lost on a call, a deal gone quiet for days, and a covering rep rebuilding the history from an inbox",
       caption: "The scattered deal. Illustrative example.",
     },
     {
-      src: `${DSR_IMG}/every-revision-kept.webp`,
+      src: `${DSR_IMG}/every-revision-kept-usd.webp`,
       name: "Six months later, the answer still exists",
-      alt: "Four kept revisions of a bolt price: ₹4.10 at 19.5% margin, a ₹3.70 buyer counter at 10.8% below the ₹3.88 floor routed for approval, ₹3.95 with freight absorbed, and ₹3.90 at 15.4% accepted with Net 45 terms",
+      alt: "Four kept revisions of a bolt price: $4.10 at 19.5% margin, a $3.70 buyer counter at 10.8% below the $3.88 floor routed for approval, $3.95 with freight absorbed, and $3.90 at 15.4% accepted with Net 45 terms",
       caption: "One negotiation history instead of correspondence about the deal. Illustrative example.",
     },
     {
-      src: `${DSR_IMG}/how-a-deal-room-works.webp`,
+      src: `${DSR_IMG}/how-a-deal-room-works-usd.webp`,
       name: "From a link to a recorded agreement",
       alt: "Six steps: the seller opens a room at customer pricing, the buyer opens a link with no login, both trade questions and counters, versions are kept, the seller sees engagement signals, and the agreement is recorded in the room",
       caption: "How a digital sales room works. Illustrative example.",
     },
     {
-      src: `${DSR_IMG}/same-room-two-views.webp`,
+      src: `${DSR_IMG}/same-room-two-views-usd.webp`,
       name: "Same quote, two views",
       alt: "The buyer view of a three-line quote shows price, stock by warehouse and documents; the seller view of the same quote adds margin per line against a 15% floor and how often each line was viewed",
       caption: "Margin position stays on the seller's side. Illustrative example.",
     },
     {
-      src: `${DSR_IMG}/bring-the-buying-group-in.webp`,
+      src: `${DSR_IMG}/bring-the-buying-group-in-usd.webp`,
       name: "Bring the whole buying group into one room",
       alt: "A purchasing manager, a maintenance lead and a finance contact connected to one deal room, with the spec sheet, certificate of conformance, drawing and lead time kept with the quote",
       caption: "Multi-stakeholder access. Illustrative example.",
@@ -1585,9 +1585,9 @@ const dsrGuide: BlogGuide = {
       caption: "Implementation considerations. Illustrative example.",
     },
     {
-      src: `${DSR_IMG}/nova-core-deal-room.webp`,
+      src: `${DSR_IMG}/nova-core-deal-room-usd.webp`,
       name: "Negotiate per line, with the floor in view",
-      alt: "A Nova Core deal room where a ₹3.70 counter on a bolt line sits below the ₹3.88 margin floor and is routed for approval in 4 minutes, other lines show margin and warehouse stock, history shows each revision, and acceptance creates order SO-5512",
+      alt: "A Nova Core deal room where a $3.70 counter on a bolt line sits below the $3.88 margin floor and is routed for approval in 4 minutes, other lines show margin and warehouse stock, history shows each revision, and acceptance creates order SO-5512",
       caption: "The digital sales room in Buyience Nova Core. Illustrative example.",
     },
   ],
@@ -1671,7 +1671,7 @@ const headlessGuide: BlogGuide = {
   metaDescription:
     "Headless vs traditional B2B commerce explained: what the architecture means, what headless really costs to maintain, and when SMB distributors should choose each.",
   dek: "Headless separates the storefront from the backend; traditional ships them together. The real question is who builds and maintains the front end, and what that costs after launch.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "Technology",
   tags: ["Headless commerce", "B2B platforms", "Architecture"],
   keywords: [
@@ -1714,9 +1714,9 @@ const headlessGuide: BlogGuide = {
       caption: "Everything a traditional platform ships built becomes your backlog.",
     },
     {
-      src: `${HEADLESS_IMG}/cost-profiles-differ-in-shape.webp`,
+      src: `${HEADLESS_IMG}/cost-profiles-differ-in-shape-usd.webp`,
       name: "The build gets quoted. The upkeep usually doesn't.",
-      alt: "Cumulative three-year cost in ₹ lakh: traditional reaches ₹44 L, headless as quoted reaches ₹66 L, and headless actual reaches ₹117 L once front-end maintenance and a month-18 rebuild after the original developer leaves are included",
+      alt: "Cumulative three-year cost in $ thousand: traditional reaches $44K, headless as quoted reaches $66K, and headless actual reaches $117K once front-end maintenance and a month-18 rebuild after the original developer leaves are included",
       caption: "Headless carries two ongoing costs, not one. Illustrative example.",
     },
     {
@@ -1738,7 +1738,7 @@ const headlessGuide: BlogGuide = {
       caption: "Deals turn on pricing, quote speed and stock. Illustrative weights.",
     },
     {
-      src: `${HEADLESS_IMG}/start-integrated-decouple-later.webp`,
+      src: `${HEADLESS_IMG}/start-integrated-decouple-later-usd.webp`,
       name: "Start with the storefront, keep the APIs open",
       alt: "Nova Core's API-first backend powering a ready B2B storefront on day one, with a dashed slot for a later mobile app, field sales tool or custom front end built against the same APIs",
       caption: "Start without front-end engineering; decouple later if the need is real.",
@@ -1825,7 +1825,7 @@ const s2qGuide: BlogGuide = {
   metaDescription:
     "Manual B2B quoting loses deals the CRM blames on price. Where the time goes in a spreadsheet quote, how margin leaks alongside, what to fix first and how to measure it.",
   dek: "No CRM lists the spreadsheet as a loss reason. Here is where a manual quote loses time, how it leaks margin, why working faster doesn't fix it, and the five fixes in order of return.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "Quoting",
   tags: ["B2B quoting", "Quote turnaround", "Margin"],
   keywords: [
@@ -1850,15 +1850,15 @@ const s2qGuide: BlogGuide = {
       alt: "A CRM list of four lost deals logged as lost to competitor, price and went quiet, each wired to what actually happened: a day-3 quote, a two-month-old cost sheet, an 18-hour approval wait and a stalled stock check",
     },
     {
-      src: `${S2Q_IMG}/better-quote-too-late.webp`,
+      src: `${S2Q_IMG}/better-quote-too-late-usd.webp`,
       name: "The best price, two days too late",
-      alt: "A 72-hour timeline for a 400-unit request: Supplier A quotes ₹18.40 at 4 hours, Supplier B ₹18.10 at 20 hours and wins when the buyer orders at 30 hours, and your ₹17.60 quote arrives at 62 hours; the CRM records lost to competitor",
+      alt: "A 72-hour timeline for a 400-unit request: Supplier A quotes $18.40 at 4 hours, Supplier B $18.10 at 20 hours and wins when the buyer orders at 30 hours, and your $17.60 quote arrives at 62 hours; the CRM records lost to competitor",
       caption: "Better pricing that arrives late is not better pricing. Illustrative example.",
     },
     {
-      src: `${S2Q_IMG}/two-reps-two-prices.webp`,
+      src: `${S2Q_IMG}/two-reps-two-prices-usd.webp`,
       name: "Same customer, same part, two prices",
-      alt: "Two reps pricing 600 M12 bolts for the same customer from a ₹4.46 list price: one misses the volume break and quotes ₹4.10, the other applies an expired contract rate and quotes ₹3.72, while the rule gives ₹3.90",
+      alt: "Two reps pricing 600 M12 bolts for the same customer from a $4.46 list price: one misses the volume break and quotes $4.10, the other applies an expired contract rate and quotes $3.72, while the rule gives $3.90",
       caption: "Pricing by interpretation gives different answers. Illustrative example.",
     },
     {
@@ -1868,7 +1868,7 @@ const s2qGuide: BlogGuide = {
       caption: "Most of the time is waiting, not work. Illustrative example.",
     },
     {
-      src: `${S2Q_IMG}/margin-leaks.webp`,
+      src: `${S2Q_IMG}/margin-leaks-usd.webp`,
       name: "A spreadsheet holds numbers. It enforces nothing.",
       alt: "A margin pipe leaking from 21.5% intended to 19.8% achieved through three holes: a stale cost sheet 8% below today's cost, a one-off 5% discount that becomes expected, and a quote at 14.8% hiding a line at −2.1%",
       caption: "Three leaks that pass through unchecked. Illustrative example.",
@@ -1892,7 +1892,7 @@ const s2qGuide: BlogGuide = {
       caption: "Measure before you fix. Illustrative example.",
     },
     {
-      src: `${S2Q_IMG}/connected-quoting.webp`,
+      src: `${S2Q_IMG}/connected-quoting-usd.webp`,
       name: "Pricing, stock, margin and approval on one quote",
       alt: "A Nova Core quote built in 6 minutes where each line shows its pricing rule, warehouse stock and margin, a line below the 15% floor is routed and approved in 4 minutes, and the PDF is generated from the data",
       caption: "Every check on one quote. Illustrative example.",
@@ -1975,7 +1975,7 @@ const legacyGuide: BlogGuide = {
   metaDescription:
     "Six signals that justify replacing a legacy B2B ecommerce platform, three triggers that usually don't, and how to price staying, moving and a partial move.",
   dek: "Old or frustrating isn't the test. Replace a B2B platform when it blocks revenue or costs more to work around than to replace. Six signals that justify it, three that don't, and how to compare staying, moving and moving one layer.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Platforms",
   tags: ["Replatforming", "B2B ecommerce", "Platform evaluation"],
   keywords: [
@@ -2000,7 +2000,7 @@ const legacyGuide: BlogGuide = {
       alt: "A seesaw tipped down by the yearly cost of working around a platform, stacked as lost revenue, workaround dev time, manual labour, integration upkeep and errors, against the one-off cost of replacing it: implementation, data migration and training",
     },
     {
-      src: `${LEGACY_IMG}/decisions-made-elsewhere.webp`,
+      src: `${LEGACY_IMG}/decisions-made-elsewhere-usd.webp`,
       name: "The platform only records the outcome",
       alt: "A quote-to-cash map where request, price, quote, approval and invoice happen in email, spreadsheets, documents and the ERP, with only the order inside the platform, beside a rate spreadsheet with a stale tier rate, a hand-typed contract price and an untraceable discount",
       caption: "Signals 1 and 2: workarounds running the process and pricing outside the system. Illustrative example.",
@@ -2012,9 +2012,9 @@ const legacyGuide: BlogGuide = {
       caption: "Signal 3: unsupportable, not just old. Illustrative example.",
     },
     {
-      src: `${LEGACY_IMG}/integration-cost-crossover.webp`,
+      src: `${LEGACY_IMG}/integration-cost-crossover-usd.webp`,
       name: "The year the upkeep costs more than moving",
-      alt: "Stacked bars of yearly integration upkeep rising from ₹3.2 lakh to ₹9.4 lakh over five years, crossing a ₹7.0 lakh line for a modern platform with migration included in year four",
+      alt: "Stacked bars of yearly integration upkeep rising from $3.2K to $9.4K over five years, crossing a $7.0K line for a modern platform with migration included in year four",
       caption: "Signal 4: integration cost passing platform cost. Illustrative example.",
     },
     {
@@ -2035,13 +2035,13 @@ const legacyGuide: BlogGuide = {
       alt: "Three alarm cards stamped usually not: a dated look that a redesign fixes for a fraction of the cost, one person out of eight who hates the platform, and a competitor's replatform under different constraints",
     },
     {
-      src: `${LEGACY_IMG}/stay-vs-move-cost.webp`,
+      src: `${LEGACY_IMG}/stay-vs-move-cost-usd.webp`,
       name: "Price staying, moving, and moving part",
-      alt: "Stacked cost bars: staying at ₹55 lakh a year including ₹20 lakh estimated lost revenue, a full replatform at ₹58 lakh in year one including ₹12 lakh contingency, and a partial move of the pricing and quoting layer at ₹21 lakh",
+      alt: "Stacked cost bars: staying at $55K a year including $20K estimated lost revenue, a full replatform at $58K in year one including $12K contingency, and a partial move of the pricing and quoting layer at $21K",
       caption: "Annualise staying, add contingency to moving, and price the partial option. Illustrative example.",
     },
     {
-      src: `${LEGACY_IMG}/replace-one-layer.webp`,
+      src: `${LEGACY_IMG}/replace-one-layer-usd.webp`,
       name: "Replacement isn't all or nothing",
       alt: "An existing storefront and ERP kept in place with a new pricing and quoting layer between them over an API, above three paths compared by cost, risk and time: keep the platform, replace pricing and quoting, or a full replatform",
       caption: "Replace the layer that's the constraint. Illustrative example.",
@@ -2127,7 +2127,7 @@ const cpqGuide: BlogGuide = {
   metaDescription:
     "SKU explosion is arithmetic, not catalogue hygiene. How CPQ replaces thousands of variant rows with option groups, constraint rules and pricing rules, and what to model first.",
   dek: "Five option groups make 960 variants, many of which can't be built. CPQ stores the rules instead of the rows, so a valid, priced configuration is generated on demand. Here is how it works and where to start.",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   articleSection: "CPQ & Configuration",
   tags: ["CPQ", "Manufacturing", "Product configuration"],
   keywords: [
@@ -2147,9 +2147,9 @@ const cpqGuide: BlogGuide = {
   timeRequired: "PT10M",
   images: [
     {
-      src: `${CPQ_IMG}/rules-not-rows.webp`,
+      src: `${CPQ_IMG}/rules-not-rows-usd.webp`,
       name: "Store the rules, not 960 rows",
-      alt: "A spreadsheet of pump variant SKUs at row 10 of 960 with one row flagged as possibly unbuildable, beside a CPQ model of five option groups, three constraint rules and a pricing rule that produces one valid configuration priced at ₹80,200",
+      alt: "A spreadsheet of pump variant SKUs at row 10 of 960 with one row flagged as possibly unbuildable, beside a CPQ model of five option groups, three constraint rules and a pricing rule that produces one valid configuration priced at $802",
     },
     {
       src: `${CPQ_IMG}/variants-multiply.webp`,
@@ -2164,15 +2164,15 @@ const cpqGuide: BlogGuide = {
       caption: "Three constraints alone remove a third of the list. Illustrative example.",
     },
     {
-      src: `${CPQ_IMG}/spreadsheet-marathon.webp`,
+      src: `${CPQ_IMG}/spreadsheet-marathon-usd.webp`,
       name: "Twenty minutes, one quote, five risks",
-      alt: "A rep builds a pump quote by hand in a spreadsheet over 20 minutes, with two older copies showing different stainless premiums and a missed ₹1,800 combination surcharge; beside it five risks: slow quoting, pricing drift, invalid builds reaching the factory, knowledge in one person and guessed lead times",
+      alt: "A rep builds a pump quote by hand in a spreadsheet over 20 minutes, with two older copies showing different stainless premiums and a missed $18.00 combination surcharge; beside it five risks: slow quoting, pricing drift, invalid builds reaching the factory, knowledge in one person and guessed lead times",
       caption: "Every configured quote built by hand. Illustrative example.",
     },
     {
-      src: `${CPQ_IMG}/what-cpq-stores.webp`,
+      src: `${CPQ_IMG}/what-cpq-stores-usd.webp`,
       name: "Rules in, a valid quote out",
-      alt: "Option groups, constraint rules and pricing rules wired into a configurator where seal A is locked above 5.5 kW and the configuration prices at ₹80,200 from base, options and a combination rule",
+      alt: "Option groups, constraint rules and pricing rules wired into a configurator where seal A is locked above 5.5 kW and the configuration prices at $802 from base, options and a combination rule",
       caption: "The configurator enforces the constraints at the point of selection. Illustrative example.",
     },
     {
@@ -2182,19 +2182,19 @@ const cpqGuide: BlogGuide = {
       caption: "Adding an option group adds one rule instead of multiplying the list.",
     },
     {
-      src: `${CPQ_IMG}/manufacturers-vs-distributors.webp`,
+      src: `${CPQ_IMG}/manufacturers-vs-distributors-usd.webp`,
       name: "The quote is also a build instruction",
       alt: "A distributor lane where a fixed product passes through customer tier, volume break and contract rate to a price, above a manufacturer lane where a specification becomes a quote that is both a commercial offer and a manufacturing instruction",
       caption: "For a manufacturer, a wrong configuration is an operational problem. Illustrative example.",
     },
     {
-      src: `${CPQ_IMG}/model-one-family-first.webp`,
+      src: `${CPQ_IMG}/model-one-family-first-usd.webp`,
       name: "Prove it on one family, then expand",
       alt: "Six rising steps: one product family, constraints first, pricing as rules, checking 20 real quotes where 16 match, 3 show model bugs and 1 was priced inconsistently, lead time in the model, then expanding family by family",
       caption: "Validate against real quotes before expanding. Illustrative example.",
     },
     {
-      src: `${CPQ_IMG}/constraints-out-of-heads.webp`,
+      src: `${CPQ_IMG}/constraints-out-of-heads-usd.webp`,
       name: "The hard part is getting rules out of heads",
       alt: "A senior engineer's unwritten rules of thumb pass through sessions, prototypes and corrections into a written constraint model of explicit IF-THEN rules",
       caption: "A documented constraint model is an asset in its own right. Illustrative example.",
@@ -2282,7 +2282,7 @@ const marginGuide: BlogGuide = {
   metaDescription:
     "A margin floor only protects you if the cost basis is right, it checks every line and a breach routes for approval. How real-time margin protection works in B2B quoting.",
   dek: "A margin policy tells you what you lost a month later. A margin floor stops it while the price can still change. Here is what makes a floor protect anything: the cost basis, line-level checks, approval routing and the audit trail.",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Margin floor", "B2B quoting", "Pricing"],
   keywords: [
@@ -2303,50 +2303,50 @@ const marginGuide: BlogGuide = {
   timeRequired: "PT11M",
   images: [
     {
-      src: `${MARGIN_IMG}/before-the-quote-is-sent.webp`,
+      src: `${MARGIN_IMG}/before-the-quote-is-sent-usd.webp`,
       name: "A policy tells you what you lost. A floor stops it.",
-      alt: "Two timelines: under a margin policy a ₹45.50 price is sent, won and invoiced before a month-end review finds a 12.1% margin against a 15% policy; under a margin floor the same price is stopped at the price step and routed for approval",
+      alt: "Two timelines: under a margin policy a $45.50 price is sent, won and invoiced before a month-end review finds a 12.1% margin against a 15% policy; under a margin floor the same price is stopped at the price step and routed for approval",
     },
     {
-      src: `${MARGIN_IMG}/three-parts-of-a-floor.webp`,
+      src: `${MARGIN_IMG}/three-parts-of-a-floor-usd.webp`,
       name: "Three decisions inside one floor",
-      alt: "A price ruler with a ₹40.00 cost basis, a ₹47.06 floor price at a 15% minimum margin and a rep's ₹45.50 proposal below it, over three cards: cost basis, threshold and behaviour at breach",
+      alt: "A price ruler with a $40.00 cost basis, a $47.06 floor price at a 15% minimum margin and a rep's $45.50 proposal below it, over three cards: cost basis, threshold and behaviour at breach",
       caption: "Cost basis, threshold and what happens at breach. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/four-costs-four-floors.webp`,
+      src: `${MARGIN_IMG}/four-costs-four-floors-usd.webp`,
       name: "Same item, four costs, four floors",
-      alt: "A year of rising cost for one item: replacement cost climbs to ₹44.00, weighted average lags at ₹41.20, last purchase dips to ₹38.50 on one cheap lot and standard cost stays at ₹36.00; a ₹48.00 quote passes a 15% floor on two of them and fails on the other two",
+      alt: "A year of rising cost for one item: replacement cost climbs to $44.00, weighted average lags at $41.20, last purchase dips to $38.50 on one cheap lot and standard cost stays at $36.00; a $48.00 quote passes a 15% floor on two of them and fails on the other two",
       caption: "In a rising-cost category, the wrong cost basis approves losing quotes. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/landed-and-current.webp`,
+      src: `${MARGIN_IMG}/landed-and-current-usd.webp`,
       name: "Landed and current cost",
-      alt: "A ₹44.00 unit cost gives a ₹51.76 floor, while the ₹51.00 landed cost with freight, duty and handling gives ₹60.00, ₹8.24 higher; beside it a quote shows above floor on a cost last updated 157 days ago, but 3.8% margin on today's landed cost",
+      alt: "A $44.00 unit cost gives a $51.76 floor, while the $51.00 landed cost with freight, duty and handling gives $60.00, $8.24 higher; beside it a quote shows above floor on a cost last updated 157 days ago, but 3.8% margin on today's landed cost",
       caption: "Leave out freight or let the cost go stale and the floor is too low. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/check-every-line.webp`,
+      src: `${MARGIN_IMG}/check-every-line-usd.webp`,
       name: "Check every line",
-      alt: "A four-line quote with a 15.2% blended margin that clears a 15% floor, while the stainless anchor line sells at −6.3%, a ₹6,000 loss; a line-level check flags line 2",
+      alt: "A four-line quote with a 15.2% blended margin that clears a 15% floor, while the stainless anchor line sells at −6.3%, a $6,000 loss; a line-level check flags line 2",
       caption: "A healthy total can hide a loss-making line. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/warn-block-or-route.webp`,
+      src: `${MARGIN_IMG}/warn-block-or-route-usd.webp`,
       name: "Warn, block or route for approval",
       alt: "Three responses to a below-floor line: a soft warning dismissed 41 times a month, a hard block that pushes the quote into email with no record, and a routed approval a sales manager approves in 4 minutes with the reason recorded",
       caption: "Routed approval keeps the exception and the record. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/every-change-leaves-a-trail.webp`,
+      src: `${MARGIN_IMG}/every-change-leaves-a-trail-usd.webp`,
       name: "Every price change leaves a trail",
       alt: "A price-change history with time, rep, line, price, floor check and reason, beside overrides by category over 30 days where stainless anchors have 9 and every other category 2 or fewer",
       caption: "A pattern of overrides is information about the floor. Illustrative example.",
     },
     {
-      src: `${MARGIN_IMG}/start-with-one-category.webp`,
+      src: `${MARGIN_IMG}/start-with-one-category-usd.webp`,
       name: "Start with one category",
-      alt: "Five steps: pick the highest-volume category, establish a ₹51.00 landed cost, set an 18% floor below most achieved margins, run observe mode as weekly would-have-breached quotes fall from 38 to 7, then turn on approvals and expand",
+      alt: "Five steps: pick the highest-volume category, establish a $51.00 landed cost, set an 18% floor below most achieved margins, run observe mode as weekly would-have-breached quotes fall from 38 to 7, then turn on approvals and expand",
       caption: "Calibrate in observe mode before anything is blocked. Illustrative example.",
     },
   ],
@@ -2431,7 +2431,7 @@ const winProbabilityGuide: BlogGuide = {
   metaDescription:
     "Win-probability scores look precise and often aren't. What drives the number, why a single percentage misleads on thin data, and how reps should use it.",
   dek: "A quoting system that shows 73% is making a strong claim. Here is what drives the number, why a single percentage misleads when history is thin, what to show instead, and what to ask a vendor.",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-22",
   articleSection: "AI Quoting",
   tags: ["Win probability", "AI quoting", "Sales forecasting"],
   keywords: [
@@ -2451,7 +2451,7 @@ const winProbabilityGuide: BlogGuide = {
   timeRequired: "PT10M",
   images: [
     {
-      src: `${WINPROB_IMG}/a-number-in-a-lab-coat.webp`,
+      src: `${WINPROB_IMG}/a-number-in-a-lab-coat-usd.webp`,
       name: "73% is a strong claim",
       alt: "A quote showing an AI-predicted 73% win probability, with a magnifier revealing it rests on only 18 comparable past deals, 11 won and 7 lost",
     },
@@ -2486,7 +2486,7 @@ const winProbabilityGuide: BlogGuide = {
       caption: "A precise accuracy figure with no sample, segment or timeframe is marketing.",
     },
     {
-      src: `${WINPROB_IMG}/odds-and-margin-together.webp`,
+      src: `${WINPROB_IMG}/odds-and-margin-together-usd.webp`,
       name: "Odds and margin on a counter-offer",
       alt: "A Buyience counter-offer screen with the buyer's counter, a suggested price and the margin floor, three options with win probability and margin, one blocked below the floor, and the reasoning behind the score",
       caption: "The score never overrides the floor, and the reasoning is visible.",
@@ -2561,7 +2561,7 @@ const negotiationGuide: BlogGuide = {
   metaDescription:
     "A distributor's playbook for B2B price negotiation: prepare your floor, opening and walk-away, trade non-price terms, concede with discipline and record the outcome.",
   dek: "Your buyer negotiates for a living and your rep fits it in between orders. Here is how to close that gap: three numbers before the call, what to trade instead of price, how to concede, and what to record afterwards.",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Price negotiation", "B2B sales", "Margin protection"],
   keywords: [
@@ -2581,14 +2581,14 @@ const negotiationGuide: BlogGuide = {
   timeRequired: "PT10M",
   images: [
     {
-      src: `${NEGOTIATION_IMG}/two-sides-of-the-table.webp`,
+      src: `${NEGOTIATION_IMG}/two-sides-of-the-table-usd.webp`,
       name: "A trained buyer across from a part-time negotiator",
       alt: "A prepared procurement manager with a playbook, savings scorecard and notes of past prices faces a rep fitting a price call between other tasks, knowing only the list price, not the floor or history",
     },
     {
-      src: `${NEGOTIATION_IMG}/three-numbers.webp`,
+      src: `${NEGOTIATION_IMG}/three-numbers-usd.webp`,
       name: "Three numbers before the conversation",
-      alt: "A price ruler with an opening of ₹48.00, room to concede, a floor of ₹42.40 from landed cost and a walk-away of ₹41.20, beside the account's 12-month price history",
+      alt: "A price ruler with an opening of $4.80, room to concede, a floor of $4.24 from landed cost and a walk-away of $4.12, beside the account's 12-month price history",
       caption: "Know the floor before the call, not after. Illustrative numbers.",
     },
     {
@@ -2610,13 +2610,13 @@ const negotiationGuide: BlogGuide = {
       caption: "Comparability first, then the floor. Prefer a conditional match to an outright one.",
     },
     {
-      src: `${NEGOTIATION_IMG}/rounds-three-and-four.webp`,
+      src: `${NEGOTIATION_IMG}/rounds-three-and-four-usd.webp`,
       name: "Rounds three and four",
-      alt: "Price falls from ₹48.00 to ₹42.40 over four rounds as pressure on the rep rises; in round four the buyer asks ₹41.50 and the floor holds",
+      alt: "Price falls from $4.80 to $4.24 over four rounds as pressure on the rep rises; in round four the buyer asks $4.15 and the floor holds",
       caption: "The floor exists for the moment judgement is least reliable. Illustrative numbers.",
     },
     {
-      src: `${NEGOTIATION_IMG}/record-what-happened.webp`,
+      src: `${NEGOTIATION_IMG}/record-what-happened-usd.webp`,
       name: "Record what happened",
       alt: "A negotiation record with the agreed price, what it was traded for, who approved the exception and why, and its three uses: next quarter's question, a ratchet check and a clean handover",
       caption: "Buyers keep records. Sellers who don't negotiate at a permanent disadvantage.",
@@ -2723,7 +2723,7 @@ const wooGuide: BlogGuide = {
   metaDescription:
     "WooCommerce request-a-quote plugins capture requests but leave pricing manual. Why that gets worse as B2B grows, when plugins are enough, and what to change.",
   dek: "Request-a-quote plugins give WooCommerce stores a tidier inbox, but someone still prices every quote by hand. Here is why that gets worse as B2B grows, when plugins are enough, and how to fix it without replatforming.",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   articleSection: "WooCommerce",
   tags: ["WooCommerce", "B2B quoting", "Request a quote"],
   keywords: [
@@ -2743,7 +2743,7 @@ const wooGuide: BlogGuide = {
   timeRequired: "PT10M",
   images: [
     {
-      src: `${WOO_IMG}/tidier-inbox.webp`,
+      src: `${WOO_IMG}/tidier-inbox-usd.webp`,
       name: "A tidier inbox, not a price",
       alt: "An email inbox of quote requests beside a quote-plugin dashboard of requests marked needs price; in both, the price field is still typed by hand",
     },
@@ -2760,9 +2760,9 @@ const wooGuide: BlogGuide = {
       caption: "The plugin replaces an inbox with a dashboard. The pricing step is still a person.",
     },
     {
-      src: `${WOO_IMG}/worse-as-b2b-grows.webp`,
+      src: `${WOO_IMG}/worse-as-b2b-grows-usd.webp`,
       name: "Three things break as quote volume grows",
-      alt: "Pricing hours rise in line with quote volume, two reps quote the same customer ₹42 and ₹38, and a below-cost quote goes out looking as confident as a correct one",
+      alt: "Pricing hours rise in line with quote volume, two reps quote the same customer $0.42 and $0.38, and a below-cost quote goes out looking as confident as a correct one",
       caption: "Manual pricing scales with staff time, drifts between people and hides margin.",
     },
     {
@@ -2778,7 +2778,7 @@ const wooGuide: BlogGuide = {
       caption: "A smaller project than replatforming, and it leaves your theme, content and SEO alone.",
     },
     {
-      src: `${WOO_IMG}/price-resolved-before-send.webp`,
+      src: `${WOO_IMG}/price-resolved-before-send-usd.webp`,
       name: "The price resolved before the quote is sent",
       alt: "A WooCommerce quote request passes through the WordPress plugin to Nova Core, which resolves tier, volume break and contract rate above the margin floor, then becomes an order without retyping",
       caption: "Customer tier, volume breaks and contract rates resolve automatically, and the floor is checked before sending.",
@@ -2849,7 +2849,7 @@ const multiWarehouseGuide: BlogGuide = {
   metaDescription:
     "Run inventory across several warehouses without overselling: define available to promise, set fulfilment rules, quote from live stock, track transfers and set reorder points per location.",
   dek: "A second warehouse turns one stock number into a question of where and as of when. How fastener and MRO suppliers keep multi-location counts trustworthy, from available-to-promise to per-warehouse reorder points.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Multi-warehouse inventory", "Industrial distribution", "Available to promise"],
   keywords: [
@@ -2886,9 +2886,9 @@ const multiWarehouseGuide: BlogGuide = {
       caption: "Define available per location. Illustrative example.",
     },
     {
-      src: `${MULTIWH_IMG}/fulfilment-rules.webp`,
+      src: `${MULTIWH_IMG}/fulfilment-rules-usd.webp`,
       name: "Every order runs the same rules",
-      alt: "Order SO-2291 for 120 boxes to Bengaluru runs four rules in order: no customer override, Chennai at 340 km has only 80 free, Pune at 840 km has 150 free, and splitting costs ₹2,950 against ₹2,100 from Pune, so it ships from Pune",
+      alt: "Order SO-2291 for 120 boxes to Bengaluru runs four rules in order: no customer override, Chennai at 340 km has only 80 free, Pune at 840 km has 150 free, and splitting costs $295 against $210 from Pune, so it ships from Pune",
       caption: "One consistent rule set, applied automatically. Illustrative example.",
     },
     {
@@ -2984,7 +2984,7 @@ const netTermsGuide: BlogGuide = {
   metaDescription:
     "Net 30, 60 and 90 terms explained for fastener and MRO distributors: why growth can outrun cash, how to build a credit policy, separate credit from sales and review terms over time.",
   dek: "Every invoice on terms is a short-term loan to your customer. How fastener and MRO distributors set Net 30/60/90 by policy, keep credit out of the sales negotiation and stop terms drifting.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Payment terms", "Industrial distribution", "Cash flow"],
   keywords: [
@@ -3004,9 +3004,9 @@ const netTermsGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${NETTERMS_IMG}/every-invoice-is-a-loan.webp`,
+      src: `${NETTERMS_IMG}/every-invoice-is-a-loan-usd.webp`,
       name: "Every invoice on terms is a short-term loan",
-      alt: "A ₹4.8 lakh Net 60 invoice stamped as a 60-day loan at 0% interest beside a timeline: stock paid for on 24 February, shipped and invoiced on 6 March, due on 5 May and paid 11 days late on 16 May, leaving the distributor's cash out for 81 days",
+      alt: "A $4.8K Net 60 invoice stamped as a 60-day loan at 0% interest beside a timeline: stock paid for on 24 February, shipped and invoiced on 6 March, due on 5 May and paid 11 days late on 16 May, leaving the distributor's cash out for 81 days",
     },
     {
       src: `${NETTERMS_IMG}/what-net-terms-mean.webp`,
@@ -3015,9 +3015,9 @@ const netTermsGuide: BlogGuide = {
       caption: "Terms count from the invoice date. Illustrative example.",
     },
     {
-      src: `${NETTERMS_IMG}/growth-outpaces-cash.webp`,
+      src: `${NETTERMS_IMG}/growth-outpaces-cash-usd.webp`,
       name: "Profitable on paper, short of cash in the bank",
-      alt: "Twelve months of a distributor at 22% gross margin: monthly revenue grows from ₹40 lakh to ₹61.6 lakh and monthly profit from ₹2.8 lakh to ₹7.5 lakh, while cash falls from ₹30 lakh to ₹3.7 lakh as Net 60 and Net 90 grow from 10% to 65% of sales",
+      alt: "Twelve months of a distributor at 22% gross margin: monthly revenue grows from $40K to $61.6K and monthly profit from $2.8K to $7.5K, while cash falls from $30K to $3.7K as Net 60 and Net 90 grow from 10% to 65% of sales",
       caption: "Growth can outrun the cash conversion cycle. Illustrative model.",
     },
     {
@@ -3033,7 +3033,7 @@ const netTermsGuide: BlogGuide = {
       caption: "Keep the credit decision out of the negotiation. Illustrative example.",
     },
     {
-      src: `${NETTERMS_IMG}/terms-on-every-document.webp`,
+      src: `${NETTERMS_IMG}/terms-on-every-document-usd.webp`,
       name: "Terms live on the customer, not in someone's memory",
       alt: "A customer record with price tier, credit limit and Net 30 payment terms feeding a quote, an order and an invoice that each show Net 30, with the invoice due 5 April",
       caption: "Track terms with every order and show them at every stage. Illustrative example.",
@@ -3045,13 +3045,13 @@ const netTermsGuide: BlogGuide = {
       caption: "Signals that call for a review. Illustrative example.",
     },
     {
-      src: `${NETTERMS_IMG}/terms-in-three-places.webp`,
+      src: `${NETTERMS_IMG}/terms-in-three-places-usd.webp`,
       name: "Three places, three versions of the same terms",
-      alt: "Accounting shows terms tightened to Net 30 after three late payments, a sales spreadsheet still says Net 60, and collections cannot see a ₹9 lakh order in negotiation, so reps quote old terms, a late payer keeps generous terms and cash forecasting is a guess",
+      alt: "Accounting shows terms tightened to Net 30 after three late payments, a sales spreadsheet still says Net 60, and collections cannot see a $9K order in negotiation, so reps quote old terms, a late payer keeps generous terms and cash forecasting is a guess",
       caption: "What breaks when terms live outside the order system. Illustrative example.",
     },
     {
-      src: `${NETTERMS_IMG}/nova-core-terms.webp`,
+      src: `${NETTERMS_IMG}/nova-core-terms-usd.webp`,
       name: "What a customer pays, and when, in one place",
       alt: "Nova Core customer record with Tier B pricing, Net 30 selected from prepay, Net 30, Net 60 and Net 90, and orders carrying Net 30, feeding a new quote that applies Tier B and Net 30 from the account",
       caption: "How Nova Core handles payment terms. Illustrative example.",
@@ -3117,7 +3117,7 @@ const giftOrdersGuide: BlogGuide = {
   metaDescription:
     "Stop custom gift order details getting lost: structured intake, versioned recipient lists, recorded proof approval, stock checked against the deadline at quoting, and backward scheduling.",
   dek: "A bulk gift order is a logo, packaging, a recipient list, a fixed date, a proof and the stock, and every one can go missing between sale and delivery. How to keep them all on the order.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "Order management", "Custom orders"],
   keywords: [
@@ -3154,7 +3154,7 @@ const giftOrdersGuide: BlogGuide = {
       caption: "Structure intake so nothing depends on memory. Illustrative example.",
     },
     {
-      src: `${GIFT_ORDERS_IMG}/recipient-list-versions.webp`,
+      src: `${GIFT_ORDERS_IMG}/recipient-list-versions-usd.webp`,
       name: "One current list, a lock date, and checked addresses",
       alt: "Recipient list versions: v1 with 250 names and 3 addresses failing validation, v2 with 251 after a new hire, and current v3 with 249 after two leavers and three fixed PIN codes, locked on 16 October; four names added after the lock are handled as an exception with a cost and later ship date",
       caption: "Treat recipient lists as versioned data. Illustrative example.",
@@ -3245,7 +3245,7 @@ const outgrowShopifyGuide: BlogGuide = {
   metaDescription:
     "Why corporate gifting companies outgrow Shopify as B2B accounts grow: quoting, tiered client pricing, custom order details, company accounts and multi-recipient shipping, and what to use instead.",
   dek: "Shopify is built for one buyer paying a fixed price. Corporate gifting sells by negotiated quote to companies, and every gap gets a workaround that grows with each new account.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "Shopify", "B2B platforms"],
   keywords: [
@@ -3306,7 +3306,7 @@ const outgrowShopifyGuide: BlogGuide = {
       caption: "Making the switch without disrupting clients. Illustrative plan.",
     },
     {
-      src: `${OUTGROW_IMG}/nova-core-gifting.webp`,
+      src: `${OUTGROW_IMG}/nova-core-gifting-usd.webp`,
       name: "B2B engine under the storefront you have",
       alt: "A Nova Core company account with four contacts, order history, tiered pricing and Net 30 terms, beside a quote for 250 engraved steel bottles with a volume break and client rate applied, accepted and turned into an order for 249 recipient addresses, available to the storefront over the API",
       caption: "How Nova Core fits. Illustrative example.",
@@ -3360,7 +3360,7 @@ const giftScaleGuide: BlogGuide = {
   metaDescription:
     "How corporate gifting companies scale: quantity tiers and client rates, customisation priced as separate lines, specs carried to fulfilment, seasonal stock planning, available-to-promise and multi-recipient shipping.",
   dek: "Past a few dozen clients, corporate gifting runs like a distribution operation. How to quote fast and consistently, keep custom details on the order, and ship to hundreds of addresses through the year-end peak.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Corporate gifting", "Quoting", "Order management"],
   keywords: [
@@ -3380,26 +3380,26 @@ const giftScaleGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${GIFT_SCALE_IMG}/one-order-five-hundred-addresses.webp`,
+      src: `${GIFT_SCALE_IMG}/one-order-five-hundred-addresses-usd.webp`,
       name: "One gift order is a small distribution run",
       alt: "From the outside a gift order looks like one box to one address; in practice order SO-1207 for 500 gift boxes carries branding per client, a quantity tier price, an 11 December arrival date and 500 recipients, fanning out to 500 individual shipments",
     },
     {
-      src: `${GIFT_SCALE_IMG}/where-gifting-operations-break.webp`,
+      src: `${GIFT_SCALE_IMG}/where-gifting-operations-break-usd.webp`,
       name: "Five places a growing gifting business strains",
-      alt: "Along the brief, quote, order, fulfil and deliver journey: a 60-hour quote against a 48-hour decision window, three clients priced ₹150 apart for the same box, a logo instruction left in an email reply, 500 recipients tracked in a spreadsheet, and a November–December spike",
+      alt: "Along the brief, quote, order, fulfil and deliver journey: a 60-hour quote against a 48-hour decision window, three clients priced $1.50 apart for the same box, a logo instruction left in an email reply, 500 recipients tracked in a spreadsheet, and a November–December spike",
       caption: "Where corporate gifting operations break. Illustrative example.",
     },
     {
-      src: `${GIFT_SCALE_IMG}/quantity-tiers-and-client-rates.webp`,
+      src: `${GIFT_SCALE_IMG}/quantity-tiers-and-client-rates-usd.webp`,
       name: "Tiers set in advance, client rates on top",
-      alt: "A gift box priced ₹1,400 for 50–249 units, ₹1,250 for 250–999 and ₹1,100 for 1,000+, with a 500-box order in the middle tier and a repeat client's 4% contract rate at ₹1,200; prices worked out by hand differ by ₹150 for the same box, while tier-table prices differ only by contract",
+      alt: "A gift box priced $14.00 for 50–249 units, $12.50 for 250–999 and $11.00 for 1,000+, with a 500-box order in the middle tier and a repeat client's 4% contract rate at $12.00; prices worked out by hand differ by $1.50 for the same box, while tier-table prices differ only by contract",
       caption: "Set bulk tiers in advance and layer client rates on top. Illustrative example.",
     },
     {
-      src: `${GIFT_SCALE_IMG}/price-customisation-separately.webp`,
+      src: `${GIFT_SCALE_IMG}/price-customisation-separately-usd.webp`,
       name: "Price the logo, packaging and card as their own lines",
-      alt: "A blended ₹1,380 per-unit quote that has to be re-derived by hand when the client drops the personalised card, beside an itemised quote of ₹1,250 base, ₹45 logo, ₹60 packaging and ₹25 card where switching off the card line updates the unit price to ₹1,355 and the total to ₹6,77,500",
+      alt: "A blended $13.80 per-unit quote that has to be re-derived by hand when the client drops the personalised card, beside an itemised quote of $12.50 base, $0.45 logo, $0.60 packaging and $0.25 card where switching off the card line updates the unit price to $13.55 and the total to $6,775",
       caption: "Separate base pricing from customisation costs. Illustrative example.",
     },
     {
@@ -3427,9 +3427,9 @@ const giftScaleGuide: BlogGuide = {
       caption: "Treat multi-recipient shipping as its own workflow. Illustrative example.",
     },
     {
-      src: `${GIFT_SCALE_IMG}/nova-core-quote-to-delivery.webp`,
+      src: `${GIFT_SCALE_IMG}/nova-core-quote-to-delivery-usd.webp`,
       name: "One system from quote to the last parcel",
-      alt: "A Nova Core CPQ quote for 500 gift boxes with the 250–999 tier and a 4% client contract rate, logo, packaging and card lines, 580 available to promise across Bengaluru and Delhi and a ₹6,65,000 total, carried to an order with ship-by date, logo, recipients, packaging, exceptions and 471 of 500 delivered",
+      alt: "A Nova Core CPQ quote for 500 gift boxes with the 250–999 tier and a 4% client contract rate, logo, packaging and card lines, 580 available to promise across Bengaluru and Delhi and a $6,650 total, carried to an order with ship-by date, logo, recipients, packaging, exceptions and 471 of 500 delivered",
       caption: "How Nova Core supports corporate gifting operations. Illustrative example.",
     },
   ],
@@ -3482,7 +3482,7 @@ const selfServiceGuide: BlogGuide = {
   metaDescription:
     "How industrial and fastener distributors add self-service ordering without losing relationships: which orders to move first, live account pricing and stock, a gradual rollout and where rep time goes.",
   dek: "Not every reorder needs a phone call. How to give repeat buyers a fast self-service path, with their own price and live stock, while keeping conversations for the orders that need them.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["Self-service ordering", "Industrial distribution", "Customer portal"],
   keywords: [
@@ -3525,15 +3525,15 @@ const selfServiceGuide: BlogGuide = {
       caption: "Step 1: identify good self-service candidates.",
     },
     {
-      src: `${SELFSERVE_IMG}/live-price-and-stock.webp`,
+      src: `${SELFSERVE_IMG}/live-price-and-stock-usd.webp`,
       name: "Show the buyer what they would have phoned to ask",
       alt: "A static March price list with an out-of-date price and 'call to confirm' stock, beside a portal view of a bearing showing the buyer's tier 2 price, volume breaks, live stock in Pune and Chennai, stock in transit, same-day shipping and a reorder button",
       caption: "Step 2: make pricing and availability visible. Illustrative example.",
     },
     {
-      src: `${SELFSERVE_IMG}/same-sku-different-prices.webp`,
+      src: `${SELFSERVE_IMG}/same-sku-different-prices-usd.webp`,
       name: "One product, a different price for each account",
-      alt: "The same bearing shown at ₹22.00 to a guest paying by card, ₹16.90 on Net 30 to a tier 2 account and ₹15.40 on Net 60 to an annual-contract account",
+      alt: "The same bearing shown at $22.00 to a guest paying by card, $16.90 on Net 30 to a tier 2 account and $15.40 on Net 60 to an annual-contract account",
       caption: "Step 3: preserve account-specific pricing and terms. Illustrative example.",
     },
     {
@@ -3549,7 +3549,7 @@ const selfServiceGuide: BlogGuide = {
       caption: "Step 5: keep the relationship for what needs it. Illustrative split.",
     },
     {
-      src: `${SELFSERVE_IMG}/nova-core-two-paths.webp`,
+      src: `${SELFSERVE_IMG}/nova-core-two-paths-usd.webp`,
       name: "Two ways to order, one platform behind them",
       alt: "A Nova Core self-service portal reorder at tier 2 price with live stock, and a custom kit negotiated through the AI Quote Engine and Digital Sales Room, both landing in one order management list tagged by channel",
       caption: "How Nova Core supports the transition. Illustrative example.",
@@ -3617,7 +3617,7 @@ const repeatPricingGuide: BlogGuide = {
   metaDescription:
     "Repeat-buyer pricing for fastener and MRO distributors: price what the relationship is worth, build tiers with volume breaks on top, scope standing agreements and stop margin drift.",
   dek: "Repeat business deserves a pricing policy, not a habit. How to build tiers, standing prices and reviews that reward real relationship value without letting prices drift.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Repeat-buyer pricing", "Fastener distribution", "Margin control"],
   keywords: [
@@ -3637,9 +3637,9 @@ const repeatPricingGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${REPEAT_IMG}/repeat-pricing-by-habit.webp`,
+      src: `${REPEAT_IMG}/repeat-pricing-by-habit-usd.webp`,
       name: "Repeat business deserves a pricing policy, not a habit",
-      alt: "Twelve monthly reorders of 200 Bearing 6205-2RS by one customer, handled by three reps, with the price charged sliding from the ₹16.42 Tier 2 price to ₹15.00 by December, ₹1.42 a unit below tier",
+      alt: "Twelve monthly reorders of 200 Bearing 6205-2RS by one customer, handled by three reps, with the price charged sliding from the $16.42 Tier 2 price to $15.00 by December, $1.42 a unit below tier",
     },
     {
       src: `${REPEAT_IMG}/what-repeat-is-worth.webp`,
@@ -3648,45 +3648,45 @@ const repeatPricingGuide: BlogGuide = {
       caption: "Separate what a repeat relationship is actually worth. Illustrative example.",
     },
     {
-      src: `${REPEAT_IMG}/tiers-from-criteria.webp`,
+      src: `${REPEAT_IMG}/tiers-from-criteria-usd.webp`,
       name: "Tiers move on numbers, not feelings",
       alt: "Standard, Tier 2 at 4% off and Tier 3 at 7% off defined by 12-month volume, orders a year, payment history and relationship length, with a review moving one customer up, one down and leaving one unchanged",
       caption: "Build repeat pricing as tiers. Illustrative criteria and discounts.",
     },
     {
-      src: `${REPEAT_IMG}/tier-and-volume-layers.webp`,
+      src: `${REPEAT_IMG}/tier-and-volume-layers-usd.webp`,
       name: "Tier sets the baseline. Volume breaks still apply on top.",
-      alt: "A tier-by-volume price grid for a bearing listed at ₹18.00, where two Tier 2 customers pay ₹16.42 at 100 to 499 units and ₹15.55 at 500 or more, the ₹0.87 gap coming from the volume break",
+      alt: "A tier-by-volume price grid for a bearing listed at $18.00, where two Tier 2 customers pay $16.42 at 100 to 499 units and $15.55 at 500 or more, the $0.87 gap coming from the volume break",
       caption: "Combine tier pricing with volume breaks. Illustrative example.",
     },
     {
-      src: `${REPEAT_IMG}/standing-agreement-scope.webp`,
+      src: `${REPEAT_IMG}/standing-agreement-scope-usd.webp`,
       name: "A standing price for the pattern, and only the pattern",
-      alt: "A standing agreement of ₹15.90 for 150 to 250 bearings a month covering twelve monthly orders of 200, while a different product and a one-off order of 900 fall outside it and are priced through tier and volume pricing",
+      alt: "A standing agreement of $15.90 for 150 to 250 bearings a month covering twelve monthly orders of 200, while a different product and a one-off order of 900 fall outside it and are priced through tier and volume pricing",
       caption: "Keep standing agreements scoped. Illustrative example.",
     },
     {
-      src: `${REPEAT_IMG}/standing-price-needs-review.webp`,
+      src: `${REPEAT_IMG}/standing-price-needs-review-usd.webp`,
       name: "A price locked a year ago can end up below cost",
-      alt: "A standing price fixed at ₹15.90 while landed cost rises from ₹13.20 to ₹16.08 over twelve months, margin falling from 17% to 8% at the six-month review and to minus 1% if never reviewed",
+      alt: "A standing price fixed at $15.90 while landed cost rises from $13.20 to $16.08 over twelve months, margin falling from 17% to 8% at the six-month review and to minus 1% if never reviewed",
       caption: "Build in a review for standing agreements. Illustrative cost trend.",
     },
     {
-      src: `${REPEAT_IMG}/exceptions-become-baseline.webp`,
+      src: `${REPEAT_IMG}/exceptions-become-baseline-usd.webp`,
       name: "One-time exceptions quietly become the price",
-      alt: "A Tier 2 price of ₹16.42 stepping down through a goodwill price, a matched price and an unapproved 'bit better' price to an effective ₹15.60 that nobody decided, below a ₹15.80 margin floor, beside guards: a floor, approval below tier and review of what is charged",
+      alt: "A Tier 2 price of $16.42 stepping down through a goodwill price, a matched price and an unapproved 'bit better' price to an effective $15.60 that nobody decided, below a $15.80 margin floor, beside guards: a floor, approval below tier and review of what is charged",
       caption: "Avoid the drift that erodes margin. Illustrative example.",
     },
     {
-      src: `${REPEAT_IMG}/annual-pricing-review.webp`,
+      src: `${REPEAT_IMG}/annual-pricing-review-usd.webp`,
       name: "Review tiers and real prices at least once a year",
       alt: "An annual review table comparing tier price with average price charged, 12-month volume and payments for five customers, with decisions to reset one to tier price, move one up, move one down and leave two unchanged",
       caption: "Renewing and reviewing repeat-buyer pricing. Illustrative review.",
     },
     {
-      src: `${REPEAT_IMG}/nova-core-repeat-pricing.webp`,
+      src: `${REPEAT_IMG}/nova-core-repeat-pricing-usd.webp`,
       name: "The right repeat price on every line, every time",
-      alt: "A Nova Core quote line resolving list price, Tier 2, a volume break and a standing agreement to ₹15.90 with a margin floor check, beside price history flagging one customer's drift",
+      alt: "A Nova Core quote line resolving list price, Tier 2, a volume break and a standing agreement to $15.90 with a margin floor check, beside price history flagging one customer's drift",
       caption: "How Nova Core supports repeat-buyer pricing. Illustrative example.",
     },
   ],
@@ -3739,7 +3739,7 @@ const turnaroundGuide: BlogGuide = {
   metaDescription:
     "Why quote turnaround time drives win rate in fastener and MRO distribution, how to measure it properly, what benchmark to set, where the time goes and what actually shortens it.",
   dek: "Buyers often order from the first credible quote. How to measure turnaround from request to inbox, set targets by complexity and remove the waits that make up most of the time.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "Quoting",
   tags: ["Quote turnaround", "Fastener distribution", "Sales metrics"],
   keywords: [
@@ -3759,9 +3759,9 @@ const turnaroundGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${TURNAROUND_IMG}/first-credible-quote-wins.webp`,
+      src: `${TURNAROUND_IMG}/first-credible-quote-wins-usd.webp`,
       name: "The first credible quote usually wins",
-      alt: "One RFQ for 2,000 M12 hex bolts sent to three suppliers: Supplier A quotes ₹6.85 in 2.5 hours and gets the order at 14:20, while a ₹6.78 quote at 16:52 and a ₹6.62 quote three days later both arrive after the PO",
+      alt: "One RFQ for 2,000 M12 hex bolts sent to three suppliers: Supplier A quotes $6.85 in 2.5 hours and gets the order at 14:20, while a $6.78 quote at 16:52 and a $6.62 quote three days later both arrive after the PO",
     },
     {
       src: `${TURNAROUND_IMG}/win-rate-by-turnaround.webp`,
@@ -3806,7 +3806,7 @@ const turnaroundGuide: BlogGuide = {
       caption: "Measure and review it regularly. Illustrative trend.",
     },
     {
-      src: `${TURNAROUND_IMG}/nova-core-quote-in-seconds.webp`,
+      src: `${TURNAROUND_IMG}/nova-core-quote-in-seconds-usd.webp`,
       name: "A complete quote while the buyer is still deciding",
       alt: "A Nova Core AI Quote Engine quote for bolts, nuts and washers with tier, volume and contract prices resolved per line, stock checked across two warehouses and the margin floor passed with no approval needed",
       caption: "How Nova Core helps. Illustrative example.",
@@ -3861,7 +3861,7 @@ const volumeDiscountGuide: BlogGuide = {
   metaDescription:
     "A six-step guide for fastener and MRO distributors: set the margin floor, model real cost-to-serve savings, place break points on real order sizes, define tier stacking, add negotiation guardrails and review against costs.",
   dek: "A discount that looks reasonable on a price sheet can still lose money. How to size volume breaks against real costs and keep them intact through negotiations.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Volume discounts", "Margin floor", "Fastener distribution"],
   keywords: [
@@ -3881,20 +3881,20 @@ const volumeDiscountGuide: BlogGuide = {
   timeRequired: "PT8M",
   images: [
     {
-      src: `${VOLDISC_IMG}/round-number-discount.webp`,
+      src: `${VOLDISC_IMG}/round-number-discount-usd.webp`,
       name: "A discount that sounds right can still lose money",
-      alt: "A price sheet offering 10% off 1,000 or more bolts at ₹9.00, below the ₹9.15 margin floor price for a 1,000-unit order that costs ₹8.05 a bolt to serve, giving a 10.6% margin against a 12% floor",
+      alt: "A price sheet offering 10% off 1,000 or more bolts at $9.00, below the $9.15 margin floor price for a 1,000-unit order that costs $8.05 a bolt to serve, giving a 10.6% margin against a 12% floor",
     },
     {
-      src: `${VOLDISC_IMG}/volume-saves-some-costs.webp`,
+      src: `${VOLDISC_IMG}/volume-saves-some-costs-usd.webp`,
       name: "Volume cuts some costs, not all of them",
-      alt: "Cost to serve per bolt falling from ₹8.65 on a 250-unit order to ₹8.05 on a 1,000-unit order as freight and fixed order costs shrink while base cost stays at ₹7.50, a ₹0.60 saving against a ₹1.00 discount",
+      alt: "Cost to serve per bolt falling from $8.65 on a 250-unit order to $8.05 on a 1,000-unit order as freight and fixed order costs shrink while base cost stays at $7.50, a $0.60 saving against a $1.00 discount",
       caption: "The mistake most volume discount structures make. Illustrative example.",
     },
     {
-      src: `${VOLDISC_IMG}/margin-floor-build-up.webp`,
+      src: `${VOLDISC_IMG}/margin-floor-build-up-usd.webp`,
       name: "Build the floor first. Then set the breaks.",
-      alt: "A floor price of ₹9.15 built from ₹7.50 base cost, ₹0.40 freight and handling, ₹0.15 fixed order costs and ₹1.10 minimum margin, beside minimum margins set by product category",
+      alt: "A floor price of $9.15 built from $7.50 base cost, $0.40 freight and handling, $0.15 fixed order costs and $1.10 minimum margin, beside minimum margins set by product category",
       caption: "Step 1: Know your true margin floor. Illustrative costs.",
     },
     {
@@ -3910,21 +3910,21 @@ const volumeDiscountGuide: BlogGuide = {
       caption: "Step 3: Set break points around real order-size patterns. Illustrative order history.",
     },
     {
-      src: `${VOLDISC_IMG}/tier-and-volume-rule.webp`,
+      src: `${VOLDISC_IMG}/tier-and-volume-rule-usd.webp`,
       name: "Write the stacking rule down before a rep improvises it",
-      alt: "A Preferred-tier customer ordering 1,000 bolts priced three ways: stacking both discounts gives ₹9.02 below the floor, better of the two gives ₹9.40, and a combined ceiling stops at the ₹9.15 floor",
+      alt: "A Preferred-tier customer ordering 1,000 bolts priced three ways: stacking both discounts gives $9.02 below the floor, better of the two gives $9.40, and a combined ceiling stops at the $9.15 floor",
       caption: "Step 4: Decide how volume breaks interact with customer tiers. Illustrative example.",
     },
     {
-      src: `${VOLDISC_IMG}/negotiation-guardrail.webp`,
+      src: `${VOLDISC_IMG}/negotiation-guardrail-usd.webp`,
       name: "Below the floor, the quote waits for approval",
-      alt: "A buyer's request for 12% off, ₹8.80 against a ₹9.15 floor, routed to the sales manager for approval, beside exception requests by break point showing 11 of 14 granted at the 1,000+ break",
+      alt: "A buyer's request for 12% off, $8.80 against a $9.15 floor, routed to the sales manager for approval, beside exception requests by break point showing 11 of 14 granted at the 1,000+ break",
       caption: "Step 5: Build in negotiation guardrails. Illustrative example.",
     },
     {
-      src: `${VOLDISC_IMG}/review-against-cost-data.webp`,
+      src: `${VOLDISC_IMG}/review-against-cost-data-usd.webp`,
       name: "A break set once slips under the floor",
-      alt: "A ₹9.40 break price held for three years while cost to serve rises from ₹8.05 to ₹8.55 and the floor price from ₹9.15 to ₹9.72, margin falling from 14.4% to 9.0%",
+      alt: "A $9.40 break price held for three years while cost to serve rises from $8.05 to $8.55 and the floor price from $9.15 to $9.72, margin falling from 14.4% to 9.0%",
       caption: "Step 6: Revisit the structure against real cost data. Illustrative cost trend.",
     },
     {
@@ -3934,9 +3934,9 @@ const volumeDiscountGuide: BlogGuide = {
       caption: "Where this breaks down without a system. Illustrative quarter.",
     },
     {
-      src: `${VOLDISC_IMG}/nova-core-floor-on-every-line.webp`,
+      src: `${VOLDISC_IMG}/nova-core-floor-on-every-line-usd.webp`,
       name: "The floor follows every quote line",
-      alt: "A Nova Core quote line applying a 6% volume break under a better-of tier rule, with a negotiated ₹8.80 request below the ₹9.15 floor routed for approval, beside a Digital Sales Room conversation holding ₹9.40",
+      alt: "A Nova Core quote line applying a 6% volume break under a better-of tier rule, with a negotiated $8.80 request below the $9.15 floor routed for approval, beside a Digital Sales Room conversation holding $9.40",
       caption: "How Nova Core handles this. Illustrative example.",
     },
   ],
@@ -4004,7 +4004,7 @@ const manualMarginGuide: BlogGuide = {
   metaDescription:
     "Where manual quoting leaks margin for fastener and MRO distributors, a five-question self-audit, why generic tools struggle, and what a governed quoting process looks like.",
   dek: "Manual quoting doesn't fail loudly. How stale prices, inconsistent discounts and an invisible floor drain margin, and how a governed quoting process stops it.",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Margin protection", "Fastener distribution", "Quoting"],
   keywords: [
@@ -4029,9 +4029,9 @@ const manualMarginGuide: BlogGuide = {
       alt: "A quarter's gross margin falling from an intended 22.0% to 18.0% through stale list prices, inconsistent discounting and deals below the floor, beside quotes lost to faster competitors",
     },
     {
-      src: `${MANUAL_MARGIN_IMG}/two-reps-two-prices.webp`,
+      src: `${MANUAL_MARGIN_IMG}/two-reps-two-prices-usd.webp`,
       name: "Same customer, same bolt, same month, two prices",
-      alt: "Against a current Tier 2 price of ₹5.60 and a ₹5.34 floor, one rep quotes ₹5.40 from last quarter's price sheet and another quotes ₹5.05 after an unrecorded 10% discount, a 6.9% margin below the 12% floor",
+      alt: "Against a current Tier 2 price of $5.60 and a $5.34 floor, one rep quotes $5.40 from last quarter's price sheet and another quotes $5.05 after an unrecorded 10% discount, a 6.9% margin below the 12% floor",
       caption: "Where the margin actually leaks. Illustrative example.",
     },
     {
@@ -4047,7 +4047,7 @@ const manualMarginGuide: BlogGuide = {
       caption: "A quick self-audit. Illustrative audit.",
     },
     {
-      src: `${MANUAL_MARGIN_IMG}/line-level-pricing.webp`,
+      src: `${MANUAL_MARGIN_IMG}/line-level-pricing-usd.webp`,
       name: "One blanket discount can't price a fastener order",
       alt: "Three lines on one order priced by a generic 8% blanket discount, which goes below the floor on one line, gives away margin on another and ignores a contract rate, compared with prices resolved per line",
       caption: "Why fastener distribution is a hard case for generic tools. Illustrative example.",
@@ -4059,19 +4059,19 @@ const manualMarginGuide: BlogGuide = {
       caption: "What handling complexity well requires. Illustrative catalogue and timings.",
     },
     {
-      src: `${MANUAL_MARGIN_IMG}/governed-quote-flow.webp`,
+      src: `${MANUAL_MARGIN_IMG}/governed-quote-flow-usd.webp`,
       name: "From a manual task to a governed process",
       alt: "A governed quoting flow from one price book through automatic pricing rules and a system-enforced floor to a sent quote and a saved record, contrasted with spreadsheets, recalculation and floors found after shipping",
       caption: "What a structured quoting process looks like. Illustrative example.",
     },
     {
-      src: `${MANUAL_MARGIN_IMG}/quote-price-history.webp`,
+      src: `${MANUAL_MARGIN_IMG}/quote-price-history-usd.webp`,
       name: "Price questions answered in seconds",
-      alt: "Six months of prices quoted to one customer for a bolt, each with its reason and who set it, letting a rep explain a ₹0.15 increase from a zinc surcharge within seconds",
+      alt: "Six months of prices quoted to one customer for a bolt, each with its reason and who set it, letting a rep explain a $0.15 increase from a zinc surcharge within seconds",
       caption: "A record of what was actually quoted. Illustrative example.",
     },
     {
-      src: `${MANUAL_MARGIN_IMG}/nova-core-governed-quoting.webp`,
+      src: `${MANUAL_MARGIN_IMG}/nova-core-governed-quoting-usd.webp`,
       name: "Governed pricing on every quote, from one platform",
       alt: "A Nova Core AI Quote Engine quote with tier, volume-break and contract lines all above the floor, beside Buyience product benchmarks of 80 to 90% faster quoting and 95%+ pricing accuracy and modules for inventory, portal, net terms and the Digital Sales Room",
       caption: "What Buyience does for fastener and MRO distributors. Illustrative quote.",
@@ -4125,7 +4125,7 @@ const quoteToOrderGuide: BlogGuide = {
   metaDescription:
     "What manual quote-to-order work really costs distributors, why the chain of handoffs resists manual fixes, and what end-to-end automation from inbox to ERP looks like.",
   dek: "Where the quote-to-order gap drains hours, margin and deals, why it's hard to fix by hand, and how to automate it from inbound request to booked order.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Order Management",
   tags: ["Quote-to-order", "Order automation", "Distribution"],
   keywords: [
@@ -4186,7 +4186,7 @@ const quoteToOrderGuide: BlogGuide = {
       caption: "End-to-end automation. Benchmarks as quoted in the article.",
     },
     {
-      src: `${Q2O_IMG}/one-line-from-request-to-delivery.webp`,
+      src: `${Q2O_IMG}/one-line-from-request-to-delivery-usd.webp`,
       name: "One line from request to delivery",
       alt: "A metro map of Buyience: AI Quote Engine with win probability and a margin floor, Digital Sales Room negotiation, order booked without re-keying, orders and inventory, a 24/7 storefront branch and automated follow-ups",
       caption: "Buyience for distributors. Illustrative example.",
@@ -4246,7 +4246,7 @@ const manufacturers2026Guide: BlogGuide = {
   metaDescription:
     "How B2B buying moved online, what manufacturer buyers now expect from a supplier's portal, why quoting by email loses deals, and what a modern B2B ecommerce platform does.",
   dek: "Buyers now research, shortlist and order online. What they expect from manufacturers, where the old setup fails, and how to close the gap in weeks.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Platforms",
   tags: ["B2B ecommerce", "Manufacturers", "Self-service"],
   keywords: [
@@ -4266,7 +4266,7 @@ const manufacturers2026Guide: BlogGuide = {
   timeRequired: "PT11M",
   images: [
     {
-      src: `${MFG2026_IMG}/the-quiet-switch.webp`,
+      src: `${MFG2026_IMG}/the-quiet-switch-usd.webp`,
       name: "Buyers don't complain. They switch.",
       alt: "Buyers walking from a closed sales desk that says call us for pricing to a competitor's 24/7 portal showing their price, stock and a reorder button, with 44% of buyers willing to switch over a poor digital experience",
     },
@@ -4295,7 +4295,7 @@ const manufacturers2026Guide: BlogGuide = {
       caption: "They want to buy big without talking to you. Research figures as quoted in the article.",
     },
     {
-      src: `${MFG2026_IMG}/their-price-their-stock-their-terms.webp`,
+      src: `${MFG2026_IMG}/their-price-their-stock-their-terms-usd.webp`,
       name: "Their price, their stock, their terms, without asking",
       alt: "A logged-in buyer's product page showing their contract and volume prices, 340 in stock at a named warehouse, Net 30 terms, one-click reorder, order history, invoices and delivery tracking",
       caption: "What buyers expect when they log in. Illustrative example.",
@@ -4307,7 +4307,7 @@ const manufacturers2026Guide: BlogGuide = {
       caption: "Why the old setup fails. Illustrative example.",
     },
     {
-      src: `${MFG2026_IMG}/ai-builds-the-shortlist.webp`,
+      src: `${MFG2026_IMG}/ai-builds-the-shortlist-usd.webp`,
       name: "The buyer asks an AI. Can it find your prices?",
       alt: "An AI assistant comparing three suppliers that publish prices and stock while skipping one with no public pricing, beside 89% of buyers using generative AI for research, 95% considering AI in the purchase and 62% pushed to pick AI solutions",
       caption: "AI is part of the buying decision. Research figures as quoted in the article.",
@@ -4374,7 +4374,7 @@ const aiQuoteRealityGuide: BlogGuide = {
   metaDescription:
     "Which AI quoting capabilities are production-ready, why data quality matters more than the model, the three maturity levels, and what to ask vendors before you buy.",
   dek: "Document parsing is real; price optimisation is mostly aspirational. Why the data layer decides whether AI quotes are right, and how to evaluate vendors.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "AI Quoting",
   tags: ["AI quoting", "Data quality", "Buying guide"],
   keywords: [
@@ -4394,7 +4394,7 @@ const aiQuoteRealityGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${AIQ_REAL_IMG}/quote-on-a-cracked-foundation.webp`,
+      src: `${AIQ_REAL_IMG}/quote-on-a-cracked-foundation-usd.webp`,
       name: "Smart AI on messy data is confidently wrong",
       alt: "A polished AI-generated quote ready in 4 seconds with 96% confidence, showing an old price, an out-of-stock line and outdated payment terms, resting on a cracked, sinking stone foundation whose four stones are a price sheet updated yesterday, an ERP sync not run yet, terms renegotiated in an email and hours-old stock",
     },
@@ -4417,7 +4417,7 @@ const aiQuoteRealityGuide: BlogGuide = {
       caption: "The data problem nobody wants to talk about. Illustrative example.",
     },
     {
-      src: `${AIQ_REAL_IMG}/quoting-from-a-stale-snapshot.webp`,
+      src: `${AIQ_REAL_IMG}/quoting-from-a-stale-snapshot-usd.webp`,
       name: "The AI quoted at 10:15 from a picture taken at 2:00",
       alt: "A timeline where terms change last week and the price sheet changes yesterday, but the 02:00 nightly sync still holds the old price and terms, so the 10:15 AI quote uses a stale snapshot that is wrong at fulfilment",
       caption: "Why fast isn't the same as right. Illustrative example.",
@@ -4429,7 +4429,7 @@ const aiQuoteRealityGuide: BlogGuide = {
       caption: "The three levels of AI quoting maturity. Illustrative example.",
     },
     {
-      src: `${AIQ_REAL_IMG}/explain-this-price.webp`,
+      src: `${AIQ_REAL_IMG}/explain-this-price-usd.webp`,
       name: "Ask the vendor to explain one price, line by line",
       alt: "Five evaluation questions beside a quote line whose decision path shows the list price source, contract tier, margin against floor, live stock and a rule to flag missing contract rates instead of falling back to list price",
       caption: "What to evaluate when buying AI quoting. Illustrative example.",
@@ -4496,7 +4496,7 @@ const composableDecisionGuide: BlogGuide = {
   metaDescription:
     "Why B2B composability has to reach the workflow layer, where composable stacks break down for quoting, pricing and approvals, and a framework for choosing one.",
   dek: "Composing services is the easy part. In B2B, the quote still moves between them by hand unless the workflow itself is composed.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Platforms",
   tags: ["Composable commerce", "MACH", "Decision guide"],
   keywords: [
@@ -4516,7 +4516,7 @@ const composableDecisionGuide: BlogGuide = {
   timeRequired: "PT12M",
   images: [
     {
-      src: `${COMPOSABLE_DG_IMG}/rep-walking-between-services.webp`,
+      src: `${COMPOSABLE_DG_IMG}/rep-walking-between-services-usd.webp`,
       name: "Modular services, a rep running between them",
       alt: "Five modular service blocks, pricing, catalog, inventory, approvals and terms, each with a working API, joined only by dotted lines to a road, where a sales rep walks from stop to stop carrying a quote that is still being assembled by hand",
     },
@@ -4533,13 +4533,13 @@ const composableDecisionGuide: BlogGuide = {
       caption: "Infrastructure, services and workflows. Illustrative example.",
     },
     {
-      src: `${COMPOSABLE_DG_IMG}/a-price-without-context.webp`,
+      src: `${COMPOSABLE_DG_IMG}/a-price-without-context-usd.webp`,
       name: "The pricing service doesn't know who's asking",
       alt: "A vending machine labelled pricing service dispensing a list-price ticket while a rep asks about this customer, surrounded by sticky notes for the contract tier, stock in two warehouses, the margin floor and agreed payment terms",
       caption: "Pricing that's composable but not contextual. Illustrative example.",
     },
     {
-      src: `${COMPOSABLE_DG_IMG}/approval-without-the-reasons.webp`,
+      src: `${COMPOSABLE_DG_IMG}/approval-without-the-reasons-usd.webp`,
       name: "The approver gets the quote, not the reasons",
       alt: "A phone approval request for a quote at 18% off with unanswered questions about the reason, stock, margin and customer history, beside a chat thread where finance and the rep take two days to gather that context",
       caption: "Approvals that are composable but not connected. Illustrative example.",
@@ -4624,7 +4624,7 @@ const ucpReadinessGuide: BlogGuide = {
   metaDescription:
     "What Google and Shopify's Universal Commerce Protocol asks of a B2B backend: API pricing, real-time available-to-promise stock, quoting as a workflow and structured product data.",
   dek: "UCP gives AI agents a shared way to discover, price, quote and order. Most B2B backends can't yet answer what those agents ask.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Agentic Commerce",
   tags: ["Agentic commerce", "UCP", "Platform readiness"],
   keywords: [
@@ -4661,13 +4661,13 @@ const ucpReadinessGuide: BlogGuide = {
       caption: "The readiness gap. Illustrative example.",
     },
     {
-      src: `${UCP_READY_IMG}/one-query-four-systems.webp`,
+      src: `${UCP_READY_IMG}/one-query-four-systems-usd.webp`,
       name: "One agent query hits four systems at once",
       alt: "A JSON agent request for customer, SKU, quantity, delivery address, date and specification, with coloured lines to pricing, inventory, the quote workflow and product data, each returning its answer",
       caption: "What UCP requires from a B2B stack. Illustrative example.",
     },
     {
-      src: `${UCP_READY_IMG}/agents-dont-read-pdfs.webp`,
+      src: `${UCP_READY_IMG}/agents-dont-read-pdfs-usd.webp`,
       name: "Agents don't read PDFs",
       alt: "A PDF quotation attached to an email rejected by an AI agent, which instead reads a live quote object with id, version, line, terms, an auto-approve rule and states from requested to ordered",
       caption: "Quoting must be a workflow, not a document. Illustrative example.",
@@ -4753,7 +4753,7 @@ const erpIntegrationsFailGuide: BlogGuide = {
   metaDescription:
     "B2B ERP integrations fail on scope, not tools: ERP overloaded with real-time requests, split pricing ownership and point-to-point wiring. How to fix it with architecture first.",
   dek: "Integration isn't the problem. Scope is. Give every system one job before you connect anything.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Integrations",
   tags: ["ERP integration", "Architecture", "Workflows"],
   keywords: [
@@ -4784,9 +4784,9 @@ const erpIntegrationsFailGuide: BlogGuide = {
       caption: "Why ERP integrations are so critical. Illustrative example.",
     },
     {
-      src: `${ERP_FAIL_IMG}/a-price-with-three-owners.webp`,
+      src: `${ERP_FAIL_IMG}/a-price-with-three-owners-usd.webp`,
       name: "Pricing split three ways has no owner",
-      alt: "Three price tags for the same M8 hex bolt for Delta Fab: ERP says ₹1,240, ecommerce says ₹1,190 and the spreadsheet says ₹1,265",
+      alt: "Three price tags for the same M8 hex bolt for Delta Fab: ERP says $12.40, ecommerce says $11.90 and the spreadsheet says $12.65",
       caption: "No clear ownership of logic. Illustrative example.",
     },
     {
@@ -4868,7 +4868,7 @@ const headlessCostGuide: BlogGuide = {
   metaDescription:
     "Headless commerce costs B2B teams far more than the build: integrations, custom pricing and approval logic, developer time, maintenance and latency. When it pays off and how to plan for it.",
   dek: "Headless shifts complexity, it doesn't remove it. Here's what B2B teams end up paying for, and the layer that keeps the cost in check.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Platforms",
   tags: ["Headless commerce", "Architecture", "Total cost"],
   keywords: [
@@ -4905,7 +4905,7 @@ const headlessCostGuide: BlogGuide = {
       caption: "The missing workflow layer. Illustrative example.",
     },
     {
-      src: `${HEADLESS_COST_IMG}/a-pricing-tweak-waits-for-a-sprint.webp`,
+      src: `${HEADLESS_COST_IMG}/a-pricing-tweak-waits-for-a-sprint-usd.webp`,
       name: "Even a pricing tweak waits for a sprint",
       alt: "A sprint board where a ticket to change the tier B discount from 8% to 10% sits in development waiting for a developer, about three sprints for one number",
       caption: "Hidden cost: developer dependency. Illustrative example.",
@@ -5100,7 +5100,7 @@ const reorderBrokenGuide: BlogGuide = {
   metaDescription:
     "Most B2B orders are repeat orders, yet buyers still search, rebuild carts and re-enter SKUs. What a real B2B reorder portal needs and what broken reordering quietly costs you.",
   dek: "B2B buyers already know what they need. Reordering should be a straight line, not another round of browsing.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Order Management",
   tags: ["Reordering", "Self-service", "Order management"],
   keywords: [
@@ -5143,9 +5143,9 @@ const reorderBrokenGuide: BlogGuide = {
       caption: "Reordering is a system, not a feature. Illustrative example.",
     },
     {
-      src: `${REORDER_BROKEN_IMG}/buyers-order-less.webp`,
+      src: `${REORDER_BROKEN_IMG}/buyers-order-less-usd.webp`,
       name: "Buyers don't complain. They just order less.",
-      alt: "Crates on a conveyor shrinking month by month from ₹4.2L in January to ₹1.6L in May, heading towards an open door marked competitor",
+      alt: "Crates on a conveyor shrinking month by month from $4.2K in January to $1.6K in May, heading towards an open door marked competitor",
       caption: "The hidden cost of broken reordering. Illustrative example.",
     },
     {
@@ -5155,9 +5155,9 @@ const reorderBrokenGuide: BlogGuide = {
       caption: "What changes when reordering works. Illustrative example.",
     },
     {
-      src: `${REORDER_BROKEN_IMG}/the-price-that-moved.webp`,
+      src: `${REORDER_BROKEN_IMG}/the-price-that-moved-usd.webp`,
       name: "One changed price and buyers check every line",
-      alt: "A reorder screen for PO 4417 where a magnifier highlights cable ties at ₹1,310 today against ₹1,180 last time, and the buyer wonders why and decides to check every line",
+      alt: "A reorder screen for PO 4417 where a magnifier highlights cable ties at $13.10 today against $11.80 last time, and the buyer wonders why and decides to check every line",
       caption: "Reordering and pricing are connected. Illustrative example.",
     },
     {
@@ -5216,7 +5216,7 @@ const customerPricingScaleGuide: BlogGuide = {
   metaDescription:
     "Customer-specific B2B pricing breaks when it lives in spreadsheets, sales overrides, plugins and ERP. How a central pricing engine keeps contract, tier and volume prices consistent everywhere.",
   dek: "Pricing doesn't break because it's complex. It breaks because it lives in four places. Put every rule in one engine.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Pricing & Margin",
   tags: ["Customer pricing", "Pricing engine", "Margin"],
   keywords: [
@@ -5236,36 +5236,36 @@ const customerPricingScaleGuide: BlogGuide = {
   timeRequired: "PT6M",
   images: [
     {
-      src: `${CSP_SCALE_IMG}/one-buyer-four-prices.webp`,
+      src: `${CSP_SCALE_IMG}/one-buyer-four-prices-usd.webp`,
       name: "Ask four places, get four prices",
-      alt: "A buyer asks for the price of 500 M8 hex bolts and gets four answers: ₹1,240 from the ERP server, ₹1,265 from spreadsheet v7, ₹1,150 from the sales rep's last email and ₹1,190 from the storefront",
+      alt: "A buyer asks for the price of 500 M8 hex bolts and gets four answers: $12.40 from the ERP server, $12.65 from spreadsheet v7, $11.50 from the sales rep's last email and $11.90 from the storefront",
     },
     {
-      src: `${CSP_SCALE_IMG}/four-versions-on-the-line.webp`,
+      src: `${CSP_SCALE_IMG}/four-versions-on-the-line-usd.webp`,
       name: "Same customer, same bolt, four versions",
-      alt: "Four price tags pegged on a washing line: ERP base price ₹1,240 set in January, rep override ₹1,150 agreed by email, storefront still showing ₹1,240 and a finance audit finding −₹90 per unit six weeks later",
+      alt: "Four price tags pegged on a washing line: ERP base price $12.40 set in January, rep override $11.50 agreed by email, storefront still showing $12.40 and a finance audit finding −$0.90 per unit six weeks later",
       caption: "Why customer-specific pricing gets out of control. Illustrative example.",
     },
     {
-      src: `${CSP_SCALE_IMG}/the-price-machine.webp`,
+      src: `${CSP_SCALE_IMG}/the-price-machine-usd.webp`,
       name: "Pricing isn't a label. It's a calculation.",
-      alt: "Customer Delta Fab, volume 500 units, contract C-114 tier B and product M8 hex bolt drop into the hopper of a pricing engine whose gears print a ticket for ₹1,182",
+      alt: "Customer Delta Fab, volume 500 units, contract C-114 tier B and product M8 hex bolt drop into the hopper of a pricing engine whose gears print a ticket for $11.82",
       caption: "Pricing is not a display problem. Illustrative example.",
     },
     {
-      src: `${CSP_SCALE_IMG}/one-price-broadcast-everywhere.webp`,
+      src: `${CSP_SCALE_IMG}/one-price-broadcast-everywhere-usd.webp`,
       name: "One price, sent to every channel",
-      alt: "A pricing engine broadcast tower sending the same ₹1,182 price to a storefront laptop, a sales quote, an API response and a mobile app",
+      alt: "A pricing engine broadcast tower sending the same $11.82 price to a storefront laptop, a sales quote, an API response and a mobile app",
       caption: "What scalable B2B pricing requires. Illustrative example.",
     },
     {
-      src: `${CSP_SCALE_IMG}/sticky-notes-to-rules.webp`,
+      src: `${CSP_SCALE_IMG}/sticky-notes-to-rules-usd.webp`,
       name: "From sticky-note pricing to rules you can audit",
-      alt: "A fridge covered in sticky notes of pricing overrides such as Delta Fab −8% ask Ravi and never below ₹1,100, next to a clean list of pricing rules for Delta Fab with tier, quantity, contract and margin floor rules and a change history",
+      alt: "A fridge covered in sticky notes of pricing overrides such as Delta Fab −8% ask Ravi and never below $11.00, next to a clean list of pricing rules for Delta Fab with tier, quantity, contract and margin floor rules and a change history",
       caption: "Before and after a pricing engine. Illustrative example.",
     },
     {
-      src: `${CSP_SCALE_IMG}/price-list-to-live-board.webp`,
+      src: `${CSP_SCALE_IMG}/price-list-to-live-board-usd.webp`,
       name: "From a printed price list to live prices per customer",
       alt: "A dog-eared printed price list labelled 2024 v7 FINAL (2) beside a live split-flap board showing a different M8 hex bolt price for Delta Fab, Kiran Tools, Apex Infra and Nova Pumps",
       caption: "From static pricing to dynamic systems. Illustrative example.",
@@ -5319,7 +5319,7 @@ const manualApprovalsGuide: BlogGuide = {
   metaDescription:
     "Manual quote approvals cost B2B teams momentum, margin, manager time and post-close corrections. Measure the drag and see how automated approval keeps control without the wait.",
   dek: "Approval delays are a workflow problem, not a discipline problem. Guardrails beat gatekeepers.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Quoting",
   tags: ["Quote approvals", "Discount control", "Sales operations"],
   keywords: [
@@ -5344,9 +5344,9 @@ const manualApprovalsGuide: BlogGuide = {
       alt: "A manager at a desk beside a tall stack of 47 quotes waiting for approval, while a rep asks for approval of Delta Fab at 12% and a buyer asks for an update on their quote",
     },
     {
-      src: `${MANUAL_APPROVALS_IMG}/the-approval-drag-index.webp`,
+      src: `${MANUAL_APPROVALS_IMG}/the-approval-drag-index-usd.webp`,
       name: "Every deal drags three weights behind it",
-      alt: "A boat labelled deal ₹8.4L dragging a chain of three weights along the seabed: 2.9 days average wait for approval, 78% of quotes sent for review and 23% sent back at least once",
+      alt: "A boat labelled deal $8.4K dragging a chain of three weights along the seabed: 2.9 days average wait for approval, 78% of quotes sent for review and 23% sent back at least once",
       caption: "The Approval Drag Index. Example from a 42-rep distribution team.",
     },
     {
@@ -5435,7 +5435,7 @@ const manualQuotingGuide: BlogGuide = {
   metaDescription:
     "Manual B2B quoting loses deals after “Create quote”: price checks, approvals and ERP checks. Why faster templates don't help and the four workflow layers that do.",
   dek: "Manual quoting isn't slow to create quotes. It's slow to decide them, and that's where deals leak.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Quoting",
   tags: ["Quoting", "Approvals", "Sales operations"],
   keywords: [
@@ -5460,9 +5460,9 @@ const manualQuotingGuide: BlogGuide = {
       alt: "A rope bridge between a rep holding a finished quote and a buyer asking for one, with the middle planks missing over a chasm labelled price check, approval, ERP check and revision",
     },
     {
-      src: `${MANUAL_QUOTING_IMG}/logged-as-competitive-loss.webp`,
+      src: `${MANUAL_QUOTING_IMG}/logged-as-competitive-loss-usd.webp`,
       name: "Logged as a competitive loss. Really a quoting failure.",
-      alt: "An open case file: the CRM page shows Delta Fab ₹6.2L closed lost with reason competitive loss and a LOST stamp, while handwritten notes show the quote waited on a travelling approver until a competitor quoted in 48 hours",
+      alt: "An open case file: the CRM page shows Delta Fab $6.2K closed lost with reason competitive loss and a LOST stamp, while handwritten notes show the quote waited on a travelling approver until a competitor quoted in 48 hours",
       caption: "The hidden cost: deal leakage. Illustrative example.",
     },
     {
@@ -5538,7 +5538,7 @@ const machModernGuide: BlogGuide = {
   metaDescription:
     "Why monolithic platforms can't keep up with B2B pricing, ERP sync and new channels, what microservices, API-first, cloud-native and headless solve, and where Buyience fits.",
   dek: "Modern B2B commerce outgrew the monolith. MACH lets pricing, integrations and channels change on their own.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Technology",
   tags: ["MACH architecture", "Headless commerce", "B2B platforms"],
   keywords: [
@@ -5563,21 +5563,21 @@ const machModernGuide: BlogGuide = {
       alt: "A tall stone monolith carved with storefront, pricing logic, orders, approvals, ERP integration and catalog, cracking where a developer drills in a mobile channel while a manager asks for contract pricing and the next release is Q3",
     },
     {
-      src: `${MACH_MODERN_IMG}/a-shelf-of-four-tools.webp`,
+      src: `${MACH_MODERN_IMG}/a-shelf-of-four-tools-usd.webp`,
       name: "Four tools, each solving a real B2B problem",
       alt: "A shelf holding a chest of separate drawers for pricing, orders, inventory and customers, a chalkboard of API calls, a balloon that can grow, and a tablet and phone showing the same price, labelled microservices, API-first, cloud-native and headless",
       caption: "What MACH really means. Illustrative example.",
     },
     {
-      src: `${MACH_MODERN_IMG}/a-translator-for-the-erp.webp`,
+      src: `${MACH_MODERN_IMG}/a-translator-for-the-erp-usd.webp`,
       name: "Give the ERP its own translator",
-      alt: "An interpreter wearing headphones stands between the ERP, which speaks in codes like MATNR and NETPR, and commerce, which speaks in M8 hex bolt, Delta Fab and ₹1,182, labelled ERP adapter service, one job: translate both ways",
+      alt: "An interpreter wearing headphones stands between the ERP, which speaks in codes like MATNR and NETPR, and commerce, which speaks in M8 hex bolt, Delta Fab and $11.82, labelled ERP adapter service, one job: translate both ways",
       caption: "Complex ERP integration. Illustrative example.",
     },
     {
-      src: `${MACH_MODERN_IMG}/one-projector-many-screens.webp`,
+      src: `${MACH_MODERN_IMG}/one-projector-many-screens-usd.webp`,
       name: "One commerce layer, every screen your buyers use",
-      alt: "A projector labelled commerce layer beams the same ₹1,182 price onto four screens: self-service portal, sales quoting app, procurement system and distributor storefront",
+      alt: "A projector labelled commerce layer beams the same $11.82 price onto four screens: self-service portal, sales quoting app, procurement system and distributor storefront",
       caption: "Multi-channel buyer experiences. Illustrative example.",
     },
     {
@@ -5587,7 +5587,7 @@ const machModernGuide: BlogGuide = {
       caption: "Why monolithic platforms struggle. Illustrative example.",
     },
     {
-      src: `${MACH_MODERN_IMG}/commerce-inside-their-system.webp`,
+      src: `${MACH_MODERN_IMG}/commerce-inside-their-system-usd.webp`,
       name: "Your catalog lives inside the buyer's system",
       alt: "A buyer's purchasing portal with a new requisition where one supplier is a stale PDF, one needs an email, and your live catalog with prices and add to requisition buttons is embedded directly",
       caption: "Headless as the B2B experience layer. Illustrative example.",
@@ -5870,7 +5870,7 @@ const whatIsB2bEcommerceGuide: BlogGuide = {
   metaDescription:
     "What B2B ecommerce is, how it differs from B2C, how it evolved, the core platform components, the advantages for mid-market businesses and when you're ready for it.",
   dek: "B2B ecommerce isn't a storefront with a cart. It's infrastructure for negotiated prices, quotes, approvals and long relationships.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "B2B",
   tags: ["B2B ecommerce", "B2B platforms", "Customer pricing"],
   keywords: [
@@ -5895,9 +5895,9 @@ const whatIsB2bEcommerceGuide: BlogGuide = {
       alt: "A person pushes a small shopping cart next to a full pallet of boxes tagged contract price, needs approval, net 60 terms and ships in 3 lots",
     },
     {
-      src: `${WHAT_IS_B2B_EC_IMG}/vending-machine-vs-relationship.webp`,
+      src: `${WHAT_IS_B2B_EC_IMG}/vending-machine-vs-relationship-usd.webp`,
       name: "B2C is a vending machine. B2B is a relationship.",
-      alt: "On one side a shopper at a vending machine where everything costs ₹40; on the other a sales rep, buyer and approver at a table agreeing a contract rate, net 60 terms, three deliveries and monthly reorders since 2021",
+      alt: "On one side a shopper at a vending machine where everything costs $2.00; on the other a sales rep, buyer and approver at a table agreeing a contract rate, net 60 terms, three deliveries and monthly reorders since 2021",
       caption: "What makes B2B ecommerce different. Illustrative example.",
     },
     {
@@ -5913,21 +5913,21 @@ const whatIsB2bEcommerceGuide: BlogGuide = {
       caption: "Core components of a B2B ecommerce platform. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_B2B_EC_IMG}/buyer-and-rep-on-one-quote.webp`,
+      src: `${WHAT_IS_B2B_EC_IMG}/buyer-and-rep-on-one-quote-usd.webp`,
       name: "Buyer and rep work on the same quote",
       alt: "A buyer and a sales rep stand on either side of one large screen showing quote Q-1042 for Apex Infra, with two live cursors: the buyer adding items and the rep suggesting a bulk tier",
       caption: "Self-service and sales-assisted buying. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_B2B_EC_IMG}/same-price-every-time.webp`,
+      src: `${WHAT_IS_B2B_EC_IMG}/same-price-every-time-usd.webp`,
       name: "Same customer, same item, same price every time",
-      alt: "Three reps working prices out by hand hold up three different prices for the same Apex order, ₹1,140, ₹1,210 and ₹1,182, while three reps using a pricing engine all hold up ₹1,182",
+      alt: "Three reps working prices out by hand hold up three different prices for the same Apex order, $11.40, $12.10 and $11.82, while three reps using a pricing engine all hold up $11.82",
       caption: "Advantages of B2B ecommerce. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_B2B_EC_IMG}/one-product-many-prices.webp`,
+      src: `${WHAT_IS_B2B_EC_IMG}/one-product-many-prices-usd.webp`,
       name: "One product, six right prices",
-      alt: "A box of M8 hex bolts hangs from a mobile surrounded by six price tags: list price ₹1,250, Apex contract ₹1,140, 500+ boxes ₹1,090, distributor tier ₹980, promo till 31 March ₹1,120 and North region ₹1,205",
+      alt: "A box of M8 hex bolts hangs from a mobile surrounded by six price tags: list price $12.50, Apex contract $11.40, 500+ boxes $10.90, distributor tier $9.80, promo till 31 March $11.20 and North region $12.05",
       caption: "Why B2B ecommerce is harder than it looks. Illustrative example.",
     },
   ],
@@ -6094,7 +6094,7 @@ const whatIsMachGuide: BlogGuide = {
   metaDescription:
     "What MACH architecture is, what microservices, API-first, cloud-native and headless mean, how MACH works in B2B commerce, how it compares with monoliths and when to adopt it.",
   dek: "MACH builds commerce from independent services, so B2B teams can change, add or scale one part without rebuilding the rest.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "Technology",
   tags: ["MACH architecture", "Composable commerce", "B2B platforms"],
   keywords: [
@@ -6125,9 +6125,9 @@ const whatIsMachGuide: BlogGuide = {
       caption: "What MACH stands for. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_MACH_IMG}/the-commerce-switchboard.webp`,
+      src: `${WHAT_IS_MACH_IMG}/the-commerce-switchboard-usd.webp`,
       name: "One price request, four services answer",
-      alt: "A storefront asking for 500 M8 hex bolts for Apex Infra connects by four cables to a switchboard of services, product data, inventory, customer rules and contract pricing, and gets back ₹1,090 a box, 620 in stock, net 60 terms",
+      alt: "A storefront asking for 500 M8 hex bolts for Apex Infra connects by four cables to a switchboard of services, product data, inventory, customer rules and contract pricing, and gets back $10.90 a box, 620 in stock, net 60 terms",
       caption: "How MACH works in B2B commerce. Illustrative example.",
     },
     {
@@ -6194,7 +6194,7 @@ const whatIsBuyienceGuide: BlogGuide = {
   metaDescription:
     "What Buyience is, who it's for and how its modules for orders, inventory, pricing, payments, suppliers and storefronts work together on a MACH-based, API-first platform.",
   dek: "One modular platform for how B2B products are sold, priced, fulfilled and replenished, without enterprise lock-in.",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   articleSection: "B2B Platforms",
   tags: ["Buyience", "B2B platforms", "MACH architecture"],
   keywords: [
@@ -6237,9 +6237,9 @@ const whatIsBuyienceGuide: BlogGuide = {
       caption: "One source of truth. Illustrative example.",
     },
     {
-      src: `${WHAT_IS_BUYIENCE_IMG}/the-margin-net.webp`,
+      src: `${WHAT_IS_BUYIENCE_IMG}/the-margin-net-usd.webp`,
       name: "Nova Core advises. You decide. The floor holds.",
-      alt: "A rep on a trapeze holding a ₹1,140 price while a coach on a platform calls out win probability 72% and margin 21%, above a safety net labelled margin floor 18%",
+      alt: "A rep on a trapeze holding a $11.40 price while a coach on a platform calls out win probability 72% and margin 21%, above a safety net labelled margin floor 18%",
       caption: "Automation and intelligence with Nova Core. Illustrative example.",
     },
     {

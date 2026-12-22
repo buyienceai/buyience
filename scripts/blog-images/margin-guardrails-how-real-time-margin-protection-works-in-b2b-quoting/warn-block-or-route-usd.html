@@ -1,0 +1,70 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.col3{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.opt{display:flex;flex-direction:column;gap:14px}
+.mk{flex:1;display:flex;flex-direction:column}
+.mb{flex:1;padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.ban{display:flex;gap:8px;align-items:center;font-size:17px;font-weight:600;color:var(--amber);background:var(--amber-bg);border:1px solid #f3dc9b;border-radius:12px;padding:12px 14px}
+.btns{margin-top:auto;display:flex;gap:12px;justify-content:flex-end}
+.btns span{display:flex;gap:6px;align-items:center;font-size:16px;font-weight:600;border-radius:10px;padding:10px 16px}
+.b2{border:1px solid var(--line);color:var(--mute)}.b1{background:var(--amber);color:#fff;position:relative}
+.b1 svg{position:absolute;right:-10px;bottom:-16px}
+.blk{flex:1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;color:var(--red);background:var(--red-bg);border-radius:14px}
+.blk b{font-size:20px;color:var(--ink)}
+.mq{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mr{display:flex;justify-content:space-between;font-size:16px;color:var(--ink);padding:9px 14px;border-bottom:1px solid var(--line)}.mr:last-child{border-bottom:0}.mr b{color:var(--green)}
+.mr.wa{background:var(--amber-bg)}.mr.wa b{color:var(--amber)}.mr.bl{background:var(--red-bg)}.mr.bl b{color:var(--red)}
+.ar.s{font-size:15px;color:var(--mute)}.ar.s b{color:var(--ink)}
+.side{display:flex;gap:8px;align-items:center;font-size:16px;color:#4b5470;font-weight:600;background:#eef0f5;border-radius:10px;padding:10px 14px}
+.ar{display:flex;justify-content:space-between;font-size:17px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:10px}.ar b{color:var(--red)}
+.why{font-size:16px;color:var(--mute);font-style:italic;background:var(--p50);border-radius:10px;padding:10px 12px}
+.appr{margin-top:auto;display:flex;gap:12px;align-items:center;border:2px solid var(--green-line);background:var(--green-bg);border-radius:14px;padding:10px 14px}
+.appr div:nth-child(2){flex:1}.appr b{display:block;font-size:16px;color:var(--ink)}.appr small{font-size:14px;color:var(--green);font-weight:600}
+.av{width:38px;height:38px;border-radius:50%;background:var(--p100);color:var(--p700);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.good .mk{border:2px solid var(--p300)}
+.out{display:flex;gap:8px;align-items:center;font-size:16px;font-weight:700;border-radius:12px;padding:12px 14px}
+.out.bad{color:var(--red);background:var(--red-bg)}.out.ok{color:var(--green);background:var(--green-bg)}
+</style></head>
+<body class="slide"><div class="eyebrow">What happens at the moment of breach</div><div class="title">Warn, block, or route it for approval</div><div class="sub">Warnings get clicked through. Blocks get worked around. A fast approval keeps the exception and the record.</div>
+<div class="stage">
+<div class="col3">
+  <div class="opt">
+    <div class="oh"><span class="tag a"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Soft warning</span></div>
+    <div class="win mk">
+      <div class="wb"><i></i><i></i><i></i></div>
+      <div class="mb"><div class="mq"><div class="mr "><span>Hex bolt M10</span><b class="mono">23.8%</b></div><div class="mr wa"><span>Anchor M12</span><b class="mono">12.1%</b></div><div class="mr "><span>Flat washer</span><b class="mono">31.1%</b></div></div><div class="ban"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Line 2 is below the 15% floor</div>
+        <div class="btns"><span class="b2">Edit price</span><span class="b1">Send anyway <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b1340" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"/></svg></span></div></div>
+    </div>
+    <div class="out bad"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg> Dismissed 41 times this month</div>
+  </div>
+  <div class="opt">
+    <div class="oh"><span class="tag rd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Hard block</span></div>
+    <div class="win mk">
+      <div class="wb"><i></i><i></i><i></i></div>
+      <div class="mb"><div class="mq"><div class="mr "><span>Hex bolt M10</span><b class="mono">23.8%</b></div><div class="mr bl"><span>Anchor M12</span><b class="mono">12.1%</b></div><div class="mr "><span>Flat washer</span><b class="mono">31.1%</b></div></div><div class="blk"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><b>Can’t send below floor</b></div>
+        <div class="side"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> quote retyped in email</div></div>
+    </div>
+    <div class="out bad"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg> No price, no reason, no record</div>
+  </div>
+  <div class="opt good">
+    <div class="oh"><span class="tag p"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg> Routed approval</span></div>
+    <div class="win mk">
+      <div class="wb"><i></i><i></i><i></i><span>Approval request</span></div>
+      <div class="mb"><div class="ar"><span>Anchor M12 at $45.50</span><b class="mono">12.1%</b></div>
+        <div class="ar s"><span>Floor</span><b class="mono">15.0% · $47.06</b></div><div class="ar s"><span>Requested by</span><b>AK · 09:12</b></div><div class="why">“Into a $4.1K project order”</div>
+        <div class="appr"><div class="av">SM</div><div><b>Sales manager</b><small>Approved in 4 min</small></div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#12a27e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div></div>
+    </div>
+    <div class="out ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg> Exception kept, and on the record</div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

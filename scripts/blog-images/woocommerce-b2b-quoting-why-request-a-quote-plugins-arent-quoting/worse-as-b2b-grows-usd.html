@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+.blank{display:inline-flex;align-items:center;gap:8px;border:2px dashed var(--red);border-radius:10px;padding:6px 14px;color:var(--red);font-family:var(--mono);font-weight:600;background:var(--red-bg)}
+
+.pn{position:absolute;top:0;bottom:0;width:452px;padding:24px 26px}
+.pn:nth-child(1){left:0}.pn:nth-child(2){left:486px}.pn:nth-child(3){right:0}
+.ln{position:absolute;left:20px;top:80px}
+.ax{position:absolute;right:30px;top:368px;font-size:15px;color:var(--mute)}
+.pt{position:absolute;font-size:16px;font-weight:700;border-radius:999px;padding:6px 12px;background:#fff;border:1px solid var(--red-line);color:var(--red)}
+.p1{left:56px;top:362px}.p2{right:24px;top:70px}
+.two{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.q{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:4px 10px;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.q .who{display:flex;gap:6px;align-items:center;font-size:16px;font-weight:700;color:var(--ink)}.q .who svg{color:#4b5470}
+.q .it{grid-row:2;font-size:15px;color:var(--mute)}.q b{grid-row:1/3;grid-column:2;align-self:center;font-size:36px;color:var(--ink)}
+.q:last-child b{color:var(--red)}
+.sm{position:absolute;left:26px;right:26px;bottom:24px;font-size:17px;color:var(--body);font-weight:600;text-align:center;border-top:1px solid var(--line);padding-top:16px}
+.bb{margin-top:20px;display:flex;gap:8px;align-items:center;width:fit-content;background:#fff4f4;border:1px solid var(--red-line);border-radius:14px 14px 14px 4px;padding:12px 16px;font-size:17px;font-weight:600;color:var(--ink)}.bb svg{color:var(--red)}
+.nf{margin-top:30px;display:flex;flex-direction:column;gap:6px;border:2px dashed #cfd4e2;border-radius:14px;padding:14px 16px}.nf span{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--mute);font-weight:600}.nf b{font-size:17px;color:var(--ink)}
+.q2{position:relative;display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;padding:18px;font-size:16px;color:var(--mute)}
+.q2 b{font-size:30px;color:var(--ink)}.q2 .ok{margin-left:auto;display:flex;gap:4px;align-items:center;color:var(--green);font-weight:700}
+.q2 em{position:absolute;right:14px;bottom:-14px;font-style:normal;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--red);background:#fff;border:1px dashed var(--red);border-radius:8px;padding:2px 8px;opacity:.55}
+</style></head>
+<body class="slide"><div class="eyebrow">Why this gets worse rather than better</div><div class="title">Three things break as quote volume grows</div><div class="sub">Manual pricing scales with staff time, drifts between people, and hides margin.</div>
+<div class="stage">
+<div class="card pn">
+  <div class="tag n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Hours scale with quotes</div>
+  <svg class="ln" width="400" height="300" viewBox="0 0 400 230" preserveAspectRatio="none">
+    <line x1="40" y1="200" x2="390" y2="200" stroke="#e8e5f6" stroke-width="2"/>
+    <line x1="40" y1="10" x2="40" y2="200" stroke="#e8e5f6" stroke-width="2"/>
+    <path d="M40 190 L 390 30" stroke="#e5484d" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="75" cy="174" r="8" fill="#e5484d"/><circle cx="390" cy="30" r="8" fill="#e5484d"/>
+  </svg>
+  <div class="ax"><span>quotes a month →</span></div>
+  <div class="pt p1">10 · an afternoon</div><div class="pt p2">2× quotes ≈ 2× hours</div>
+</div>
+<div class="card pn">
+  <div class="tag n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg> Prices drift between people</div>
+  <div class="two">
+    <div class="q"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg> Rep 1</div><div class="it">Contractor B · M10</div><b class="mono">$0.42</b></div>
+    <div class="q"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg> Rep 2</div><div class="it">Contractor B · M10</div><b class="mono">$0.38</b></div>
+  </div>
+  <div class="bb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg> “Last month it was $0.38?”</div>
+  <div class="sm">Same customer, same item, same month</div>
+</div>
+<div class="card pn">
+  <div class="tag n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg> Margin is invisible</div>
+  <div class="two v">
+    <div class="q2"><span>Quote #1040</span><b class="mono">$0.36</b><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> sent</span></div>
+    <div class="q2"><span>Quote #1041</span><b class="mono">$0.31</b><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> sent</span><em>below cost</em></div>
+  </div>
+  <div class="nf"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 2 20 20"/><path d="M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71"/><path d="M9.309 3.652A12.252 12.252 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a9.784 9.784 0 0 1-.08 1.264"/></svg> Margin floor check</span><b>not in the quote screen</b></div>
+  <div class="sm">Both look equally confident when they go out</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

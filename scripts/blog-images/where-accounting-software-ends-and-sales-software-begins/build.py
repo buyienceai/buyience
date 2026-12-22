@@ -109,14 +109,14 @@ P(
   <div class="tag n">{icon("sheet", 16)} Rep’s Excel sheet</div>
   <div class="xl">
     <div class="xr xh"><span>Customer</span><span>Item</span><span>Rate</span></div>
-    <div class="xr"><span>Contractor A</span><span>M10 bolt</span><span>40</span></div>
-    <div class="xr hi"><span>Contractor B</span><span>M10 bolt</span><span>42</span></div>
-    <div class="xr"><span>Reseller C</span><span>M10 bolt</span><span>38</span></div>
+    <div class="xr"><span>Contractor A</span><span>M10 bolt</span><span>0.40</span></div>
+    <div class="xr hi"><span>Contractor B</span><span>M10 bolt</span><span>0.42</span></div>
+    <div class="xr"><span>Reseller C</span><span>M10 bolt</span><span>0.38</span></div>
   </div>
 </div>
 <div class="src s3">
   <div class="tag n">{icon("brain", 16)} A rep’s memory</div>
-  <div class="think">{icon("user-round", 40)}<div class="tb">“I think we agreed 42 last year…”</div></div>
+  <div class="think">{icon("user-round", 40)}<div class="tb">“I think we agreed 0.42 last year…”</div></div>
 </div>
 <svg class="wires" width="1424" height="520" viewBox="0 0 1424 520">
   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9aa3ba"/></marker></defs>
@@ -130,7 +130,7 @@ P(
   <div class="form">
     <div class="fr"><span>Party</span><b>Contractor B</b></div>
     <div class="fr"><span>Item</span><b>M10 hex bolt × 500</b></div>
-    <div class="fr typed"><span>Rate</span><b class="mono">42.00<i></i></b></div>
+    <div class="fr typed"><span>Rate</span><b class="mono">0.42<i></i></b></div>
     <div class="fr"><span>Checked against agreement</span><b class="dash">—</b></div>
     <div class="fr"><span>Discount approved by</span><b class="dash">—</b></div>
   </div>

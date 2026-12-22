@@ -19,7 +19,7 @@ const HUB = {
     "An honest comparison of B2B commerce platforms for small and mid-sized distributors: the six categories that exist, real published pricing, and a detailed comparison with each alternative.",
   authorName: "Jordian F.",
   publishedAt: "2026-10-05",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-22",
   cover: {
     src: "/blog/covers/best-b2b-commerce-platforms-for-smb-distributors-hero.png",
     alt: "Find a B2B commerce platform that fits catalogue, quoting, and ERP operations",

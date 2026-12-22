@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.o{background:#fff1e3;color:#c2560a}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}.tag.o{color:#c2560a}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.pin{width:34px;height:34px;border-radius:50%;background:#c847e9;color:#fff;font-weight:800;font-size:16px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f3f1fd;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:var(--p300)}.wb span{margin-left:10px}
+.av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;background:#fff1e3;color:#c2560a}
+
+.cols{position:absolute;left:0;right:0;top:0;height:420px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.acc:nth-child(3){border:2px solid var(--p300)}
+.ab{padding:18px 22px;display:flex;flex-direction:column;gap:12px}
+.who{display:flex;gap:12px;align-items:center}.who b{display:block;font-size:19px;color:var(--ink)}.who small{font-size:14px;color:var(--mute)}
+.pn{font-size:16px;color:var(--mute);padding-top:8px;border-top:1px solid var(--line)}
+.px{font-size:48px;font-weight:700;color:var(--ink);line-height:1}.px small{font-size:18px;color:var(--mute);margin-left:6px;font-family:Inter}
+.vb{display:flex;flex-direction:column;gap:6px}
+.vr{display:flex;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:16px;color:var(--body)}
+.vr.on{background:var(--green-bg);border-color:var(--green-line);color:var(--green);font-weight:700}.vr b{color:inherit}
+.add{margin-top:4px;display:flex;justify-content:center;gap:8px;align-items:center;background:var(--p700);color:#fff;border-radius:12px;padding:12px;font-size:17px;font-weight:700}
+.src{position:absolute;left:0;right:0;bottom:0;height:74px;display:flex;align-items:center;justify-content:center;gap:14px;background:var(--ink);color:#fff;border-radius:18px;font-size:20px;font-weight:700}
+.src span{display:flex;color:#c9b8fa}
+</style></head>
+<body class="slide"><div class="eyebrow">“Is this my price?”</div><div class="title">Same product, three logins, three correct prices</div><div class="sub">Each buyer sees the price their own agreement produces, with the volume break before the cart.</div>
+<div class="stage">
+<div class="cols">
+<div class="win acc">
+  <div class="wb"><i></i><i></i><i></i><span>store · signed in</span></div>
+  <div class="ab">
+    <div class="who"><div class="av" style="background:#fff1e3;color:#c2560a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div><div><b>Contractor A</b><small>Contractor tier</small></div></div>
+    <div class="pn">Hex bolt M10 · zinc</div>
+    <div class="px mono">$0.40<small>/ pc</small></div>
+    <div class="vb"><div class="vr"><span>1–499</span><b class="mono">$0.40</b></div><div class="vr on"><span>500+</span><b class="mono">$0.38</b></div></div>
+    <div class="add"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Add 500 · $0.38 each</div>
+  </div>
+</div><div class="win acc">
+  <div class="wb"><i></i><i></i><i></i><span>store · signed in</span></div>
+  <div class="ab">
+    <div class="who"><div class="av" style="background:#e8f0ff;color:#2f6fe0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div><div><b>Reseller C</b><small>Reseller tier</small></div></div>
+    <div class="pn">Hex bolt M10 · zinc</div>
+    <div class="px mono">$0.38<small>/ pc</small></div>
+    <div class="vb"><div class="vr"><span>1–499</span><b class="mono">$0.38</b></div><div class="vr on"><span>500+</span><b class="mono">$0.36</b></div></div>
+    <div class="add"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Add 500 · $0.36 each</div>
+  </div>
+</div><div class="win acc">
+  <div class="wb"><i></i><i></i><i></i><span>store · signed in</span></div>
+  <div class="ab">
+    <div class="who"><div class="av" style="background:var(--p100);color:var(--p700)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div><div><b>Contractor B</b><small>Contract price</small></div></div>
+    <div class="pn">Hex bolt M10 · zinc</div>
+    <div class="px mono">$0.36<small>/ pc</small></div>
+    <div class="vb"><div class="vr"><span>1–499</span><b class="mono">$0.36</b></div><div class="vr on"><span>500+</span><b class="mono">$0.34</b></div></div>
+    <div class="add"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Add 500 · $0.34 each</div>
+  </div>
+</div>
+</div>
+<div class="src"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg> One set of price rules <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span> the storefront <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span> the rep’s phone quote</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>
