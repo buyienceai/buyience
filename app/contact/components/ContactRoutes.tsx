@@ -2,6 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import ArrowLabel from "@/components/ArrowLabel";
 
 interface ContactRoutesProps {
   selectedReason: string;
@@ -14,7 +15,7 @@ export default function ContactRoutes({ selectedReason, onSelectReason }: Contac
       id: "demo",
       title: "See a demo",
       description: "A live walkthrough of Nova Core with your use case in mind.",
-      btnText: "BOOK A DEMO →",
+      btnText: "BOOK A DEMO",
       icon: (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <rect x="2" y="3" width="20" height="14" rx="2" />
@@ -28,7 +29,7 @@ export default function ContactRoutes({ selectedReason, onSelectReason }: Contac
       id: "sales",
       title: "Talk to sales",
       description: "Pricing, plan fit, migration, Enterprise terms — ask directly.",
-      btnText: "ASK A QUESTION →",
+      btnText: "ASK A QUESTION",
       icon: (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
@@ -39,7 +40,7 @@ export default function ContactRoutes({ selectedReason, onSelectReason }: Contac
       id: "support",
       title: "Get support",
       description: "Already a customer and something's not working? Start here.",
-      btnText: "CONTACT SUPPORT →",
+      btnText: "CONTACT SUPPORT",
       icon: (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <circle cx="12" cy="12" r="10" />
@@ -51,7 +52,7 @@ export default function ContactRoutes({ selectedReason, onSelectReason }: Contac
       id: "partnership",
       title: "Partnerships",
       description: "Agencies, consultants, and software vendors — let's talk.",
-      btnText: "START A CONVERSATION →",
+      btnText: "START A CONVERSATION",
       icon: (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <path d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 3.9M15.4 6.5l-6.8 3.9" />
@@ -108,7 +109,7 @@ export default function ContactRoutes({ selectedReason, onSelectReason }: Contac
               </span>
               <b>{route.title}</b>
               <p>{route.description}</p>
-              <span className="go">{route.btnText}</span>
+              <span className="go"><ArrowLabel>{route.btnText}</ArrowLabel></span>
             </motion.button>
           ))}
         </div>

@@ -2,10 +2,20 @@
 
 import React from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useCurrency } from "@/components/CurrencyProvider";
+import { formatMoney, getPlanPrices } from "@/lib/pricing/currency";
+
+/** Articles quote prices in US dollars only, so the banner above them does too. */
+const USD_ONLY =
+  /^\/(blog|compare|alternatives|solutions|integrations|b2b-ecommerce-platform-india|pricing\/b2b-ecommerce-platform-cost-comparison)(\/|$)/;
 
 export default function AnnouncementBar() {
-  const { format, prices } = useCurrency();
+  const { currency } = useCurrency();
+  const pathname = usePathname();
+  const shown = USD_ONLY.test(pathname ?? "") ? "USD" : currency;
+  const prices = getPlanPrices(shown);
+  const format = (amount: number) => formatMoney(amount, shown);
 
   return (
     <div className="announcement-bar relative w-full overflow-hidden select-none">

@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export type GuideRelatedCard = {
   href: string;
@@ -63,9 +63,8 @@ export default function GuideRelatedCards({
                 {card.blurb ? (
                   <span className="mt-2 flex-1 text-[14px] leading-relaxed text-(--muted)">{card.blurb}</span>
                 ) : null}
-                <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-(--violet-deep)">
-                  Explore
-                  <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
+                <span className="mt-4 text-[13px] font-semibold text-(--violet-deep)">
+                  <ArrowLabel>Explore</ArrowLabel>
                 </span>
               </Link>
             </motion.div>

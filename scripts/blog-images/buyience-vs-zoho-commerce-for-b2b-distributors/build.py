@@ -182,30 +182,30 @@ P(
 )
 
 # ---------------------------------------------------------------- 3 pricing bars
-mx = 15000
+mx = 250
 def bh(v):
     return v / mx * 400
 P(
-    "pricing",
+    "pricing-usd",
     "Pricing",
     "On price alone, Zoho Commerce is cheaper",
     "Monthly price for the lowest plan with B2B price lists, against Buyience’s founder and standard prices.",
     f"""
 <div class="card bars">
-  <div class="grid">{"".join(f'<div class="gl" style="bottom:{bh(v) + 60}px"><span>₹{v // 1000}k</span></div>' for v in (0, 5000, 10000, 15000))}</div>
+  <div class="grid">{"".join(f'<div class="gl" style="bottom:{bh(v) + 60}px"><span>${v}</span></div>' for v in (0, 50, 100, 150, 200, 250))}</div>
   <div class="cols">
-    <div class="col"><div class="stack"><div class="seg q" style="height:110px"><span>+ Zoho Books, priced separately</span></div><div class="seg z" style="height:{bh(3499)}px"><b>₹3,499</b></div></div><div class="cl"><b>Zoho Commerce Premium</b><span>Billed annually · July 2026 guide</span></div></div>
-    <div class="col"><div class="stack"><div class="seg f" style="height:{bh(5999)}px"><b>₹5,999</b></div></div><div class="cl"><b>Buyience founder</b><span>First 50 customers</span></div></div>
-    <div class="col"><div class="stack"><div class="seg s" style="height:{bh(14999)}px"><b>₹14,999</b></div></div><div class="cl"><b>Buyience standard</b><span>No per-order fee</span></div></div>
+    <div class="col"><div class="stack"><div class="seg q" style="height:110px"><span>+ Zoho Books, priced separately</span></div><div class="seg z" style="height:{bh(79)}px"><b>$79</b></div></div><div class="cl"><b>Zoho Commerce Premium</b><span>Billed annually, $99 monthly</span></div></div>
+    <div class="col"><div class="stack"><div class="seg f" style="height:{bh(99)}px"><b>$99</b></div></div><div class="cl"><b>Buyience founder</b><span>First 50 customers</span></div></div>
+    <div class="col"><div class="stack"><div class="seg s" style="height:{bh(249)}px"><b>$249</b></div></div><div class="cl"><b>Buyience standard</b><span>No per-order fee</span></div></div>
   </div>
 </div>
 <div class="side">
   <div class="nt"><div class="ic g">{icon("percent", 22)}</div><div><div class="h">0% transaction fee</div><div class="m">On all Zoho paid plans, and on Buyience</div></div></div>
   <div class="nt"><div class="ic n">{icon("layers", 22)}</div><div><div class="h">B2B needs Premium or Plus</div><div class="m">Price lists, credit limits and quote requests</div></div></div>
-  <div class="nt"><div class="ic a" style="background:#fff4d6;color:var(--amber)">{icon("circle-alert", 22)}</div><div><div class="h">Check Zoho’s current price</div><div class="m">INR amounts weren’t shown on Zoho’s page on 2 Nov 2026</div></div></div>
+  <div class="nt"><div class="ic a" style="background:#fff4d6;color:var(--amber)">{icon("circle-alert", 22)}</div><div><div class="h">Zoho Books costs extra</div><div class="m">Add it if you don’t already pay for it</div></div></div>
 </div>
 """,
-    foot="Zoho Premium price from an Indian pricing guide dated July 2026. Excludes taxes.",
+    foot="Published US prices, checked 22 Dec 2026. Excludes taxes.",
     css=SHARED + """
 .bars{position:absolute;left:0;top:0;bottom:0;width:900px;padding:20px 30px}
 .grid{position:absolute;inset:0}.gl{position:absolute;left:90px;right:30px;border-top:2px solid #ece9f8}.gl span{position:absolute;left:-60px;top:-11px;font-size:14px;color:var(--faint);font-weight:600}

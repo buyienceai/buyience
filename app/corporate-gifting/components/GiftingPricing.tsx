@@ -4,6 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Button from "@/components/Button";
 import { useCurrency } from "@/components/CurrencyProvider";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function GiftingPricing() {
   const { format, prices } = useCurrency();
@@ -93,7 +94,9 @@ export default function GiftingPricing() {
           transition={{ duration: 0.5 }}
           className="pricing-links reveal in"
         >
-          Full details, Enterprise, and GBP / EUR / INR pricing → <a href="/pricing">see pricing</a>
+          <a href="/pricing">
+            <ArrowLabel>Full details and Enterprise pricing</ArrowLabel>
+          </a>
         </motion.p>
       </div>
     </section>

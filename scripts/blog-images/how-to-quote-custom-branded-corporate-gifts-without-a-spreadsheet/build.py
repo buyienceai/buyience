@@ -130,11 +130,11 @@ P(
 # ---------------------------------------------------------------- 1 numbers fit in cells, relationships don't
 cells = [
     ["Item", "Qty", "Cost", "Setup", "Print", "Total"],
-    ["Bottle, blue", "150", "160", "", "", "24,000"],
-    ["Bottle, white", "150", "160", "", "", "24,000"],
-    ["Bottle, black", "100", "160", "", "", "16,000"],
-    ["Screen print", "400", "", "3,000", "12", "7,800"],
-    ["Gift box", "400", "35", "", "", "14,000"],
+    ["Bottle, blue", "150", "1.60", "", "", "240"],
+    ["Bottle, white", "150", "1.60", "", "", "240"],
+    ["Bottle, black", "100", "1.60", "", "", "160"],
+    ["Screen print", "400", "", "30", "0.12", "78"],
+    ["Gift box", "400", "0.35", "", "", "140"],
 ]
 grid = "".join(
     f'<div class="rw{" hd2" if r == 0 else ""}">' + "".join(f'<span class="{"mono" if r and c else ""}">{v}</span>' for c, v in enumerate(row)) + "</div>"

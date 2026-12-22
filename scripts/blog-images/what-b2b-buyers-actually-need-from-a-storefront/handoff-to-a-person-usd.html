@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.r{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.s{background:var(--p700);color:#fff}
+.ic.o{background:#fff1e3;color:#c2560a}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.r{color:var(--red)}.tag.g{color:var(--green)}.tag.o{color:#c2560a}
+.chip.a{background:#fff4d6;color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.pin{width:34px;height:34px;border-radius:50%;background:#c847e9;color:#fff;font-weight:800;font-size:16px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f3f1fd;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:var(--p300)}.wb span{margin-left:10px}
+.av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;background:#fff1e3;color:#c2560a}
+
+.start{position:absolute;left:0;top:210px;width:250px;height:100px;display:flex;gap:12px;align-items:center;justify-content:center;font-size:20px;color:var(--ink)}
+.start svg{color:var(--p700)}
+.fk{position:absolute;left:0;top:0}
+.rt{position:absolute;left:420px;top:0;width:1004px;height:190px;padding:20px 24px;border:2px solid var(--green-line);background:linear-gradient(180deg,#fff,#f2fbf7)}
+.rl{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.rl span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:17px;font-weight:600;color:var(--ink)}
+.ck{position:absolute;right:24px;top:50%;transform:translateY(-50%);display:flex;gap:10px;align-items:center;background:var(--green);color:#fff;border-radius:14px;padding:16px 22px;font-size:20px;font-weight:700}
+.rt .rl{max-width:560px}
+.trail{margin-top:20px;display:flex;align-items:center;gap:10px;color:var(--mute)}
+.trail span{display:flex;gap:6px;align-items:center;font-size:16px;font-weight:600;color:var(--green)}
+.trail em{font-style:normal;margin-left:8px;font-size:15px;color:var(--mute)}
+.cx{position:absolute;left:420px;top:230px;width:340px;bottom:0;padding:20px 22px;border:2px solid var(--p300)}
+.cx .rl span{font-size:15px;padding:7px 11px}
+.qb{position:absolute;left:22px;right:22px;bottom:20px;display:flex;gap:8px;align-items:center;background:var(--p700);color:#fff;border-radius:12px;padding:13px 14px;font-size:17px;font-weight:700}
+.qb small{margin-left:auto;font-size:13px;font-weight:600;color:#e6defd}
+.rep{position:absolute;left:820px;top:230px;width:290px;bottom:0;padding:20px 22px}
+.ctx{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.ctx span{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;font-weight:600;color:var(--ink)}.ctx svg{color:#4b5470}
+.dsr{position:absolute;left:1160px;right:0;top:230px;bottom:0;padding:20px 20px;background:linear-gradient(180deg,#fff,#f6f3ff);border:2px solid var(--p300)}
+.rv{margin-top:18px;display:flex;gap:8px}
+.rv span{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:9px 0;font-size:16px;color:var(--mute);background:#fff}
+.rv .on{border:2px solid var(--p700);color:var(--p700);font-weight:700}
+.bub{margin-top:14px;white-space:nowrap;display:flex;gap:6px;align-items:center;width:fit-content;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:15px;font-weight:600;color:var(--ink)}
+.bub.me{margin-left:auto;margin-top:8px;background:var(--p700);color:#fff;border:0}
+.ap{position:absolute;left:20px;right:20px;bottom:20px;display:flex;gap:8px;align-items:center;justify-content:center;background:var(--green);color:#fff;border-radius:12px;padding:13px;font-size:17px;font-weight:700}
+</style></head>
+<body class="slide"><div class="eyebrow">“I need to talk to someone”</div><div class="title">Self-service for routine orders, a person for the rest</div><div class="sub">When an order needs judgment, the quote request carries the items and the account to the rep.</div>
+<div class="stage">
+<div class="start card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><b>Buyer’s order</b></div>
+<svg class="fk" width="1424" height="520" viewBox="0 0 1424 520">
+  <path d="M250 260 C 330 260, 330 95, 420 95" stroke="#12a27e" stroke-width="4" fill="none"/>
+  <path d="M250 260 C 330 260, 330 380, 420 380" stroke="#6d5df6" stroke-width="4" fill="none"/>
+  <path d="M760 380 L 820 380" stroke="#6d5df6" stroke-width="4" fill="none"/>
+  <path d="M1110 380 L 1160 380" stroke="#6d5df6" stroke-width="4" fill="none"/>
+</svg>
+<div class="rt card">
+  <div class="tag g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> Routine</div>
+  <div class="rl"><span>Repeat order</span><span>Known price</span><span>In stock</span></div>
+  <div class="trail"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Cart</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg> On account</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="m16 17 2 2 4-4"/><path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753"/><path d="M3.29 7 12 12l8.71-5"/><path d="m7.5 4.27 8.997 5.148"/></svg> Order placed</span><em>no call needed</em></div>
+  <div class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Checks out alone</div>
+</div>
+<div class="cx card">
+  <div class="tag p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg> Needs judgment</div>
+  <div class="rl"><span>New site</span><span>Unusual quantity</span><span>Substitution</span><span>Price to agree</span></div>
+  <div class="qb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg> Ask for a quote <small>items attached</small></div>
+</div>
+<div class="rep card">
+  <div class="tag n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg> Rep picks it up with</div>
+  <div class="ctx"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg> What they viewed</span><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg> Account history</span><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></svg> 4 items</span></div>
+</div>
+<div class="dsr card">
+  <div class="tag p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg> Digital Sales Room</div>
+  <div class="rv"><span class="mono">v1</span><span class="mono">v2</span><span class="mono on">v3</span></div>
+  <div class="bub"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> $0.34 · owner approved</div>
+  <div class="ap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg> Approved order</div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

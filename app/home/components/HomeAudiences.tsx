@@ -2,6 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const PERSONAS = [
   {
@@ -10,7 +11,7 @@ const PERSONAS = [
     description:
       "Multi-warehouse inventory, tiered pricing, and volume discounts. Manage real-world complexity without the operational overhead.",
     href: "/solutions/fasteners-and-mro",
-    linkLabel: "Explore fasteners & MRO →",
+    linkLabel: "Explore fasteners & MRO",
   },
   {
     label: "Manufacturers",
@@ -18,7 +19,7 @@ const PERSONAS = [
     description:
       "The product configurator handles unlimited options. CPQ workflows turn quote-to-order into a few clicks — not a spreadsheet marathon.",
     href: "/solutions/manufacturers",
-    linkLabel: "Explore manufacturers →",
+    linkLabel: "Explore manufacturers",
   },
   {
     label: "Corporate gifting",
@@ -26,7 +27,7 @@ const PERSONAS = [
     description:
       "Custom branding, quantity breaks and seasonal peaks — quoted fast with a margin floor that holds through negotiation.",
     href: "/solutions/corporate-gifting",
-    linkLabel: "Explore corporate gifting →",
+    linkLabel: "Explore corporate gifting",
   },
 ];
 
@@ -66,7 +67,7 @@ export default function HomeAudiences({ purple = false }: { purple?: boolean }) 
                 {persona.description}
               </p>
               <p className="mt-4 mb-0 text-[13.5px] font-semibold text-[#6E2CF4]">
-                {persona.linkLabel}
+                <ArrowLabel>{persona.linkLabel}</ArrowLabel>
               </p>
             </motion.a>
           ))}

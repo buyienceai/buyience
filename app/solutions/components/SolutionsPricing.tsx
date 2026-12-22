@@ -25,7 +25,7 @@ export default function SolutionsPricing({ purple = false }: { purple?: boolean 
             Founding pricing for the <span className="grad-text">first 50 customers.</span>
           </h2>
           <p className="lede mx-auto mt-3 max-w-[36rem]">
-            Grow at ₹5,999 / $99 per month, Pro at ₹9,999 / $179 per month. Monthly, no lock-in, no
+            Grow at $99 per month, Pro at $179 per month. Monthly, no lock-in, no
             setup fee, and no per-order transaction fee at any volume.
           </p>
           <div className="cta-row mt-7 !justify-center">

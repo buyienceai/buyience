@@ -105,7 +105,7 @@ const DIFFERENTIATOR_FEATURES = [
   },
   {
     title: "SMB-friendly pricing",
-    description: "Enterprise features without enterprise budgets, from £99/month.",
+    description: "Enterprise features without enterprise budgets, from $99/month.",
     icon: (
       <svg {...iconProps}>
         <line x1="12" y1="1" x2="12" y2="23" />
@@ -141,7 +141,7 @@ const LEARN_MORE = [
     description:
       "API-first B2B commerce powered by the AI Quote Engine. Built on MACH architecture for unlimited scalability and flexibility.",
     href: "/nova-core",
-    linkLabel: "Platform overview →",
+    linkLabel: "Platform overview",
     icon: <Layers size={20} strokeWidth={2} />,
   },
   {
@@ -149,7 +149,7 @@ const LEARN_MORE = [
     description:
       "Complete B2B commerce suite — from AI Quote Engine to inventory management. Everything you need to sell to business customers.",
     href: "/solutions",
-    linkLabel: "Explore solutions →",
+    linkLabel: "Explore solutions",
     icon: <Rocket size={20} strokeWidth={2} />,
   },
   {
@@ -157,7 +157,7 @@ const LEARN_MORE = [
     description:
       "Connect WordPress, WooCommerce, Shopify and 50+ other tools. Keep your stack together without ripping out what already works.",
     href: "/integrations",
-    linkLabel: "See integrations →",
+    linkLabel: "See integrations",
     icon: <Sparkles size={20} strokeWidth={2} />,
   },
 ];

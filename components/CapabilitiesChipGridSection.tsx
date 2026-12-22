@@ -2,6 +2,7 @@
 
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export type CapabilitiesGridItem = {
   title: string;
@@ -92,7 +93,7 @@ export default function CapabilitiesChipGridSection({
               <p>{item.description}</p>
               {item.href ? (
                 <a className="cap-link" href={item.href}>
-                  {item.linkLabel ?? "How it works ↓"}
+                  <ArrowLabel down={item.href.startsWith("#")}>{item.linkLabel ?? "How it works"}</ArrowLabel>
                 </a>
               ) : null}
             </motion.div>

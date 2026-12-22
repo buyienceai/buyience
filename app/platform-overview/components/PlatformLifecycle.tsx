@@ -4,7 +4,6 @@ import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import {
-  ArrowRight,
   BadgePercent,
   ClipboardCheck,
   Factory,
@@ -22,6 +21,7 @@ import {
   Webhook,
   type LucideIcon,
 } from "lucide-react";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const lifecycle: {
   stage: string;
@@ -199,8 +199,7 @@ export default function PlatformLifecycle() {
                         <h3>{card.title}</h3>
                         <p>{card.description}</p>
                         <span className="go">
-                          Explore
-                          <ArrowRight size={14} strokeWidth={2.25} />
+                          <ArrowLabel>Explore</ArrowLabel>
                         </span>
                       </motion.div>
                     </Link>

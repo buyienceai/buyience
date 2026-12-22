@@ -81,7 +81,7 @@ def line_y(x):
 
 
 tags = [(260, "ERP base price", "₹1,240", "set in January", "var(--ink)"), (560, "Rep override", "₹1,150", "agreed by email", "var(--ink)"),
-        (860, "Storefront shows", "₹1,240", "never updated", "var(--ink)"), (1160, "Finance audit", "−₹90/unit", "found 6 weeks later", "var(--red)")]
+        (860, "Storefront shows", "₹1,240", "never updated", "var(--ink)"), (1160, "Finance audit", "−₹90", "a unit, 6 weeks later", "var(--red)")]
 th = ""
 pegs = ""
 for i, (x, lab, price, note, col) in enumerate(tags):
@@ -177,7 +177,7 @@ P(
     svg(recv + tower)
     + f'<div class="sp" style="left:215px;top:{G - 82}px">₹1,182</div>'
     + f'<div class="sp" style="left:465px;top:{G - 70}px;font-size:22px">₹1,182</div>'
-    + f'<div class="sp" style="left:979px;top:{G - 82}px;color:#5ee0a8;font-size:16px">{{ "price": 1182 }}</div>'
+    + f'<div class="sp" style="left:979px;top:{G - 82}px;color:#5ee0a8;font-size:16px">{{ "price": 11.82 }}</div>'
     + f'<div class="sp" style="left:1218px;top:{G - 100}px;font-size:16px">₹1,182</div>'
     + "".join(f'<div class="rl" style="left:{x}px">{t}</div>' for x, t in ((215, "Storefront"), (465, "Sales quote"), (712, "Pricing engine"), (979, "API"), (1218, "Mobile app")))
     + "",
@@ -221,7 +221,7 @@ def flap(txt, w):
     return "".join(f'<i>{c if c != " " else "&nbsp;"}</i>' for c in txt.ljust(w))
 
 
-board_rows = [("DELTA FAB", "M8 HEX BOLT", "1,182"), ("KIRAN TOOLS", "M8 HEX BOLT", "1,205"), ("APEX INFRA", "M8 HEX BOLT", "1,160"), ("NOVA PUMPS", "M8 HEX BOLT", "1,228")]
+board_rows = [("DELTA FAB", "M8 HEX BOLT", "11.82"), ("KIRAN TOOLS", "M8 HEX BOLT", "12.05"), ("APEX INFRA", "M8 HEX BOLT", "11.60"), ("NOVA PUMPS", "M8 HEX BOLT", "12.28")]
 bh = "".join(f'<div class="fr"><span class="f">{flap(a, 11)}</span><span class="f">{flap(b, 11)}</span><span class="f pr">{flap(c, 5)}</span></div>' for a, b, c in board_rows)
 P(
     "price-list-to-live-board",

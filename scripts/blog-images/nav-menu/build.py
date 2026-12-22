@@ -31,15 +31,15 @@ def slide(name, body, css):
 
 # ---------------------------------------------------------------- Platform: a live demo call
 slide(
-    "platform-demo",
+    "platform-demo-usd",
     f"""
 <div class="win shadow">
   <div class="bar"><i></i><i></i><i></i><span class="live"><b></b>LIVE</span><span class="tm mono">{icon("clock", 30)} 30:00</span></div>
   <div class="screen">
     <div class="q">
       <div class="qh"><span class="k">QUOTE</span><span class="chip p">{icon("sparkles", 26)} AI draft</span></div>
-      <div class="ql"><span>Hex bolt M10</span><b class="mono">₹36</b></div>
-      <div class="ql"><span>Washer M10</span><b class="mono">₹4</b></div>
+      <div class="ql"><span>Hex bolt M10</span><b class="mono">$0.36</b></div>
+      <div class="ql"><span>Washer M10</span><b class="mono">$0.04</b></div>
       <div class="mg"><div class="f"></div><div class="fl"></div></div>
       <div class="ok">{icon("shield-check", 30)} Above margin floor</div>
     </div>

@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+
+.flow{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.stp{padding:18px 16px;display:flex;flex-direction:column;gap:14px}
+.sh{display:flex;gap:10px;align-items:center}.sh b{font-size:17px;line-height:1.2;color:var(--ink)}
+.sc{margin-top:auto;font-size:14px;line-height:1.35;color:var(--mute)}
+.vb{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.vr span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.vr i{display:block;height:20px;border-radius:6px;background:#dde1ea}.vr i.on{background:var(--p700)}
+.ls{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.lsb{display:flex;height:220px;flex-direction:column-reverse;border-radius:10px;overflow:hidden;width:90px;align-self:center}
+.lsb i:nth-child(1){background:var(--p700)}.lsb i:nth-child(2){background:var(--p500)}.lsb i:nth-child(3){background:var(--p300)}.lsb i:nth-child(4){background:var(--p200)}
+.ls small{font-size:14px;color:var(--mute);text-align:center}.ls b{font-size:26px;color:var(--ink);text-align:center}
+.hg{position:relative;height:270px;margin-top:10px;display:flex;align-items:flex-end;gap:5px;padding-top:20px;border-bottom:2px solid #dde1ea}
+.hg i{flex:1;background:var(--p300);border-radius:4px 4px 0 0}.hg i.lo{background:#dde1ea}
+.fm{position:absolute;left:calc(2 * (100% + 5px) / 9 - 4px);top:0;bottom:0;border-left:3px dashed var(--p700)}.fm span{position:absolute;left:6px;top:-4px;font-size:13px;font-weight:700;color:var(--p700);white-space:nowrap}
+.ax{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:-8px}
+.ob{height:290px;display:flex;align-items:flex-end;gap:10px}
+.oc{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px}
+.oc b{font-size:16px;color:var(--ink)}.oc i{width:100%;background:var(--amber);border-radius:6px 6px 0 0;opacity:.75}.oc span{font-size:13px;color:var(--mute)}
+.go{border:2px solid var(--p300)}
+.ex{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.pill{display:flex;gap:8px;align-items:center;font-size:15px;font-weight:600;color:#4b5470;border:1px dashed #c3c8d6;border-radius:12px;padding:12px}
+.pill.on{color:#fff;background:var(--p700);border:0}
+</style></head>
+<body class="slide"><div class="eyebrow">How to set your first floor</div><div class="title">Start with one category, in observe mode</div><div class="sub">Calibrate on what you’ve actually achieved, watch what would have breached, then turn on approvals.</div>
+<div class="stage">
+<div class="flow">
+  <div class="card stp"><div class="sh"><span class="num">1</span><b>Highest-volume category</b></div>
+    <div class="vb"><div class="vr"><span>Fasteners</span><i style="width:100%" class="on"></i></div><div class="vr"><span>Anchors</span><i style="width:62%" class=""></i></div><div class="vr"><span>Tools</span><i style="width:38%" class=""></i></div><div class="vr"><span>Safety</span><i style="width:24%" class=""></i></div></div>
+    <small class="sc">where getting it right moves the most money</small></div>
+  <div class="card stp"><div class="sh"><span class="num">2</span><b>True landed cost</b></div>
+    <div class="ls"><div class="lsb"><i style="flex:44"></i><i style="flex:3.1"></i><i style="flex:2.6"></i><i style="flex:1.3"></i></div><small>unit + freight + duty + handling</small><b class="mono">$51.00</b></div>
+    <small class="sc">decide the cost basis and how often it refreshes</small></div>
+  <div class="card stp"><div class="sh"><span class="num">3</span><b>Floor from history</b></div>
+    <div class="hg"><i style="height:24px" class="lo"></i><i style="height:60px" class="lo"></i><i style="height:108px" class=""></i><i style="height:168px" class=""></i><i style="height:216px" class=""></i><i style="height:180px" class=""></i><i style="height:120px" class=""></i><i style="height:72px" class=""></i><i style="height:36px" class=""></i><div class="fm"><span>floor 18%</span></div></div><div class="ax"><span>8%</span><span>20%</span><span>32%</span></div>
+    <small class="sc">achieved margins, last 12 months; floor below most of them</small></div>
+  <div class="card stp"><div class="sh"><span class="num">4</span><b>Observe mode</b></div>
+    <div class="ob"><div class="oc"><b class="mono">38</b><i style="height:228px"></i><span>W1</span></div><div class="oc"><b class="mono">22</b><i style="height:132px"></i><span>W2</span></div><div class="oc"><b class="mono">11</b><i style="height:66px"></i><span>W3</span></div><div class="oc"><b class="mono">7</b><i style="height:42px"></i><span>W4</span></div></div>
+    <small class="sc">would-have-breached quotes a week, logged, nothing blocked</small></div>
+  <div class="card stp go"><div class="sh"><span class="num">5</span><b>Route and expand</b></div>
+    <div class="ex"><div class="pill on"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg> Approvals on · Fasteners</div><div class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg> Anchors next</div><div class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg> then Tools</div></div>
+    <small class="sc">once the first category behaves</small></div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

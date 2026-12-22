@@ -28,12 +28,16 @@ export function buildGuideJsonLd(
   guide: BlogGuide,
   faq: BlogFaqItem[],
   siteUrl: string,
+  /** Set for guide pages outside the blog, e.g. /compare. */
+  section?: { path: string; name: string },
 ) {
   const site = siteUrl.replace(/\/$/, "");
-  const url = `${site}/blog/${post.slug}`;
+  const url = `${site}${section?.path ?? "/blog"}/${post.slug}`;
+  const hubId = section ? `${site}${section.path}#webpage` : `${site}/blog#blog`;
   const abs = (p: string) => (/^https?:\/\//.test(p) ? p : `${site}${p}`);
   const org = `${site}/#organization`;
-  const authorId = `${site}/#author-${slugify(post.authorName)}`;
+  const isTeam = post.authorName === "Buyience team";
+  const authorId = isTeam ? org : `${site}/#author-${slugify(post.authorName)}`;
   const imgId = (i: number) => `${url}#img-${i + 1}`;
   const termId = (id: string) => `${url}#term-${id}`;
   const productId = `${site}/#${slugify(guide.product?.name ?? "product")}`;
@@ -63,13 +67,15 @@ export function buildGuideJsonLd(
       publisher: { "@id": org },
       inLanguage: "en",
     },
-    {
-      "@type": "Blog",
-      "@id": `${site}/blog#blog`,
-      url: `${site}/blog`,
-      name: "B2B Commerce Insights from Buyience",
-      publisher: { "@id": org },
-    },
+    section
+      ? { "@type": "CollectionPage", "@id": hubId, url: `${site}${section.path}`, name: section.name, publisher: { "@id": org } }
+      : {
+          "@type": "Blog",
+          "@id": hubId,
+          url: `${site}/blog`,
+          name: "B2B Commerce Insights from Buyience",
+          publisher: { "@id": org },
+        },
     {
       "@type": "WebPage",
       "@id": `${url}#webpage`,
@@ -89,28 +95,39 @@ export function buildGuideJsonLd(
       "@id": `${url}#breadcrumb`,
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${site}/` },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `${site}/blog` },
-        { "@type": "ListItem", position: 3, name: guide.articleSection },
-        { "@type": "ListItem", position: 4, name: post.title, item: url },
+        ...(section
+          ? [
+              { "@type": "ListItem", position: 2, name: section.name, item: `${site}${section.path}` },
+              { "@type": "ListItem", position: 3, name: post.title, item: url },
+            ]
+          : [
+              { "@type": "ListItem", position: 2, name: "Blog", item: `${site}/blog` },
+              { "@type": "ListItem", position: 3, name: guide.articleSection },
+              { "@type": "ListItem", position: 4, name: post.title, item: url },
+            ]),
       ],
     },
+    ...(isTeam
+      ? []
+      : [
+          {
+            "@type": "Person",
+            "@id": authorId,
+            name: post.authorName,
+            worksFor: { "@id": org },
+            description: AUTHOR_BIO,
+            knowsAbout: ["B2B pricing", "AI quoting", "wholesale distribution"],
+          },
+        ]),
     {
-      "@type": "Person",
-      "@id": authorId,
-      name: post.authorName,
-      worksFor: { "@id": org },
-      description: AUTHOR_BIO,
-      knowsAbout: ["B2B pricing", "AI quoting", "wholesale distribution"],
-    },
-    {
-      "@type": "BlogPosting",
+      "@type": section ? "Article" : "BlogPosting",
       "@id": `${url}#article`,
       headline: post.title,
       alternativeHeadline: title,
       description: guide.metaDescription,
       url,
       mainEntityOfPage: { "@id": `${url}#webpage` },
-      isPartOf: { "@id": `${site}/blog#blog` },
+      isPartOf: { "@id": hubId },
       author: { "@id": authorId },
       publisher: { "@id": org },
       datePublished: post.publishedAt,

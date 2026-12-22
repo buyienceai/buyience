@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const TABS = [
   {
@@ -130,7 +131,9 @@ export default function HomeModuleTabs({ purple = false }: { purple?: boolean })
                   <h3>{current.label}</h3>
                   <p>{current.desc}</p>
                   <p className="panel-cta">
-                    <Link href={current.href}>Explore this module →</Link>
+                    <Link href={current.href}>
+                      <ArrowLabel>Explore this module</ArrowLabel>
+                    </Link>
                   </p>
                 </div>
                 <div className="panel-card features text-left">

@@ -18,3 +18,9 @@ Each slide has to show the idea, not list it. A slide that is only headings and 
 - **Use the same system on every post:** the `kit.css` palette (purple accent, green good, red bad, amber warning), Inter and JetBrains Mono, 20px-radius white cards, eyebrow, title and sub on top, and the buyience.com footer.
 - **Check before you show it:** render, open every PNG preview and fix overlaps, clipped text, wrapped labels, empty space, half-drawn icons and text touching chart edges.
 - **Keep the filenames that `app/blog/data/guides.ts` uses.** `images[0]` is the hero and OG image.
+
+## Currency: US dollars only
+
+Website content shows prices in `$` only, never INR. Older `build.py` files still hold rupee source figures;
+`lib.py` converts them (`usd()` with a divisor per post in `USD_DIVISOR`) and adds `-usd` to the file name.
+Write new slides in `$` directly.

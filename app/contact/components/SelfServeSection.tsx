@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 export default function SelfServeSection() {
   const options = [
@@ -10,21 +11,21 @@ export default function SelfServeSection() {
       title: "Start the free trial",
       description:
         "14 days, no card required. Your storefront is generated on signup — you'll learn more in an hour than we could tell you in a call.",
-      linkText: "Start free trial →",
+      linkText: "Start free trial",
       linkHref: "https://app.buyience.com/register",
     },
     {
       title: "Pricing & plan comparison",
       description:
         "Plans, add-ons, limits, and what's included at each tier — laid out in full, with no 'contact us for pricing.'",
-      linkText: "See pricing →",
+      linkText: "See pricing",
       linkHref: "/pricing",
     },
     {
       title: "Check the integrations directory",
       description:
         "Wondering whether we connect to your stack? The directory lists every live integration — and lets you request what's missing.",
-      linkText: "Browse integrations →",
+      linkText: "Browse integrations",
       linkHref: "/integrations",
     },
   ];
@@ -75,7 +76,7 @@ export default function SelfServeSection() {
               <b>{option.title}</b>
               <p>{option.description}</p>
               <Link href={option.linkHref} className="text-[#5B21D8] font-semibold hover:underline">
-                {option.linkText}
+                <ArrowLabel>{option.linkText}</ArrowLabel>
               </Link>
             </motion.div>
           ))}

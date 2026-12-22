@@ -202,20 +202,20 @@ P(
 
 # ---------------------------------------------------------------- 3 pricing chart
 W, H, L, T = 860, 380, 70, 20  # plot box in svg
-def px(v):  # v in lakh, 0..50
+def px(v):  # v in $ thousand, 0..50
     return L + v / 50 * W
-def py(c):  # c in rupees, 0..60000
-    return T + H - c / 60000 * H
+def py(c):  # c in dollars, 0..800
+    return T + H - c / 800 * H
 grid = ""
-for c in (0, 20000, 40000, 60000):
+for c in (0, 200, 400, 600, 800):
     grid += f'<line x1="{L}" y1="{py(c)}" x2="{L + W}" y2="{py(c)}" stroke="#ece9f8" stroke-width="2"/>'
-    grid += f'<text x="{L - 14}" y="{py(c) + 5}" text-anchor="end">₹{c // 1000}k</text>' if c else f'<text x="{L - 14}" y="{py(c) + 5}" text-anchor="end">0</text>'
+    grid += f'<text x="{L - 14}" y="{py(c) + 5}" text-anchor="end">${c}</text>' if c else f'<text x="{L - 14}" y="{py(c) + 5}" text-anchor="end">0</text>'
 for v in (0, 10, 20, 30, 40, 50):
-    grid += f'<text x="{px(v)}" y="{T + H + 30}" text-anchor="middle">₹{v}L</text>'
-sh_line = f"M{px(0)} {py(30000)} L{px(50)} {py(30000 + 0.005 * 50e5)}"
-sh_area = f"M{px(0)} {py(30000)} L{px(50)} {py(55000)} L{px(50)} {py(14999)} L{px(0)} {py(14999)}Z"
+    grid += f'<text x="{px(v)}" y="{T + H + 30}" text-anchor="middle">${v}K</text>'
+sh_line = f"M{px(0)} {py(499)} L{px(50)} {py(499 + 0.005 * 50e3)}"
+sh_area = f"M{px(0)} {py(499)} L{px(50)} {py(749)} L{px(50)} {py(249)} L{px(0)} {py(249)}Z"
 P(
-    "pricing",
+    "pricing-usd",
     "Pricing",
     "A per-order fee makes the gap grow with your volume",
     "Monthly cost on published prices, by the value of orders you put through each month.",
@@ -226,24 +226,24 @@ P(
     {grid}
     <path d="{sh_area}" fill="url(#gap)"/>
     <path d="{sh_line}" stroke="#4b5470" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <line x1="{px(0)}" y1="{py(14999)}" x2="{px(50)}" y2="{py(14999)}" stroke="#6d5df6" stroke-width="5" stroke-linecap="round"/>
-    <line x1="{px(0)}" y1="{py(5999)}" x2="{px(50)}" y2="{py(5999)}" stroke="#c847e9" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round"/>
-    <circle cx="{px(20)}" cy="{py(40000)}" r="8" fill="#4b5470" stroke="#fff" stroke-width="3"/>
-    <circle cx="{px(20)}" cy="{py(14999)}" r="8" fill="#6d5df6" stroke="#fff" stroke-width="3"/>
-    <line x1="{px(20)}" y1="{py(40000) + 12}" x2="{px(20)}" y2="{py(14999) - 12}" stroke="#8662f2" stroke-width="2" stroke-dasharray="4 5"/>
-    <text x="{L + W / 2}" y="{T + H + 62}" text-anchor="middle" class="ax">Order value per month (₹ lakh)</text>
+    <line x1="{px(0)}" y1="{py(249)}" x2="{px(50)}" y2="{py(249)}" stroke="#6d5df6" stroke-width="5" stroke-linecap="round"/>
+    <line x1="{px(0)}" y1="{py(99)}" x2="{px(50)}" y2="{py(99)}" stroke="#c847e9" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round"/>
+    <circle cx="{px(20)}" cy="{py(599)}" r="8" fill="#4b5470" stroke="#fff" stroke-width="3"/>
+    <circle cx="{px(20)}" cy="{py(249)}" r="8" fill="#6d5df6" stroke="#fff" stroke-width="3"/>
+    <line x1="{px(20)}" y1="{py(599) + 12}" x2="{px(20)}" y2="{py(249) - 12}" stroke="#8662f2" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="{L + W / 2}" y="{T + H + 62}" text-anchor="middle" class="ax">Order value per month ($ thousand)</text>
   </svg>
-  <div class="pin" style="left:{px(20) + 40}px;top:{py(30000) - 6}px"><b>At ₹20 lakh a month</b><span>₹40,000 vs ₹14,999</span></div>
+  <div class="pin" style="left:{px(20) + 40}px;top:{py(499) - 6}px"><b>At $20K a month</b><span>$599 vs $249</span></div>
 </div>
 <div class="legend">
-  <div class="lg"><i style="background:#4b5470"></i><div><div class="h">StoreHippo Enterprise</div><div class="m">₹30,000/month + 0.5% per order</div></div></div>
-  <div class="lg"><i style="background:#6d5df6"></i><div><div class="h">Buyience standard</div><div class="m">₹14,999/month, no per-order fee</div></div></div>
-  <div class="lg"><i class="dash"></i><div><div class="h">Buyience founder price</div><div class="m">₹5,999/month, first 50 customers</div></div></div>
-  <div class="lg big"><div class="ic s">{icon("trending-up", 22)}</div><div><div class="h">At ₹50 lakh a month</div><div class="m">₹55,000 vs ₹14,999</div></div></div>
+  <div class="lg"><i style="background:#4b5470"></i><div><div class="h">StoreHippo Enterprise</div><div class="m">$499/month + 0.5% per order</div></div></div>
+  <div class="lg"><i style="background:#6d5df6"></i><div><div class="h">Buyience standard</div><div class="m">$249/month, no per-order fee</div></div></div>
+  <div class="lg"><i class="dash"></i><div><div class="h">Buyience founder price</div><div class="m">$99/month, first 50 customers</div></div></div>
+  <div class="lg big"><div class="ic s">{icon("trending-up", 22)}</div><div><div class="h">At $50K a month</div><div class="m">$749 vs $249</div></div></div>
   <div class="cav">{icon("info", 18)}<span>Not like-for-like: StoreHippo’s price also covers a marketplace, sub-stores and apps.</span></div>
 </div>
 """,
-    foot="Published prices excl. taxes, StoreHippo checked 2 Nov 2026. Fee applied to order value.",
+    foot="Published prices excl. taxes, StoreHippo checked 22 Dec 2026. Fee applied to order value.",
     css=SHARED + """
 .chart{position:absolute;left:0;top:0;bottom:0;width:1000px;padding:20px}
 .pl text{font:500 15px Inter;fill:#9a97b5}.pl text.ax{font-size:15px;font-weight:600;fill:#6b6890}

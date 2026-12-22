@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ArrowLabel from "@/components/ArrowLabel";
 
 const cards = [
   {
@@ -69,7 +70,7 @@ export default function StorefrontConnected({ purple = false }: { purple?: boole
               <h3>{card.title}</h3>
               <p>{card.description}</p>
               <Link href={card.href} className="go">
-                Learn more →
+                <ArrowLabel>Learn more</ArrowLabel>
               </Link>
             </motion.div>
           ))}

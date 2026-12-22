@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../kit.css"><style>
+.ic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.ic.p{background:var(--p100);color:var(--p700)}.ic.g{background:var(--green-bg);color:var(--green)}
+.ic.rd{background:var(--red-bg);color:var(--red)}.ic.n{background:#eef0f5;color:#4b5470}.ic.a{background:var(--amber-bg);color:var(--amber)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.tag.n{color:#4b5470}.tag.p{color:var(--p700)}.tag.rd{color:var(--red)}.tag.g{color:var(--green)}.tag.a{color:var(--amber)}
+.chip.a{background:var(--amber-bg);color:var(--amber);border:1px solid #f3dc9b}
+.chip.s{background:#eef0f5;color:#4b5470;border:1px solid #dde1ea}
+.win{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(27,19,64,.08)}
+.wb{display:flex;align-items:center;gap:7px;background:#f1f2f6;padding:12px 16px;font-size:14px;color:var(--mute)}
+.wb i{width:11px;height:11px;border-radius:50%;background:#c3c8d6}.wb span{margin-left:10px}
+.wb.xl{background:#e9f3ec;color:#2f6b45}
+
+.src{position:absolute;left:0;top:0;bottom:0;width:440px;display:flex;flex-direction:column;justify-content:space-between}
+.rs{height:156px;display:flex;gap:16px;align-items:center;padding:0 22px}
+.rs b{display:block;font-size:21px;color:var(--ink);margin-bottom:6px}.rs small{font-size:14px;line-height:1.55;color:var(--body)}
+.wires{position:absolute;left:440px;top:0}
+.cfg{position:absolute;left:640px;right:0;top:0;bottom:0;border:2px solid var(--p300)}
+.vb{margin-left:auto !important;display:flex;gap:6px;align-items:center;font-weight:700;color:var(--green)}
+.body{display:grid;grid-template-columns:1fr 290px;gap:18px;padding:18px}
+.o{display:grid;grid-template-columns:96px 1fr 96px;align-items:center;height:66px;border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-bottom:8px;font-size:17px}
+.on{font-size:14px;color:var(--mute)}.ov{font-weight:600;color:var(--ink)}.pr{text-align:right;color:var(--p700);font-size:15px}
+.o:nth-child(4){border:2px solid var(--p300);background:var(--p50)}
+.lk{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--mute);background:#f3f4f7;border:1px dashed #c3c8d6;border-radius:10px;padding:8px 12px}
+.sum{background:#fafbfd;border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.sr{display:flex;align-items:center;gap:6px;font-size:16px;color:var(--mute)}.sr b{margin-left:auto;color:var(--ink)}
+.sr.rl{color:var(--p700)}
+.tot{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:baseline;font-size:16px;color:var(--ink);font-weight:600}
+.tot b{font-size:28px;color:var(--ink)}
+.cq{display:flex;gap:8px;align-items:center;justify-content:center;font-size:16px;font-weight:700;color:#fff;background:var(--p700);border-radius:10px;padding:11px 12px}
+.ok{margin-top:auto;display:flex;gap:8px;align-items:center;font-size:16px;font-weight:700;color:var(--green);background:var(--green-bg);border:1px solid var(--green-line);border-radius:10px;padding:10px 12px}
+</style></head>
+<body class="slide"><div class="eyebrow">What CPQ actually does differently</div><div class="title">Rules in, a valid quote out</div><div class="sub">Option groups, constraint rules and pricing rules feed a configurator that won't build anything invalid.</div>
+<div class="stage">
+<div class="src">
+  <div class="card rs"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></div><div><b>Option groups</b><small class="mono">Body 4 · Impeller 3 · Motor 5<br>Seal 2 · Port 8</small></div></div>
+  <div class="card rs"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><div><b>Constraint rules</b><small class="mono">motor &gt; 5.5 kW → seal B<br>bronze ✕ port 80, 100</small></div></div>
+  <div class="card rs"><div class="ic p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><b>Pricing rules</b><small class="mono">base $420 + premiums<br>stainless + seal B → +$18.00</small></div></div>
+</div>
+<svg class="wires" width="200" height="520" viewBox="0 0 200 520">
+  <path d="M0 80 C100 80 100 260 200 260" stroke="#c9b8fa" stroke-width="3" fill="none"/>
+  <path d="M0 260 H200" stroke="#c9b8fa" stroke-width="3" fill="none"/>
+  <path d="M0 440 C100 440 100 260 200 260" stroke="#c9b8fa" stroke-width="3" fill="none"/>
+  <circle cx="200" cy="260" r="7" fill="#6d5df6"/>
+</svg>
+<div class="win cfg">
+  <div class="wb"><i></i><i></i><i></i><span>Configure · Process pump PMP</span><span class="vb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Validation on</span></div>
+  <div class="body">
+    <div class="opts">
+      <div class="o"><span class="on">Body</span><span class="ov">Stainless 316</span><span class="mono pr">+$145</span></div><div class="o"><span class="on">Impeller</span><span class="ov">Vortex</span><span class="mono pr">+$26.00</span></div><div class="o"><span class="on">Motor</span><span class="ov">7.5 kW</span><span class="mono pr">+$124</span></div><div class="o"><span class="on">Seal</span><span class="ov">B · double</span><span class="mono pr">+$56.00</span></div><div class="o"><span class="on">Port</span><span class="ov">65 mm</span><span class="mono pr">+$13.00</span></div>
+      <div class="lk"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Seal A unavailable: required B above 5.5 kW</div>
+    </div>
+    <div class="sum">
+      <div class="sr"><span>Base</span><b class="mono">$420</b></div>
+      <div class="sr"><span>Options</span><b class="mono">$364</b></div>
+      <div class="sr rl"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span>Stainless + seal B</span><b class="mono">$18.00</b></div>
+      <div class="tot"><span>Unit price</span><b class="mono">$802</b></div>
+      <div class="ok"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> Valid configuration</div>
+      <div class="cq"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Create quote</div>
+    </div>
+  </div>
+</div>
+</div><div class="foot"><span class="l">Illustrative example</span><span class="r">buyience.com</span></div></body></html>

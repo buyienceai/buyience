@@ -12,7 +12,7 @@ import {
   type ContentSection,
 } from "./registry";
 
-/** Shared helpers for the /compare/[slug] and /alternatives/[slug] routes. */
+/** Shared helpers for the content routes. /compare/[slug] renders its body in the blog guide layout instead. */
 export function contentStaticParams(section: ContentSection) {
   return getContentPages(section).map((p) => ({ slug: p.slug }));
 }
@@ -26,13 +26,6 @@ export function contentMetadata(section: ContentSection, slug: string): Metadata
     path: contentPagePath(page),
     image: page.cover?.src,
   });
-}
-
-/** Other comparison pages, for the "more comparisons" block. */
-function relatedComparisons(current: ContentPage) {
-  return getContentPages("compare")
-    .filter((p) => p.slug !== current.slug)
-    .map((p) => ({ href: contentPagePath(p), title: p.shortName, blurb: p.cardBlurb }));
 }
 
 function relatedGuides(page: ContentPage) {
@@ -61,8 +54,6 @@ export async function renderContentPage(section: ContentSection, slug: string) {
   let afterBody = null;
   if (section === "integrations" || section === "alternatives") {
     afterBody = relatedGuides(page);
-  } else if (section === "compare") {
-    afterBody = <ContentLinkCards eyebrow="Compare" title="More comparisons" cards={relatedComparisons(page)} />;
   }
 
   return <ContentArticlePage page={page} source={source} afterBody={afterBody} />;
