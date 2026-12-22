@@ -96,21 +96,7 @@ export default function GuideMarketingHero({
             <h1 className="guide-marketing-hero-title mt-0 font-extrabold tracking-normal">
               {accentH1(page.h1, page.shortName)}
             </h1>
-            <p className="lede max-w-[40ch]">{page.dek}</p>
-            {/* Competitor and price content goes stale fastest, so show when it was last checked. */}
-            {page.updatedAt && (page.section === "alternatives" || page.section === "pricing") ? (
-              <p className="mt-3 mb-0 text-[13px] text-(--muted)">
-                Updated{" "}
-                <time dateTime={page.updatedAt}>
-                  {new Date(page.updatedAt).toLocaleDateString("en-GB", {
-                    day: "numeric",
-                    month: "long",
-                    year: "numeric",
-                    timeZone: "UTC",
-                  })}
-                </time>
-              </p>
-            ) : null}
+            <p className="lede max-w-[34rem]">{page.dek}</p>
           </div>
 
           <div className="guide-marketing-hero-copy-foot">
@@ -126,7 +112,23 @@ export default function GuideMarketingHero({
             </div>
             <p className="trust-micro">
               <span className="trust-live" aria-hidden="true" />
-              14-day trial · No card required
+              <span>
+                14-day trial · No card required
+                {/* Competitor and price content goes stale fastest, so show when it was last checked. */}
+                {page.updatedAt && (page.section === "alternatives" || page.section === "pricing") ? (
+                  <>
+                    {" · Updated "}
+                    <time dateTime={page.updatedAt}>
+                      {new Date(page.updatedAt).toLocaleDateString("en-GB", {
+                        day: "numeric",
+                        month: "short",
+                        year: "numeric",
+                        timeZone: "UTC",
+                      })}
+                    </time>
+                  </>
+                ) : null}
+              </span>
             </p>
           </div>
         </div>

@@ -282,12 +282,12 @@ export const contentPages: ContentPage[] = [
     metaTitle: "SparkLayer Alternative for Quote-Led B2B Sellers | Buyience",
     description:
       "Looking for a SparkLayer alternative? When a B2B app with a quoting add-on is enough, and when negotiated orders need an enforced margin floor and approvals.",
-    h1: "A SparkLayer alternative for sellers whose orders start as quotes",
-    dek: "If SparkLayer already does what you need, stay with it: it costs less to start and is far better proven. It also sells a quoting engine now, so the reason to look elsewhere is narrower. Most of your orders are negotiated, and you need a margin floor and an approval step that hold before a discounted quote goes out.",
+    h1: "A SparkLayer alternative for quote-led B2B sellers",
+    dek: "If most of your orders are negotiated, look for a margin floor and an approval step that hold before a discounted quote goes out.",
     shortName: "SparkLayer alternative",
     cardBlurb:
       "When a B2B ordering layer on top of your store is enough, and when negotiated orders need a margin floor and approvals.",
-    label: "Alternative",
+    label: "Alternatives",
     authorName: TEAM,
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-22",
