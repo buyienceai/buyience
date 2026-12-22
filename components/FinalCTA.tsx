@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import Button from "@/components/Button";
+import NoCardLine from "@/components/NoCardLine";
 import SectionCapsule from "@/components/SectionCapsule";
 
 const DottedGlobe = dynamic(() => import("@/components/DottedGlobe"), {
@@ -91,7 +92,9 @@ export default function FinalCTA({
 
             <h2>{title}</h2>
 
-            <p>{description}</p>
+            <p>
+              <NoCardLine>{description}</NoCardLine>
+            </p>
 
             <div className="final-card-actions">
               <Button

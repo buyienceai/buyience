@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { MDXRemote } from "next-mdx-remote/rsc";
+import NoCardLine from "@/components/NoCardLine";
 import type { BlogPost } from "../../data/posts";
 import type { BlogGuide } from "../../data/guides";
 import type { BlogFaqItem } from "../BlogFaq";
@@ -176,7 +177,9 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
           <GuideToc items={guide.toc} />
           <div className="bg-mini">
             <b>{guide.sideCta.title}</b>
-            <p>{guide.sideCta.text}</p>
+            <p>
+              <NoCardLine>{guide.sideCta.text}</NoCardLine>
+            </p>
             <SolidCta href={guide.sideCta.href}>{guide.sideCta.label}</SolidCta>
           </div>
         </aside>
