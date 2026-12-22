@@ -6,7 +6,7 @@ import type { LucideIcon } from "lucide-react";
 
 export type SplitCopyCardsItem = {
   title: string;
-  description: string;
+  description: React.ReactNode;
   icon: LucideIcon;
 };
 

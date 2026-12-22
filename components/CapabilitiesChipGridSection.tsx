@@ -5,7 +5,7 @@ import { motion, useReducedMotion } from "framer-motion";
 
 export type CapabilitiesGridItem = {
   title: string;
-  description: string;
+  description: React.ReactNode;
   icon?: React.ReactNode;
   href?: string;
   linkLabel?: string;

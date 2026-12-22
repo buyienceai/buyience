@@ -1,7 +1,7 @@
 import React from "react";
 
 /** Inline markdown: **bold** and [label](url). */
-function formatInline(text: string, keyPrefix: string): React.ReactNode[] {
+export function formatInline(text: string, keyPrefix: string): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
   const re = /(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g;
   let last = 0;

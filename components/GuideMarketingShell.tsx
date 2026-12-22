@@ -157,7 +157,7 @@ export default function GuideMarketingShell({
         secondaryCta={secondaryCta}
       />
       {beforeBody}
-      <GuideSections source={source} />
+      <GuideSections source={source} nofollowExternal={page.section === "alternatives"} />
       {hasRelated && related ? (
         <GuideRelatedCards
           eyebrow={related.eyebrow}

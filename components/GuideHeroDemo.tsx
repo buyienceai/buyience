@@ -26,6 +26,19 @@ const SOLUTION_STEPS = [
   { id: "margin", label: "Margin visible on the line" },
 ] as const;
 
+/** Hero chips by industry page. Keyed on the start of the page's short name. */
+const INDUSTRY_CHIPS = {
+  electrical: { sku: "Cable · metre", pack: "Fittings · box", money: "Line margin", pending: "Walk the checks on a real materials list" },
+  chemicals: { sku: "Hydraulic oil · grade", pack: "Pail 20 L · Drum 210 L", money: "Landed cost per litre", pending: "Walk the checks on a real repeat order" },
+};
+
+const CHEMICAL_STEPS = [
+  { id: "grade", label: "Match the grade to the site" },
+  { id: "pack", label: "Confirm pack size and count" },
+  { id: "landed", label: "Compare landed cost per litre" },
+  { id: "approval", label: "Get approval for any substitute" },
+] as const;
+
 const INDIA_STEPS = [
   { id: "inr", label: "INR pricing on every quote" },
   { id: "dealer", label: "Dealer reorders at agreed rates" },
@@ -64,31 +77,32 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
         <div className="aiq-console w-full" aria-label="Cost comparison demo">
           <div className="aiq-head">
             <span className="aiq-head-dot" aria-hidden="true" />
-            <span className="aiq-head-title">Year-1 cost split</span>
-            <span className="aiq-head-live">● Live</span>
+            <span className="aiq-head-title">Two example quotes</span>
+            <span className="aiq-head-live">Example</span>
           </div>
           <div className="aiq-body guide-hero-demo-body">
             <div className="guide-hero-cost-legend" aria-hidden="true">
               <span className="guide-hero-cost-swatch guide-hero-cost-swatch--a" />
-              Typical platform
+              Storefront with add-ons
               <span className="guide-hero-cost-swatch guide-hero-cost-swatch--b" />
-              Buyience
+              Bundled platform
             </div>
-            <CostRow label="Setup" left="₹2.4L" right="₹40k" leftW="92%" rightW="28%" />
-            <CostRow label="Year 1 sub" left="₹9.6L" right="₹1.8L" leftW="88%" rightW="32%" />
-            <CostRow label="Renewal" left="₹7.2L" right="₹1.8L" leftW="72%" rightW="30%" />
+            {/* Same figures as the table in content/pricing/b2b-ecommerce-platform-cost-comparison.mdx.
+                Bars share one scale. Keep both in sync. */}
+            <CostRow label="Setup" left="₹60,000" right="₹12,000" leftW="50%" rightW="10%" />
+            <CostRow label="Year 1 sub" left="₹84,000" right="₹1,08,000" leftW="70%" rightW="90%" />
             <div className="guide-hero-cost-total">
-              <span className="guide-hero-cost-total-label">Year-1 all-in</span>
+              <span className="guide-hero-cost-total-label">Year 1 total</span>
               <span className="guide-hero-cost-total-pair">
-                <span>₹19.2L</span>
+                <span>₹1,44,000</span>
                 <span className="guide-hero-cost-total-vs">vs</span>
-                <span className="guide-hero-cost-total-buy">₹4.0L</span>
+                <span className="guide-hero-cost-total-buy">₹1,20,000</span>
               </span>
             </div>
             <div className="guide-hero-demo-result">
-              <span className="guide-hero-demo-result-label">Rule of thumb</span>
+              <span className="guide-hero-demo-result-label">Illustrative</span>
               <span className="guide-hero-demo-result-value">
-                Compare setup + subscription separately — then add migration time
+                Example quotes, not Buyience prices
               </span>
             </div>
           </div>
@@ -97,8 +111,10 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
     );
   }
 
+  const isChemicals = /^chemical/i.test(shortName);
+  const industry = isChemicals ? INDUSTRY_CHIPS.chemicals : INDUSTRY_CHIPS.electrical;
   const steps =
-    visual === "solutions" ? SOLUTION_STEPS : visual === "india" ? INDIA_STEPS : ALT_STEPS;
+    visual === "solutions" ? (isChemicals ? CHEMICAL_STEPS : SOLUTION_STEPS) : visual === "india" ? INDIA_STEPS : ALT_STEPS;
   const title =
     visual === "solutions"
       ? "Industry quoting checks"
@@ -117,7 +133,7 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
       competitorMark={isHub ? "Now" : competitorInitials(competitor)}
       competitorLogo={isHub ? undefined : competitorLogo(competitor)}
       showPair={visual === "alternatives" || visual === "default"}
-      showSolutionsHeader={visual === "solutions"}
+      industry={visual === "solutions" ? industry : undefined}
       showIndiaHeader={visual === "india"}
       resultLabel={visual === "solutions" ? "Industry fit" : visual === "india" ? "India check" : "Switch test"}
       resultReady={
@@ -129,7 +145,7 @@ export default function GuideHeroDemo({ visual, shortName }: Props) {
       }
       resultPending={
         visual === "solutions"
-          ? "Walk the checks on a real materials list"
+          ? industry.pending
           : visual === "india"
             ? "Walk INR pricing before you invite dealers"
             : "Walk the checks before you migrate"
@@ -176,7 +192,7 @@ function StepConsole({
   competitorMark,
   competitorLogo,
   showPair,
-  showSolutionsHeader,
+  industry,
   showIndiaHeader,
   resultLabel,
   resultReady,
@@ -189,7 +205,7 @@ function StepConsole({
   competitorMark: string;
   competitorLogo?: string;
   showPair: boolean;
-  showSolutionsHeader: boolean;
+  industry?: { sku: string; pack: string; money: string };
   showIndiaHeader: boolean;
   resultLabel: string;
   resultReady: string;
@@ -244,19 +260,19 @@ function StepConsole({
             </div>
           ) : null}
 
-          {showSolutionsHeader ? (
+          {industry ? (
             <div className="guide-hero-industry" aria-hidden="true">
               <div className="guide-hero-industry-chip">
                 <span className="guide-hero-industry-code">SKU</span>
-                <span>Cable · metre</span>
+                <span>{industry.sku}</span>
               </div>
               <div className="guide-hero-industry-chip">
                 <span className="guide-hero-industry-code">PKG</span>
-                <span>Fittings · box</span>
+                <span>{industry.pack}</span>
               </div>
               <div className="guide-hero-industry-chip is-accent">
                 <span className="guide-hero-industry-code">₹</span>
-                <span>Line margin</span>
+                <span>{industry.money}</span>
               </div>
             </div>
           ) : null}

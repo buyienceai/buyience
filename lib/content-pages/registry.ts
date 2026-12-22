@@ -55,11 +55,11 @@ export const contentPages: ContentPage[] = [
     label: "Alternatives",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   },
   {
     section: "alternatives",
-    slug: "zoho-alternative",
+    slug: "zoho-commerce-alternative",
     shortName: "Zoho Commerce alternative",
     h1: "A Zoho Commerce alternative for wholesale distributors",
     metaTitle: "A Zoho Commerce alternative for wholesale distributors | Buyience",
@@ -69,7 +69,7 @@ export const contentPages: ContentPage[] = [
     label: "Alternatives",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   },
   {
     section: "alternatives",
@@ -83,7 +83,7 @@ export const contentPages: ContentPage[] = [
     label: "Alternatives",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   },
   {
     section: "alternatives",
@@ -97,7 +97,7 @@ export const contentPages: ContentPage[] = [
     label: "Alternatives",
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   },
   {
     section: "solutions",
@@ -184,7 +184,7 @@ export const contentPages: ContentPage[] = [
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
   {
     section: "compare",
@@ -199,7 +199,7 @@ export const contentPages: ContentPage[] = [
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
   {
     section: "compare",
@@ -281,16 +281,16 @@ export const contentPages: ContentPage[] = [
     slug: "sparklayer-alternative",
     metaTitle: "SparkLayer Alternative for Quote-Led B2B Sellers | Buyience",
     description:
-      "Looking for a SparkLayer alternative? When a B2B app on your store is enough, and when quote-led selling needs a B2B platform with margin control and negotiation built in.",
+      "Looking for a SparkLayer alternative? When a B2B app with a quoting add-on is enough, and when negotiated orders need an enforced margin floor and approvals.",
     h1: "A SparkLayer alternative for sellers whose orders start as quotes",
-    dek: "If SparkLayer already does what you need, stay with it: it is cheaper than Buyience and far better proven. The reason to look for an alternative is narrower. Your buyers do not reorder from a price list, they ask for a quote, negotiate it and then order. That needs a B2B platform built around quoting, not an ordering layer on top of a store.",
+    dek: "If SparkLayer already does what you need, stay with it: it costs less to start and is far better proven. It also sells a quoting engine now, so the reason to look elsewhere is narrower. Most of your orders are negotiated, and you need a margin floor and an approval step that hold before a discounted quote goes out.",
     shortName: "SparkLayer alternative",
     cardBlurb:
-      "When a B2B ordering layer on top of your store is enough, and when quote-led selling needs a platform built around quoting.",
+      "When a B2B ordering layer on top of your store is enough, and when negotiated orders need a margin floor and approvals.",
     label: "Alternative",
     authorName: TEAM,
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
   },
 
   // ── /solutions children ───────────────────────────────────────────

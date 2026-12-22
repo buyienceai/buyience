@@ -16,7 +16,7 @@ const HUB_SOURCE = `{/* guide */}
 
 If buyers can find products but your reps still build every offer in a spreadsheet, start with the [SparkLayer alternative](/alternatives/sparklayer-alternative). If different dealers need different catalogues, use the [StoreHippo guide](/alternatives/storehippo-alternative) to separate account pricing from the need for several stores.
 
-When a price or stock figure has to come from another system, trace that handoff first. The [Zoho guide](/alternatives/zoho-alternative) covers inventory and accounting, while the [Cloudfy guide](/alternatives/cloudfy-alternative) looks at ERP-controlled orders. For a team taking orders on the road, start with the [Zoey field sales test](/alternatives/zoey-alternative).
+When a price or stock figure has to come from another system, trace that handoff first. The [Zoho Commerce guide](/alternatives/zoho-commerce-alternative) covers inventory and accounting, while the [Cloudfy guide](/alternatives/cloudfy-alternative) looks at ERP-controlled orders. For a team taking orders on the road, start with the [Zoey field sales test](/alternatives/zoey-alternative).
 
 ## Sales workflow | Three orders to bring to a demo
 
@@ -36,7 +36,9 @@ Start with a buyer who received the wrong variant. Trace the product code from t
 
 Run each example through both systems with the same customer rates and quantities. Record how often someone has to retype a line, check a spreadsheet or call a manager.
 
-Then [compare the first-year costs](/pricing/b2b-ecommerce-platform-cost-comparison). Include the time it takes to move account prices and train reps. If your existing platform handles all three orders well, a smaller change to your process may be enough.`;
+Then [compare the first-year costs](/pricing/b2b-ecommerce-platform-cost-comparison). Include the time it takes to move account prices and train reps. If your existing platform handles all three orders well, a smaller change to your process may be enough.
+
+If none of these guides matches your platform, use the [full platform comparison](/compare) or [bring the three orders to a demo](/request-a-demo).`;
 
 export default function AlternativesPage() {
   const cards = getContentPages("alternatives").map((page) => ({
@@ -57,7 +59,7 @@ export default function AlternativesPage() {
     cardBlurb: description,
     authorName: "Buyience team",
     publishedAt: "2026-12-17",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-22",
   };
 
   return (

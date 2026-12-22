@@ -10,7 +10,8 @@ import { SECTION_META, contentPagePath, type ContentPage } from "@/lib/content-p
 type Crumb = { name: string; path: string };
 
 type Props = {
-  page: Pick<ContentPage, "section" | "slug" | "h1" | "dek" | "label" | "shortName">;
+  page: Pick<ContentPage, "section" | "slug" | "h1" | "dek" | "label" | "shortName"> &
+    Partial<Pick<ContentPage, "updatedAt">>;
   /** Override path (hub pages). */
   path?: string;
   crumbs?: Crumb[];
@@ -96,6 +97,20 @@ export default function GuideMarketingHero({
               {accentH1(page.h1, page.shortName)}
             </h1>
             <p className="lede max-w-[40ch]">{page.dek}</p>
+            {/* Competitor and price content goes stale fastest, so show when it was last checked. */}
+            {page.updatedAt && (page.section === "alternatives" || page.section === "pricing") ? (
+              <p className="mt-3 mb-0 text-[13px] text-(--muted)">
+                Updated{" "}
+                <time dateTime={page.updatedAt}>
+                  {new Date(page.updatedAt).toLocaleDateString("en-GB", {
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric",
+                    timeZone: "UTC",
+                  })}
+                </time>
+              </p>
+            ) : null}
           </div>
 
           <div className="guide-marketing-hero-copy-foot">

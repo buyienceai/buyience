@@ -9,7 +9,7 @@ import {
   getContentPages,
   type ContentPage,
 } from "@/lib/content-pages/registry";
-import { integrationsData } from "../data/integrations";
+import { integrationsData, type Integration } from "../data/integrations";
 import IntegrationDetailHero from "./IntegrationDetailHero";
 import IntegrationRelatedSection from "./IntegrationRelatedSection";
 
@@ -29,6 +29,23 @@ function guideSectionCount(source: string): number {
   return body.trim().split(/^## /m).slice(1).length;
 }
 
+const RELATED_NEIGHBOURS: Record<string, string[]> = {
+  shiprocket: ["woocommerce", "shopify"],
+  ga4: ["google-ads"],
+  gtm: ["google-ads"],
+  recaptcha: ["wordpress"],
+  indexnow: ["ga4"],
+};
+
+const CTA_COPY: Record<Integration["category"], string> = {
+  payments: "Start a 14-day free trial, run one test payment and match it in your gateway before buyers pay.",
+  commerce: "Start a 14-day free trial, connect your store and check one product before buyers see it.",
+  shipping: "Start a 14-day free trial, match your pickup locations and check one shipment with the warehouse.",
+  marketing: "Start a 14-day free trial, send one test signal and confirm it arrives before your next campaign.",
+  analytics: "Start a 14-day free trial, follow one test visit and confirm it is recorded once.",
+  infrastructure: "Start a 14-day free trial, add your keys and test the setup on one page before going live.",
+};
+
 type Props = {
   page: ContentPage;
   source: string;
@@ -42,12 +59,14 @@ export default function IntegrationDetailShell({ page, source }: Props) {
   // GuideSections: section i uses purple when i % 2 === 0; FAQ uses purple when sectionCount % 2 === 0.
   const faqPurple = sectionCount % 2 === 0;
   const relatedPurple = !faqPurple;
-  // Prefer same-category peers, then pad with other live integrations so the
-  // related grid always shows up to 3 cards (commerce/shipping etc. are thin).
+  // Same-category peers first. Thin categories add a hand-picked neighbour
+  // rather than padding with unrelated services.
   const allIntegrations = getContentPages("integrations").filter((p) => p.slug !== page.slug);
   const sameCategory = allIntegrations.filter((p) => p.label === page.label);
-  const otherCategory = allIntegrations.filter((p) => p.label !== page.label);
-  const related = [...sameCategory, ...otherCategory].slice(0, 3);
+  const neighbours = (RELATED_NEIGHBOURS[page.slug] ?? []).flatMap((slug) =>
+    allIntegrations.filter((p) => p.slug === slug && !sameCategory.includes(p)),
+  );
+  const related = [...sameCategory, ...neighbours].slice(0, 3);
 
   const siteUrl = getSiteUrl();
   const jsonLd = isSeoIndexingEnabled()
@@ -107,7 +126,7 @@ export default function IntegrationDetailShell({ page, source }: Props) {
             <span className="final-card-accent">on your own catalog.</span>
           </>
         }
-        description="Start a 14-day free trial, wire the integration, and verify the first result before you invite the team."
+        description={CTA_COPY[item?.category ?? "commerce"]}
         primaryAction={{
           label: "Start free trial",
           href: "https://app.buyience.com/register",

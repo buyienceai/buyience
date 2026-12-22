@@ -80,15 +80,6 @@ export const integrationsData: Integration[] = [
     status: "live",
     logo: "/images/integrations/wordpress.svg",
   },
-  {
-    id: "bigcommerce",
-    name: "BigCommerce",
-    category: "commerce",
-    tileText: "Bc",
-    description: "Connect your BigCommerce storefront to Nova Core's B2B layer.",
-    status: "soon",
-    logo: "/images/integrations/bigcommerce.svg",
-  },
 
   // MARKETING
   {
