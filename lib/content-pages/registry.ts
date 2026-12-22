@@ -247,10 +247,10 @@ export const contentPages: ContentPage[] = [
     publishedAt: "2026-10-01",
     updatedAt: "2026-12-22",
     cover: {
-      src: "/blog/covers/buyience-vs-shopify-plus-for-b2b-which-fits-wholesale-distributors-hero.png",
-      alt: "Catalogue-led Shopify Plus ordering versus quote-led Buyience commerce",
-      width: 1672,
-      height: 941,
+      src: "/blog/buyience-vs-shopify-plus/off-the-rack-or-made-to-measure.webp",
+      alt: "Buyers choose jackets with set prices from a rack for Shopify Plus, beside a tailor measuring a customer by tier, volume and contract for Buyience",
+      width: 1600,
+      height: 900,
     },
   },
   {
@@ -268,10 +268,10 @@ export const contentPages: ContentPage[] = [
     publishedAt: "2026-10-08",
     updatedAt: "2026-12-22",
     cover: {
-      src: "/blog/covers/buyience-vs-bigcommerce-b2b-edition-a-side-by-side-comparison-different-strengths.png",
-      alt: "BigCommerce B2B Edition catalogue flow versus Buyience quotation, negotiation, and margin control",
-      width: 1672,
-      height: 941,
+      src: "/blog/buyience-vs-bigcommerce-b2b-edition/container-ship-and-tug.webp",
+      alt: "A container ship for BigCommerce B2B Edition carrying eight labelled containers, beside a small Buyience tug for live negotiation and margin floors",
+      width: 1600,
+      height: 900,
     },
   },
 
