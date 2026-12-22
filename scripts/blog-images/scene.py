@@ -55,3 +55,22 @@ def envelope(x, y, w, h, stroke=GREY):
 
 
 PAIRS = [(WOOD2, WOOD), ("#c9b8fa", "#8662f2"), ("#a9c5f3", BLUE), ("#8fd3b6", GREEN)]
+
+
+def wheel(x, y, r):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{DARK}"/><circle cx="{x}" cy="{y}" r="{r * .45:.1f}" fill="#fff"/>'
+
+
+def bubble(x, y, w, h, tail, stroke=GREY):
+    """Speech bubble; tail is the (x, y) point it speaks from, below the bubble."""
+    tx, ty = tail
+    b = min(max(tx, x + 34), x + w - 34)
+    return (rect(x, y, w, h, "#fff", 16, stroke, 3) + f'<path d="M{b - 13} {y + h - 2} L{tx} {ty} L{b + 13} {y + h - 2}" fill="#fff" stroke="{stroke}" stroke-width="3" stroke-linejoin="round"/>' + rect(b - 11, y + h - 5, 22, 5, "#fff"))
+
+
+def tick(x, y, c=GREEN, s=1.0, sw=6):
+    return line(f"M{x} {y} l{9 * s} {10 * s} l{19 * s} {-21 * s}", c, sw)
+
+
+def cross(x, y, c=RED, s=1.0, sw=6):
+    return line(f"M{x} {y} l{20 * s} {20 * s} M{x + 20 * s} {y} l{-20 * s} {20 * s}", c, sw)

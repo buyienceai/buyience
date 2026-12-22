@@ -20,6 +20,24 @@ type Props = {
   prev: BlogPost | null;
   next: BlogPost | null;
   related: BlogPost[];
+  /** Where the article lives. Defaults to the blog; /compare pages pass their own. */
+  section?: GuideSection;
+};
+
+export type GuideSection = {
+  basePath: string;
+  backLabel: string;
+  prevLabel: string;
+  nextLabel: string;
+  relatedTitle: string;
+};
+
+const BLOG_SECTION: GuideSection = {
+  basePath: "/blog",
+  backLabel: "All blogs",
+  prevLabel: "Previous article",
+  nextLabel: "Next article",
+  relatedTitle: "Related articles",
 };
 
 const AUTHOR_BIO =
@@ -60,10 +78,10 @@ function SolidCta({ href, children }: { href: string; children: React.ReactNode 
   );
 }
 
-function PostCard({ post, dir }: { post: BlogPost; dir?: "prev" | "next" }) {
+function PostCard({ post, dir, section }: { post: BlogPost; dir?: "prev" | "next"; section: GuideSection }) {
   const isNext = dir === "next";
   return (
-    <Link href={`/blog/${post.slug}`} className={`bg-card${dir ? ` bg-card--pn bg-card--${dir}` : ""}`}>
+    <Link href={`${section.basePath}/${post.slug}`} className={`bg-card${dir ? ` bg-card--pn bg-card--${dir}` : ""}`}>
       {dir ? (
         <span className="bg-pill">
           {!isNext ? (
@@ -71,7 +89,7 @@ function PostCard({ post, dir }: { post: BlogPost; dir?: "prev" | "next" }) {
               <ArrowLeft className="h-3.5 w-3.5" />
             </span>
           ) : null}
-          {isNext ? "Next article" : "Previous article"}
+          {isNext ? section.nextLabel : section.prevLabel}
           {isNext ? (
             <span className="bg-back-arrow" aria-hidden="true">
               <ArrowRight className="h-3.5 w-3.5" />
@@ -99,7 +117,7 @@ function PostCard({ post, dir }: { post: BlogPost; dir?: "prev" | "next" }) {
 }
 
 /** Long-form guide layout: centred hero, sticky TOC, 720px reading column, wide figures. */
-export default function GuideArticle({ post, guide, body, faqItems, prev, next, related }: Props) {
+export default function GuideArticle({ post, guide, body, faqItems, prev, next, related, section = BLOG_SECTION }: Props) {
   const hero = guide.images[0];
 
   return (
@@ -109,11 +127,11 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
       <section className="bg-hero">
         <div className="bg-hero-hd">
           <div className="bg-crumb">
-            <Link href="/blog" className="bg-back">
+            <Link href={section.basePath} className="bg-back">
               <span className="bg-back-arrow" aria-hidden="true">
                 <ArrowLeft className="h-3.5 w-3.5" />
               </span>
-              All blogs
+              {section.backLabel}
             </Link>
             <span className="bg-tag">{post.categoryLabel}</span>
           </div>
@@ -201,16 +219,16 @@ export default function GuideArticle({ post, guide, body, faqItems, prev, next, 
           <div className="bg-more-in">
             {prev || next ? (
               <div className="bg-pn">
-                {prev ? <PostCard post={prev} dir="prev" /> : <span />}
-                {next ? <PostCard post={next} dir="next" /> : <span />}
+                {prev ? <PostCard post={prev} dir="prev" section={section} /> : <span />}
+                {next ? <PostCard post={next} dir="next" section={section} /> : <span />}
               </div>
             ) : null}
             {related.length ? (
               <>
-                <h2>Related articles</h2>
+                <h2>{section.relatedTitle}</h2>
                 <div className="bg-rel">
                   {related.map((p) => (
-                    <PostCard key={p.slug} post={p} />
+                    <PostCard key={p.slug} post={p} section={section} />
                   ))}
                 </div>
               </>

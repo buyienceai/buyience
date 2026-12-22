@@ -49,6 +49,7 @@ export default function Footer() {
         { label: "Solution Partners", href: "/become-a-solution-partner" },
         { label: "Technology Partners", href: "/become-a-technology-partner" },
         { label: "Integrations", href: "/integrations" },
+        { label: "All comparisons", href: "/compare" },
       ],
     },
   ];

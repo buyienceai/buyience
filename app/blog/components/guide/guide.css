@@ -134,6 +134,7 @@ html:has(.bg-guide) {
 .bg-answer { font-size: 19px; color: var(--g-ink); background: #fff; border: 1px solid var(--g-line); border-radius: 16px; padding: 22px 26px; margin: 0 0 32px; }
 .bg-answer strong { display: block; margin-bottom: 6px; }
 .bg-answer p { margin: 0; }
+.bg-answer p + p { margin-top: 12px; }
 
 .bg-fig { margin: 36px 0 40px; }
 .bg-fig img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--g-line); }

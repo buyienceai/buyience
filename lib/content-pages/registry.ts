@@ -2,6 +2,7 @@
  * Commercial content pages that live outside /blog: comparisons, alternatives
  * and industry pages. Each entry's body is MDX at
  * `content/<section>/<slug>.mdx` and is rendered by `ContentArticlePage`.
+ * /compare children use the blog guide template instead (see compareGuides.ts).
  *
  * Comparison and pricing content goes stale fastest, so every page carries a
  * visible published and updated date. Bump `updatedAt` whenever competitor
@@ -178,13 +179,19 @@ export const contentPages: ContentPage[] = [
     description:
       "SparkLayer adds B2B ordering to an existing store. Buyience is a standalone B2B platform built around quoting, margin control and negotiation. Compared on price, capability and track record.",
     h1: "Buyience vs SparkLayer: B2B Layer or Standalone B2B Platform",
-    dek: "SparkLayer adds B2B ordering to a store you already run on Shopify, BigCommerce, Wix or WooCommerce. Buyience is a standalone B2B platform built around quoting, margin control and negotiation. If your buyers reorder from a known price list, SparkLayer is cheaper and more proven. If every order starts as a negotiated quote, that is what Buyience is for.",
+    dek: "SparkLayer adds B2B ordering to a store you already run. Buyience is a separate platform built around quotes, margin control and negotiation. Here is how to tell which one you need.",
     shortName: "Buyience vs SparkLayer",
     cardBlurb: "A B2B layer on your existing store vs a quoting-led B2B platform.",
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-22",
+    cover: {
+      src: "/blog/buyience-vs-sparklayer/trailer-or-van.webp",
+      alt: "A green car labelled your store tows a SparkLayer trailer of boxes, beside a purple Buyience van carrying quotes, margin floors and stock",
+      width: 1600,
+      height: 900,
+    },
   },
   {
     section: "compare",
@@ -193,13 +200,19 @@ export const contentPages: ContentPage[] = [
     description:
       "Zoey and Buyience sell to the same distributor buyer. Zoey has an offline mobile sales app and built-in CRM. Buyience costs far less and focuses on quoting, margin control and negotiation.",
     h1: "Buyience vs Zoey for B2B Distributors: Pricing, Field Sales and Quoting Compared",
-    dek: "Zoey and Buyience sell to the same buyer: a distributor or manufacturer replacing phone, fax and email ordering. Zoey is the mature option with a native offline mobile sales app and built-in CRM. Buyience costs far less and focuses on quoting, margin control and negotiation. The field-sales question usually decides it.",
+    dek: "Zoey has an offline sales app and a built-in CRM. Buyience costs far less and focuses on quoting and margin control. Where your reps take orders usually decides it.",
     shortName: "Buyience vs Zoey",
     cardBlurb: "Same buyer, very different price. The field-sales question decides it.",
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-22",
+    cover: {
+      src: "/blog/buyience-vs-zoey/field-or-desk.webp",
+      alt: "A rep in a yard with no signal saves an order on a phone for Zoey, beside a rep at a desk building a quote on screen for Buyience",
+      width: 1600,
+      height: 900,
+    },
   },
   {
     section: "compare",
@@ -208,13 +221,19 @@ export const contentPages: ContentPage[] = [
     description:
       "Turis is a wholesale ordering platform for apparel, furniture and consumer goods. Buyience is built for industrial distribution and MRO, where quotes are negotiated and margins are thin.",
     h1: "Buyience vs Turis: Wholesale Ordering or Industrial Quoting",
-    dek: "Turis is a wholesale ordering platform aimed at apparel, furniture and consumer goods brands that sell to retailers. Buyience is built for industrial distribution and MRO, where quotes are negotiated and margins are thin. Both can quote, so the deciding factors are the kind of buyer you serve and how you want to pay.",
+    dek: "Turis is shaped around brands selling ranges to shops. Buyience is built for industrial distributors whose quotes are negotiated. The kind of buyer you serve decides it.",
     shortName: "Buyience vs Turis",
     cardBlurb: "Consumer-goods wholesale ordering vs industrial distribution quoting.",
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-22",
+    cover: {
+      src: "/blog/buyience-vs-turis/lookbook-or-parts-list.webp",
+      alt: "An open lookbook of shirts for a Turis range order, beside a clipboard with a handwritten parts list for Buyience to price",
+      width: 1600,
+      height: 900,
+    },
   },
   {
     section: "compare",
@@ -223,13 +242,19 @@ export const contentPages: ContentPage[] = [
     description:
       "Cloudfy is a B2B ecommerce platform built around your ERP. Buyience is built for smaller distributors without one. Compared on ERP links, setup, quoting, pricing and company size.",
     h1: "Buyience vs Cloudfy: Which B2B Ecommerce Platform Fits Your Company Size",
-    dek: "Cloudfy is a B2B ecommerce platform for manufacturers, distributors and wholesalers, with connectors for more than 20 ERPs. Buyience is built for smaller distributors who have no ERP, or only accounting software. The right choice depends on your size and, even more, on which system already decides your prices.",
+    dek: "Cloudfy follows the ERP you already run. Buyience is for distributors with no ERP, or only accounting software. Start with which system decides your prices.",
     shortName: "Buyience vs Cloudfy",
     cardBlurb: "Built around your ERP vs built for distributors without one.",
     label: "Comparison",
     authorName: TEAM,
     publishedAt: "2026-12-15",
     updatedAt: "2026-12-22",
+    cover: {
+      src: "/blog/buyience-vs-cloudfy/mains-or-generator.webp",
+      alt: "A Cloudfy shop powered by an ERP power station through a pylon, beside a Buyience shop powered by its own generator of tiers, floors and contracts",
+      width: 1600,
+      height: 900,
+    },
   },
   // Moved from /blog with a 301 (see next.config.ts).
   {
@@ -239,7 +264,7 @@ export const contentPages: ContentPage[] = [
     description:
       "An honest comparison of Shopify Plus and Buyience for wholesale distributors in 2026 — where each genuinely fits, what Shopify's native B2B now covers, and where quoting-led selling needs something else.",
     h1: "Buyience vs Shopify Plus for B2B: Which Fits Wholesale Distributors",
-    dek: "Shopify Plus and Buyience solve different problems. Shopify is catalogue-and-checkout commerce with a strong B2B layer added — excellent if your wholesale motion is buyers logging in and ordering from a catalogue at their agreed prices. Buyience is quoting-and-negotiation commerce — built for distributors whose deals are won or lost on how fast and how accurately they can quote, revise, and negotiate. If most of your revenue arrives through self-service reordering, Shopify is likely the better fit. If most of it arrives through quotes, it probably isn't.",
+    dek: "Shopify is catalogue and checkout commerce with a strong B2B layer. Buyience is built around quotes and negotiation. Look at how your revenue arrives.",
     shortName: "Buyience vs Shopify Plus",
     cardBlurb: "Catalogue-and-checkout commerce vs quoting-and-negotiation commerce.",
     label: "Comparison",
@@ -260,7 +285,7 @@ export const contentPages: ContentPage[] = [
     description:
       "An honest side-by-side of BigCommerce B2B Edition and Buyience — native quoting, cost tiers, negotiation vs structured quotes, and which fit SMB distributors.",
     h1: "Buyience vs BigCommerce B2B Edition: A Side-by-Side Comparison",
-    dek: "BigCommerce B2B Edition is a genuinely capable B2B platform with native quoting, company accounts, price lists and purchase order workflows — it is not a consumer cart with wholesale bolted on. The honest comparison with Buyience comes down to two things: cost tier, since B2B Edition is Enterprise-only with custom pricing, and what happens during negotiation rather than during quoting. If you have the budget and your quoting is structured rather than negotiated, B2B Edition is a strong choice.",
+    dek: "B2B Edition is a capable platform with native quoting. The honest comparison comes down to cost tier, and to what happens while a quote is being negotiated.",
     shortName: "Buyience vs BigCommerce B2B Edition",
     cardBlurb: "Structured enterprise quoting vs negotiation-led quoting for SMBs.",
     label: "Comparison",
