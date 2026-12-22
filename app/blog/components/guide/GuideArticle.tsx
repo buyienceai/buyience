@@ -44,6 +44,14 @@ const AUTHOR_BIO =
   "Writing on B2B commerce, AI quoting, and the systems that make wholesale sales actually move.";
 
 function Avatar({ post, size }: { post: BlogPost; size: number }) {
+  // Team bylines have no photo, so they show the Buyience logo.
+  if (post.authorName === "Buyience team") {
+    return (
+      <span className="bg-av bg-av-logo" style={{ width: size, height: size }} aria-hidden="true">
+        <Image src="/favicon.png" alt="" width={size} height={size} />
+      </span>
+    );
+  }
   return (
     <span className="bg-av" style={{ width: size, height: size }} aria-hidden="true">
       {post.authorImage ? (

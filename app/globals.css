@@ -8512,6 +8512,11 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   transform: translateY(2px);
 }
 
+/* A link on its own line in a guide section */
+.guide-prose p:has(> a > .arrow-label) {
+  margin-top: 16px;
+}
+
 /* Trial button inside an article, with its note beside it */
 .blog-page .blog-trial-cta {
   display: flex;

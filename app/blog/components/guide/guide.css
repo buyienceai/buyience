@@ -73,6 +73,8 @@ html:has(.bg-guide) {
   color: #fff; font-size: 13px; font-weight: 700;
 }
 .bg-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bg-av-logo { background: #fff; border: 1px solid var(--g-line); }
+.bg-av-logo img { width: 60%; height: 60%; object-fit: contain; }
 .bg-herofig { max-width: 1080px; margin: 44px auto 0; }
 .bg-herofig img { width: 100%; height: auto; display: block; border-radius: 20px; border: 1px solid var(--g-line); }
 
