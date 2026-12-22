@@ -8478,8 +8478,16 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  font-weight: 600;
   line-height: 1.4;
   text-align: left;
+}
+
+/* Capability cards on pages that do not style .cap-link themselves */
+.cap-card > .cap-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 14px;
 }
 
 .arrow-label-dot {
