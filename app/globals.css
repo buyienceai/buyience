@@ -8473,6 +8473,84 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   }
 }
 
+/* Related-link cards (ContentLinkCards): the arrow is the navbar trial button's circle */
+.blog-page a.content-link-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 18px 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.blog-page a.content-link-card:hover,
+.blog-page a.content-link-card:focus-visible {
+  border-color: var(--violet);
+  box-shadow: var(--shadow-1);
+  text-decoration: none;
+}
+
+.blog-page a.content-link-card:focus-visible {
+  border-radius: 14px;
+}
+
+.content-link-card-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.content-link-card-blurb {
+  display: block;
+  margin-top: 4px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.content-link-card-arrow {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: #6e2cf4;
+  color: #fff;
+  transition: background 0.15s ease, transform 0.18s ease;
+}
+
+a.content-link-card:hover .content-link-card-arrow {
+  background: #5b21d8;
+  transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content-link-card-arrow {
+    transition: none;
+  }
+}
+
+/* Spacing comes from the margin; drop the site-wide `section` padding used on phones */
+.blog-page .content-link-cards {
+  padding: 0;
+}
+
+/* The closing CTA brings its own top padding, so end on the cards without a second gap */
+.blog-page .blog-article-inner > .content-link-cards:last-child {
+  margin-bottom: 0;
+}
+
+.blog-page.blog-article-page .blog-article:has(.blog-article-inner > .content-link-cards:last-child) {
+  padding-bottom: 0;
+}
+
 .blog-page .blog-article-header {
   margin-bottom: 0;
 }
