@@ -13,8 +13,8 @@ export default function PlatformWordPress() {
       heading="Already on WordPress? Even better."
       body="Keep your store. Add Nova Core's B2B capabilities on top — no migration required."
       cta={
-        <Button variant="primary" href="/contact">
-          Get the WordPress plugin →
+        <Button variant="primary" href="/contact" arrow>
+          Get the WordPress plugin
         </Button>
       }
       cards={[

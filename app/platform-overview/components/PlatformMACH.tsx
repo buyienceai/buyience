@@ -35,7 +35,7 @@ export default function PlatformMACH({ purple = false }: { purple?: boolean }) {
       lede="Nova Core is built on MACH architecture — so it composes with your stack instead of replacing it."
       cards={CARDS}
       ctaHref="/mach-architecture"
-      ctaLabel="Explore the architecture →"
+      ctaLabel="Explore the architecture"
     />
   );
 }

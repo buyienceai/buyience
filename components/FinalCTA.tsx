@@ -39,7 +39,7 @@ const DEFAULT_TITLE = (
 );
 
 const DEFAULT_PRIMARY: FinalCTAAction = {
-  label: "Start for free →",
+  label: "Start for free",
   href: "https://app.buyience.com/register",
   variant: "primary",
 };
@@ -102,6 +102,7 @@ export default function FinalCTA({
                 size="lg"
                 href={primaryAction.href}
                 onClick={primaryAction.onClick}
+                arrow
               >
                 {primaryAction.label}
               </Button>

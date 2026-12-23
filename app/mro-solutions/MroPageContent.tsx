@@ -26,7 +26,7 @@ export default function MroPageContent() {
         description:
           "Contract pricing, cross-references, live branch stock and AI-assisted quoting in a single platform.",
         primaryAction: {
-          label: "Start free trial →",
+          label: "Start free trial",
           href: "https://app.buyience.com/register",
           variant: "primary",
         },

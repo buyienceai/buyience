@@ -27,7 +27,7 @@ export default function WordPressPageContent() {
         description:
           "Install the free plugin from WordPress.org, then connect Nova Core when you want AI-assisted quoting and real-time negotiation.",
         primaryAction: {
-          label: "Start free trial →",
+          label: "Start free trial",
           href: "https://app.buyience.com/register",
           variant: "primary",
         },

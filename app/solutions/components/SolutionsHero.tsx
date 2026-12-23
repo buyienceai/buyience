@@ -58,24 +58,18 @@ export default function SolutionsHero() {
         variants={containerVariants}
         initial="hidden"
         animate="visible"
-        className="container relative z-10 grid w-full flex-[0_1_auto] grid-cols-1 items-stretch gap-10 py-12 sm:grid-cols-2 sm:gap-9 sm:py-[clamp(20px,3vh,36px)] lg:gap-12"
+        className="container relative z-10 grid w-full flex-[0_1_auto] grid-cols-1 items-stretch gap-10 py-12 sm:grid-cols-2 sm:gap-[clamp(24px,2.4vw,36px)] sm:py-[clamp(20px,3vh,36px)]"
       >
-        <div className="flex min-h-0 flex-col justify-center gap-[clamp(28px,4vh,56px)]">
+        <div className="flex min-h-0 flex-col justify-center gap-7 sm:gap-[clamp(22px,2.6vh,30px)]">
           <div>
             <motion.div variants={itemVariants}>
               <SectionCapsule>Solutions</SectionCapsule>
             </motion.div>
-            <motion.h1
-              variants={itemVariants}
-              className="mt-4 mb-5 max-w-[18ch] text-(--ink) sm:mt-5 sm:mb-6"
-            >
+            <motion.h1 variants={itemVariants}>
               B2B commerce and quoting software{" "}
               <span className="grad-text">for distributors</span>
             </motion.h1>
-            <motion.p
-              variants={itemVariants}
-              className="lede m-0 max-w-[34rem] text-(--muted) sm:text-[18.5px] sm:leading-[1.7]"
-            >
+            <motion.p variants={itemVariants} className="lede">
               Buyience is a B2B commerce and quoting platform for small and mid-sized distributors.
               It handles the work that happens before an invoice: building quotes, holding a margin
               floor while discounting, negotiating with a buyer, tracking stock across warehouses,
@@ -86,7 +80,7 @@ export default function SolutionsHero() {
 
           <motion.div variants={itemVariants} className="flex flex-col gap-4">
             <div className="cta-row !justify-start">
-              <Button variant="primary" size="lg" href="https://app.buyience.com/register">
+              <Button variant="primary" size="lg" href="https://app.buyience.com/register" arrow>
                 Start free trial
               </Button>
               <Button variant="ghost" size="lg" href="#industries">
@@ -108,8 +102,8 @@ export default function SolutionsHero() {
           className="flex min-h-0 flex-col justify-center"
           aria-label="Jump to an industry"
         >
-          <div className="sol-jump relative w-full pt-[18px] pr-3.5">
-            <p className="sol-jump-float absolute top-0 right-0 z-1 m-0 rounded-[11px] bg-[#D6FB4F] px-[13px] py-2 text-[12px] font-extrabold text-[#1B1033] shadow-[0_8px_20px_rgba(0,0,0,0.12)]">
+          <div className="sol-jump relative w-full pt-[18px]">
+            <p className="sol-jump-float absolute top-0 right-5 z-1 m-0 rounded-[11px] bg-[#D6FB4F] px-[13px] py-2 text-[12px] font-extrabold text-[#1B1033] shadow-[0_8px_20px_rgba(0,0,0,0.12)]">
               Hub → industry pages
             </p>
 
