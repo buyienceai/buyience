@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
     ],
   },
   experimental: {
+    // A reused build cache shipped an old globals.css to production (23 Dec 2026). Always build fresh.
+    turbopackFileSystemCacheForBuild: false,
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
   // Pin Turbopack to this repo so the parent ~/package-lock.json is not treated as root
