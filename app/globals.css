@@ -8512,6 +8512,36 @@ a.nav-cta-solid.nav-cta-block .nav-cta-arrow {
   transform: translateY(2px);
 }
 
+/* Large buttons ending in the navbar trial button's arrow circle (Button arrow) */
+:is(a, button).btn-arrow {
+  gap: 12px;
+  padding-right: 11px;
+}
+
+.btn-arrow-dot {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin: -4px 0; /* keeps the button as tall as the one beside it */
+  border-radius: 999px;
+  background: #fff;
+  color: #6e2cf4;
+  transition: transform 0.18s ease;
+}
+
+:is(a, button).btn-arrow:hover .btn-arrow-dot {
+  transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-arrow-dot {
+    transition: none;
+  }
+}
+
 /* A link on its own line in a guide section */
 .guide-prose p:has(> a > .arrow-label) {
   margin-top: 16px;

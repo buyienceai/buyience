@@ -35,7 +35,7 @@ export default function HomeMACH({ purple = false }: { purple?: boolean }) {
       lede="Modern architecture that scales with your business — from first order to enterprise."
       cards={CARDS}
       ctaHref="/mach-architecture"
-      ctaLabel="Explore the architecture →"
+      ctaLabel="Explore the architecture"
     />
   );
 }

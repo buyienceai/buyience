@@ -48,7 +48,7 @@ export default function GuideMarketingHero({
   path,
   crumbs,
   back: _back,
-  primaryCta = { label: "Start free trial →", href: "https://app.buyience.com/register" },
+  primaryCta = { label: "Start free trial", href: "https://app.buyience.com/register" },
   secondaryCta = { label: "Request a demo", href: "/request-a-demo" },
   visual = "default",
 }: Props) {
@@ -101,7 +101,7 @@ export default function GuideMarketingHero({
 
           <div className="guide-marketing-hero-copy-foot">
             <div className="cta-row">
-              <Button variant="primary" size="lg" href={primaryCta.href}>
+              <Button variant="primary" size="lg" href={primaryCta.href} arrow>
                 {primaryCta.label}
               </Button>
               {secondaryCta ? (

@@ -86,7 +86,7 @@ export default function InventoryHero() {
             between warehouses in a few clicks. Real-time updates, zero spreadsheet chaos.
           </p>
           <div className="cta-row">
-            <Button variant="primary" size="lg" href="https://app.buyience.com/register">
+            <Button variant="primary" size="lg" href="https://app.buyience.com/register" arrow>
               Start Free Trial
             </Button>
             <Button variant="ghost" size="lg" href="/request-a-demo">

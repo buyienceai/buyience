@@ -71,7 +71,7 @@ export default function MachHero() {
             Every layer engineered for performance, flexibility, and scalable growth.
           </p>
           <div className="cta-row">
-            <Button variant="primary" size="lg" href="https://app.buyience.com/register">
+            <Button variant="primary" size="lg" href="https://app.buyience.com/register" arrow>
               Start Free Trial
             </Button>
             <Button variant="ghost" size="lg" href="/request-a-demo">

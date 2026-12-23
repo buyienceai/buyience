@@ -81,7 +81,7 @@ export default function MACHSection({
             transition={{ duration: 0.5, delay: 0.25 }}
             className="cta-row reveal in mt-8 flex justify-center"
           >
-            <Button variant="primary" size="lg" href={ctaHref!}>
+            <Button variant="primary" size="lg" href={ctaHref!} arrow>
               {ctaLabel}
             </Button>
           </motion.div>

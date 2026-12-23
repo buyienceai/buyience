@@ -24,8 +24,8 @@ export default function StorefrontHero() {
           </div>
           <div className="sf-hero-copy-foot">
             <div className="cta-row">
-              <Button variant="primary" size="lg" href="https://app.buyience.com/register">
-                Start free trial →
+              <Button variant="primary" size="lg" href="https://app.buyience.com/register" arrow>
+                Start free trial
               </Button>
               <Button variant="ghost" size="lg" href="/request-a-demo">
                 Request a demo

@@ -1,10 +1,13 @@
 import React from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "ghost" | "lime" | "outline-gray" | "text";
   size?: "sm" | "md" | "lg";
   href?: string;
+  /** Ends the button with the navbar trial button's arrow circle. Use this instead of typing an arrow in the label. */
+  arrow?: boolean;
   className?: string;
 }
 
@@ -12,6 +15,7 @@ export default function Button({
   variant = "primary",
   size = "md",
   href,
+  arrow = false,
   children,
   className = "",
   ...props
@@ -39,7 +43,18 @@ export default function Button({
     lg: "px-7 py-[14px] text-[15.5px] rounded-xl",
   };
 
-  const combinedClassName = `${baseStyle} ${variants[variant]} ${sizes[size]} ${className}`;
+  const combinedClassName = `${baseStyle} ${variants[variant]} ${sizes[size]} ${arrow ? "btn-arrow" : ""} ${className}`;
+
+  const content = arrow ? (
+    <>
+      <span>{children}</span>
+      <span className="btn-arrow-dot" aria-hidden="true">
+        <ArrowRight className="h-3.5 w-3.5" />
+      </span>
+    </>
+  ) : (
+    children
+  );
 
   if (href) {
     return (
@@ -48,7 +63,7 @@ export default function Button({
         className={combinedClassName}
         onClick={props.onClick as React.MouseEventHandler<HTMLAnchorElement> | undefined}
       >
-        {children}
+        {content}
       </Link>
     );
   }
@@ -57,7 +72,7 @@ export default function Button({
 
   return (
     <button type={type as "button" | "submit" | "reset"} className={combinedClassName} {...buttonProps}>
-      {children}
+      {content}
     </button>
   );
 }
